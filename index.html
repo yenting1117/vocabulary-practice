@@ -1,0 +1,1944 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To The Top Beginners 單字學習與互動練習</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'Noto Sans TC', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            50: '#eef2ff',
+                            100: '#e0e7ff',
+                            200: '#c7d2fe',
+                            500: '#6366f1',
+                            600: '#4f46e5',
+                            700: '#4338ca',
+                        },
+                        mint: {
+                            50: '#ecfdf5',
+                            100: '#d1fae5',
+                            500: '#10b981',
+                            600: '#059669',
+                        },
+                        amber: {
+                            50: '#fffbeb',
+                            100: '#fef3c7',
+                            500: '#f59e0b',
+                            600: '#d97706',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #f8fafc;
+            color: #1e293b;
+        }
+        .card-hover {
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px -5px rgba(79, 70, 229, 0.1), 0 8px 10px -6px rgba(79, 70, 229, 0.05);
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        .masked-text {
+            filter: blur(6px);
+            opacity: 0.45;
+            user-select: none;
+            transition: filter 0.2s ease, opacity 0.2s ease;
+        }
+        .masked-box {
+            position: relative;
+            cursor: pointer;
+        }
+        .masked-box::after {
+            content: "👁️ 點擊偷看";
+            position: absolute;
+            inset: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.75rem;
+            font-weight: 800;
+            color: #475569;
+            background: rgba(248, 250, 252, 0.55);
+            border-radius: 0.75rem;
+            pointer-events: none;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+    <!-- Top Navigation Bar -->
+    <header class="bg-white border-b border-slate-200 sticky top-0 z-30 shadow-sm">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 py-3 flex flex-wrap items-center justify-between gap-3">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-2xl bg-brand-600 text-white flex items-center justify-center font-extrabold text-xl shadow-md">
+                    A+
+                </div>
+                <div>
+                    <h1 class="text-lg sm:text-xl font-extrabold text-slate-800 tracking-tight">To The Top Beginners</h1>
+                    <p class="text-xs text-slate-500 font-medium">每週單字預習・英譯聽寫・句子填空互動室</p>
+                </div>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="flex items-center gap-2">
+                <button onclick="switchMode('import')" id="btn-mode-import"
+                    class="px-3.5 py-2 rounded-xl text-sm font-bold bg-amber-100 text-amber-800 hover:bg-amber-200 transition flex items-center gap-1.5 shadow-sm">
+                    <span>📥</span>
+                    <span>匯入 / 管理每週單字</span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Course Selector Bar -->
+        <div class="bg-slate-50 border-t border-slate-200/80">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 pt-2.5 pb-1.5 flex items-center gap-1.5 overflow-x-auto no-scrollbar" id="module-filter-container">
+                <!-- Dynamically rendered Module 1 - 8 filter tabs -->
+            </div>
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 pt-1 pb-2.5 flex flex-wrap items-center gap-1.5" id="course-tabs-container">
+                <!-- Dynamically rendered course tabs -->
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <main class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-6">
+
+        <!-- Course Header & Mode Switcher -->
+        <div class="bg-white rounded-3xl p-5 sm:p-6 shadow-sm border border-slate-200/80 mb-6">
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+                <div>
+                    <div class="flex items-center gap-2.5">
+                        <span id="current-course-badge" class="px-3 py-1 rounded-full bg-brand-100 text-brand-700 font-extrabold text-sm">3a</span>
+                        <h2 id="current-course-title" class="text-xl sm:text-2xl font-extrabold text-slate-800">3A: After School</h2>
+                    </div>
+                    <p id="current-course-meta" class="text-sm text-slate-500 mt-1">共 12 個單字／片語・建議先看「單字學習卡」再挑戰兩項練習！</p>
+                </div>
+
+                <!-- 3-Stage Mode Navigation -->
+                <div class="grid grid-cols-3 gap-2 bg-slate-100 p-1.5 rounded-2xl">
+                    <button onclick="switchMode('study')" id="tab-study"
+                        class="px-3 sm:px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition flex items-center justify-center gap-1.5 bg-white text-brand-700 shadow-sm">
+                        <span>📖</span>
+                        <span>1. 單字學習卡</span>
+                    </button>
+                    <button onclick="switchMode('def-quiz')" id="tab-def-quiz"
+                        class="px-3 sm:px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition flex items-center justify-center gap-1.5 text-slate-600 hover:text-slate-900">
+                        <span>✍️</span>
+                        <span>2. 英譯寫單字</span>
+                    </button>
+                    <button onclick="switchMode('sentence-quiz')" id="tab-sentence-quiz"
+                        class="px-3 sm:px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition flex items-center justify-center gap-1.5 text-slate-600 hover:text-slate-900">
+                        <span>🧩</span>
+                        <span>3. 句子填空</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Toast / Notification Banner -->
+        <div id="toast-banner" class="hidden mb-5 px-4 py-3 rounded-2xl bg-emerald-50 border border-emerald-200 text-emerald-800 text-sm font-semibold flex items-center justify-between shadow-sm">
+            <span id="toast-message">已儲存！</span>
+            <button onclick="hideToast()" class="text-emerald-600 hover:text-emerald-900 font-bold px-2">✕</button>
+        </div>
+
+        <!-- ==================== VIEW 1: STUDY CARDS ==================== -->
+        <section id="view-study" class="space-y-5">
+            <!-- Study Controls -->
+            <div class="bg-white rounded-2xl p-4 border border-slate-200/80 flex flex-wrap items-center justify-between gap-3 shadow-sm">
+                <div class="flex flex-wrap items-center gap-2">
+                    <button onclick="toggleStudyVisibility('zh')" id="btn-toggle-zh"
+                        class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition">
+                        👁️ 隱藏中文釋義（自我考驗）
+                    </button>
+                    <button onclick="toggleStudyVisibility('enDef')" id="btn-toggle-endef"
+                        class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition">
+                        👁️ 隱藏英文釋義
+                    </button>
+                    <button onclick="toggleStudyViewLayout()" id="btn-toggle-layout"
+                        class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-brand-50 text-brand-700 hover:bg-brand-100 transition">
+                        📋 切換為總表模式
+                    </button>
+                </div>
+                <button onclick="switchMode('def-quiz')"
+                    class="px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-brand-600 text-white hover:bg-brand-700 transition shadow-sm">
+                    預習完成，開始練習一 →
+                </button>
+            </div>
+
+            <!-- Cards Grid Container -->
+            <div id="study-cards-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+                <!-- Rendered by JS -->
+            </div>
+
+            <!-- Table View Container (Hidden by default) -->
+            <div id="study-table-wrap" class="hidden bg-white rounded-3xl border border-slate-200 overflow-hidden shadow-sm">
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left border-collapse">
+                        <thead>
+                            <tr class="bg-slate-100 text-slate-700 text-xs sm:text-sm uppercase border-b border-slate-200">
+                                <th class="py-3.5 px-4 font-bold">#</th>
+                                <th class="py-3.5 px-4 font-bold">單字 / 片語</th>
+                                <th class="py-3.5 px-4 font-bold">詞性</th>
+                                <th class="py-3.5 px-4 font-bold">英文釋義 (English Definition)</th>
+                                <th class="py-3.5 px-4 font-bold">中文釋義</th>
+                                <th class="py-3.5 px-4 font-bold">例句</th>
+                            </tr>
+                        </thead>
+                        <tbody id="study-table-body" class="divide-y divide-slate-100 text-sm">
+                            <!-- Rendered by JS -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== VIEW 2: PRACTICE 1 (ENGLISH DEF -> WORD) ==================== -->
+        <section id="view-def-quiz" class="hidden space-y-5">
+            <div class="bg-white rounded-2xl p-4 sm:p-5 border border-slate-200/80 flex flex-wrap items-center justify-between gap-3 shadow-sm">
+                <div>
+                    <h3 class="font-extrabold text-slate-800 text-base sm:text-lg">練習一：看（聽）英文釋義寫單字</h3>
+                    <p class="text-xs sm:text-sm text-slate-500">家長可點擊「🔊 念出釋義」，讓孩子聽英文解釋並拼出正確單字或片語。</p>
+                </div>
+                <div class="flex flex-wrap items-center gap-2">
+                    <button onclick="shuffleQuiz('def')" class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition">
+                        🔀 打亂題目順序
+                    </button>
+                    <button onclick="resetQuiz('def')" class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition">
+                        🔄 全部重寫
+                    </button>
+                </div>
+            </div>
+
+            <!-- Score Summary Banner (shown after grading) -->
+            <div id="def-score-banner" class="hidden rounded-3xl p-5 bg-gradient-to-r from-brand-600 to-indigo-600 text-white shadow-md flex flex-col sm:flex-row items-center justify-between gap-4">
+                <div>
+                    <div class="text-xs uppercase tracking-wider font-bold text-indigo-200">練習一成績結算</div>
+                    <div id="def-score-text" class="text-2xl sm:text-3xl font-black mt-0.5">答對 10 / 12 題！</div>
+                    <p id="def-score-sub" class="text-sm text-indigo-100 mt-1">太棒了！繼續保持，或針對錯題再練習一次。</p>
+                </div>
+                <div class="flex gap-2">
+                    <button onclick="retryMissed('def')" id="btn-def-retry-missed" class="px-4 py-2.5 rounded-xl bg-white text-brand-700 font-extrabold text-sm hover:bg-indigo-50 transition shadow">
+                        只重練錯題
+                    </button>
+                    <button onclick="switchMode('sentence-quiz')" class="px-4 py-2.5 rounded-xl bg-amber-400 text-slate-900 font-extrabold text-sm hover:bg-amber-300 transition shadow">
+                        前往練習二：句子填空 →
+                    </button>
+                </div>
+            </div>
+
+            <!-- Questions List -->
+            <div id="def-questions-container" class="space-y-3.5">
+                <!-- Rendered by JS -->
+            </div>
+
+            <!-- Bottom Submit Bar -->
+            <div class="flex justify-center pt-2 pb-6">
+                <button onclick="gradeQuiz('def')" class="w-full sm:w-auto px-8 py-3.5 rounded-2xl bg-brand-600 hover:bg-brand-700 text-white font-extrabold text-base shadow-lg transition">
+                    ✅ 送出批改練習一
+                </button>
+            </div>
+        </section>
+
+        <!-- ==================== VIEW 3: PRACTICE 2 (SENTENCE FILL-IN-THE-BLANK) ==================== -->
+        <section id="view-sentence-quiz" class="hidden space-y-5">
+            <div class="bg-white rounded-2xl p-4 sm:p-5 border border-slate-200/80 flex flex-wrap items-center justify-between gap-3 shadow-sm">
+                <div>
+                    <h3 class="font-extrabold text-slate-800 text-base sm:text-lg">練習二：句子填空測驗</h3>
+                    <p class="text-xs sm:text-sm text-slate-500">閱讀簡單清楚的例句，填入最符合句意的單字或片語。</p>
+                </div>
+                <div class="flex flex-wrap items-center gap-2">
+                    <button onclick="toggleFirstLastHint()" id="btn-toggle-fl-hint"
+                        class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-amber-100 text-amber-800 hover:bg-amber-200 transition">
+                        💡 首尾字母提示：開啟中
+                    </button>
+                    <button onclick="shuffleQuiz('sentence')" class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition">
+                        🔀 打亂題目
+                    </button>
+                    <button onclick="resetQuiz('sentence')" class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition">
+                        🔄 全部重寫
+                    </button>
+                </div>
+            </div>
+
+            <!-- Score Summary Banner -->
+            <div id="sentence-score-banner" class="hidden rounded-3xl p-5 bg-gradient-to-r from-emerald-600 to-teal-600 text-white shadow-md flex flex-col sm:flex-row items-center justify-between gap-4">
+                <div>
+                    <div class="text-xs uppercase tracking-wider font-bold text-emerald-100">練習二成績結算</div>
+                    <div id="sentence-score-text" class="text-2xl sm:text-3xl font-black mt-0.5">答對 12 / 12 題！</div>
+                    <p id="sentence-score-sub" class="text-sm text-emerald-50 mt-1">恭喜完成本週單字挑戰！</p>
+                </div>
+                <div class="flex gap-2">
+                    <button onclick="retryMissed('sentence')" id="btn-sentence-retry-missed" class="px-4 py-2.5 rounded-xl bg-white text-emerald-700 font-extrabold text-sm hover:bg-emerald-50 transition shadow">
+                        只重練錯題
+                    </button>
+                    <button onclick="switchMode('study')" class="px-4 py-2.5 rounded-xl bg-amber-300 text-slate-900 font-extrabold text-sm hover:bg-amber-200 transition shadow">
+                        回到單字學習卡
+                    </button>
+                </div>
+            </div>
+
+            <!-- Sentence Questions List -->
+            <div id="sentence-questions-container" class="space-y-3.5">
+                <!-- Rendered by JS -->
+            </div>
+
+            <!-- Bottom Submit Bar -->
+            <div class="flex justify-center pt-2 pb-6">
+                <button onclick="gradeQuiz('sentence')" class="w-full sm:w-auto px-8 py-3.5 rounded-2xl bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold text-base shadow-lg transition">
+                    ✅ 送出批改練習二
+                </button>
+            </div>
+        </section>
+
+        <!-- ==================== VIEW 4: IMPORT & COURSE MANAGEMENT ==================== -->
+        <section id="view-import" class="hidden space-y-6">
+            <div class="bg-white rounded-3xl p-5 sm:p-7 border border-slate-200 shadow-sm space-y-6">
+                <div class="flex flex-wrap items-center justify-between gap-3 border-b border-slate-100 pb-4">
+                    <div>
+                        <h3 class="text-xl font-extrabold text-slate-800">📥 匯入每週複習單字 & 課程管理</h3>
+                        <p class="text-sm text-slate-500 mt-1">可選擇現有單元（1a, 1b, 2a, 2b, 3a, 3b, 3c）或建立新單元，一次貼上 10 個單字立即生成學習卡與測驗！</p>
+                    </div>
+                    <button onclick="switchMode('study')" class="px-4 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-sm">
+                        ← 返回學習畫面
+                    </button>
+                </div>
+
+                <!-- Step A: Select or Create Course -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4 bg-slate-50 p-4 rounded-2xl border border-slate-200/80">
+                    <div>
+                        <label class="block text-xs font-extrabold text-slate-600 uppercase mb-1.5">1. 選擇要編輯的課程代號</label>
+                        <select id="import-course-select" onchange="loadCourseIntoEditor()"
+                            class="w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm font-bold text-slate-800 focus:outline-none focus:ring-2 focus:ring-brand-500">
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-extrabold text-slate-600 uppercase mb-1.5">2. 課程標題（可自訂）</label>
+                        <input type="text" id="import-course-title" placeholder="例如：4a. Healthy Habits"
+                            class="w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm font-semibold text-slate-800 focus:outline-none focus:ring-2 focus:ring-brand-500">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-extrabold text-slate-600 uppercase mb-1.5">或新增全新課程代號</label>
+                        <div class="flex gap-2">
+                            <input type="text" id="new-course-id" placeholder="例: 4a"
+                                class="w-24 rounded-xl border border-slate-300 bg-white px-3 py-2.5 text-sm font-bold text-slate-800 focus:outline-none focus:ring-2 focus:ring-brand-500">
+                            <button onclick="createNewCourse()" class="flex-1 rounded-xl bg-brand-600 hover:bg-brand-700 text-white font-bold text-sm px-3 py-2.5 transition">
+                                + 新增課程
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step B: Batch Paste Box -->
+                <div class="space-y-3">
+                    <div class="flex flex-wrap items-center justify-between gap-2">
+                        <label class="text-sm font-extrabold text-slate-800">3. 批次匯入單字（每行一個單字，用 <code class="bg-slate-100 px-1.5 py-0.5 rounded text-brand-700">|</code> 分隔欄位）</label>
+                        <button onclick="fillSampleImportFormat()" class="text-xs font-bold text-brand-600 hover:text-brand-800 underline">
+                            填入 10 個示範單字格式參考
+                        </button>
+                    </div>
+                    <div class="text-xs text-slate-500 bg-brand-50/70 border border-brand-100 rounded-xl p-3 leading-relaxed">
+                        <strong>格式說明：</strong><code>單字 | 詞性 | 英文釋義 | 中文釋義 | 填空例句</code><br>
+                        <span class="text-slate-600">範例：<code>library | n. | A quiet place where people read and borrow books. | 圖書館 | I read storybooks in the library after school.</code></span>
+                    </div>
+                    <textarea id="batch-import-textarea" rows="8"
+                        placeholder="請在此貼上每週單字列表（每行一筆，支援一次匯入 10 個或更多單字）..."
+                        class="w-full rounded-2xl border border-slate-300 p-4 text-sm font-mono text-slate-800 focus:outline-none focus:ring-2 focus:ring-brand-500"></textarea>
+
+                    <div class="flex flex-wrap items-center gap-3">
+                        <button onclick="applyBatchImport('replace')"
+                            class="px-5 py-2.5 rounded-xl bg-brand-600 hover:bg-brand-700 text-white font-extrabold text-sm shadow transition">
+                            💾 儲存並覆蓋此課程單字
+                        </button>
+                        <button onclick="applyBatchImport('append')"
+                            class="px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold text-sm shadow transition">
+                            ➕ 附加到此課程後方
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Step C: Current Course Word List Quick Editor -->
+                <div class="border-t border-slate-200 pt-5 space-y-3">
+                    <div class="flex items-center justify-between">
+                        <h4 class="font-extrabold text-slate-800 text-base">目前課程單字明細（可直接單筆新增或刪除）</h4>
+                        <span id="editor-word-count" class="text-xs font-bold px-2.5 py-1 rounded-full bg-slate-100 text-slate-600">0 個字</span>
+                    </div>
+
+                    <!-- Single Word Quick Add Row -->
+                    <div class="grid grid-cols-1 sm:grid-cols-12 gap-2 bg-amber-50/60 p-3 rounded-2xl border border-amber-200/80">
+                        <input id="add-word" type="text" placeholder="單字 (例: library)" class="sm:col-span-2 rounded-xl border border-slate-300 px-3 py-2 text-xs font-bold bg-white">
+                        <input id="add-pos" type="text" placeholder="詞性 (n.)" class="sm:col-span-1 rounded-xl border border-slate-300 px-2.5 py-2 text-xs bg-white">
+                        <input id="add-endef" type="text" placeholder="英文釋義 (A place with many books.)" class="sm:col-span-3 rounded-xl border border-slate-300 px-3 py-2 text-xs bg-white">
+                        <input id="add-zh" type="text" placeholder="中文釋義 (圖書館)" class="sm:col-span-2 rounded-xl border border-slate-300 px-3 py-2 text-xs bg-white">
+                        <input id="add-sentence" type="text" placeholder="例句 (I go to the library.)" class="sm:col-span-3 rounded-xl border border-slate-300 px-3 py-2 text-xs bg-white">
+                        <button onclick="addSingleWord()" class="sm:col-span-1 rounded-xl bg-amber-500 hover:bg-amber-600 text-white font-extrabold text-xs py-2 px-2 transition">
+                            新增
+                        </button>
+                    </div>
+
+                    <div id="editor-words-list" class="divide-y divide-slate-100 border border-slate-200 rounded-2xl overflow-hidden bg-white">
+                        <!-- Rendered by JS -->
+                    </div>
+                </div>
+
+                <!-- Backup / Reset Footer -->
+                <div class="border-t border-slate-200 pt-4 flex flex-wrap items-center justify-between gap-3 text-xs">
+                    <div class="flex flex-wrap gap-2">
+                        <button onclick="exportAllJSON()" class="px-3.5 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold">
+                            📤 匯出全部課程備份 (JSON)
+                        </button>
+                        <label class="px-3.5 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold cursor-pointer">
+                            📂 還原備份檔 (JSON)
+                            <input type="file" accept=".json" onchange="importAllJSON(event)" class="hidden">
+                        </label>
+                    </div>
+                    <button onclick="confirmResetDefaults()" class="px-3.5 py-2 rounded-xl bg-rose-50 hover:bg-rose-100 text-rose-700 font-bold">
+                        ⚠️ 恢復原廠預設題庫
+                    </button>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Custom Confirmation Modal (Never uses window.confirm / alert) -->
+    <div id="custom-modal" class="hidden fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-xs flex items-center justify-center p-4">
+        <div class="bg-white rounded-3xl max-w-md w-full p-6 shadow-2xl space-y-4">
+            <h4 id="modal-title" class="text-lg font-extrabold text-slate-800">確認操作</h4>
+            <p id="modal-body" class="text-sm text-slate-600 leading-relaxed">確定要執行此動作嗎？</p>
+            <div class="flex justify-end gap-2 pt-2">
+                <button onclick="closeModal()" class="px-4 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-sm">取消</button>
+                <button id="modal-confirm-btn" class="px-4 py-2 rounded-xl bg-rose-600 hover:bg-rose-700 text-white font-bold text-sm">確定</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // ==================== DEFAULT CURRICULUM DATA ====================
+        const DEFAULT_COURSES = {
+            "1a": {
+                id: "1a",
+                title: "1a. Students from around the world",
+                words: [
+                    { word: "country", pos: "n.", enDef: "An area of land with its own people and government.", zh: "國家", sentence: "Taiwan is a beautiful country." },
+                    { word: "nationality", pos: "n.", enDef: "The country that you belong to.", zh: "國籍", sentence: "What is your nationality?" },
+                    { word: "world", pos: "n.", enDef: "The earth and all the countries and people on it.", zh: "世界", sentence: "There are many countries around the world." },
+                    { word: "flag", pos: "n.", enDef: "A piece of cloth with special colors and shapes for a country.", zh: "國旗", sentence: "Every country has its own flag." },
+                    { word: "first name", pos: "n.", enDef: "The name that was given to you when you were born.", zh: "名字", sentence: "My first name is Kevin." },
+                    { word: "last name", pos: "n.", enDef: "Your family name that comes after your first name.", zh: "姓氏", sentence: "Her last name is Chen." },
+                    { word: "Italy", pos: "n.", enDef: "A country in Europe famous for pizza and pasta.", zh: "義大利", sentence: "Rome is a big city in Italy." },
+                    { word: "Italian", pos: "adj. / n.", enDef: "From Italy, or a person from Italy.", zh: "義大利的／義大利人", sentence: "My friend Marco is Italian." },
+                    { word: "Mexico", pos: "n.", enDef: "A country in North America south of the USA.", zh: "墨西哥", sentence: "Tacos are popular food in Mexico." },
+                    { word: "Mexican", pos: "adj. / n.", enDef: "From Mexico, or a person from Mexico.", zh: "墨西哥的／墨西哥人", sentence: "Carlos is a Mexican student." },
+                    { word: "Egypt", pos: "n.", enDef: "A country in Africa famous for the pyramids.", zh: "埃及", sentence: "We want to see the pyramids in Egypt." },
+                    { word: "Egyptian", pos: "adj. / n.", enDef: "From Egypt, or a person from Egypt.", zh: "埃及的／埃及人", sentence: "My new classmate is Egyptian." },
+                    { word: "Spain", pos: "n.", enDef: "A country in Europe where people speak Spanish.", zh: "西班牙", sentence: "Madrid is the capital of Spain." },
+                    { word: "Spanish", pos: "adj. / n.", enDef: "From Spain, or the language spoken in Spain.", zh: "西班牙的／西班牙語", sentence: "Maria speaks Spanish very well." },
+                    { word: "China", pos: "n.", enDef: "A very large country in East Asia.", zh: "中國", sentence: "Pandas live in China." },
+                    { word: "Chinese", pos: "adj. / n.", enDef: "From China, or the Chinese language.", zh: "中國的／中文", sentence: "We can write Chinese characters." },
+                    { word: "Poland", pos: "n.", enDef: "A country in Central Europe.", zh: "波蘭", sentence: "Anna comes from Poland." },
+                    { word: "Polish", pos: "adj. / n.", enDef: "From Poland, or a person from Poland.", zh: "波蘭的／波蘭人", sentence: "She is a Polish singer." },
+                    { word: "Brazil", pos: "n.", enDef: "The largest country in South America.", zh: "巴西", sentence: "Soccer is very popular in Brazil." },
+                    { word: "Brazilian", pos: "adj. / n.", enDef: "From Brazil, or a person from Brazil.", zh: "巴西的／巴西人", sentence: "Neymar is a famous Brazilian soccer player." },
+                    { word: "Greece", pos: "n.", enDef: "A country in southern Europe with many islands.", zh: "希臘", sentence: "Athens is an old city in Greece." },
+                    { word: "Greek", pos: "adj. / n.", enDef: "From Greece, or a person from Greece.", zh: "希臘的／希臘人", sentence: "We like eating Greek salad." },
+                    { word: "England", pos: "n.", enDef: "A country that is part of the United Kingdom.", zh: "英格蘭／英國", sentence: "London is the capital of England." },
+                    { word: "English", pos: "adj. / n.", enDef: "From England, or the English language.", zh: "英國的／英文", sentence: "We learn English at school." },
+                    { word: "Taiwan", pos: "n.", enDef: "A beautiful island country in East Asia.", zh: "台灣", sentence: "I live in Taiwan with my family." },
+                    { word: "Taiwanese", pos: "adj. / n.", enDef: "From Taiwan, or a person from Taiwan.", zh: "台灣的／台灣人", sentence: "Bubble tea is a famous Taiwanese drink." }
+                ]
+            },
+            "1b": {
+                id: "1b",
+                title: "1b. First day at school",
+                words: [
+                    { word: "age", pos: "n.", enDef: "How old someone or something is.", zh: "年齡", sentence: "What is your age? I am ten years old." },
+                    { word: "classmate", pos: "n.", enDef: "A student who is in the same class as you.", zh: "同班同學", sentence: "Tom is my classmate in English class." },
+                    { word: "friend", pos: "n.", enDef: "Someone you like and enjoy spending time with.", zh: "朋友", sentence: "Amy is my best friend at school." },
+                    { word: "boy", pos: "n.", enDef: "A male child or young man.", zh: "男孩", sentence: "The boy is playing soccer on the grass." },
+                    { word: "girl", pos: "n.", enDef: "A female child or young woman.", zh: "女孩", sentence: "The girl has a pink schoolbag." },
+                    { word: "man", pos: "n.", enDef: "An adult male person.", zh: "男人", sentence: "That tall man is our new PE teacher." },
+                    { word: "woman", pos: "n.", enDef: "An adult female person.", zh: "女人", sentence: "The woman in the classroom is my mom." },
+                    { word: "school", pos: "n.", enDef: "A place where children go to learn.", zh: "學校", sentence: "I walk to school every morning." },
+                    { word: "teacher", pos: "n.", enDef: "A person whose job is to teach students.", zh: "老師", sentence: "Our English teacher is very kind." },
+                    { word: "student", pos: "n.", enDef: "A person who is studying at a school.", zh: "學生", sentence: "I am a student in grade five." },
+                    { word: "too", pos: "adv.", enDef: "Also; as well.", zh: "也", sentence: "I like music, and my sister likes it too." }
+                ]
+            },
+            "1c": {
+                id: "1c",
+                title: "1c. What's your favorite subject?",
+                words: [
+                    { word: "favorite", pos: "adj.", enDef: "Liked more than all others.", zh: "最喜愛的", sentence: "Blue is my favorite color." },
+                    { word: "subject", pos: "n.", enDef: "Something you study at school, like Math or Art.", zh: "科目", sentence: "What is your favorite school subject?" },
+                    { word: "Geography", pos: "n.", enDef: "The study of countries, maps, mountains, and rivers.", zh: "地理", sentence: "We look at world maps in Geography class." },
+                    { word: "Math", pos: "n.", enDef: "The study of numbers, shapes, and counting.", zh: "數學", sentence: "I like solving number puzzles in Math." },
+                    { word: "History", pos: "n.", enDef: "The study of people and events from the past.", zh: "歷史", sentence: "We read stories about old kings in History." },
+                    { word: "Gym", pos: "n.", enDef: "Physical education class where you exercise and play sports.", zh: "體育課", sentence: "We run and play basketball in Gym." },
+                    { word: "Art", pos: "n.", enDef: "The school subject where you draw and paint pictures.", zh: "美術", sentence: "I love drawing animals in Art class." },
+                    { word: "Music", pos: "n.", enDef: "The school subject where you sing and play instruments.", zh: "音樂", sentence: "We sing songs together in Music class." },
+                    { word: "Science", pos: "n.", enDef: "The study of nature, animals, plants, and experiments.", zh: "自然／科學", sentence: "We learn about plants and animals in Science." },
+                    { word: "good at", pos: "adj. phr.", enDef: "Able to do something very well.", zh: "擅長於⋯⋯", sentence: "My sister is very good at drawing." }
+                ]
+            },
+            "1d": {
+                id: "1d",
+                title: "1d. What time is it?",
+                words: [
+                    { word: "o'clock", pos: "adv.", enDef: "Used after a number from 1 to 12 to show the exact hour.", zh: "⋯⋯點鐘", sentence: "Our first class starts at eight o'clock." },
+                    { word: "quarter past", pos: "phr.", enDef: "Fifteen minutes after the hour.", zh: "⋯⋯點十五分（過一刻）", sentence: "It is a quarter past nine now." },
+                    { word: "quarter to", pos: "phr.", enDef: "Fifteen minutes before the next hour.", zh: "差十五分到⋯⋯點", sentence: "It is a quarter to ten; let's go!" },
+                    { word: "It's (minute) to (hour)", pos: "sent. pattern", enDef: "Used to tell how many minutes are left before the next hour.", zh: "現在是差（幾）分到（幾）點", sentence: "It's ten to five.", answerOverride: "It's ten to five", displaySentence: "______ (提示句型：It's + 分鐘 + to + 小時，表示「差10分到5點」)" },
+                    { word: "It's (minute) past (hour)", pos: "sent. pattern", enDef: "Used to tell how many minutes have passed after the hour.", zh: "現在是（幾）點過（幾）分", sentence: "It's twenty past three.", answerOverride: "It's twenty past three", displaySentence: "______ (提示句型：It's + 分鐘 + past + 小時，表示「3點過20分」)" },
+                    { word: "morning", pos: "n.", enDef: "The early part of the day from sunrise until noon.", zh: "早上／上午", sentence: "I eat breakfast in the morning." },
+                    { word: "midday", pos: "n.", enDef: "Twelve o'clock in the middle of the day; noon.", zh: "正午／中午十二點", sentence: "We eat lunch at midday." },
+                    { word: "afternoon", pos: "n.", enDef: "The part of the day between noon and evening.", zh: "下午", sentence: "We play soccer in the afternoon." },
+                    { word: "evening", pos: "n.", enDef: "The part of the day between late afternoon and night.", zh: "傍晚／晚上", sentence: "My family eats dinner together in the evening." },
+                    { word: "midnight", pos: "n.", enDef: "Twelve o'clock at night.", zh: "午夜／半夜十二點", sentence: "Everyone is sleeping at midnight." }
+                ]
+            },
+            "1 Top": {
+                id: "1 Top",
+                title: "1 Top: School Sports",
+                words: [
+                    { word: "sport", pos: "n.", enDef: "A game or physical activity with rules, like soccer or tennis.", zh: "運動", sentence: "Basketball is my favorite sport." },
+                    { word: "address", pos: "n.", enDef: "The number and street name where someone lives.", zh: "地址", sentence: "Write your name and address on the envelope." },
+                    { word: "fan", pos: "n.", enDef: "Someone who likes a sport, team, or singer very much.", zh: "迷／粉絲", sentence: "My dad is a big fan of baseball." },
+                    { word: "letter", pos: "n.", enDef: "A written message sent to someone in an envelope.", zh: "信件", sentence: "I wrote a letter to my pen pal." },
+                    { word: "volleyball", pos: "n.", enDef: "A sport where two teams hit a ball over a high net with their hands.", zh: "排球", sentence: "The girls are playing volleyball in the gym." },
+                    { word: "baseball", pos: "n.", enDef: "A sport where players hit a small ball with a bat and run around bases.", zh: "棒球", sentence: "He hits the ball hard in baseball." },
+                    { word: "basketball", pos: "n.", enDef: "A sport where players throw a large ball through a high hoop.", zh: "籃球", sentence: "Tall players are often good at basketball." },
+                    { word: "gymnastics", pos: "n.", enDef: "A sport with jumping, balancing, and turning on mats or bars.", zh: "體操", sentence: "She can do a handstand in gymnastics." },
+                    { word: "soccer", pos: "n.", enDef: "A sport where two teams kick a ball to score goals.", zh: "足球", sentence: "We kick the ball on the soccer field." },
+                    { word: "swimming", pos: "n.", enDef: "The sport of moving through water using your arms and legs.", zh: "游泳", sentence: "I go swimming in the pool every summer." },
+                    { word: "tennis", pos: "n.", enDef: "A sport where players hit a ball over a net using rackets.", zh: "網球", sentence: "You need a racket and a yellow ball to play tennis." },
+                    { word: "track and field", pos: "n.", enDef: "Sports that include running races, jumping, and throwing.", zh: "田徑運動", sentence: "Our school has a track and field day every year." }
+                ]
+            },
+            "2a": {
+                id: "2a",
+                title: "2a. My Family",
+                words: [
+                    { word: "family", pos: "n.", enDef: "Parents, children, and relatives living together or related.", zh: "家庭／家人", sentence: "I love spending weekends with my family." },
+                    { word: "grandfather", pos: "n.", enDef: "The father of your mother or father.", zh: "祖父／外祖父", sentence: "My grandfather tells funny stories." },
+                    { word: "grandmother", pos: "n.", enDef: "The mother of your mother or father.", zh: "祖母／外祖母", sentence: "My grandmother bakes delicious cookies." },
+                    { word: "father", pos: "n.", enDef: "A male parent; dad.", zh: "父親", sentence: "My father drives me to school." },
+                    { word: "mother", pos: "n.", enDef: "A female parent; mom.", zh: "母親", sentence: "My mother helps me with my homework." },
+                    { word: "brother", pos: "n.", enDef: "A boy or man who has the same parents as you.", zh: "兄弟", sentence: "My little brother likes toy cars." },
+                    { word: "sister", pos: "n.", enDef: "A girl or woman who has the same parents as you.", zh: "姊妹", sentence: "My older sister plays the piano." },
+                    { word: "uncle", pos: "n.", enDef: "The brother of your mother or father.", zh: "叔叔／伯伯／舅舅", sentence: "My uncle lives in Taipei." },
+                    { word: "aunt", pos: "n.", enDef: "The sister of your mother or father.", zh: "阿姨／姑姑／伯母", sentence: "My aunt gave me a book for my birthday." },
+                    { word: "cousin", pos: "n.", enDef: "The child of your uncle or aunt.", zh: "堂／表兄弟姊妹", sentence: "I play video games with my cousin." },
+                    { word: "character", pos: "n.", enDef: "A person or animal in a story, book, or movie.", zh: "角色／人物", sentence: "Mickey Mouse is a famous cartoon character." },
+                    { word: "moustache", pos: "n.", enDef: "Hair that grows above a man's upper lip.", zh: "八字鬍／小鬍子", sentence: "My uncle has a black moustache." }
+                ]
+            },
+            "2b": {
+                id: "2b",
+                title: "2b. Famous People",
+                words: [
+                    { word: "famous", pos: "adj.", enDef: "Known and recognized by very many people.", zh: "有名的", sentence: "He is a famous singer around the world." },
+                    { word: "chubby", pos: "adj.", enDef: "Slightly fat in a cute or healthy way.", zh: "圓胖的／肉肉的", sentence: "The baby has cute, chubby cheeks." },
+                    { word: "blond", pos: "adj.", enDef: "Having light yellow or gold hair.", zh: "金髮的", sentence: "The girl in the movie has long blond hair." },
+                    { word: "slim", pos: "adj.", enDef: "Thin in an attractive and healthy way.", zh: "苗條的／纖細的", sentence: "The dancer is tall and slim." },
+                    { word: "beautiful", pos: "adj.", enDef: "Very pretty and nice to look at.", zh: "美麗的", sentence: "The princess wears a beautiful dress." },
+                    { word: "actress", pos: "n.", enDef: "A woman or girl who acts in movies or plays.", zh: "女演員", sentence: "She is a famous actress in Hollywood." },
+                    { word: "movie", pos: "n.", enDef: "A story shown in moving pictures at a theater or on TV.", zh: "電影", sentence: "We watch a funny movie on Friday night." },
+                    { word: "model", pos: "n.", enDef: "A person whose job is to wear clothes for photos or fashion shows.", zh: "模特兒", sentence: "The model wears cool clothes in the magazine." },
+                    { word: "don't", pos: "v.", enDef: "Short form of 'do not', used with I, you, we, or they.", zh: "不（do not 的縮寫）", sentence: "I don't like scary horror movies." },
+                    { word: "doesn't", pos: "v.", enDef: "Short form of 'does not', used with he, she, or it.", zh: "不（does not 的縮寫）", sentence: "He doesn't have a brother." }
+                ]
+            },
+            "2c": {
+                id: "2c",
+                title: "2c. My things",
+                words: [
+                    { word: "collection", pos: "n.", enDef: "A group of similar things that someone keeps as a hobby.", zh: "收藏品", sentence: "My brother has a big collection of toy cars." },
+                    { word: "mug", pos: "n.", enDef: "A large cup with a handle used for hot drinks.", zh: "馬克杯", sentence: "Dad drinks hot coffee from his favorite mug." },
+                    { word: "sunglasses", pos: "n.", enDef: "Dark glasses that protect your eyes from bright sunlight.", zh: "太陽眼鏡", sentence: "Wear your sunglasses on a sunny day." },
+                    { word: "scarf", pos: "n.", enDef: "A long piece of cloth worn around the neck to keep warm.", zh: "圍巾", sentence: "I wear a warm scarf in winter." },
+                    { word: "giraffe", pos: "n.", enDef: "A very tall African animal with a very long neck and spots.", zh: "長頸鹿", sentence: "A giraffe has a long neck to eat leaves." },
+                    { word: "this", pos: "pron. / det.", enDef: "Used for one person or thing that is close to you.", zh: "這個（單數、近）", sentence: "This is my new red backpack." },
+                    { word: "these", pos: "pron. / det.", enDef: "Used for two or more people or things close to you.", zh: "這些（複數、近）", sentence: "These are my favorite comic books." },
+                    { word: "that", pos: "pron. / det.", enDef: "Used for one person or thing that is far from you.", zh: "那個（單數、遠）", sentence: "Look at that tall tree over there." },
+                    { word: "those", pos: "pron. / det.", enDef: "Used for two or more people or things far from you.", zh: "那些（複數、遠）", sentence: "Those birds in the sky are flying south." },
+                    { word: "person", pos: "n.", enDef: "One human being (man, woman, or child).", zh: "人（單數）", sentence: "Only one person is in the room." },
+                    { word: "people", pos: "n.", enDef: "More than one person; human beings.", zh: "人們（person 的複數）", sentence: "Many people are waiting for the bus." },
+                    { word: "man", pos: "n.", enDef: "One adult male human being.", zh: "男人（單數）", sentence: "The man with glasses is my uncle." },
+                    { word: "men", pos: "n.", enDef: "More than one adult male human being.", zh: "男人們（man 的複數）", sentence: "Two men are fixing the car." },
+                    { word: "fish", pos: "n.", enDef: "An animal that lives and swims in water and has fins.", zh: "魚（單複數同形）", sentence: "There are five colorful fish in the tank." },
+                    { word: "tooth", pos: "n.", enDef: "One of the hard white things in your mouth for biting.", zh: "牙齒（單數）", sentence: "My little sister lost her first baby tooth." },
+                    { word: "teeth", pos: "n.", enDef: "More than one tooth in your mouth.", zh: "牙齒（tooth 的複數）", sentence: "We brush our teeth twice a day." }
+                ]
+            },
+            "2d": {
+                id: "2d",
+                title: "2d. People and animals",
+                words: [
+                    { word: "wing", pos: "n.", enDef: "One of the body parts that a bird, insect, or fairy uses to fly.", zh: "翅膀", sentence: "The bird hurt its left wing." },
+                    { word: "tail", pos: "n.", enDef: "The long part at the back of an animal's body.", zh: "尾巴", sentence: "Our dog wags its tail when it is happy." },
+                    { word: "tongue", pos: "n.", enDef: "The soft moving part inside your mouth used for tasting and speaking.", zh: "舌頭", sentence: "A frog catches flies with its long tongue." },
+                    { word: "mythical", pos: "adj.", enDef: "Existing only in old stories and legends, not real.", zh: "神話的／傳說中的", sentence: "Dragons and unicorns are mythical animals." },
+                    { word: "creature", pos: "n.", enDef: "Any living animal or imaginary monster.", zh: "生物", sentence: "The blue whale is a huge sea creature." },
+                    { word: "mermaid", pos: "n.", enDef: "An imaginary sea creature with a woman's body and a fish's tail.", zh: "美人魚", sentence: "Ariel is a famous mermaid in a fairy tale." },
+                    { word: "fairy", pos: "n.", enDef: "A small imaginary person with wings and magic powers.", zh: "小精靈／仙女", sentence: "The little fairy has shiny wings." },
+                    { word: "lion", pos: "n.", enDef: "A large wild cat known as the king of the jungle.", zh: "獅子", sentence: "The lion has a loud roar." },
+                    { word: "butterfly", pos: "n.", enDef: "An insect with large, colorful wings.", zh: "蝴蝶", sentence: "A yellow butterfly landed on the flower." },
+                    { word: "snake", pos: "n.", enDef: "A long, thin reptile with no legs.", zh: "蛇", sentence: "A snake moves quietly through the grass." },
+                    { word: "ostrich", pos: "n.", enDef: "A very large bird with long legs that runs fast but cannot fly.", zh: "鴕鳥", sentence: "An ostrich is the biggest bird in the world." },
+                    { word: "parrot", pos: "n.", enDef: "A colorful bird that can learn to copy human words.", zh: "鸚鵡", sentence: "The green parrot can say 'Hello!'" }
+                ]
+            },
+            "2 Top": {
+                id: "2 Top",
+                title: "2 Top: My best friend",
+                words: [
+                    { word: "crazy about", pos: "adj. phr.", enDef: "Liking someone or something very, very much.", zh: "對⋯⋯著迷／非常喜歡", sentence: "My brother is crazy about basketball." },
+                    { word: "pet", pos: "n.", enDef: "An animal you keep at home and care for, like a dog or cat.", zh: "寵物", sentence: "Do you have a pet at home?" },
+                    { word: "computer", pos: "n.", enDef: "An electronic machine used for studying, working, and playing games.", zh: "電腦", sentence: "I use my computer to do school projects." },
+                    { word: "skateboard", pos: "n.", enDef: "A short board with four small wheels that you stand on and ride.", zh: "滑板", sentence: "He rides his skateboard in the park." },
+                    { word: "skateboarder", pos: "n.", enDef: "A person who rides a skateboard.", zh: "玩滑板的人", sentence: "My cousin is a cool skateboarder." },
+                    { word: "appearance", pos: "n.", enDef: "The way a person or thing looks on the outside.", zh: "外表／外貌", sentence: "We describe a person's appearance, like tall or slim." },
+                    { word: "of course", pos: "phr.", enDef: "Yes, certainly; without any doubt.", zh: "當然", sentence: "Can you help me? Yes, of course!" },
+                    { word: "cell phone", pos: "n.", enDef: "A small phone that you can carry with you anywhere.", zh: "手機", sentence: "Mom calls me on her cell phone after school." },
+                    { word: "friend", pos: "n.", enDef: "Someone you know well, like, and trust.", zh: "朋友", sentence: "A good friend always helps you." },
+                    { word: "crazy", pos: "adj.", enDef: "Very silly, wild, or super excited about something.", zh: "瘋狂的／狂熱的", sentence: "That funny dance looks really crazy!" }
+                ]
+            },
+            "3a": {
+                id: "3a",
+                title: "3a. After School",
+                words: [
+                    { word: "every day", pos: "adv.", enDef: "Each day, or on all days.", zh: "每天", sentence: "I brush my teeth every day." },
+                    { word: "fast food", pos: "n.", enDef: "Food that is made and served very quickly, like burgers and fries.", zh: "速食", sentence: "Burgers and fries are fast food." },
+                    { word: "restaurant", pos: "n.", enDef: "A place where people buy and eat meals.", zh: "餐廳", sentence: "We eat noodles at a nice restaurant." },
+                    { word: "go out with", pos: "v. phr.", enDef: "To go outside and spend time with someone.", zh: "和⋯⋯出去", sentence: "I like to go out with my friends after school." },
+                    { word: "model airplane", pos: "n.", enDef: "A small plane made as a toy or for display.", zh: "模型飛機", sentence: "My brother can build a model airplane." },
+                    { word: "on the weekend", pos: "prep. phr.", enDef: "Saturday and Sunday.", zh: "在週末", sentence: "We do not have school on the weekend." },
+                    { word: "on weekdays", pos: "prep. phr.", enDef: "From Monday to Friday.", zh: "在平日（週一至週五）", sentence: "Students go to school on weekdays." },
+                    { word: "table tennis", pos: "n.", enDef: "A sport on a table where players hit a small ball.", zh: "桌球", sentence: "I play table tennis with my dad after school." },
+                    { word: "comics", pos: "n.", enDef: "Books or magazines with stories told using pictures.", zh: "漫畫", sentence: "She likes to read comics at home." },
+                    { word: "relax", pos: "v.", enDef: "To rest and feel calm.", zh: "放鬆", sentence: "I sit on the sofa and relax after a long day." },
+                    { word: "schedule", pos: "n.", enDef: "A plan of activities and times.", zh: "時間表／課表", sentence: "My school schedule starts at eight o'clock." },
+                    { word: "take... for a walk", pos: "v. phr.", enDef: "To go outside with someone or a pet for exercise.", zh: "帶⋯⋯去散步", sentence: "Please take the dog for a walk later.", answerOverride: "take the dog for a walk", displaySentence: "Please ______ later. (提示片語：take... for a walk)" }
+                ]
+            },
+            "3b": {
+                id: "3b",
+                title: "3b. Do you go to the movies?",
+                words: [
+                    { word: "bored", pos: "adj.", enDef: "Feeling tired and not interested because nothing is fun.", zh: "感到無聊的", sentence: "I feel bored when I have nothing to do." },
+                    { word: "boring", pos: "adj.", enDef: "Not fun or not interesting.", zh: "令人無聊的", sentence: "This long TV show is very boring." },
+                    { word: "adventure", pos: "n.", enDef: "An exciting trip or story with fun or danger.", zh: "冒險", sentence: "They go on an exciting adventure in the forest." },
+                    { word: "animated", pos: "adj.", enDef: "Made with drawings or computer pictures that move.", zh: "動畫的", sentence: "Frozen is a famous animated movie." },
+                    { word: "comedy", pos: "n.", enDef: "A funny movie that makes people laugh.", zh: "喜劇片", sentence: "That funny movie is a great comedy." },
+                    { word: "action film", pos: "n.", enDef: "A movie with lots of fighting, running, or fast cars.", zh: "動作片", sentence: "Transformers is an exciting action film." },
+                    { word: "horror", pos: "n.", enDef: "A scary movie or story that makes people feel afraid.", zh: "恐怖片／恐怖", sentence: "I do not watch horror movies because they are scary." },
+                    { word: "romantic", pos: "adj.", enDef: "About love and sweet feelings.", zh: "浪漫的", sentence: "My sister likes to watch romantic movies." },
+                    { word: "science fiction", pos: "n.", enDef: "A story about space, robots, or the future.", zh: "科幻小說／電影", sentence: "Star Wars is a famous science fiction movie." },
+                    { word: "magazine", pos: "n.", enDef: "A thin book with pictures and stories that comes out every week or month.", zh: "雜誌", sentence: "My mom reads a fashion magazine every morning." },
+                    { word: "reporter", pos: "n.", enDef: "A person whose job is to find news and report it on TV or in newspapers.", zh: "記者", sentence: "The TV reporter asked him many questions." }
+                ]
+            },
+            "3c": {
+                id: "3c",
+                title: "3c. Do you enjoy listening to music?",
+                words: [
+                    { word: "classical", pos: "adj.", enDef: "Old, traditional music like Mozart or Beethoven.", zh: "古典的", sentence: "Beethoven wrote a lot of classical music." },
+                    { word: "band", pos: "n.", enDef: "A small group of people who play music together.", zh: "樂團", sentence: "He plays guitar in a rock band." },
+                    { word: "talent contest", pos: "n. phr.", enDef: "A show where people show what they can do best to win.", zh: "才藝競賽", sentence: "I will sing a song in the school talent contest." },
+                    { word: "enjoy", pos: "v.", enDef: "To like doing something very much.", zh: "享受／喜愛", sentence: "I enjoy swimming in the pool." },
+                    { word: "hate", pos: "v.", enDef: "To dislike something very much.", zh: "討厭", sentence: "I hate studying for long tests." },
+                    { word: "love", pos: "v.", enDef: "To like something a lot.", zh: "熱愛／非常喜歡", sentence: "I love going to the movies with my friends." },
+                    { word: "musical instrument", pos: "n. phr.", enDef: "Something you play to make music, like a piano or guitar.", zh: "樂器", sentence: "Can you play any musical instrument?" },
+                    { word: "piano", pos: "n.", enDef: "A big instrument with black and white keys played with fingers.", zh: "鋼琴", sentence: "She plays the piano every evening." },
+                    { word: "saxophone", pos: "n.", enDef: "A shiny metal music instrument you blow into, often in jazz.", zh: "薩克斯風", sentence: "My uncle owns a shiny saxophone." },
+                    { word: "drums", pos: "n.", enDef: "Round instruments you hit with sticks to make a beat.", zh: "鼓", sentence: "My cousin is good at playing the drums." },
+                    { word: "violin", pos: "n.", enDef: "A wooden string instrument played with a bow under your chin.", zh: "小提琴", sentence: "She plays the violin very well." },
+                    { word: "guitar", pos: "n.", enDef: "A string instrument with six strings played with your fingers.", zh: "吉他", sentence: "My dad has a brown guitar." }
+                ]
+            },
+            "3d": {
+                id: "3d",
+                title: "3d. Daily Routine",
+                words: [
+                    { word: "always", pos: "adv.", enDef: "At all times; every time.", zh: "總是", sentence: "I always brush my teeth before bed." },
+                    { word: "usually", pos: "adv.", enDef: "Most of the time; normally.", zh: "通常", sentence: "I usually walk to school with my sister." },
+                    { word: "often", pos: "adv.", enDef: "Many times; frequently.", zh: "經常", sentence: "We often play soccer in the park." },
+                    { word: "sometimes", pos: "adv.", enDef: "At certain times, but not always.", zh: "有時", sentence: "Sometimes I eat noodles for lunch." },
+                    { word: "never", pos: "adv.", enDef: "Not at any time; not ever.", zh: "從不", sentence: "He never drinks coffee at night." },
+                    { word: "club", pos: "n.", enDef: "A group of people who meet to do an activity together.", zh: "社團／俱樂部", sentence: "She joins the art club after school." },
+                    { word: "downtown", pos: "adv. / n.", enDef: "In or toward the main business area of a city.", zh: "市中心", sentence: "My mom works in a big office downtown." },
+                    { word: "breakfast", pos: "n.", enDef: "The first meal of the day, eaten in the morning.", zh: "早餐", sentence: "I eat bread and eggs for breakfast." },
+                    { word: "horse", pos: "n.", enDef: "A large animal with four legs that people can ride.", zh: "馬", sentence: "My cousin can ride a brown horse." },
+                    { word: "pet store", pos: "n. phr.", enDef: "A shop that sells animals and pet food.", zh: "寵物店", sentence: "We buy dog food at the pet store." },
+                    { word: "stay up", pos: "v. phr.", enDef: "To stay awake and not go to bed at night.", zh: "熬夜／晚睡", sentence: "Do not stay up too late on school nights." },
+                    { word: "get up", pos: "v. phr.", enDef: "To wake up and get out of bed.", zh: "起床", sentence: "I get up at seven o'clock every morning." }
+                ]
+            },
+            "3 Top": {
+                id: "3 Top",
+                title: "3 Top: In my spare time",
+                words: [
+                    { word: "difficult", pos: "adj.", enDef: "Hard to do or understand; not easy.", zh: "困難的", sentence: "This math homework is very difficult." },
+                    { word: "go rock climbing", pos: "v. phr.", enDef: "To climb up steep rocks or a climbing wall as a sport.", zh: "去攀岩", sentence: "We go rock climbing at the sports center." },
+                    { word: "go rollerblading", pos: "v. phr.", enDef: "To skate using boots with a single row of small wheels.", zh: "去溜直排輪", sentence: "The kids go rollerblading in the park." },
+                    { word: "go shopping", pos: "v. phr.", enDef: "To visit stores to look at and buy things.", zh: "去購物", sentence: "My mom and I go shopping on Sunday." },
+                    { word: "go skateboarding", pos: "v. phr.", enDef: "To ride on a board with small wheels.", zh: "去玩滑板", sentence: "He likes to go skateboarding with his friends." },
+                    { word: "hobby", pos: "n.", enDef: "An activity you enjoy doing in your free time.", zh: "嗜好", sentence: "Drawing animals is my favorite hobby." },
+                    { word: "spare time", pos: "n. phr.", enDef: "Free time when you are not working or studying.", zh: "空閒時間", sentence: "I read comic books in my spare time." },
+                    { word: "Internet cafe", pos: "n. phr.", enDef: "A place where people pay to use computers and the Internet.", zh: "網咖", sentence: "Some people play online games at an Internet cafe." },
+                    { word: "surf the Net", pos: "v. phr.", enDef: "To look at different websites on the Internet.", zh: "上網瀏覽", sentence: "I surf the Net to find information for school." },
+                    { word: "afraid of", pos: "adj. phr.", enDef: "Feeling scared or frightened of something.", zh: "害怕⋯⋯", sentence: "My little sister is afraid of big dogs." }
+                ]
+            },
+            "4a": {
+                id: "4a",
+                title: "4a. Moving house",
+                words: [
+                    { word: "armchair", pos: "n.", enDef: "A big, soft chair with side parts to rest your arms.", zh: "扶手椅", sentence: "Grandpa sits in the soft armchair to read." },
+                    { word: "bookcase", pos: "n.", enDef: "A piece of furniture with shelves for holding books.", zh: "書櫃", sentence: "I put all my storybooks in the bookcase." },
+                    { word: "closet", pos: "n.", enDef: "A small room or cupboard for keeping clothes.", zh: "衣櫃", sentence: "Hang your clean jackets inside the closet." },
+                    { word: "lamp", pos: "n.", enDef: "A light that sits on a desk or table.", zh: "檯燈", sentence: "Turn on the lamp when you read at night." },
+                    { word: "refrigerator", pos: "n.", enDef: "A large kitchen appliance that keeps food and drinks cold.", zh: "冰箱", sentence: "Put the milk and fruit in the refrigerator." },
+                    { word: "stove", pos: "n.", enDef: "A kitchen appliance used for cooking food with heat.", zh: "瓦斯爐／爐子", sentence: "Mom cooks hot soup on the stove." },
+                    { word: "washing machine", pos: "n. phr.", enDef: "A machine that washes dirty clothes.", zh: "洗衣機", sentence: "Put your dirty socks in the washing machine." },
+                    { word: "under", pos: "prep.", enDef: "Below or beneath something.", zh: "在⋯⋯下面", sentence: "The cat is sleeping under the wooden table." },
+                    { word: "between", pos: "prep.", enDef: "In the space separating two things or people.", zh: "在⋯⋯之間", sentence: "The bank is between the park and the school." },
+                    { word: "behind", pos: "prep.", enDef: "At or toward the back of something.", zh: "在⋯⋯後面", sentence: "The dog is hiding behind the big tree." },
+                    { word: "in front of", pos: "prep. phr.", enDef: "Facing or ahead of something.", zh: "在⋯⋯前面", sentence: "A red car is parked in front of our house." },
+                    { word: "across", pos: "prep. / adv.", enDef: "On the other side of a street or area.", zh: "在對面／橫越", sentence: "The bakery is right across the street." }
+                ]
+            },
+            "4b": {
+                id: "4b",
+                title: "4b. My neighborhood",
+                words: [
+                    { word: "bank", pos: "n.", enDef: "A place where people keep, borrow, or exchange money.", zh: "銀行", sentence: "My dad goes to the bank to get some money." },
+                    { word: "bookstore", pos: "n.", enDef: "A shop that sells books.", zh: "書店", sentence: "I buy new notebooks at the bookstore." },
+                    { word: "fire station", pos: "n. phr.", enDef: "A building where firefighters and fire trucks stay.", zh: "消防局", sentence: "The red fire trucks are at the fire station." },
+                    { word: "gas station", pos: "n. phr.", enDef: "A place where drivers buy fuel for their cars.", zh: "加油站", sentence: "Dad stops at the gas station to get gas." },
+                    { word: "hospital", pos: "n.", enDef: "A place where doctors and nurses care for sick or hurt people.", zh: "醫院", sentence: "Sick people go to the hospital to see a doctor." },
+                    { word: "library", pos: "n.", enDef: "A quiet place where people can read and borrow books.", zh: "圖書館", sentence: "We borrow picture books from the library." },
+                    { word: "neighborhood", pos: "n.", enDef: "The area of a town or city around where you live.", zh: "鄰近地區／社區", sentence: "Our neighborhood is very quiet and clean." },
+                    { word: "police station", pos: "n. phr.", enDef: "The office where police officers work.", zh: "警察局", sentence: "A police officer works at the police station." },
+                    { word: "post office", pos: "n. phr.", enDef: "A place where you buy stamps and send letters or packages.", zh: "郵局", sentence: "Mom goes to the post office to mail a letter." },
+                    { word: "shopping mall", pos: "n. phr.", enDef: "A large indoor building with many stores and restaurants.", zh: "購物中心", sentence: "We go to the shopping mall on rainy days." },
+                    { word: "fast food", pos: "n. phr.", enDef: "Food that is made and served quickly, like burgers and fries.", zh: "速食", sentence: "Burgers and fries are popular fast food." },
+                    { word: "movie theater", pos: "n. phr.", enDef: "A building with large screens where people watch movies.", zh: "電影院", sentence: "We eat popcorn at the movie theater." }
+                ]
+            },
+            "4c": {
+                id: "4c",
+                title: "4c. Around Town",
+                words: [
+                    { word: "coffee shop", pos: "n. phr.", enDef: "A small restaurant where people buy coffee, tea, and snacks.", zh: "咖啡店", sentence: "My mom drinks tea at a nice coffee shop." },
+                    { word: "dancer", pos: "n.", enDef: "A person who dances, especially as a job.", zh: "舞者", sentence: "She is a good dancer on the stage." },
+                    { word: "floor", pos: "n.", enDef: "One level of a building, or the surface you walk on inside a room.", zh: "地板；樓層", sentence: "Our classroom is on the second floor." },
+                    { word: "idea", pos: "n.", enDef: "A thought, plan, or suggestion in your mind.", zh: "主意；點子", sentence: "Let's go to the park! That is a great idea." },
+                    { word: "karaoke", pos: "n.", enDef: "A fun activity where people sing popular songs with recorded music.", zh: "卡拉OK", sentence: "We like to sing songs at karaoke with our family." },
+                    { word: "let's", pos: "v. phr.", enDef: "A short form of 'let us,' used to make a suggestion.", zh: "讓我們…吧", sentence: "Let's play basketball after school!" },
+                    { word: "mess", pos: "n.", enDef: "A dirty or untidy state where things are not in order.", zh: "髒亂；一團糟", sentence: "Please clean up your room because it is a big mess." },
+                    { word: "swimming pool", pos: "n. phr.", enDef: "A large area filled with water for people to swim in.", zh: "游泳池", sentence: "Many kids swim in the swimming pool in summer." },
+                    { word: "recreation center", pos: "n. phr.", enDef: "A public building where people can play sports, exercise, and have fun.", zh: "康樂中心；活動中心", sentence: "We play table tennis at the recreation center on weekends." },
+                    { word: "security guard", pos: "n. phr.", enDef: "A person whose job is to watch and protect a building or people.", zh: "保全人員；警衛", sentence: "The security guard stands near the school gate." }
+                ]
+            },
+            "4d": {
+                id: "4d",
+                title: "4d. Famous Places",
+                words: [
+                    { word: "art gallery", pos: "n. phr.", enDef: "A building or room where people go to look at paintings and art.", zh: "美術館；畫廊", sentence: "We see many colorful paintings in the art gallery." },
+                    { word: "bridge", pos: "n.", enDef: "Something built over a river or road so people and cars can cross.", zh: "橋樑", sentence: "Cars drive across the long bridge over the river." },
+                    { word: "castle", pos: "n.", enDef: "A large, strong old building where kings and queens lived.", zh: "城堡", sentence: "The king and queen live in a huge stone castle." },
+                    { word: "museum", pos: "n.", enDef: "A building where old, famous, or interesting things are kept for people to see.", zh: "博物館", sentence: "We look at dinosaur bones in the science museum." },
+                    { word: "palace", pos: "n.", enDef: "A very large, beautiful house where a king, queen, or president lives.", zh: "宮殿", sentence: "The royal palace has a big, pretty garden." },
+                    { word: "popular", pos: "adj.", enDef: "Liked or enjoyed by many people.", zh: "受歡迎的", sentence: "Ice cream is a very popular treat in summer." },
+                    { word: "tower", pos: "n.", enDef: "A very tall, narrow building or part of a building.", zh: "塔；高塔", sentence: "Taipei 101 is a very tall tower in Taiwan." },
+                    { word: "square", pos: "n.", enDef: "An open, flat area in a city or town, often with buildings around it.", zh: "廣場", sentence: "Many people meet in the town square on Sundays." },
+                    { word: "stadium", pos: "n.", enDef: "A very large sports ground with rows of seats all around it.", zh: "體育場；運動場", sentence: "Thousands of fans watch the soccer game in the stadium." },
+                    { word: "statue", pos: "n.", enDef: "A figure of a person or animal made from stone, metal, or wood.", zh: "雕像", sentence: "There is a big stone statue in the middle of the park." }
+                ]
+            },
+            "4 Top": {
+                id: "4 Top",
+                title: "4 Top: Around the House & City",
+                words: [
+                    { word: "stairs", pos: "n.", enDef: "A set of steps that you walk up or down to go from one floor to another.", zh: "樓梯", sentence: "Please walk slowly when you go down the stairs." },
+                    { word: "basement", pos: "n.", enDef: "A floor or room in a building that is below the ground.", zh: "地下室", sentence: "Dad parks our car in the basement of our building." },
+                    { word: "kitchen", pos: "n.", enDef: "A room where people cook and prepare food.", zh: "廚房", sentence: "Mom is cooking dinner in the kitchen." },
+                    { word: "dining room", pos: "n. phr.", enDef: "A room in a house where people sit together to eat meals.", zh: "餐廳（家中的）", sentence: "Our family eats dinner together in the dining room." },
+                    { word: "apartment", pos: "n.", enDef: "A set of rooms for living in, usually on one floor of a larger building.", zh: "公寓", sentence: "My aunt lives in a nice apartment on the fifth floor." },
+                    { word: "avenue", pos: "n.", enDef: "A wide street in a town or city, often with trees along the sides.", zh: "大道；林蔭大道", sentence: "Many buses drive down this wide avenue." },
+                    { word: "yard", pos: "n.", enDef: "An open area of grass or land next to a house.", zh: "院子；庭院", sentence: "Our dog likes to run and play in the yard." },
+                    { word: "president", pos: "n.", enDef: "The leader of a country or a large organization.", zh: "總統；總裁", sentence: "The president works in a big office building." },
+                    { word: "building", pos: "n.", enDef: "A structure with walls and a roof, such as a house, school, or office.", zh: "建築物；大樓", sentence: "That tall glass building has twenty floors." },
+                    { word: "office", pos: "n.", enDef: "A room or building where people work at desks.", zh: "辦公室", sentence: "My dad goes to his office every morning." }
+                ]
+            },
+            "5a": {
+                id: "5a",
+                title: "5a. Food & Ingredients",
+                words: [
+                    { word: "carrot", pos: "n.", enDef: "A long, thin orange vegetable that grows under the ground.", zh: "紅蘿蔔", sentence: "The cute rabbit is eating a fresh orange carrot." },
+                    { word: "chocolate", pos: "n.", enDef: "A sweet brown food made from cocoa beans.", zh: "巧克力", sentence: "My sister loves eating sweet dark chocolate." },
+                    { word: "dairy", pos: "n. / adj.", enDef: "Foods made from milk, such as cheese, butter, and yogurt.", zh: "乳製品（的）", sentence: "Milk, cheese, and yogurt are healthy dairy foods." },
+                    { word: "dessert", pos: "n.", enDef: "Sweet food eaten at the end of a meal, like cake or ice cream.", zh: "甜點", sentence: "We had strawberry ice cream for dessert after dinner." },
+                    { word: "extra", pos: "adj.", enDef: "More than usual or more than what is included.", zh: "額外的", sentence: "Can I have extra cheese on my pizza, please?" },
+                    { word: "mushroom", pos: "n.", enDef: "A soft fungus with a round top that people cook and eat.", zh: "蘑菇／香菇", sentence: "Mom puts sliced mushroom and onions in the soup." },
+                    { word: "pepper", pos: "n.", enDef: "A red, green, or yellow vegetable, or a spicy black powder.", zh: "甜椒／胡椒", sentence: "Dad cuts a red pepper for our salad." },
+                    { word: "sausage", pos: "n.", enDef: "Chopped meat inside a thin skin, often grilled or fried.", zh: "香腸", sentence: "I had an egg and a grilled sausage for breakfast." },
+                    { word: "a / an", pos: "art.", enDef: "Words used before a singular countable noun ('an' before vowel sounds).", zh: "一個（不定冠詞）", sentence: "I eat a banana and an apple every morning.", answerOverride: "an", displaySentence: "I eat a banana and ______ apple every morning. (提示：a / an)" },
+                    { word: "vegetarian", pos: "n. / adj.", enDef: "A person who does not eat any meat or fish.", zh: "素食者／素食的", sentence: "My aunt is a vegetarian, so she only eats vegetables and fruit." }
+                ]
+            },
+            "5b": {
+                id: "5b",
+                title: "5b. Meals & Drinks",
+                words: [
+                    { word: "rice", pos: "n.", enDef: "Small white or brown grains cooked in water and eaten as food.", zh: "米飯", sentence: "People in Taiwan eat warm white rice every day." },
+                    { word: "pepper", pos: "n.", enDef: "A black or white spice powder that makes food taste hot.", zh: "胡椒粉", sentence: "Please pass me the salt and black pepper." },
+                    { word: "fries", pos: "n.", enDef: "Thin strips of potato fried in hot oil.", zh: "薯條", sentence: "I like eating crispy fries with my burger." },
+                    { word: "lemonade", pos: "n.", enDef: "A sweet and sour drink made from lemon juice, water, and sugar.", zh: "檸檬汁／檸檬汽水", sentence: "We drink cold lemonade on a hot summer day." },
+                    { word: "milkshake", pos: "n.", enDef: "A cold, sweet drink made by mixing milk and ice cream.", zh: "奶昔", sentence: "Tom ordered a tall chocolate milkshake at the cafe." },
+                    { word: "salt", pos: "n.", enDef: "White crystals added to food to give it flavor.", zh: "鹽", sentence: "Add a little salt to the soup so it tastes better." },
+                    { word: "soft drinks", pos: "n. phr.", enDef: "Sweet fizzy drinks with bubbles, like cola or soda.", zh: "汽水／不含酒精飲料", sentence: "Drinking too many sweet soft drinks is bad for your teeth." },
+                    { word: "spaghetti", pos: "n.", enDef: "Long, thin Italian noodles usually served with tomato or meat sauce.", zh: "義大利麵", sentence: "My brother loves eating spaghetti with meatballs." },
+                    { word: "salad", pos: "n.", enDef: "A cold dish of raw vegetables like lettuce, tomatoes, and cucumbers.", zh: "沙拉", sentence: "She eats a fresh green salad before her main meal." },
+                    { word: "bread", pos: "n.", enDef: "A common food made from flour and water and baked in an oven.", zh: "麵包", sentence: "I make a sandwich with two slices of soft bread." }
+                ]
+            },
+            "5c": {
+                id: "5c",
+                title: "5c. Eating Habits & Containers",
+                words: [
+                    { word: "coffee", pos: "n.", enDef: "A hot brown drink made from roasted coffee beans.", zh: "咖啡", sentence: "My dad drinks a hot cup of coffee every morning." },
+                    { word: "junk food", pos: "n. phr.", enDef: "Food that is unhealthy because it has lots of sugar, salt, or fat.", zh: "垃圾食物", sentence: "Chips and candy are junk food, so don't eat too much." },
+                    { word: "nickname", pos: "n.", enDef: "A fun or short name given to someone by friends or family.", zh: "綽號／小名", sentence: "His name is Robert, and his nickname is Bobby." },
+                    { word: "healthy", pos: "adj.", enDef: "Good for your body and helping you stay strong and well.", zh: "健康的", sentence: "Eating fruit and vegetables keeps you strong and healthy." },
+                    { word: "toast", pos: "n.", enDef: "Slices of bread made brown and crisp by heating.", zh: "烤吐司", sentence: "I like eating warm toast with strawberry jam." },
+                    { word: "cereal", pos: "n.", enDef: "Breakfast food made from grains, usually eaten with cold milk.", zh: "早餐麥片", sentence: "She eats a bowl of crunchy cereal with milk." },
+                    { word: "a bottle of", pos: "phr.", enDef: "A glass or plastic container full of liquid like water or juice.", zh: "一瓶⋯⋯", sentence: "I bring a bottle of water to soccer practice." },
+                    { word: "a glass of", pos: "phr.", enDef: "A drinking cup filled with milk, juice, or water.", zh: "一杯⋯⋯（玻璃杯）", sentence: "Please drink a glass of warm milk before bed." },
+                    { word: "a piece of", pos: "phr.", enDef: "One slice or portion cut from a larger food like cake or pizza.", zh: "一片／一塊⋯⋯", sentence: "Would you like a piece of birthday cake?" },
+                    { word: "a bar of", pos: "phr.", enDef: "A solid rectangular block of chocolate or soap.", zh: "一條／一塊⋯⋯", sentence: "Grandma gave me a bar of sweet milk chocolate." }
+                ]
+            },
+            "5d": {
+                id: "5d",
+                title: "5d. Tastes & Special Foods",
+                words: [
+                    { word: "butter", pos: "n.", enDef: "A soft yellow food made from cream, spread on bread.", zh: "奶油", sentence: "Put some yellow butter on your warm bread." },
+                    { word: "corn", pos: "n.", enDef: "A tall plant with sweet yellow seeds that people cook and eat.", zh: "玉米", sentence: "We love eating sweet yellow corn at a barbecue." },
+                    { word: "durian", pos: "n.", enDef: "A large tropical fruit with a spiky shell and a very strong smell.", zh: "榴槤", sentence: "Some people love durian, but others dislike its strong smell." },
+                    { word: "garlic", pos: "n.", enDef: "A small white bulb with a strong taste and smell used in cooking.", zh: "大蒜", sentence: "Mom cooks green vegetables with chopped garlic." },
+                    { word: "blood", pos: "n.", enDef: "The red liquid that flows inside the bodies of people and animals.", zh: "血液", sentence: "Our heart pumps red blood all around our body." },
+                    { word: "delicious", pos: "adj.", enDef: "Having a very good taste; yummy.", zh: "美味的", sentence: "Grandma's homemade cookies are really delicious!" },
+                    { word: "smell", pos: "v. / n.", enDef: "To sense something with your nose, or the scent of something.", zh: "聞起來／氣味", sentence: "These fresh flowers smell very sweet." },
+                    { word: "snail", pos: "n.", enDef: "A small slow animal with a round shell on its back.", zh: "蝸牛", sentence: "A little snail is moving slowly across the wet leaf." },
+                    { word: "taste", pos: "v. / n.", enDef: "To sense the flavor of food in your mouth.", zh: "品嚐／味道", sentence: "Does this lemon juice taste too sour?" },
+                    { word: "outside", pos: "adv. / prep.", enDef: "Not inside a building; in the open air.", zh: "在外面", sentence: "It is sunny today, so let's go play outside." }
+                ]
+            },
+            "5 Top": {
+                id: "5 Top",
+                title: "5 Top: Ordering Food",
+                words: [
+                    { word: "doughnut", pos: "n.", enDef: "A small round sweet cake shaped like a ring.", zh: "甜甜圈", sentence: "I ate a pink strawberry doughnut for a snack." },
+                    { word: "omelet", pos: "n.", enDef: "Eggs beaten together and fried flat with cheese or vegetables.", zh: "歐姆蛋／煎蛋捲", sentence: "Dad cooked a cheese omelet for our breakfast." },
+                    { word: "pasta", pos: "n.", enDef: "Italian food made from flour and water in different shapes.", zh: "義大利麵食", sentence: "We ordered tomato pasta at the Italian restaurant." },
+                    { word: "order", pos: "v. / n.", enDef: "To ask for food or drinks in a restaurant.", zh: "點餐", sentence: "Are you ready to order your food now?" },
+                    { word: "pancake", pos: "n.", enDef: "A thin, flat, round cake cooked in a pan and eaten with syrup.", zh: "鬆餅／煎餅", sentence: "I like eating a warm pancake with honey on Sunday." },
+                    { word: "seafood", pos: "n.", enDef: "Fish and sea animals that people eat, like shrimp and crabs.", zh: "海鮮", sentence: "Fish, shrimp, and crabs are all yummy seafood." },
+                    { word: "dish", pos: "n.", enDef: "Food prepared in a particular way as part of a meal, or a plate.", zh: "一道菜／盤子", sentence: "Fried rice is my favorite dish at this restaurant." },
+                    { word: "sugar", pos: "n.", enDef: "A sweet white powder added to tea, coffee, and cakes.", zh: "糖", sentence: "Do not put too much white sugar in your tea." },
+                    { word: "potato", pos: "n.", enDef: "A round vegetable with brown skin that grows underground.", zh: "馬鈴薯", sentence: "French fries are made from cut potato strips." },
+                    { word: "sandwich", pos: "n.", enDef: "Two pieces of bread with cheese, meat, or vegetables between them.", zh: "三明治", sentence: "I packed a ham and cheese sandwich for lunch." }
+                ]
+            },
+            "6a": {
+                id: "6a",
+                title: "6a. Special Days & Dates",
+                words: [
+                    { word: "special", pos: "adj.", enDef: "Better or more important than usual.", zh: "特別的", sentence: "Today is a special day because it is Mom's birthday." },
+                    { word: "birthday", pos: "n.", enDef: "The day each year when you celebrate being born.", zh: "生日", sentence: "We sing a happy song on my friend's birthday." },
+                    { word: "candle", pos: "n.", enDef: "A stick of wax with a string that burns to give light.", zh: "蠟燭", sentence: "Blow out the ten candles on your birthday cake!" },
+                    { word: "celebrate", pos: "v.", enDef: "To do something fun for a special day or happy event.", zh: "慶祝", sentence: "We celebrate New Year's Day with fireworks." },
+                    { word: "pie", pos: "n.", enDef: "A baked dish with fruit or meat inside a pastry crust.", zh: "派／餡餅", sentence: "Grandma baked a warm apple pie for us." },
+                    { word: "candy", pos: "n.", enDef: "Sweet food made with sugar, like lollipops or gummies.", zh: "糖果", sentence: "Kids get lots of sweet candy on Halloween." },
+                    { word: "date", pos: "n.", enDef: "A specific day of the month or year.", zh: "日期", sentence: "What is the date today? It is May tenth." },
+                    { word: "tenth", pos: "ord. num.", enDef: "Number 10 in order (10th).", zh: "第十（的）", sentence: "My birthday is on October tenth." },
+                    { word: "twentieth", pos: "ord. num.", enDef: "Number 20 in order (20th).", zh: "第二十（的）", sentence: "Our school trip is on the twentieth of June." },
+                    { word: "thirty-first", pos: "ord. num.", enDef: "Number 31 in order (31st), the last day of some months.", zh: "第三十一（的）", sentence: "Halloween is on October thirty-first." }
+                ]
+            },
+            "6b": {
+                id: "6b",
+                title: "6b. Clothes & Costumes",
+                words: [
+                    { word: "jacket", pos: "n.", enDef: "A short coat worn over other clothes to keep warm.", zh: "夾克／外套", sentence: "Put on your warm jacket before going outside." },
+                    { word: "skirt", pos: "n.", enDef: "A piece of clothing worn by girls or women that hangs from the waist.", zh: "裙子", sentence: "She is wearing a pretty blue skirt today." },
+                    { word: "dress", pos: "n.", enDef: "A one-piece piece of clothing that covers the body and legs.", zh: "洋裝／連身裙", sentence: "The princess wore a beautiful pink dress." },
+                    { word: "jeans", pos: "n.", enDef: "Strong pants usually made of blue denim cloth.", zh: "牛仔褲", sentence: "I like wearing comfortable blue jeans on weekends." },
+                    { word: "sweater", pos: "n.", enDef: "A warm knitted top with long sleeves worn in cold weather.", zh: "毛衣", sentence: "I wear a thick wool sweater in winter." },
+                    { word: "boots", pos: "n.", enDef: "Strong shoes that cover your feet and ankles or lower legs.", zh: "靴子", sentence: "Wear your rain boots when you jump in puddles." },
+                    { word: "incredible", pos: "adj.", enDef: "Amazing, wonderful, and hard to believe.", zh: "令人驚嘆的／極好的", sentence: "The magician did an incredible magic trick!" },
+                    { word: "torn", pos: "adj.", enDef: "Ripped or having holes in paper or cloth.", zh: "撕破的／破洞的", sentence: "He wore old, torn jeans for his pirate costume." },
+                    { word: "costume", pos: "n.", enDef: "Special clothes worn to look like someone or something else.", zh: "戲服／裝扮服裝", sentence: "My little brother wore a superhero costume." },
+                    { word: "Halloween", pos: "n.", enDef: "A fun holiday on October 31st when kids wear costumes.", zh: "萬聖節", sentence: "Children say 'Trick or treat!' on Halloween." }
+                ]
+            },
+            "6c": {
+                id: "6c",
+                title: "6c. Holidays & Festivals",
+                words: [
+                    { word: "decorate", pos: "v.", enDef: "To make a place look pretty by adding lights, ribbons, or pictures.", zh: "裝飾", sentence: "We decorate our house with lights for the holiday." },
+                    { word: "cranberry", pos: "n.", enDef: "A small, sour red berry often made into sauce.", zh: "蔓越莓", sentence: "We eat sweet red cranberry sauce with turkey." },
+                    { word: "Mother's Day", pos: "n. phr.", enDef: "A special day in May to thank and celebrate mothers.", zh: "母親節", sentence: "I gave Mom a card and flowers on Mother's Day." },
+                    { word: "poem", pos: "n.", enDef: "A piece of writing with short lines and words that often rhyme.", zh: "詩", sentence: "I wrote a short, sweet poem for my mother." },
+                    { word: "prepare", pos: "v.", enDef: "To get ready or make food and things ready for an event.", zh: "準備", sentence: "Dad and Mom prepare a big dinner for the family." },
+                    { word: "pumpkin", pos: "n.", enDef: "A large round orange vegetable used for pies and Halloween.", zh: "南瓜", sentence: "We carve a funny face into a big orange pumpkin." },
+                    { word: "stuffing", pos: "n.", enDef: "A tasty bread and herb mixture cooked inside a turkey.", zh: "火雞填料／餡料", sentence: "Grandma makes delicious bread stuffing for Thanksgiving." },
+                    { word: "Thanksgiving", pos: "n.", enDef: "An autumn holiday when families gather to give thanks and share a meal.", zh: "感恩節", sentence: "Families eat turkey together on Thanksgiving." },
+                    { word: "turkey", pos: "n.", enDef: "A large bird eaten as a special meal on Thanksgiving.", zh: "火雞", sentence: "Mom roasted a big golden turkey in the oven." },
+                    { word: "sauce", pos: "n.", enDef: "A thick liquid served on food to add flavor.", zh: "醬汁", sentence: "I like red tomato sauce on my pasta." }
+                ]
+            },
+            "6d": {
+                id: "6d",
+                title: "6d. Jobs & Helping Others",
+                words: [
+                    { word: "doctor", pos: "n.", enDef: "A person trained to treat sick or injured people.", zh: "醫生", sentence: "The kind doctor checked my sore throat." },
+                    { word: "nurse", pos: "n.", enDef: "A person who cares for sick people in a hospital or clinic.", zh: "護理師／護士", sentence: "The nurse helped me put a bandage on my knee." },
+                    { word: "pilot", pos: "n.", enDef: "A person who flies an airplane.", zh: "飛行員／機師", sentence: "The pilot flew the big airplane safely through the clouds." },
+                    { word: "sales assistant", pos: "n. phr.", enDef: "A person whose job is to help customers in a shop.", zh: "店員／銷售員", sentence: "The sales assistant helped Mom find the right shoe size." },
+                    { word: "taxi driver", pos: "n. phr.", enDef: "A person who drives a taxi to take people where they want to go.", zh: "計程車司機", sentence: "The taxi driver took us from the station to the hotel." },
+                    { word: "waitress", pos: "n.", enDef: "A woman who brings food and drinks to tables in a restaurant.", zh: "女服務生", sentence: "The friendly waitress brought our juice to the table." },
+                    { word: "organize", pos: "v.", enDef: "To plan and arrange an event or put things in neat order.", zh: "籌辦／整理", sentence: "Our class will organize a fun book sale at school." },
+                    { word: "uniform", pos: "n.", enDef: "Special matching clothes worn by students, police, or workers.", zh: "制服", sentence: "Students wear a clean school uniform on Mondays." },
+                    { word: "wig", pos: "n.", enDef: "Fake hair worn on the head for a costume or show.", zh: "假髮", sentence: "The funny clown wore a curly rainbow wig." },
+                    { word: "charity", pos: "n.", enDef: "An organization or event that raises money to help people in need.", zh: "慈善機構／慈善活動", sentence: "We sold cookies to raise money for a children's charity." }
+                ]
+            },
+            "6 Top": {
+                id: "6 Top",
+                title: "6 Top: Seasons & Weather",
+                words: [
+                    { word: "spring", pos: "n.", enDef: "The season after winter when flowers bloom and trees turn green.", zh: "春天", sentence: "Colorful flowers bloom everywhere in spring." },
+                    { word: "summer", pos: "n.", enDef: "The warmest season of the year when kids have a long vacation.", zh: "夏天", sentence: "We go swimming at the beach every summer." },
+                    { word: "fall", pos: "n.", enDef: "The season after summer when leaves turn orange and drop.", zh: "秋天", sentence: "Red and yellow leaves fall from the trees in fall." },
+                    { word: "winter", pos: "n.", enDef: "The coldest season of the year when snow may fall.", zh: "冬天", sentence: "We wear warm coats and scarves in winter." },
+                    { word: "barbeque", pos: "n. / v.", enDef: "An outdoor party where food is cooked over hot coals or a grill.", zh: "烤肉（聚會）", sentence: "Our family had a fun barbeque in the backyard." },
+                    { word: "sunbathe", pos: "v.", enDef: "To sit or lie in the warm sunshine to get a tan.", zh: "曬日光浴", sentence: "People like to lie on the sand and sunbathe." },
+                    { word: "grill", pos: "v. / n.", enDef: "To cook food over direct fire or heat.", zh: "燒烤／烤架", sentence: "Dad likes to grill sausages and corn outside." },
+                    { word: "cloudy", pos: "adj.", enDef: "When the sky is full of gray or white clouds.", zh: "多雲的／陰天的", sentence: "The sky is cloudy today, so we cannot see the sun." },
+                    { word: "sunny", pos: "adj.", enDef: "Bright with lots of warm sunshine.", zh: "晴朗的", sentence: "It is a bright, sunny morning for a picnic." },
+                    { word: "snowing", pos: "v.", enDef: "Soft white ice crystals falling from the cold sky.", zh: "正在下雪", sentence: "Look out the window! It is snowing on the mountains." }
+                ]
+            },
+            "7a": {
+                id: "7a",
+                title: "7a. Nature & Holidays",
+                words: [
+                    { word: "arrive", pos: "v.", enDef: "To reach the place you are traveling to.", zh: "到達", sentence: "Our train will arrive at the station at ten o'clock." },
+                    { word: "by the river", pos: "prep. phr.", enDef: "Next to a large stream of flowing water.", zh: "在河邊", sentence: "We sat on the grass by the river to eat lunch." },
+                    { word: "forest", pos: "n.", enDef: "A large area of land covered with many tall trees.", zh: "森林", sentence: "Bears, deer, and birds live in the green forest." },
+                    { word: "go for a walk", pos: "v. phr.", enDef: "To walk outside slowly for exercise or fun.", zh: "去散步", sentence: "My grandparents go for a walk in the park every evening." },
+                    { word: "go on holiday", pos: "v. phr.", enDef: "To travel away from home for a vacation or rest.", zh: "去度假", sentence: "We will go on holiday to Japan this summer." },
+                    { word: "national park", pos: "n. phr.", enDef: "A large area of natural land protected by the government.", zh: "國家公園", sentence: "We saw tall mountains and waterfalls in the national park." },
+                    { word: "lake", pos: "n.", enDef: "A large area of water surrounded by land.", zh: "湖泊", sentence: "Ducks are swimming in the calm blue lake." },
+                    { word: "mountain", pos: "n.", enDef: "A very high hill, often with rocks or snow at the top.", zh: "高山", sentence: "Jade Mountain is the highest mountain in Taiwan." },
+                    { word: "town", pos: "n.", enDef: "A place with houses and shops that is smaller than a city.", zh: "城鎮", sentence: "My grandma lives in a quiet small town." },
+                    { word: "village", pos: "n.", enDef: "A very small group of houses in the countryside.", zh: "村莊", sentence: "Only two hundred people live in that mountain village." }
+                ]
+            },
+            "7b": {
+                id: "7b",
+                title: "7b. Trips & Adventures",
+                words: [
+                    { word: "go on a picnic", pos: "v. phr.", enDef: "To take food outside and eat it on the grass.", zh: "去野餐", sentence: "Let's go on a picnic in the park this Sunday!" },
+                    { word: "go on a trip", pos: "v. phr.", enDef: "To travel somewhere for a short visit or vacation.", zh: "去旅行", sentence: "Our class will go on a trip to the science museum." },
+                    { word: "stay at a hotel", pos: "v. phr.", enDef: "To sleep in a paid room when traveling away from home.", zh: "住飯店", sentence: "We will stay at a hotel near the beach tonight." },
+                    { word: "goat", pos: "n.", enDef: "A farm animal with horns and a short tail that climbs well.", zh: "山羊", sentence: "The white goat is eating grass on the hill." },
+                    { word: "mistake", pos: "n.", enDef: "Something you do or write that is wrong.", zh: "錯誤", sentence: "Check your spelling so you don't make a mistake." },
+                    { word: "perfect", pos: "adj.", enDef: "Completely good with nothing wrong at all.", zh: "完美的", sentence: "The warm sunny weather is perfect for swimming." },
+                    { word: "remember", pos: "v.", enDef: "To keep something in your mind and not forget it.", zh: "記得", sentence: "Please remember to bring your water bottle tomorrow." },
+                    { word: "forget", pos: "v.", enDef: "To not remember something.", zh: "忘記", sentence: "Don't forget to do your English homework!" },
+                    { word: "famous sights", pos: "n. phr.", enDef: "Well-known places that tourists love to visit and see.", zh: "著名景點", sentence: "We took many photos of the famous sights in London." },
+                    { word: "ketchup", pos: "n.", enDef: "A thick, sweet red sauce made from tomatoes.", zh: "番茄醬", sentence: "I like dipping my French fries in red ketchup." }
+                ]
+            },
+            "7c": {
+                id: "7c",
+                title: "7c. Winter & Emergencies",
+                words: [
+                    { word: "terrible", pos: "adj.", enDef: "Very bad or unpleasant.", zh: "糟糕的／可怕的", sentence: "We stayed inside because the stormy weather was terrible." },
+                    { word: "scared", pos: "adj.", enDef: "Feeling afraid or frightened.", zh: "害怕的", sentence: "The little boy was scared of the loud thunder." },
+                    { word: "skiing", pos: "n.", enDef: "The winter sport of sliding down snowy hills on long skis.", zh: "滑雪", sentence: "We went skiing on the snowy mountain in winter." },
+                    { word: "on the slope", pos: "prep. phr.", enDef: "On the slanted side of a snowy hill or mountain.", zh: "在山坡／滑雪道上", sentence: "Many skiers were sliding down on the slope." },
+                    { word: "avalanche", pos: "n.", enDef: "A huge amount of snow sliding quickly down a mountain.", zh: "雪崩", sentence: "The loud noise started a big snow avalanche." },
+                    { word: "helicopter", pos: "n.", enDef: "An aircraft with spinning blades on top that can fly straight up.", zh: "直升機", sentence: "A rescue helicopter landed on top of the mountain." },
+                    { word: "suddenly", pos: "adv.", enDef: "Happening very quickly and without warning.", zh: "突然地", sentence: "We were walking home when it suddenly started to rain." },
+                    { word: "bright", pos: "adj.", enDef: "Full of strong light or shining clearly.", zh: "明亮的／耀眼的", sentence: "Wear sunglasses because the sun is very bright today." },
+                    { word: "wasn't", pos: "v.", enDef: "Short form of 'was not' (past tense for I, he, she, it).", zh: "不是／不在（過去式單數）", sentence: "She wasn't at school yesterday because she was sick." },
+                    { word: "weren't", pos: "v.", enDef: "Short form of 'were not' (past tense for you, we, they).", zh: "不是／不在（過去式複數）", sentence: "They weren't hungry after eating a big pizza." }
+                ]
+            },
+            "7d": {
+                id: "7d",
+                title: "7d. Seaside & The Past",
+                words: [
+                    { word: "become", pos: "v.", enDef: "To start to be something or grow into something.", zh: "成為／變成", sentence: "I want to become a pilot when I grow up." },
+                    { word: "in the past", pos: "prep. phr.", enDef: "In earlier times; long ago.", zh: "在過去", sentence: "People rode horses instead of cars in the past." },
+                    { word: "pony", pos: "n.", enDef: "A small horse.", zh: "小馬", sentence: "The little girl rode a cute brown pony at the farm." },
+                    { word: "donkey", pos: "n.", enDef: "An animal like a small horse with long ears.", zh: "驢子", sentence: "A gray donkey has much longer ears than a horse." },
+                    { word: "railway", pos: "n.", enDef: "The metal tracks that trains run on.", zh: "鐵路", sentence: "The fast train travels along the metal railway." },
+                    { word: "resort", pos: "n.", enDef: "A holiday place where people stay to relax and have fun.", zh: "度假勝地／度假村", sentence: "We stayed at a sunny beach resort during vacation." },
+                    { word: "ride", pos: "v. / n.", enDef: "To sit on and travel on a bike, horse, or train.", zh: "騎／搭乘", sentence: "I like to ride my bicycle in the park." },
+                    { word: "seaside", pos: "n.", enDef: "An area by the sea or beach where people go on holiday.", zh: "海邊／海濱", sentence: "We built sandcastles by the sunny seaside." },
+                    { word: "suntan", pos: "n.", enDef: "Brown skin color from spending time in the warm sun.", zh: "曬黑的膚色", sentence: "He got a nice suntan after playing at the beach." },
+                    { word: "thousand", pos: "num.", enDef: "The number 1,000.", zh: "一千", sentence: "There are one thousand meters in a kilometer." }
+                ]
+            },
+            "7 Top": {
+                id: "7 Top",
+                title: "7 Top: Camping Adventure",
+                words: [
+                    { word: "backpack", pos: "n.", enDef: "A bag carried on your back when hiking or going to school.", zh: "背包／後背包", sentence: "I put my water bottle and snacks inside my backpack." },
+                    { word: "flashlight", pos: "n.", enDef: "A small electric light you hold in your hand in the dark.", zh: "手電筒", sentence: "Turn on your flashlight so we can see in the dark tent." },
+                    { word: "sleeping bag", pos: "n. phr.", enDef: "A warm padded bag that you zip up and sleep inside when camping.", zh: "睡袋", sentence: "I slept inside a warm sleeping bag when we went camping." },
+                    { word: "delicious", pos: "adj.", enDef: "Tasting very good.", zh: "美味的", sentence: "The marshmallows we roasted over the fire were delicious." },
+                    { word: "make a fire", pos: "v. phr.", enDef: "To start a campfire to keep warm or cook food.", zh: "生火", sentence: "Dad used dry wood to make a fire at the campsite." },
+                    { word: "smoke", pos: "n.", enDef: "Gray or white gas that rises into the air from a fire.", zh: "煙霧", sentence: "White smoke rose up from the campfire into the sky." },
+                    { word: "get lost", pos: "v. phr.", enDef: "To not know where you are or how to find your way back.", zh: "迷路", sentence: "Stay on the trail with your parents so you don't get lost." },
+                    { word: "get dark", pos: "v. phr.", enDef: "When the sun goes down and night begins.", zh: "天黑", sentence: "We should go home before it starts to get dark." },
+                    { word: "luckily", pos: "adv.", enDef: "Because of good luck; fortunately.", zh: "幸運地", sentence: "It started to rain, but luckily I had my umbrella." },
+                    { word: "because", pos: "conj.", enDef: "For the reason that.", zh: "因為", sentence: "I wore my coat because it was cold outside." }
+                ]
+            },
+            "8a": {
+                id: "8a",
+                title: "8a. Traveling in Europe",
+                words: [
+                    { word: "Europe", pos: "n.", enDef: "A continent with countries like England, France, Spain, and Germany.", zh: "歐洲", sentence: "France, Italy, and Spain are countries in Europe." },
+                    { word: "pack", pos: "v.", enDef: "To put clothes and things into a suitcase or bag for a trip.", zh: "打包／收拾行李", sentence: "Help me pack my clothes into the suitcase tonight." },
+                    { word: "go on a trip", pos: "v. phr.", enDef: "To travel to another place for fun or learning.", zh: "去旅行", sentence: "My family will go on a trip to Europe next month." },
+                    { word: "arrive", pos: "v.", enDef: "To reach a city, airport, or destination.", zh: "抵達", sentence: "What time does our airplane arrive in Paris?" },
+                    { word: "stop", pos: "v. / n.", enDef: "To visit a place briefly during a journey, or a bus/train station.", zh: "停留／站牌", sentence: "Our tour bus will stop in Madrid for two days." },
+                    { word: "tomorrow", pos: "adv. / n.", enDef: "The day after today.", zh: "明天", sentence: "Today is Friday, so tomorrow will be Saturday." },
+                    { word: "Madrid", pos: "n.", enDef: "The capital city of Spain.", zh: "馬德里（西班牙首都）", sentence: "Madrid is the big capital city of Spain." },
+                    { word: "London", pos: "n.", enDef: "The capital city of England and the United Kingdom.", zh: "倫敦（英國首都）", sentence: "Big Ben is a famous clock tower in London." },
+                    { word: "Paris", pos: "n.", enDef: "The capital city of France, famous for the Eiffel Tower.", zh: "巴黎（法國首都）", sentence: "We want to see the Eiffel Tower in Paris." },
+                    { word: "Berlin", pos: "n.", enDef: "The capital city of Germany.", zh: "柏林（德國首都）", sentence: "Berlin is a famous city in Germany." }
+                ]
+            },
+            "8b": {
+                id: "8b",
+                title: "8b. Continents & Directions",
+                words: [
+                    { word: "Asia", pos: "n.", enDef: "The largest continent in the world, including Taiwan, Japan, and China.", zh: "亞洲", sentence: "Taiwan and Japan are both in Asia." },
+                    { word: "capital", pos: "n.", enDef: "The main city where a country's government is located.", zh: "首都", sentence: "Taipei is the capital city of Taiwan." },
+                    { word: "continent", pos: "n.", enDef: "One of the seven huge land areas on Earth, like Asia or Africa.", zh: "洲／大陸", sentence: "Asia is the biggest continent on Earth." },
+                    { word: "information", pos: "n.", enDef: "Facts or details you learn about something.", zh: "資訊／資料", sentence: "We found helpful information about pandas on the Internet." },
+                    { word: "project", pos: "n.", enDef: "A special piece of schoolwork where you research and present a topic.", zh: "專題報告／計畫", sentence: "Our group is making a Geography project about Asia." },
+                    { word: "shout", pos: "v.", enDef: "To speak or call out in a very loud voice.", zh: "大喊／呼喊", sentence: "Please don't shout inside the quiet library." },
+                    { word: "East", pos: "n. / adj.", enDef: "The direction where the sun rises in the morning.", zh: "東方", sentence: "The sun rises in the East every morning." },
+                    { word: "South", pos: "n. / adj.", enDef: "The direction at the bottom of a map, opposite North.", zh: "南方", sentence: "Kaohsiung is a warm city in the South of Taiwan." },
+                    { word: "West", pos: "n. / adj.", enDef: "The direction where the sun sets in the evening.", zh: "西方", sentence: "The sun goes down in the West every evening." },
+                    { word: "North", pos: "n. / adj.", enDef: "The direction at the top of a map, opposite South.", zh: "北方", sentence: "Taipei is in the North of Taiwan." }
+                ]
+            },
+            "8c": {
+                id: "8c",
+                title: "8c. Oceania & New Zealand",
+                words: [
+                    { word: "Oceania", pos: "n.", enDef: "The region including Australia, New Zealand, and nearby Pacific islands.", zh: "大洋洲", sentence: "Australia and New Zealand are in Oceania." },
+                    { word: "kiwi", pos: "n.", enDef: "A small brown bird from New Zealand that cannot fly, or a green fruit.", zh: "奇異鳥／奇異果", sentence: "The kiwi is a special bird that lives in New Zealand." },
+                    { word: "native", pos: "adj.", enDef: "Naturally living or born in a particular place.", zh: "原生的／當地的", sentence: "Kangaroos are native animals of Australia." },
+                    { word: "rugby", pos: "n.", enDef: "A team sport played with an oval ball that players carry and kick.", zh: "橄欖球", sentence: "Rugby is the most popular sport in New Zealand." },
+                    { word: "population", pos: "n.", enDef: "The total number of people living in a city or country.", zh: "人口", sentence: "Taiwan has a population of about twenty-three million." },
+                    { word: "noisy", pos: "adj.", enDef: "Making a lot of loud sounds; not quiet.", zh: "吵雜的", sentence: "The city street is very noisy with cars and buses." },
+                    { word: "quiet", pos: "adj.", enDef: "Making very little or no noise; peaceful.", zh: "安靜的", sentence: "The countryside farm is peaceful and quiet." },
+                    { word: "sheep", pos: "n.", enDef: "A farm animal with thick white wool coat.", zh: "綿羊（單複數同形）", sentence: "There are millions of white sheep on farms in New Zealand." },
+                    { word: "million", pos: "num.", enDef: "The number 1,000,000 (a thousand thousand).", zh: "一百萬", sentence: "More than five million people live in New Zealand." },
+                    { word: "New Zealand", pos: "n.", enDef: "An island country in Oceania famous for sheep, kiwis, and green hills.", zh: "紐西蘭", sentence: "New Zealand is a beautiful country with mountains and lakes." }
+                ]
+            },
+            "8d": {
+                id: "8d",
+                title: "8d. South America & Rainforests",
+                words: [
+                    { word: "carnival", pos: "n.", enDef: "A big, colorful street festival with music, dancing, and costumes.", zh: "嘉年華會", sentence: "People dance in colorful costumes at the Brazil carnival." },
+                    { word: "official language", pos: "n. phr.", enDef: "The main language used by a country's government and schools.", zh: "官方語言", sentence: "Portuguese is the official language of Brazil." },
+                    { word: "piranha", pos: "n.", enDef: "A small South American river fish with very sharp teeth.", zh: "食人魚", sentence: "A piranha is a river fish with rows of sharp teeth." },
+                    { word: "Portuguese", pos: "n. / adj.", enDef: "The language spoken in Portugal and Brazil.", zh: "葡萄牙語（的）", sentence: "People in Brazil speak Portuguese." },
+                    { word: "rainforest", pos: "n.", enDef: "A thick, warm forest where it rains almost every day.", zh: "熱帶雨林", sentence: "Many colorful birds and monkeys live in the Amazon rainforest." },
+                    { word: "tattoo", pos: "n.", enDef: "A permanent picture or pattern drawn on a person's skin.", zh: "刺青／紋身", sentence: "The warrior had a traditional tribal tattoo on his arm." },
+                    { word: "toucan", pos: "n.", enDef: "A tropical bird with a huge, brightly colored beak.", zh: "大嘴鳥／巨嘴鳥", sentence: "The toucan has a huge orange and yellow beak." },
+                    { word: "jewelry", pos: "n.", enDef: "Pretty things people wear, such as necklaces, rings, and bracelets.", zh: "珠寶／首飾", sentence: "She wears shiny gold jewelry for the festival." },
+                    { word: "tribe", pos: "n.", enDef: "A group of people living together with the same traditions and language.", zh: "部落", sentence: "A native tribe lives deep inside the rainforest." },
+                    { word: "dangerous", pos: "adj.", enDef: "Able to hurt or harm you; not safe.", zh: "危險的", sentence: "Swimming near sharp-toothed fish is very dangerous." }
+                ]
+            },
+            "8 Top": {
+                id: "8 Top",
+                title: "8 Top: Exploring Africa",
+                words: [
+                    { word: "Africa", pos: "n.", enDef: "A large continent south of Europe with deserts, safaris, and pyramids.", zh: "非洲", sentence: "Lions, giraffes, and zebras live in Africa." },
+                    { word: "camel", pos: "n.", enDef: "A large desert animal with one or two humps on its back.", zh: "駱駝", sentence: "A camel can walk across the hot desert without water for days." },
+                    { word: "go on a cruise", pos: "v. phr.", enDef: "To take a holiday trip on a large ship.", zh: "搭郵輪旅行", sentence: "My grandparents will go on a cruise along the river." },
+                    { word: "go on a safari", pos: "v. phr.", enDef: "To take a trip in Africa to watch wild animals in nature.", zh: "去野生動物探險之旅", sentence: "We saw lions and elephants when we went on a safari." },
+                    { word: "sailing", pos: "n.", enDef: "The sport or activity of traveling on water in a boat with sails.", zh: "航行／帆船運動", sentence: "We went sailing on a white boat across the blue sea." },
+                    { word: "sightseeing", pos: "n.", enDef: "Visiting famous and interesting places as a tourist.", zh: "觀光／遊覽名勝", sentence: "We spent the whole afternoon sightseeing in Cairo." },
+                    { word: "share", pos: "v.", enDef: "To tell others about your experiences, or give part of what you have.", zh: "分享", sentence: "I love to share my holiday photos with my classmates." },
+                    { word: "pyramid", pos: "n.", enDef: "A huge ancient stone building in Egypt with triangular sides.", zh: "金字塔", sentence: "We rode camels near the Great Pyramid in Egypt." },
+                    { word: "ancient city", pos: "n. phr.", enDef: "A very old city built thousands of years ago.", zh: "古老城市／古城", sentence: "Tourists love walking through the stone streets of the ancient city." },
+                    { word: "excited", pos: "adj.", enDef: "Feeling very happy and eager about something fun.", zh: "興奮的", sentence: "The kids are super excited about their summer trip!" }
+                ]
+            }
+        };
+
+        // ==================== APP STATE ====================
+        const STORAGE_KEY = "tttt_vocab_v6";
+        let courses = {};
+        let currentModuleFilter = "ALL";
+        let currentCourseId = "5a";
+        let currentMode = "study"; // 'study' | 'def-quiz' | 'sentence-quiz' | 'import'
+
+        // Study mode options
+        let hideZh = false;
+        let hideEnDef = false;
+        let isTableLayout = false;
+
+        // Quiz state
+        let defQuizOrder = [];
+        let sentenceQuizOrder = [];
+        let showFirstLastHint = true;
+
+        // ==================== INITIALIZATION ====================
+        function initApp() {
+            loadCoursesFromStorage();
+            if (!courses[currentCourseId]) {
+                currentCourseId = Object.keys(courses)[0] || "3a";
+            }
+            renderCourseTabs();
+            selectCourse(currentCourseId);
+        }
+
+        function loadCoursesFromStorage() {
+            try {
+                const raw = localStorage.getItem(STORAGE_KEY);
+                if (raw) {
+                    const parsed = JSON.parse(raw);
+                    if (parsed && typeof parsed === "object" && Object.keys(parsed).length > 0) {
+                        courses = parsed;
+                        return;
+                    }
+                }
+            } catch (e) {
+                console.error("Failed to read storage:", e);
+            }
+            courses = JSON.parse(JSON.stringify(DEFAULT_COURSES));
+            saveCoursesToStorage();
+        }
+
+        function saveCoursesToStorage() {
+            try {
+                localStorage.setItem(STORAGE_KEY, JSON.stringify(courses));
+            } catch (e) {
+                console.error("Failed to save storage:", e);
+            }
+        }
+
+        // ==================== SPEECH SYNTHESIS (TTS) ====================
+        function speakText(text, rate = 0.9) {
+            if (!("speechSynthesis" in window)) {
+                showToast("您的瀏覽器不支援語音朗讀功能。");
+                return;
+            }
+            window.speechSynthesis.cancel();
+            const cleanText = text.replace(/\.\.\./g, " ");
+            const utterance = new SpeechSynthesisUtterance(cleanText);
+            utterance.lang = "en-US";
+            utterance.rate = rate;
+            window.speechSynthesis.speak(utterance);
+        }
+
+        // ==================== COURSE & MODE NAVIGATION ====================
+        function getCourseModuleNumber(id) {
+            const match = String(id).trim().match(/^(\d+)/);
+            return match ? match[1] : "OTHER";
+        }
+
+        function renderModuleFilters() {
+            const container = document.getElementById("module-filter-container");
+            if (!container) return;
+
+            const moduleSet = new Set();
+            Object.keys(courses).forEach(id => {
+                const mod = getCourseModuleNumber(id);
+                if (mod !== "OTHER") moduleSet.add(mod);
+            });
+            const sortedModules = Array.from(moduleSet).sort((a, b) => Number(a) - Number(b));
+
+            const buttons = [
+                { key: "ALL", label: "全部單元 (All)" },
+                ...sortedModules.map(m => ({ key: m, label: `Module ${m}` }))
+            ];
+
+            container.innerHTML = buttons.map(btn => {
+                const active = currentModuleFilter === btn.key;
+                return `
+                    <button onclick="setModuleFilter('${escapeJs(btn.key)}')"
+                        class="px-3 py-1 rounded-lg text-xs font-extrabold whitespace-nowrap transition ${
+                            active
+                                ? "bg-slate-800 text-white shadow-xs"
+                                : "bg-slate-200/70 text-slate-600 hover:bg-slate-300/70"
+                        }">
+                        ${escapeHtml(btn.label)}
+                    </button>
+                `;
+            }).join("");
+        }
+
+        function setModuleFilter(modKey) {
+            currentModuleFilter = modKey;
+            renderModuleFilters();
+            const visibleIds = getFilteredCourseIds();
+            if (visibleIds.length > 0 && !visibleIds.includes(currentCourseId)) {
+                selectCourse(visibleIds[0]);
+            } else {
+                renderCourseTabs();
+            }
+        }
+
+        function getFilteredCourseIds() {
+            const allIds = Object.keys(courses);
+            if (currentModuleFilter === "ALL") return allIds;
+            return allIds.filter(id => getCourseModuleNumber(id) === currentModuleFilter);
+        }
+
+        function renderCourseTabs() {
+            renderModuleFilters();
+            const container = document.getElementById("course-tabs-container");
+            const ids = getFilteredCourseIds();
+            container.innerHTML = ids.map(id => {
+                const active = id === currentCourseId;
+                return `
+                    <button onclick="selectCourse('${escapeHtml(id)}')"
+                        class="px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-extrabold whitespace-nowrap transition ${
+                            active
+                                ? "bg-brand-600 text-white shadow-sm"
+                                : "bg-white text-slate-600 border border-slate-200 hover:border-brand-300 hover:text-brand-700"
+                        }">
+                        ${escapeHtml(id.toUpperCase())}
+                    </button>
+                `;
+            }).join("") + `
+                <button onclick="switchMode('import'); document.getElementById('new-course-id').focus();"
+                    class="px-3.5 py-1.5 rounded-full text-xs font-bold whitespace-nowrap bg-amber-100 text-amber-800 hover:bg-amber-200 transition">
+                    + 新增單元
+                </button>
+            `;
+        }
+
+        function selectCourse(id) {
+            if (!courses[id]) return;
+            currentCourseId = id;
+            if (currentModuleFilter !== "ALL") {
+                currentModuleFilter = getCourseModuleNumber(id);
+            }
+            const course = courses[id];
+
+            document.getElementById("current-course-badge").textContent = course.id.toUpperCase();
+            document.getElementById("current-course-title").textContent = course.title;
+            document.getElementById("current-course-meta").textContent =
+                `共 ${course.words.length} 個單字／片語・建議先看「單字學習卡」再挑戰兩項練習！`;
+
+            // Reset quiz order for the new course
+            defQuizOrder = course.words.map((_, idx) => idx);
+            sentenceQuizOrder = course.words.map((_, idx) => idx);
+
+            renderCourseTabs();
+            renderStudyCards();
+            renderDefQuiz();
+            renderSentenceQuiz();
+
+            if (currentMode === "import") {
+                populateImportSelect();
+                loadCourseIntoEditor();
+            }
+        }
+
+        function switchMode(mode) {
+            currentMode = mode;
+            const views = ["study", "def-quiz", "sentence-quiz", "import"];
+            views.forEach(v => {
+                document.getElementById(`view-${v}`).classList.toggle("hidden", v !== mode);
+            });
+
+            // Update mode tab buttons
+            const modeTabs = ["study", "def-quiz", "sentence-quiz"];
+            modeTabs.forEach(t => {
+                const btn = document.getElementById(`tab-${t}`);
+                if (t === mode) {
+                    btn.className = "px-3 sm:px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition flex items-center justify-center gap-1.5 bg-white text-brand-700 shadow-sm";
+                } else {
+                    btn.className = "px-3 sm:px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition flex items-center justify-center gap-1.5 text-slate-600 hover:text-slate-900";
+                }
+            });
+
+            if (mode === "import") {
+                populateImportSelect();
+                loadCourseIntoEditor();
+            }
+        }
+
+        // ==================== VIEW 1: STUDY CARDS ====================
+        function toggleStudyVisibility(type) {
+            if (type === "zh") {
+                hideZh = !hideZh;
+                const btnZh = document.getElementById("btn-toggle-zh");
+                btnZh.textContent = hideZh
+                    ? "🙈 顯示中文釋義（目前隱藏中）"
+                    : "👁️ 隱藏中文釋義（自我考驗）";
+                btnZh.className = hideZh
+                    ? "px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-amber-500 text-white hover:bg-amber-600 transition shadow-xs"
+                    : "px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition";
+            } else if (type === "enDef") {
+                hideEnDef = !hideEnDef;
+                const btnEn = document.getElementById("btn-toggle-endef");
+                btnEn.textContent = hideEnDef
+                    ? "🙈 顯示英文釋義（目前隱藏中）"
+                    : "👁️ 隱藏英文釋義";
+                btnEn.className = hideEnDef
+                    ? "px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-amber-500 text-white hover:bg-amber-600 transition shadow-xs"
+                    : "px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition";
+            }
+            renderStudyCards();
+        }
+
+        function peekSingleBox(boxEl) {
+            if (!boxEl.classList.contains("masked-box")) return;
+            boxEl.classList.remove("masked-box");
+            const textEl = boxEl.querySelector(".masked-text");
+            if (textEl) textEl.classList.remove("masked-text");
+        }
+
+        function toggleStudyViewLayout() {
+            isTableLayout = !isTableLayout;
+            document.getElementById("btn-toggle-layout").textContent = isTableLayout
+                ? "🃏 切換為卡片模式"
+                : "📋 切換為總表模式";
+            document.getElementById("study-cards-grid").classList.toggle("hidden", isTableLayout);
+            document.getElementById("study-table-wrap").classList.toggle("hidden", !isTableLayout);
+        }
+
+        function renderStudyCards() {
+            const words = courses[currentCourseId]?.words || [];
+            const grid = document.getElementById("study-cards-grid");
+            const tbody = document.getElementById("study-table-body");
+
+            if (words.length === 0) {
+                grid.innerHTML = `
+                    <div class="col-span-full bg-white rounded-3xl p-10 text-center border border-dashed border-slate-300">
+                        <p class="text-slate-500 font-bold mb-3">此課程目前還沒有單字喔！</p>
+                        <button onclick="switchMode('import')" class="px-4 py-2 rounded-xl bg-brand-600 text-white font-bold text-sm">
+                            立即匯入單字
+                        </button>
+                    </div>`;
+                tbody.innerHTML = "";
+                return;
+            }
+
+            grid.innerHTML = words.map((item, index) => `
+                <div class="bg-white rounded-3xl p-5 border border-slate-200/90 shadow-xs card-hover flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-start justify-between gap-2 mb-3">
+                            <div class="flex items-center gap-2">
+                                <span class="w-7 h-7 rounded-full bg-brand-50 text-brand-700 font-extrabold text-xs flex items-center justify-center">${index + 1}</span>
+                                <span class="px-2.5 py-0.5 rounded-lg bg-slate-100 text-slate-600 font-bold text-xs">${escapeHtml(item.pos || "word")}</span>
+                            </div>
+                            <button onclick="speakText('${escapeJs(item.word)}')" title="聆聽單字發音"
+                                class="px-3 py-1.5 rounded-xl bg-brand-50 hover:bg-brand-100 text-brand-700 font-bold text-xs flex items-center gap-1 transition">
+                                <span>🔊</span><span>發音</span>
+                            </button>
+                        </div>
+
+                        <h4 class="text-2xl font-black text-slate-800 tracking-tight mb-2">${escapeHtml(item.word)}</h4>
+
+                        <div class="space-y-2 mt-3">
+                            <div onclick="peekSingleBox(this)" class="p-2.5 rounded-xl bg-slate-50 border border-slate-100 ${hideEnDef ? 'masked-box' : ''}">
+                                <div class="text-[11px] font-bold text-slate-400 uppercase">英文釋義 English Meaning</div>
+                                <p class="text-sm font-medium text-slate-700 mt-0.5 ${hideEnDef ? 'masked-text' : ''}">${escapeHtml(item.enDef)}</p>
+                            </div>
+                            <div onclick="peekSingleBox(this)" class="p-2.5 rounded-xl bg-amber-50/70 border border-amber-100 ${hideZh ? 'masked-box' : ''}">
+                                <div class="text-[11px] font-bold text-amber-600/80 uppercase">中文釋義</div>
+                                <p class="text-base font-extrabold text-slate-800 mt-0.5 ${hideZh ? 'masked-text' : ''}">${escapeHtml(item.zh)}</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-4 pt-3 border-t border-slate-100 flex items-start justify-between gap-2">
+                        <p class="text-xs text-slate-500 leading-relaxed"><strong class="text-slate-700">例句：</strong>${escapeHtml(item.sentence)}</p>
+                        <button onclick="speakText('${escapeJs(item.sentence)}', 0.92)" title="朗讀例句"
+                            class="shrink-0 p-1.5 rounded-lg text-slate-400 hover:text-brand-600 hover:bg-brand-50 transition text-xs">
+                            🔊
+                        </button>
+                    </div>
+                </div>
+            `).join("");
+
+            tbody.innerHTML = words.map((item, index) => `
+                <tr class="hover:bg-slate-50/80">
+                    <td class="py-3 px-4 font-bold text-slate-400">${index + 1}</td>
+                    <td class="py-3 px-4 font-extrabold text-slate-800">
+                        <div class="flex items-center gap-2">
+                            <span>${escapeHtml(item.word)}</span>
+                            <button onclick="speakText('${escapeJs(item.word)}')" class="text-brand-600 hover:text-brand-800 text-xs">🔊</button>
+                        </div>
+                    </td>
+                    <td class="py-3 px-4"><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-600 text-xs font-bold">${escapeHtml(item.pos)}</span></td>
+                    <td onclick="this.classList.remove('masked-text')" class="py-3 px-4 text-slate-700 ${hideEnDef ? 'masked-text cursor-pointer' : ''}" title="${hideEnDef ? '點擊顯示' : ''}">${escapeHtml(item.enDef)}</td>
+                    <td onclick="this.classList.remove('masked-text')" class="py-3 px-4 font-bold text-slate-800 ${hideZh ? 'masked-text cursor-pointer' : ''}" title="${hideZh ? '點擊顯示' : ''}">${escapeHtml(item.zh)}</td>
+                    <td class="py-3 px-4 text-slate-500 text-xs">${escapeHtml(item.sentence)}</td>
+                </tr>
+            `).join("");
+        }
+
+        // ==================== VIEW 2: PRACTICE 1 (ENGLISH DEF -> SPELL WORD) ====================
+        function renderDefQuiz() {
+            const words = courses[currentCourseId]?.words || [];
+            const container = document.getElementById("def-questions-container");
+            document.getElementById("def-score-banner").classList.add("hidden");
+
+            container.innerHTML = defQuizOrder.map((wordIdx, qNum) => {
+                const item = words[wordIdx];
+                if (!item) return "";
+                const targetWord = item.word;
+                const letterHint = buildLetterCountHint(targetWord);
+
+                return `
+                    <div id="def-card-${qNum}" class="bg-white rounded-2xl p-4 sm:p-5 border border-slate-200 shadow-xs transition">
+                        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+                            <div class="space-y-1.5 flex-1">
+                                <div class="flex flex-wrap items-center gap-2">
+                                    <span class="px-2.5 py-0.5 rounded-full bg-brand-100 text-brand-700 font-extrabold text-xs">第 ${qNum + 1} 題</span>
+                                    <span class="px-2 py-0.5 rounded-md bg-slate-100 text-slate-600 font-bold text-xs">${escapeHtml(item.pos)}</span>
+                                    <button onclick="speakText('${escapeJs(item.enDef)}', 0.88)"
+                                        class="px-2.5 py-1 rounded-lg bg-indigo-50 hover:bg-indigo-100 text-brand-700 font-bold text-xs flex items-center gap-1 transition">
+                                        <span>🔊</span><span>念出英文釋義</span>
+                                    </button>
+                                    <button onclick="toggleSingleHint('def-hint-${qNum}')"
+                                        class="px-2.5 py-1 rounded-lg bg-amber-50 hover:bg-amber-100 text-amber-700 font-bold text-xs transition">
+                                        💡 字數提示
+                                    </button>
+                                </div>
+                                <p class="text-base sm:text-lg font-bold text-slate-800 pt-1">"${escapeHtml(item.enDef)}"</p>
+                                <p id="def-hint-${qNum}" class="hidden text-xs font-mono font-bold text-amber-700 bg-amber-50 px-2.5 py-1 rounded-lg inline-block">
+                                    提示：${escapeHtml(letterHint)}
+                                </p>
+                            </div>
+
+                            <div class="w-full md:w-72 space-y-1.5">
+                                <input type="text" id="def-input-${qNum}" data-word-idx="${wordIdx}"
+                                    autocomplete="off" autocapitalize="none" spellcheck="false"
+                                    placeholder="請輸入英文單字..."
+                                    onkeydown="if(event.key==='Enter'){ focusNextInput('def-input-', ${qNum + 1}); }"
+                                    class="w-full rounded-xl border-2 border-slate-200 px-4 py-2.5 text-base font-bold text-slate-800 focus:outline-none focus:border-brand-500 transition">
+                                <div id="def-feedback-${qNum}" class="hidden text-xs font-bold px-1"></div>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            }).join("");
+        }
+
+        // ==================== VIEW 3: PRACTICE 2 (SENTENCE FILL-IN-THE-BLANK) ====================
+        function toggleFirstLastHint() {
+            showFirstLastHint = !showFirstLastHint;
+            document.getElementById("btn-toggle-fl-hint").textContent = showFirstLastHint
+                ? "💡 首尾字母提示：開啟中"
+                : "💡 首尾字母提示：已關閉";
+            renderSentenceQuiz();
+        }
+
+        function makeFirstLastMask(phrase) {
+            // Convert e.g. "every day" -> "e _ _ _ _ y" or "adventure" -> "a _ _ _ _ _ _ _ e"
+            const trimmed = phrase.trim();
+            if (trimmed.length <= 2) return trimmed[0] + " _";
+            const first = trimmed[0];
+            const last = trimmed[trimmed.length - 1];
+            const middleCount = Math.max(2, trimmed.replace(/\s+/g, "").length - 2);
+            return `${first} ${"_ ".repeat(middleCount)}${last}`;
+        }
+
+        function createBlankedSentence(item) {
+            if (item.displaySentence) return item.displaySentence;
+            const target = item.answerOverride || item.word;
+            const escaped = target.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+            const regex = new RegExp(`\\b${escaped}\\b`, "i");
+            const blankDisplay = showFirstLastHint
+                ? `<span class="inline-block px-2.5 py-0.5 mx-1 rounded-lg bg-amber-100 text-amber-900 font-mono font-extrabold text-sm sm:text-base border-b-2 border-amber-400">${escapeHtml(makeFirstLastMask(target))}</span>`
+                : `<span class="inline-block w-28 mx-1 border-b-2 border-slate-400 text-center text-slate-400 font-mono">______</span>`;
+
+            if (regex.test(item.sentence)) {
+                return escapeHtml(item.sentence).replace(new RegExp(escaped, "i"), blankDisplay);
+            }
+            // Fallback if phrase has ellipsis like "take... for a walk"
+            return `${escapeHtml(item.sentence)} ${blankDisplay}`;
+        }
+
+        function renderSentenceQuiz() {
+            const words = courses[currentCourseId]?.words || [];
+            const container = document.getElementById("sentence-questions-container");
+            document.getElementById("sentence-score-banner").classList.add("hidden");
+
+            container.innerHTML = sentenceQuizOrder.map((wordIdx, qNum) => {
+                const item = words[wordIdx];
+                if (!item) return "";
+                const blankedHtml = createBlankedSentence(item);
+
+                return `
+                    <div id="sentence-card-${qNum}" class="bg-white rounded-2xl p-4 sm:p-5 border border-slate-200 shadow-xs transition">
+                        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+                            <div class="space-y-1.5 flex-1">
+                                <div class="flex items-center gap-2">
+                                    <span class="px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800 font-extrabold text-xs">第 ${qNum + 1} 題</span>
+                                    <span class="px-2 py-0.5 rounded-md bg-slate-100 text-slate-600 font-bold text-xs">${escapeHtml(item.pos)}</span>
+                                    <button onclick="toggleSingleHint('sent-zh-hint-${qNum}')"
+                                        class="px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-600 font-bold text-xs transition">
+                                        🔍 中文意思提示
+                                    </button>
+                                </div>
+                                <p class="text-base sm:text-lg font-bold text-slate-800 leading-relaxed pt-1">${blankedHtml}</p>
+                                <p id="sent-zh-hint-${qNum}" class="hidden text-xs font-bold text-slate-500">
+                                    中文提示：${escapeHtml(item.zh)}
+                                </p>
+                            </div>
+
+                            <div class="w-full md:w-72 space-y-1.5">
+                                <input type="text" id="sentence-input-${qNum}" data-word-idx="${wordIdx}"
+                                    autocomplete="off" autocapitalize="none" spellcheck="false"
+                                    placeholder="填入正確單字..."
+                                    onkeydown="if(event.key==='Enter'){ focusNextInput('sentence-input-', ${qNum + 1}); }"
+                                    class="w-full rounded-xl border-2 border-slate-200 px-4 py-2.5 text-base font-bold text-slate-800 focus:outline-none focus:border-emerald-500 transition">
+                                <div id="sentence-feedback-${qNum}" class="hidden text-xs font-bold px-1"></div>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            }).join("");
+        }
+
+        // ==================== GRADING & QUIZ HELPERS ====================
+        function normalizeAnswer(str) {
+            return str.trim().toLowerCase().replace(/\s+/g, " ").replace(/[.!?]+$/, "");
+        }
+
+        function gradeQuiz(type) {
+            const words = courses[currentCourseId]?.words || [];
+            const order = type === "def" ? defQuizOrder : sentenceQuizOrder;
+            let correctCount = 0;
+
+            order.forEach((wordIdx, qNum) => {
+                const item = words[wordIdx];
+                const inputEl = document.getElementById(`${type}-input-${qNum}`);
+                const cardEl = document.getElementById(`${type}-card-${qNum}`);
+                const fbEl = document.getElementById(`${type}-feedback-${qNum}`);
+                if (!inputEl || !item) return;
+
+                const expected = type === "sentence" && item.answerOverride ? item.answerOverride : item.word;
+                const userVal = normalizeAnswer(inputEl.value);
+                const isCorrect = userVal === normalizeAnswer(expected);
+
+                fbEl.classList.remove("hidden");
+                if (isCorrect) {
+                    correctCount++;
+                    cardEl.classList.remove("border-slate-200", "border-rose-300", "bg-rose-50/30");
+                    cardEl.classList.add("border-emerald-300", "bg-emerald-50/30");
+                    inputEl.classList.remove("border-slate-200", "border-rose-400");
+                    inputEl.classList.add("border-emerald-500", "bg-emerald-50/50");
+                    fbEl.className = "text-xs font-extrabold text-emerald-600 px-1";
+                    fbEl.textContent = `✅ 答對了！（${item.zh}）`;
+                } else {
+                    cardEl.classList.remove("border-slate-200", "border-emerald-300", "bg-emerald-50/30");
+                    cardEl.classList.add("border-rose-300", "bg-rose-50/30");
+                    inputEl.classList.remove("border-slate-200", "border-emerald-500");
+                    inputEl.classList.add("border-rose-400", "bg-rose-50/50");
+                    fbEl.className = "text-xs font-extrabold text-rose-600 px-1";
+                    fbEl.textContent = `❌ 正確答案：${expected}（${item.zh}）`;
+                }
+            });
+
+            const total = order.length;
+            const banner = document.getElementById(`${type}-score-banner`);
+            const scoreText = document.getElementById(`${type}-score-text`);
+            const scoreSub = document.getElementById(`${type}-score-sub`);
+            const retryBtn = document.getElementById(`btn-${type}-retry-missed`);
+
+            banner.classList.remove("hidden");
+            scoreText.textContent = `答對 ${correctCount} / ${total} 題！（得分：${Math.round((correctCount / Math.max(1, total)) * 100)} 分）`;
+
+            if (correctCount === total) {
+                scoreSub.textContent = "太厲害了，全部滿分通過！給自己拍拍手！";
+                retryBtn.classList.add("hidden");
+            } else {
+                scoreSub.textContent = `還有 ${total - correctCount} 題需要再加油，點擊右側按鈕可以只重練錯題喔！`;
+                retryBtn.classList.remove("hidden");
+            }
+
+            banner.scrollIntoView({ behavior: "smooth", block: "nearest" });
+        }
+
+        function retryMissed(type) {
+            const words = courses[currentCourseId]?.words || [];
+            const order = type === "def" ? defQuizOrder : sentenceQuizOrder;
+            const missedIndices = [];
+
+            order.forEach((wordIdx, qNum) => {
+                const item = words[wordIdx];
+                const inputEl = document.getElementById(`${type}-input-${qNum}`);
+                const expected = type === "sentence" && item.answerOverride ? item.answerOverride : item.word;
+                if (normalizeAnswer(inputEl.value) !== normalizeAnswer(expected)) {
+                    missedIndices.push(wordIdx);
+                }
+            });
+
+            if (missedIndices.length === 0) return;
+            if (type === "def") {
+                defQuizOrder = missedIndices;
+                renderDefQuiz();
+            } else {
+                sentenceQuizOrder = missedIndices;
+                renderSentenceQuiz();
+            }
+            showToast(`已篩選出 ${missedIndices.length} 題錯題，加油再試一次！`);
+        }
+
+        function shuffleQuiz(type) {
+            const words = courses[currentCourseId]?.words || [];
+            const arr = words.map((_, i) => i);
+            for (let i = arr.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                [arr[i], arr[j]] = [arr[j], arr[i]];
+            }
+            if (type === "def") {
+                defQuizOrder = arr;
+                renderDefQuiz();
+            } else {
+                sentenceQuizOrder = arr;
+                renderSentenceQuiz();
+            }
+        }
+
+        function resetQuiz(type) {
+            const words = courses[currentCourseId]?.words || [];
+            const arr = words.map((_, i) => i);
+            if (type === "def") {
+                defQuizOrder = arr;
+                renderDefQuiz();
+            } else {
+                sentenceQuizOrder = arr;
+                renderSentenceQuiz();
+            }
+        }
+
+        function toggleSingleHint(elId) {
+            const el = document.getElementById(elId);
+            if (el) el.classList.toggle("hidden");
+        }
+
+        function buildLetterCountHint(word) {
+            const parts = word.trim().split(/\s+/);
+            const counts = parts.map(p => `${p.length} 個字母`).join(" + ");
+            return `${word[0]}...（共 ${parts.length} 個字：${counts}）`;
+        }
+
+        function focusNextInput(prefix, nextIndex) {
+            const next = document.getElementById(`${prefix}${nextIndex}`);
+            if (next) next.focus();
+        }
+
+        // ==================== VIEW 4: IMPORT & COURSE MANAGEMENT ====================
+        function populateImportSelect() {
+            const sel = document.getElementById("import-course-select");
+            sel.innerHTML = Object.keys(courses).map(id => {
+                const c = courses[id];
+                return `<option value="${escapeHtml(id)}" ${id === currentCourseId ? "selected" : ""}>${escapeHtml(id.toUpperCase())} — ${escapeHtml(c.title)}</option>`;
+            }).join("");
+        }
+
+        function loadCourseIntoEditor() {
+            const selId = document.getElementById("import-course-select").value || currentCourseId;
+            const course = courses[selId];
+            if (!course) return;
+
+            document.getElementById("import-course-title").value = course.title;
+            document.getElementById("editor-word-count").textContent = `${course.words.length} 個字`;
+
+            // Pre-fill textarea with current words in pipe format so user can easily edit/export
+            document.getElementById("batch-import-textarea").value = course.words
+                .map(w => `${w.word} | ${w.pos} | ${w.enDef} | ${w.zh} | ${w.sentence}`)
+                .join("\n");
+
+            const listEl = document.getElementById("editor-words-list");
+            if (course.words.length === 0) {
+                listEl.innerHTML = `<div class="p-4 text-center text-xs text-slate-400">尚無單字，請從上方貼上匯入或單筆新增。</div>`;
+                return;
+            }
+
+            listEl.innerHTML = course.words.map((w, idx) => `
+                <div class="p-3 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs hover:bg-slate-50">
+                    <div class="space-y-0.5">
+                        <div class="font-extrabold text-slate-800 text-sm">
+                            ${idx + 1}. ${escapeHtml(w.word)} <span class="text-slate-400 font-semibold">(${escapeHtml(w.pos)})</span> — <span class="text-brand-700">${escapeHtml(w.zh)}</span>
+                        </div>
+                        <div class="text-slate-500"><strong>英譯：</strong>${escapeHtml(w.enDef)}</div>
+                        <div class="text-slate-500"><strong>例句：</strong>${escapeHtml(w.sentence)}</div>
+                    </div>
+                    <button onclick="deleteWordFromCourse('${escapeJs(selId)}', ${idx})"
+                        class="self-end sm:self-center px-3 py-1.5 rounded-lg bg-rose-50 hover:bg-rose-100 text-rose-600 font-bold shrink-0">
+                        刪除
+                    </button>
+                </div>
+            `).join("");
+        }
+
+        function createNewCourse() {
+            const rawId = document.getElementById("new-course-id").value.trim().toLowerCase();
+            if (!rawId) {
+                showToast("請先輸入新課程代號，例如 4a 或 4b。");
+                return;
+            }
+            if (courses[rawId]) {
+                showToast(`課程 ${rawId.toUpperCase()} 已經存在，已為您切換至該課程。`);
+                document.getElementById("import-course-select").value = rawId;
+                loadCourseIntoEditor();
+                return;
+            }
+            courses[rawId] = {
+                id: rawId,
+                title: `${rawId.toUpperCase()}. New Unit`,
+                words: []
+            };
+            saveCoursesToStorage();
+            document.getElementById("new-course-id").value = "";
+            selectCourse(rawId);
+            populateImportSelect();
+            loadCourseIntoEditor();
+            showToast(`已建立新課程 ${rawId.toUpperCase()}！現在可以貼上本週單字了。`);
+        }
+
+        function fillSampleImportFormat() {
+            const sample = [
+                "library | n. | A quiet place where people read and borrow books. | 圖書館 | I read storybooks in the library after school.",
+                "museum | n. | A building where people can see old or interesting things. | 博物館 | We saw dinosaur bones at the museum.",
+                "supermarket | n. | A large shop where people buy food and drinks. | 超級市場 | Mom buys fruit and milk at the supermarket.",
+                "hospital | n. | A place where doctors and nurses help sick people. | 醫院 | My aunt works as a nurse in a hospital.",
+                "post office | n. | A place where you can send letters and packages. | 郵局 | Dad went to the post office to send a letter.",
+                "bookstore | n. | A shop that sells books. | 書店 | I bought a new comic book at the bookstore.",
+                "bakery | n. | A shop where bread and cakes are made and sold. | 麵包店 | The fresh bread in the bakery smells great.",
+                "theater | n. | A building where people watch movies or plays. | 電影院／戲院 | Let's watch the new animated movie at the theater.",
+                "park | n. | A public area with grass and trees where people play and relax. | 公園 | Children love playing on the swings in the park.",
+                "gym | n. | A room or building for indoor sports and exercise. | 體育館／健身房 | We play basketball in the school gym."
+            ].join("\n");
+            document.getElementById("batch-import-textarea").value = sample;
+            showToast("已填入 10 個示範單字！您可以直接按「儲存並覆蓋」體驗效果。");
+        }
+
+        function parseBatchLines(text) {
+            const lines = text.split(/\r?\n/).map(l => l.trim()).filter(Boolean);
+            const parsed = [];
+            for (const line of lines) {
+                // Support | or Tab separation
+                const parts = line.includes("|") ? line.split("|").map(p => p.trim()) : line.split("\t").map(p => p.trim());
+                if (parts.length < 2) continue;
+                const word = parts[0] || "";
+                const pos = parts[1] || "n.";
+                const enDef = parts[2] || `Meaning of ${word}`;
+                const zh = parts[3] || "";
+                const sentence = parts[4] || `This is an example sentence with ${word}.`;
+                if (word) {
+                    parsed.push({ word, pos, enDef, zh, sentence });
+                }
+            }
+            return parsed;
+        }
+
+        function applyBatchImport(mode) {
+            const selId = document.getElementById("import-course-select").value;
+            const newTitle = document.getElementById("import-course-title").value.trim();
+            const rawText = document.getElementById("batch-import-textarea").value;
+            const parsedWords = parseBatchLines(rawText);
+
+            if (parsedWords.length === 0) {
+                showToast("請至少輸入一筆格式正確的單字資料（用 | 分隔欄位）。");
+                return;
+            }
+
+            if (newTitle) {
+                courses[selId].title = newTitle;
+            }
+
+            if (mode === "replace") {
+                courses[selId].words = parsedWords;
+            } else {
+                courses[selId].words = [...courses[selId].words, ...parsedWords];
+            }
+
+            saveCoursesToStorage();
+            selectCourse(selId);
+            loadCourseIntoEditor();
+            showToast(`成功儲存 ${parsedWords.length} 個單字至 ${selId.toUpperCase()}！已同步更新學習卡與測驗題庫。`);
+        }
+
+        function addSingleWord() {
+            const selId = document.getElementById("import-course-select").value;
+            const word = document.getElementById("add-word").value.trim();
+            const pos = document.getElementById("add-pos").value.trim() || "n.";
+            const enDef = document.getElementById("add-endef").value.trim();
+            const zh = document.getElementById("add-zh").value.trim();
+            const sentence = document.getElementById("add-sentence").value.trim();
+
+            if (!word || !enDef) {
+                showToast("請至少填寫「單字」與「英文釋義」。");
+                return;
+            }
+
+            courses[selId].words.push({
+                word,
+                pos,
+                enDef,
+                zh: zh || "（未填中文）",
+                sentence: sentence || `I use the word ${word} in a sentence.`
+            });
+
+            saveCoursesToStorage();
+            ["add-word", "add-pos", "add-endef", "add-zh", "add-sentence"].forEach(id => {
+                document.getElementById(id).value = "";
+            });
+            selectCourse(selId);
+            loadCourseIntoEditor();
+            showToast(`已新增單字「${word}」！`);
+        }
+
+        function deleteWordFromCourse(courseId, idx) {
+            courses[courseId].words.splice(idx, 1);
+            saveCoursesToStorage();
+            selectCourse(courseId);
+            loadCourseIntoEditor();
+            showToast("已刪除該單字。");
+        }
+
+        // ==================== JSON EXPORT / IMPORT / RESET ====================
+        function exportAllJSON() {
+            const blob = new Blob([JSON.stringify(courses, null, 2)], { type: "application/json" });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement("a");
+            a.href = url;
+            a.download = "ToTheTopBeginners_單字庫備份.json";
+            a.click();
+            URL.revokeObjectURL(url);
+        }
+
+        function importAllJSON(event) {
+            const file = event.target.files[0];
+            if (!file) return;
+            const reader = new FileReader();
+            reader.onload = function(e) {
+                try {
+                    const data = JSON.parse(e.target.result);
+                    if (data && typeof data === "object") {
+                        courses = data;
+                        saveCoursesToStorage();
+                        const firstId = Object.keys(courses)[0] || "3a";
+                        selectCourse(firstId);
+                        populateImportSelect();
+                        loadCourseIntoEditor();
+                        showToast("已成功還原課程備份檔！");
+                    }
+                } catch (err) {
+                    showToast("備份檔格式錯誤，無法讀取。");
+                }
+            };
+            reader.readAsText(file);
+        }
+
+        function confirmResetDefaults() {
+            openModal(
+                "恢復原廠預設題庫",
+                "確定要將所有課程重設回預設的 Module 1 ～ Module 8（共 40 個單元）完整課本單字嗎？您自行匯入的單字將會被清除。",
+                () => {
+                    courses = JSON.parse(JSON.stringify(DEFAULT_COURSES));
+                    saveCoursesToStorage();
+                    currentModuleFilter = "ALL";
+                    selectCourse("5a");
+                    populateImportSelect();
+                    loadCourseIntoEditor();
+                    closeModal();
+                    showToast("已恢復為 Module 1 ～ 8 完整課本預設題庫！");
+                }
+            );
+        }
+
+        // ==================== UI UTILITIES ====================
+        function showToast(msg) {
+            const banner = document.getElementById("toast-banner");
+            document.getElementById("toast-message").textContent = msg;
+            banner.classList.remove("hidden");
+        }
+
+        function hideToast() {
+            document.getElementById("toast-banner").classList.add("hidden");
+        }
+
+        function openModal(title, body, onConfirm) {
+            document.getElementById("modal-title").textContent = title;
+            document.getElementById("modal-body").textContent = body;
+            const btn = document.getElementById("modal-confirm-btn");
+            btn.onclick = onConfirm;
+            document.getElementById("custom-modal").classList.remove("hidden");
+        }
+
+        function closeModal() {
+            document.getElementById("custom-modal").classList.add("hidden");
+        }
+
+        function escapeHtml(str) {
+            if (str === null || str === undefined) return "";
+            return String(str)
+                .replace(/&/g, "&amp;")
+                .replace(/</g, "&lt;")
+                .replace(/>/g, "&gt;")
+                .replace(/"/g, "&quot;")
+                .replace(/'/g, "&#39;");
+        }
+
+        function escapeJs(str) {
+            return String(str || "").replace(/\\/g, "\\\\").replace(/'/g, "\\'");
+        }
+
+        window.onload = initApp;
+    </script>
+</body>
+</html>
