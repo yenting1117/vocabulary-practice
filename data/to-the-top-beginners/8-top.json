@@ -1,0 +1,79 @@
+{
+  "id": "8-top",
+  "badge": "8 TOP",
+  "title": "8 Top: Exploring Africa",
+  "bookId": "to-the-top-beginners",
+  "sectionId": "module-8",
+  "words": [
+    {
+      "word": "Africa",
+      "pos": "n.",
+      "enDef": "A large continent south of Europe with deserts, safaris, and pyramids.",
+      "zh": "非洲",
+      "sentence": "Lions, giraffes, and zebras live in Africa."
+    },
+    {
+      "word": "camel",
+      "pos": "n.",
+      "enDef": "A large desert animal with one or two humps on its back.",
+      "zh": "駱駝",
+      "sentence": "A camel can walk across the hot desert without water for days."
+    },
+    {
+      "word": "go on a cruise",
+      "pos": "v. phr.",
+      "enDef": "To take a holiday trip on a large ship.",
+      "zh": "搭郵輪旅行",
+      "sentence": "My grandparents will go on a cruise along the river."
+    },
+    {
+      "word": "go on a safari",
+      "pos": "v. phr.",
+      "enDef": "To take a trip in Africa to watch wild animals in nature.",
+      "zh": "去野生動物探險之旅",
+      "sentence": "We want to go on a safari in Africa to see lions and elephants."
+    },
+    {
+      "word": "sailing",
+      "pos": "n.",
+      "enDef": "The sport or activity of traveling on water in a boat with sails.",
+      "zh": "航行／帆船運動",
+      "sentence": "We went sailing on a white boat across the blue sea."
+    },
+    {
+      "word": "sightseeing",
+      "pos": "n.",
+      "enDef": "Visiting famous and interesting places as a tourist.",
+      "zh": "觀光／遊覽名勝",
+      "sentence": "We spent the whole afternoon sightseeing in Cairo."
+    },
+    {
+      "word": "share",
+      "pos": "v.",
+      "enDef": "To tell others about your experiences, or give part of what you have.",
+      "zh": "分享",
+      "sentence": "I love to share my holiday photos with my classmates."
+    },
+    {
+      "word": "pyramid",
+      "pos": "n.",
+      "enDef": "A huge ancient stone building in Egypt with triangular sides.",
+      "zh": "金字塔",
+      "sentence": "We rode camels near the Great Pyramid in Egypt."
+    },
+    {
+      "word": "ancient city",
+      "pos": "n. phr.",
+      "enDef": "A very old city built thousands of years ago.",
+      "zh": "古老城市／古城",
+      "sentence": "Tourists love walking through the stone streets of the ancient city."
+    },
+    {
+      "word": "excited",
+      "pos": "adj.",
+      "enDef": "Feeling very happy and eager about something fun.",
+      "zh": "興奮的",
+      "sentence": "The kids are super excited about their summer trip!"
+    }
+  ]
+}

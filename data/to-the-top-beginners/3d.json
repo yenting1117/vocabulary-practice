@@ -1,0 +1,93 @@
+{
+  "id": "3d",
+  "badge": "3D",
+  "title": "3d. Daily Routine",
+  "bookId": "to-the-top-beginners",
+  "sectionId": "module-3",
+  "words": [
+    {
+      "word": "always",
+      "pos": "adv.",
+      "enDef": "At all times; every time.",
+      "zh": "總是",
+      "sentence": "I always brush my teeth before bed."
+    },
+    {
+      "word": "usually",
+      "pos": "adv.",
+      "enDef": "Most of the time; normally.",
+      "zh": "通常",
+      "sentence": "I usually walk to school with my sister."
+    },
+    {
+      "word": "often",
+      "pos": "adv.",
+      "enDef": "Many times; frequently.",
+      "zh": "經常",
+      "sentence": "We often play soccer in the park."
+    },
+    {
+      "word": "sometimes",
+      "pos": "adv.",
+      "enDef": "At certain times, but not always.",
+      "zh": "有時",
+      "sentence": "Sometimes I eat noodles for lunch."
+    },
+    {
+      "word": "never",
+      "pos": "adv.",
+      "enDef": "Not at any time; not ever.",
+      "zh": "從不",
+      "sentence": "He never drinks coffee at night."
+    },
+    {
+      "word": "club",
+      "pos": "n.",
+      "enDef": "A group of people who meet to do an activity together.",
+      "zh": "社團／俱樂部",
+      "sentence": "She joins the art club after school."
+    },
+    {
+      "word": "downtown",
+      "pos": "adv. / n.",
+      "enDef": "In or toward the main business area of a city.",
+      "zh": "市中心",
+      "sentence": "My mom works in a big office downtown."
+    },
+    {
+      "word": "breakfast",
+      "pos": "n.",
+      "enDef": "The first meal of the day, eaten in the morning.",
+      "zh": "早餐",
+      "sentence": "I eat bread and eggs for breakfast."
+    },
+    {
+      "word": "horse",
+      "pos": "n.",
+      "enDef": "A large animal with four legs that people can ride.",
+      "zh": "馬",
+      "sentence": "My cousin can ride a brown horse."
+    },
+    {
+      "word": "pet store",
+      "pos": "n. phr.",
+      "enDef": "A shop that sells animals and pet food.",
+      "zh": "寵物店",
+      "sentence": "We buy dog food at the pet store."
+    },
+    {
+      "word": "stay up",
+      "pos": "v. phr.",
+      "enDef": "To stay awake and not go to bed at night.",
+      "zh": "熬夜／晚睡",
+      "sentence": "Do not stay up too late on school nights."
+    },
+    {
+      "word": "get up",
+      "pos": "v. phr.",
+      "enDef": "To wake up and get out of bed.",
+      "zh": "起床",
+      "sentence": "I get up at seven o'clock every morning."
+    }
+  ]
+}

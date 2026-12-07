@@ -1,0 +1,79 @@
+{
+  "id": "7c",
+  "badge": "7C",
+  "title": "7c. Winter & Emergencies",
+  "bookId": "to-the-top-beginners",
+  "sectionId": "module-7",
+  "words": [
+    {
+      "word": "terrible",
+      "pos": "adj.",
+      "enDef": "Very bad or unpleasant.",
+      "zh": "糟糕的／可怕的",
+      "sentence": "We stayed inside because the stormy weather was terrible."
+    },
+    {
+      "word": "scared",
+      "pos": "adj.",
+      "enDef": "Feeling afraid or frightened.",
+      "zh": "害怕的",
+      "sentence": "The little boy was scared of the loud thunder."
+    },
+    {
+      "word": "skiing",
+      "pos": "n.",
+      "enDef": "The winter sport of sliding down snowy hills on long skis.",
+      "zh": "滑雪",
+      "sentence": "We went skiing on the snowy mountain in winter."
+    },
+    {
+      "word": "on the slope",
+      "pos": "prep. phr.",
+      "enDef": "On the slanted side of a snowy hill or mountain.",
+      "zh": "在山坡／滑雪道上",
+      "sentence": "Many skiers were sliding down on the slope."
+    },
+    {
+      "word": "avalanche",
+      "pos": "n.",
+      "enDef": "A huge amount of snow sliding quickly down a mountain.",
+      "zh": "雪崩",
+      "sentence": "The loud noise started a big snow avalanche."
+    },
+    {
+      "word": "helicopter",
+      "pos": "n.",
+      "enDef": "An aircraft with spinning blades on top that can fly straight up.",
+      "zh": "直升機",
+      "sentence": "A rescue helicopter landed on top of the mountain."
+    },
+    {
+      "word": "suddenly",
+      "pos": "adv.",
+      "enDef": "Happening very quickly and without warning.",
+      "zh": "突然地",
+      "sentence": "We were walking home when it suddenly started to rain."
+    },
+    {
+      "word": "bright",
+      "pos": "adj.",
+      "enDef": "Full of strong light or shining clearly.",
+      "zh": "明亮的／耀眼的",
+      "sentence": "Wear sunglasses because the sun is very bright today."
+    },
+    {
+      "word": "wasn't",
+      "pos": "v.",
+      "enDef": "Short form of 'was not' (past tense for I, he, she, it).",
+      "zh": "不是／不在（過去式單數）",
+      "sentence": "She wasn't at school yesterday because she was sick."
+    },
+    {
+      "word": "weren't",
+      "pos": "v.",
+      "enDef": "Short form of 'were not' (past tense for you, we, they).",
+      "zh": "不是／不在（過去式複數）",
+      "sentence": "They weren't hungry after eating a big pizza."
+    }
+  ]
+}

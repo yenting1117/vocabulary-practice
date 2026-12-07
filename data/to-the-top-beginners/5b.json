@@ -1,0 +1,79 @@
+{
+  "id": "5b",
+  "badge": "5B",
+  "title": "5b. Meals & Drinks",
+  "bookId": "to-the-top-beginners",
+  "sectionId": "module-5",
+  "words": [
+    {
+      "word": "rice",
+      "pos": "n.",
+      "enDef": "Small white or brown grains cooked in water and eaten as food.",
+      "zh": "米飯",
+      "sentence": "People in Taiwan eat warm white rice every day."
+    },
+    {
+      "word": "pepper",
+      "pos": "n.",
+      "enDef": "A black or white spice powder that makes food taste hot.",
+      "zh": "胡椒粉",
+      "sentence": "Please pass me the salt and black pepper."
+    },
+    {
+      "word": "fries",
+      "pos": "n.",
+      "enDef": "Thin strips of potato fried in hot oil.",
+      "zh": "薯條",
+      "sentence": "I like eating crispy fries with my burger."
+    },
+    {
+      "word": "lemonade",
+      "pos": "n.",
+      "enDef": "A sweet and sour drink made from lemon juice, water, and sugar.",
+      "zh": "檸檬汁／檸檬汽水",
+      "sentence": "We drink cold lemonade on a hot summer day."
+    },
+    {
+      "word": "milkshake",
+      "pos": "n.",
+      "enDef": "A cold, sweet drink made by mixing milk and ice cream.",
+      "zh": "奶昔",
+      "sentence": "Tom ordered a tall chocolate milkshake at the cafe."
+    },
+    {
+      "word": "salt",
+      "pos": "n.",
+      "enDef": "White crystals added to food to give it flavor.",
+      "zh": "鹽",
+      "sentence": "Add a little salt to the soup so it tastes better."
+    },
+    {
+      "word": "soft drinks",
+      "pos": "n. phr.",
+      "enDef": "Sweet fizzy drinks with bubbles, like cola or soda.",
+      "zh": "汽水／不含酒精飲料",
+      "sentence": "Drinking too many sweet soft drinks is bad for your teeth."
+    },
+    {
+      "word": "spaghetti",
+      "pos": "n.",
+      "enDef": "Long, thin Italian noodles usually served with tomato or meat sauce.",
+      "zh": "義大利麵",
+      "sentence": "My brother loves eating spaghetti with meatballs."
+    },
+    {
+      "word": "salad",
+      "pos": "n.",
+      "enDef": "A cold dish of raw vegetables like lettuce, tomatoes, and cucumbers.",
+      "zh": "沙拉",
+      "sentence": "She eats a fresh green salad before her main meal."
+    },
+    {
+      "word": "bread",
+      "pos": "n.",
+      "enDef": "A common food made from flour and water and baked in an oven.",
+      "zh": "麵包",
+      "sentence": "I make a sandwich with two slices of soft bread."
+    }
+  ]
+}

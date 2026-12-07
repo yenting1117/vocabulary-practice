@@ -1,0 +1,93 @@
+{
+  "id": "2a",
+  "badge": "2A",
+  "title": "2a. My Family",
+  "bookId": "to-the-top-beginners",
+  "sectionId": "module-2",
+  "words": [
+    {
+      "word": "family",
+      "pos": "n.",
+      "enDef": "Parents, children, and relatives living together or related.",
+      "zh": "家庭／家人",
+      "sentence": "I love spending weekends with my family."
+    },
+    {
+      "word": "grandfather",
+      "pos": "n.",
+      "enDef": "The father of your mother or father.",
+      "zh": "祖父／外祖父",
+      "sentence": "My grandfather tells funny stories."
+    },
+    {
+      "word": "grandmother",
+      "pos": "n.",
+      "enDef": "The mother of your mother or father.",
+      "zh": "祖母／外祖母",
+      "sentence": "My grandmother bakes delicious cookies."
+    },
+    {
+      "word": "father",
+      "pos": "n.",
+      "enDef": "A male parent; dad.",
+      "zh": "父親",
+      "sentence": "My father drives me to school."
+    },
+    {
+      "word": "mother",
+      "pos": "n.",
+      "enDef": "A female parent; mom.",
+      "zh": "母親",
+      "sentence": "My mother helps me with my homework."
+    },
+    {
+      "word": "brother",
+      "pos": "n.",
+      "enDef": "A boy or man who has the same parents as you.",
+      "zh": "兄弟",
+      "sentence": "My little brother likes toy cars."
+    },
+    {
+      "word": "sister",
+      "pos": "n.",
+      "enDef": "A girl or woman who has the same parents as you.",
+      "zh": "姊妹",
+      "sentence": "My older sister plays the piano."
+    },
+    {
+      "word": "uncle",
+      "pos": "n.",
+      "enDef": "The brother of your mother or father.",
+      "zh": "叔叔／伯伯／舅舅",
+      "sentence": "My uncle lives in Taipei."
+    },
+    {
+      "word": "aunt",
+      "pos": "n.",
+      "enDef": "The sister of your mother or father.",
+      "zh": "阿姨／姑姑／伯母",
+      "sentence": "My aunt gave me a book for my birthday."
+    },
+    {
+      "word": "cousin",
+      "pos": "n.",
+      "enDef": "The child of your uncle or aunt.",
+      "zh": "堂／表兄弟姊妹",
+      "sentence": "I play video games with my cousin."
+    },
+    {
+      "word": "character",
+      "pos": "n.",
+      "enDef": "A person or animal in a story, book, or movie.",
+      "zh": "角色／人物",
+      "sentence": "Mickey Mouse is a famous cartoon character."
+    },
+    {
+      "word": "moustache",
+      "pos": "n.",
+      "enDef": "Hair that grows above a man's upper lip.",
+      "zh": "八字鬍／小鬍子",
+      "sentence": "My uncle has a black moustache."
+    }
+  ]
+}

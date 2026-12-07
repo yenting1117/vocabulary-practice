@@ -1,0 +1,79 @@
+{
+  "id": "4d",
+  "badge": "4D",
+  "title": "4d. Famous Places",
+  "bookId": "to-the-top-beginners",
+  "sectionId": "module-4",
+  "words": [
+    {
+      "word": "art gallery",
+      "pos": "n. phr.",
+      "enDef": "A building or room where people go to look at paintings and art.",
+      "zh": "美術館；畫廊",
+      "sentence": "We see many colorful paintings in the art gallery."
+    },
+    {
+      "word": "bridge",
+      "pos": "n.",
+      "enDef": "Something built over a river or road so people and cars can cross.",
+      "zh": "橋樑",
+      "sentence": "Cars drive across the long bridge over the river."
+    },
+    {
+      "word": "castle",
+      "pos": "n.",
+      "enDef": "A large, strong old building where kings and queens lived.",
+      "zh": "城堡",
+      "sentence": "The king and queen live in a huge stone castle."
+    },
+    {
+      "word": "museum",
+      "pos": "n.",
+      "enDef": "A building where old, famous, or interesting things are kept for people to see.",
+      "zh": "博物館",
+      "sentence": "We look at dinosaur bones in the science museum."
+    },
+    {
+      "word": "palace",
+      "pos": "n.",
+      "enDef": "A very large, beautiful house where a king, queen, or president lives.",
+      "zh": "宮殿",
+      "sentence": "The royal palace has a big, pretty garden."
+    },
+    {
+      "word": "popular",
+      "pos": "adj.",
+      "enDef": "Liked or enjoyed by many people.",
+      "zh": "受歡迎的",
+      "sentence": "Ice cream is a very popular treat in summer."
+    },
+    {
+      "word": "tower",
+      "pos": "n.",
+      "enDef": "A very tall, narrow building or part of a building.",
+      "zh": "塔；高塔",
+      "sentence": "Taipei 101 is a very tall tower in Taiwan."
+    },
+    {
+      "word": "square",
+      "pos": "n.",
+      "enDef": "An open, flat area in a city or town, often with buildings around it.",
+      "zh": "廣場",
+      "sentence": "Many people meet in the town square on Sundays."
+    },
+    {
+      "word": "stadium",
+      "pos": "n.",
+      "enDef": "A very large sports ground with rows of seats all around it.",
+      "zh": "體育場；運動場",
+      "sentence": "Thousands of fans watch the soccer game in the stadium."
+    },
+    {
+      "word": "statue",
+      "pos": "n.",
+      "enDef": "A figure of a person or animal made from stone, metal, or wood.",
+      "zh": "雕像",
+      "sentence": "There is a big stone statue in the middle of the park."
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "id": "3a",
+  "badge": "3A",
+  "title": "3a. After School",
+  "bookId": "to-the-top-beginners",
+  "sectionId": "module-3",
+  "words": [
+    {
+      "word": "every day",
+      "pos": "adv.",
+      "enDef": "Each day, or on all days.",
+      "zh": "每天",
+      "sentence": "I brush my teeth every day."
+    },
+    {
+      "word": "fast food",
+      "pos": "n.",
+      "enDef": "Food that is made and served very quickly, like burgers and fries.",
+      "zh": "速食",
+      "sentence": "Burgers and fries are fast food."
+    },
+    {
+      "word": "restaurant",
+      "pos": "n.",
+      "enDef": "A place where people buy and eat meals.",
+      "zh": "餐廳",
+      "sentence": "We eat noodles at a nice restaurant."
+    },
+    {
+      "word": "go out with",
+      "pos": "v. phr.",
+      "enDef": "To go outside and spend time with someone.",
+      "zh": "和⋯⋯出去",
+      "sentence": "I like to go out with my friends after school."
+    },
+    {
+      "word": "model airplane",
+      "pos": "n.",
+      "enDef": "A small plane made as a toy or for display.",
+      "zh": "模型飛機",
+      "sentence": "My brother can build a model airplane."
+    },
+    {
+      "word": "on the weekend",
+      "pos": "prep. phr.",
+      "enDef": "Saturday and Sunday.",
+      "zh": "在週末",
+      "sentence": "We do not have school on the weekend."
+    },
+    {
+      "word": "on weekdays",
+      "pos": "prep. phr.",
+      "enDef": "From Monday to Friday.",
+      "zh": "在平日（週一至週五）",
+      "sentence": "Students go to school on weekdays."
+    },
+    {
+      "word": "table tennis",
+      "pos": "n.",
+      "enDef": "A sport on a table where players hit a small ball.",
+      "zh": "桌球",
+      "sentence": "I play table tennis with my dad after school."
+    },
+    {
+      "word": "comics",
+      "pos": "n.",
+      "enDef": "Books or magazines with stories told using pictures.",
+      "zh": "漫畫",
+      "sentence": "She likes to read comics at home."
+    },
+    {
+      "word": "relax",
+      "pos": "v.",
+      "enDef": "To rest and feel calm.",
+      "zh": "放鬆",
+      "sentence": "I sit on the sofa and relax after a long day."
+    },
+    {
+      "word": "schedule",
+      "pos": "n.",
+      "enDef": "A plan of activities and times.",
+      "zh": "時間表／課表",
+      "sentence": "My school schedule starts at eight o'clock."
+    },
+    {
+      "word": "take... for a walk",
+      "pos": "v. phr.",
+      "enDef": "To go outside with someone or a pet for exercise.",
+      "zh": "帶⋯⋯去散步",
+      "sentence": "Please take the dog for a walk later.",
+      "answerOverride": "take the dog for a walk",
+      "displaySentence": "Please ______ later. (提示片語：take... for a walk)"
+    }
+  ]
+}

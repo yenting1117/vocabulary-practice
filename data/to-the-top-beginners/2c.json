@@ -1,0 +1,121 @@
+{
+  "id": "2c",
+  "badge": "2C",
+  "title": "2c. My things",
+  "bookId": "to-the-top-beginners",
+  "sectionId": "module-2",
+  "words": [
+    {
+      "word": "collection",
+      "pos": "n.",
+      "enDef": "A group of similar things that someone keeps as a hobby.",
+      "zh": "收藏品",
+      "sentence": "My brother has a big collection of toy cars."
+    },
+    {
+      "word": "mug",
+      "pos": "n.",
+      "enDef": "A large cup with a handle used for hot drinks.",
+      "zh": "馬克杯",
+      "sentence": "Dad drinks hot coffee from his favorite mug."
+    },
+    {
+      "word": "sunglasses",
+      "pos": "n.",
+      "enDef": "Dark glasses that protect your eyes from bright sunlight.",
+      "zh": "太陽眼鏡",
+      "sentence": "Wear your sunglasses on a sunny day."
+    },
+    {
+      "word": "scarf",
+      "pos": "n.",
+      "enDef": "A long piece of cloth worn around the neck to keep warm.",
+      "zh": "圍巾",
+      "sentence": "I wear a warm scarf in winter."
+    },
+    {
+      "word": "giraffe",
+      "pos": "n.",
+      "enDef": "A very tall African animal with a very long neck and spots.",
+      "zh": "長頸鹿",
+      "sentence": "A giraffe has a long neck to eat leaves."
+    },
+    {
+      "word": "this",
+      "pos": "pron. / det.",
+      "enDef": "Used for one person or thing that is close to you.",
+      "zh": "這個（單數、近）",
+      "sentence": "This is my new red backpack."
+    },
+    {
+      "word": "these",
+      "pos": "pron. / det.",
+      "enDef": "Used for two or more people or things close to you.",
+      "zh": "這些（複數、近）",
+      "sentence": "These are my favorite comic books."
+    },
+    {
+      "word": "that",
+      "pos": "pron. / det.",
+      "enDef": "Used for one person or thing that is far from you.",
+      "zh": "那個（單數、遠）",
+      "sentence": "Look at that tall tree over there."
+    },
+    {
+      "word": "those",
+      "pos": "pron. / det.",
+      "enDef": "Used for two or more people or things far from you.",
+      "zh": "那些（複數、遠）",
+      "sentence": "Those birds in the sky are flying south."
+    },
+    {
+      "word": "person",
+      "pos": "n.",
+      "enDef": "One human being (man, woman, or child).",
+      "zh": "人（單數）",
+      "sentence": "Only one person is in the room."
+    },
+    {
+      "word": "people",
+      "pos": "n.",
+      "enDef": "More than one person; human beings.",
+      "zh": "人們（person 的複數）",
+      "sentence": "Many people are waiting for the bus."
+    },
+    {
+      "word": "man",
+      "pos": "n.",
+      "enDef": "One adult male human being.",
+      "zh": "男人（單數）",
+      "sentence": "The man with glasses is my uncle."
+    },
+    {
+      "word": "men",
+      "pos": "n.",
+      "enDef": "More than one adult male human being.",
+      "zh": "男人們（man 的複數）",
+      "sentence": "Two men are fixing the car."
+    },
+    {
+      "word": "fish",
+      "pos": "n.",
+      "enDef": "An animal that lives and swims in water and has fins.",
+      "zh": "魚（單複數同形）",
+      "sentence": "There are five colorful fish in the tank."
+    },
+    {
+      "word": "tooth",
+      "pos": "n.",
+      "enDef": "One of the hard white things in your mouth for biting.",
+      "zh": "牙齒（單數）",
+      "sentence": "My little sister lost her first baby tooth."
+    },
+    {
+      "word": "teeth",
+      "pos": "n.",
+      "enDef": "More than one tooth in your mouth.",
+      "zh": "牙齒（tooth 的複數）",
+      "sentence": "We brush our teeth twice a day."
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "id": "4c",
+  "badge": "4C",
+  "title": "4c. Around Town",
+  "bookId": "to-the-top-beginners",
+  "sectionId": "module-4",
+  "words": [
+    {
+      "word": "coffee shop",
+      "pos": "n. phr.",
+      "enDef": "A small restaurant where people buy coffee, tea, and snacks.",
+      "zh": "咖啡店",
+      "sentence": "My mom drinks tea at a nice coffee shop."
+    },
+    {
+      "word": "dancer",
+      "pos": "n.",
+      "enDef": "A person who dances, especially as a job.",
+      "zh": "舞者",
+      "sentence": "She is a good dancer on the stage."
+    },
+    {
+      "word": "floor",
+      "pos": "n.",
+      "enDef": "One level of a building, or the surface you walk on inside a room.",
+      "zh": "地板；樓層",
+      "sentence": "Our classroom is on the second floor."
+    },
+    {
+      "word": "idea",
+      "pos": "n.",
+      "enDef": "A thought, plan, or suggestion in your mind.",
+      "zh": "主意；點子",
+      "sentence": "Let's go to the park! That is a great idea."
+    },
+    {
+      "word": "karaoke",
+      "pos": "n.",
+      "enDef": "A fun activity where people sing popular songs with recorded music.",
+      "zh": "卡拉OK",
+      "sentence": "We like to sing songs at karaoke with our family."
+    },
+    {
+      "word": "let's",
+      "pos": "v. phr.",
+      "enDef": "A short form of 'let us,' used to make a suggestion.",
+      "zh": "讓我們…吧",
+      "sentence": "Let's play basketball after school!"
+    },
+    {
+      "word": "mess",
+      "pos": "n.",
+      "enDef": "A dirty or untidy state where things are not in order.",
+      "zh": "髒亂；一團糟",
+      "sentence": "Please clean up your room because it is a big mess."
+    },
+    {
+      "word": "swimming pool",
+      "pos": "n. phr.",
+      "enDef": "A large area filled with water for people to swim in.",
+      "zh": "游泳池",
+      "sentence": "Many kids swim in the swimming pool in summer."
+    },
+    {
+      "word": "recreation center",
+      "pos": "n. phr.",
+      "enDef": "A public building where people can play sports, exercise, and have fun.",
+      "zh": "康樂中心；活動中心",
+      "sentence": "We play table tennis at the recreation center on weekends."
+    },
+    {
+      "word": "security guard",
+      "pos": "n. phr.",
+      "enDef": "A person whose job is to watch and protect a building or people.",
+      "zh": "保全人員；警衛",
+      "sentence": "The security guard stands near the school gate."
+    }
+  ]
+}

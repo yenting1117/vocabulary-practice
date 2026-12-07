@@ -1,0 +1,79 @@
+{
+  "id": "8b",
+  "badge": "8B",
+  "title": "8b. Continents & Directions",
+  "bookId": "to-the-top-beginners",
+  "sectionId": "module-8",
+  "words": [
+    {
+      "word": "Asia",
+      "pos": "n.",
+      "enDef": "The largest continent in the world, including Taiwan, Japan, and China.",
+      "zh": "亞洲",
+      "sentence": "Taiwan and Japan are both in Asia."
+    },
+    {
+      "word": "capital",
+      "pos": "n.",
+      "enDef": "The main city where a country's government is located.",
+      "zh": "首都",
+      "sentence": "Taipei is the capital city of Taiwan."
+    },
+    {
+      "word": "continent",
+      "pos": "n.",
+      "enDef": "One of the seven huge land areas on Earth, like Asia or Africa.",
+      "zh": "洲／大陸",
+      "sentence": "Asia is the biggest continent on Earth."
+    },
+    {
+      "word": "information",
+      "pos": "n.",
+      "enDef": "Facts or details you learn about something.",
+      "zh": "資訊／資料",
+      "sentence": "We found helpful information about pandas on the Internet."
+    },
+    {
+      "word": "project",
+      "pos": "n.",
+      "enDef": "A special piece of schoolwork where you research and present a topic.",
+      "zh": "專題報告／計畫",
+      "sentence": "Our group is making a Geography project about Asia."
+    },
+    {
+      "word": "shout",
+      "pos": "v.",
+      "enDef": "To speak or call out in a very loud voice.",
+      "zh": "大喊／呼喊",
+      "sentence": "Please don't shout inside the quiet library."
+    },
+    {
+      "word": "East",
+      "pos": "n. / adj.",
+      "enDef": "The direction where the sun rises in the morning.",
+      "zh": "東方",
+      "sentence": "The sun rises in the East every morning."
+    },
+    {
+      "word": "South",
+      "pos": "n. / adj.",
+      "enDef": "The direction at the bottom of a map, opposite North.",
+      "zh": "南方",
+      "sentence": "Kaohsiung is a warm city in the South of Taiwan."
+    },
+    {
+      "word": "West",
+      "pos": "n. / adj.",
+      "enDef": "The direction where the sun sets in the evening.",
+      "zh": "西方",
+      "sentence": "The sun goes down in the West every evening."
+    },
+    {
+      "word": "North",
+      "pos": "n. / adj.",
+      "enDef": "The direction at the top of a map, opposite South.",
+      "zh": "北方",
+      "sentence": "Taipei is in the North of Taiwan."
+    }
+  ]
+}

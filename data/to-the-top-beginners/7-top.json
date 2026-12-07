@@ -1,0 +1,79 @@
+{
+  "id": "7-top",
+  "badge": "7 TOP",
+  "title": "7 Top: Camping Adventure",
+  "bookId": "to-the-top-beginners",
+  "sectionId": "module-7",
+  "words": [
+    {
+      "word": "backpack",
+      "pos": "n.",
+      "enDef": "A bag carried on your back when hiking or going to school.",
+      "zh": "背包／後背包",
+      "sentence": "I put my water bottle and snacks inside my backpack."
+    },
+    {
+      "word": "flashlight",
+      "pos": "n.",
+      "enDef": "A small electric light you hold in your hand in the dark.",
+      "zh": "手電筒",
+      "sentence": "Turn on your flashlight so we can see in the dark tent."
+    },
+    {
+      "word": "sleeping bag",
+      "pos": "n. phr.",
+      "enDef": "A warm padded bag that you zip up and sleep inside when camping.",
+      "zh": "睡袋",
+      "sentence": "I slept inside a warm sleeping bag when we went camping."
+    },
+    {
+      "word": "delicious",
+      "pos": "adj.",
+      "enDef": "Tasting very good.",
+      "zh": "美味的",
+      "sentence": "The marshmallows we roasted over the fire were delicious."
+    },
+    {
+      "word": "make a fire",
+      "pos": "v. phr.",
+      "enDef": "To start a campfire to keep warm or cook food.",
+      "zh": "生火",
+      "sentence": "Dad used dry wood to make a fire at the campsite."
+    },
+    {
+      "word": "smoke",
+      "pos": "n.",
+      "enDef": "Gray or white gas that rises into the air from a fire.",
+      "zh": "煙霧",
+      "sentence": "White smoke rose up from the campfire into the sky."
+    },
+    {
+      "word": "get lost",
+      "pos": "v. phr.",
+      "enDef": "To not know where you are or how to find your way back.",
+      "zh": "迷路",
+      "sentence": "Stay on the trail with your parents so you don't get lost."
+    },
+    {
+      "word": "get dark",
+      "pos": "v. phr.",
+      "enDef": "When the sun goes down and night begins.",
+      "zh": "天黑",
+      "sentence": "We should go home before it starts to get dark."
+    },
+    {
+      "word": "luckily",
+      "pos": "adv.",
+      "enDef": "Because of good luck; fortunately.",
+      "zh": "幸運地",
+      "sentence": "It started to rain, but luckily I had my umbrella."
+    },
+    {
+      "word": "because",
+      "pos": "conj.",
+      "enDef": "For the reason that.",
+      "zh": "因為",
+      "sentence": "I wore my coat because it was cold outside."
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "id": "2-top",
+  "badge": "2 TOP",
+  "title": "2 Top: My best friend",
+  "bookId": "to-the-top-beginners",
+  "sectionId": "module-2",
+  "words": [
+    {
+      "word": "crazy about",
+      "pos": "adj. phr.",
+      "enDef": "Liking someone or something very, very much.",
+      "zh": "對⋯⋯著迷／非常喜歡",
+      "sentence": "My brother is crazy about basketball."
+    },
+    {
+      "word": "pet",
+      "pos": "n.",
+      "enDef": "An animal you keep at home and care for, like a dog or cat.",
+      "zh": "寵物",
+      "sentence": "Do you have a pet at home?"
+    },
+    {
+      "word": "computer",
+      "pos": "n.",
+      "enDef": "An electronic machine used for studying, working, and playing games.",
+      "zh": "電腦",
+      "sentence": "I use my computer to do school projects."
+    },
+    {
+      "word": "skateboard",
+      "pos": "n.",
+      "enDef": "A short board with four small wheels that you stand on and ride.",
+      "zh": "滑板",
+      "sentence": "He rides his skateboard in the park."
+    },
+    {
+      "word": "skateboarder",
+      "pos": "n.",
+      "enDef": "A person who rides a skateboard.",
+      "zh": "玩滑板的人",
+      "sentence": "My cousin is a cool skateboarder."
+    },
+    {
+      "word": "appearance",
+      "pos": "n.",
+      "enDef": "The way a person or thing looks on the outside.",
+      "zh": "外表／外貌",
+      "sentence": "We describe a person's appearance, like tall or slim."
+    },
+    {
+      "word": "of course",
+      "pos": "phr.",
+      "enDef": "Yes, certainly; without any doubt.",
+      "zh": "當然",
+      "sentence": "Can you help me? Yes, of course!"
+    },
+    {
+      "word": "cell phone",
+      "pos": "n.",
+      "enDef": "A small phone that you can carry with you anywhere.",
+      "zh": "手機",
+      "sentence": "Mom calls me on her cell phone after school."
+    },
+    {
+      "word": "friend",
+      "pos": "n.",
+      "enDef": "Someone you know well, like, and trust.",
+      "zh": "朋友",
+      "sentence": "A good friend always helps you."
+    },
+    {
+      "word": "crazy",
+      "pos": "adj.",
+      "enDef": "Very silly, wild, or super excited about something.",
+      "zh": "瘋狂的／狂熱的",
+      "sentence": "That funny dance looks really crazy!"
+    }
+  ]
+}

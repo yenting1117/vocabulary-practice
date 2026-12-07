@@ -1,0 +1,79 @@
+{
+  "id": "5-top",
+  "badge": "5 TOP",
+  "title": "5 Top: Ordering Food",
+  "bookId": "to-the-top-beginners",
+  "sectionId": "module-5",
+  "words": [
+    {
+      "word": "doughnut",
+      "pos": "n.",
+      "enDef": "A small round sweet cake shaped like a ring.",
+      "zh": "甜甜圈",
+      "sentence": "I ate a pink strawberry doughnut for a snack."
+    },
+    {
+      "word": "omelet",
+      "pos": "n.",
+      "enDef": "Eggs beaten together and fried flat with cheese or vegetables.",
+      "zh": "歐姆蛋／煎蛋捲",
+      "sentence": "Dad cooked a cheese omelet for our breakfast."
+    },
+    {
+      "word": "pasta",
+      "pos": "n.",
+      "enDef": "Italian food made from flour and water in different shapes.",
+      "zh": "義大利麵食",
+      "sentence": "We ordered tomato pasta at the Italian restaurant."
+    },
+    {
+      "word": "order",
+      "pos": "v. / n.",
+      "enDef": "To ask for food or drinks in a restaurant.",
+      "zh": "點餐",
+      "sentence": "Are you ready to order your food now?"
+    },
+    {
+      "word": "pancake",
+      "pos": "n.",
+      "enDef": "A thin, flat, round cake cooked in a pan and eaten with syrup.",
+      "zh": "鬆餅／煎餅",
+      "sentence": "I like eating a warm pancake with honey on Sunday."
+    },
+    {
+      "word": "seafood",
+      "pos": "n.",
+      "enDef": "Fish and sea animals that people eat, like shrimp and crabs.",
+      "zh": "海鮮",
+      "sentence": "Fish, shrimp, and crabs are all yummy seafood."
+    },
+    {
+      "word": "dish",
+      "pos": "n.",
+      "enDef": "Food prepared in a particular way as part of a meal, or a plate.",
+      "zh": "一道菜／盤子",
+      "sentence": "Fried rice is my favorite dish at this restaurant."
+    },
+    {
+      "word": "sugar",
+      "pos": "n.",
+      "enDef": "A sweet white powder added to tea, coffee, and cakes.",
+      "zh": "糖",
+      "sentence": "Do not put too much white sugar in your tea."
+    },
+    {
+      "word": "potato",
+      "pos": "n.",
+      "enDef": "A round vegetable with brown skin that grows underground.",
+      "zh": "馬鈴薯",
+      "sentence": "French fries are made from cut potato strips."
+    },
+    {
+      "word": "sandwich",
+      "pos": "n.",
+      "enDef": "Two pieces of bread with cheese, meat, or vegetables between them.",
+      "zh": "三明治",
+      "sentence": "I packed a ham and cheese sandwich for lunch."
+    }
+  ]
+}

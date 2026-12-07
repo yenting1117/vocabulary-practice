@@ -1,0 +1,83 @@
+{
+  "id": "1d",
+  "badge": "1D",
+  "title": "1d. What time is it?",
+  "bookId": "to-the-top-beginners",
+  "sectionId": "module-1",
+  "words": [
+    {
+      "word": "o'clock",
+      "pos": "adv.",
+      "enDef": "Used after a number from 1 to 12 to show the exact hour.",
+      "zh": "⋯⋯點鐘",
+      "sentence": "Our first class starts at eight o'clock."
+    },
+    {
+      "word": "quarter past",
+      "pos": "phr.",
+      "enDef": "Fifteen minutes after the hour.",
+      "zh": "⋯⋯點十五分（過一刻）",
+      "sentence": "It is a quarter past nine now."
+    },
+    {
+      "word": "quarter to",
+      "pos": "phr.",
+      "enDef": "Fifteen minutes before the next hour.",
+      "zh": "差十五分到⋯⋯點",
+      "sentence": "It is a quarter to ten; let's go!"
+    },
+    {
+      "word": "It's (minute) to (hour)",
+      "pos": "sent. pattern",
+      "enDef": "Used to tell how many minutes are left before the next hour.",
+      "zh": "現在是差（幾）分到（幾）點",
+      "sentence": "It's ten to five.",
+      "answerOverride": "It's ten to five",
+      "displaySentence": "______ (提示句型：It's + 分鐘 + to + 小時，表示「差10分到5點」)"
+    },
+    {
+      "word": "It's (minute) past (hour)",
+      "pos": "sent. pattern",
+      "enDef": "Used to tell how many minutes have passed after the hour.",
+      "zh": "現在是（幾）點過（幾）分",
+      "sentence": "It's twenty past three.",
+      "answerOverride": "It's twenty past three",
+      "displaySentence": "______ (提示句型：It's + 分鐘 + past + 小時，表示「3點過20分」)"
+    },
+    {
+      "word": "morning",
+      "pos": "n.",
+      "enDef": "The early part of the day from sunrise until noon.",
+      "zh": "早上／上午",
+      "sentence": "I eat breakfast in the morning."
+    },
+    {
+      "word": "midday",
+      "pos": "n.",
+      "enDef": "Twelve o'clock in the middle of the day; noon.",
+      "zh": "正午／中午十二點",
+      "sentence": "We eat lunch at midday."
+    },
+    {
+      "word": "afternoon",
+      "pos": "n.",
+      "enDef": "The part of the day between noon and evening.",
+      "zh": "下午",
+      "sentence": "We play soccer in the afternoon."
+    },
+    {
+      "word": "evening",
+      "pos": "n.",
+      "enDef": "The part of the day between late afternoon and night.",
+      "zh": "傍晚／晚上",
+      "sentence": "My family eats dinner together in the evening."
+    },
+    {
+      "word": "midnight",
+      "pos": "n.",
+      "enDef": "Twelve o'clock at night.",
+      "zh": "午夜／半夜十二點",
+      "sentence": "Everyone is sleeping at midnight."
+    }
+  ]
+}

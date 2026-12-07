@@ -1,0 +1,79 @@
+{
+  "id": "6d",
+  "badge": "6D",
+  "title": "6d. Jobs & Helping Others",
+  "bookId": "to-the-top-beginners",
+  "sectionId": "module-6",
+  "words": [
+    {
+      "word": "doctor",
+      "pos": "n.",
+      "enDef": "A person trained to treat sick or injured people.",
+      "zh": "醫生",
+      "sentence": "The kind doctor checked my sore throat."
+    },
+    {
+      "word": "nurse",
+      "pos": "n.",
+      "enDef": "A person who cares for sick people in a hospital or clinic.",
+      "zh": "護理師／護士",
+      "sentence": "The nurse helped me put a bandage on my knee."
+    },
+    {
+      "word": "pilot",
+      "pos": "n.",
+      "enDef": "A person who flies an airplane.",
+      "zh": "飛行員／機師",
+      "sentence": "The pilot flew the big airplane safely through the clouds."
+    },
+    {
+      "word": "sales assistant",
+      "pos": "n. phr.",
+      "enDef": "A person whose job is to help customers in a shop.",
+      "zh": "店員／銷售員",
+      "sentence": "The sales assistant helped Mom find the right shoe size."
+    },
+    {
+      "word": "taxi driver",
+      "pos": "n. phr.",
+      "enDef": "A person who drives a taxi to take people where they want to go.",
+      "zh": "計程車司機",
+      "sentence": "The taxi driver took us from the station to the hotel."
+    },
+    {
+      "word": "waitress",
+      "pos": "n.",
+      "enDef": "A woman who brings food and drinks to tables in a restaurant.",
+      "zh": "女服務生",
+      "sentence": "The friendly waitress brought our juice to the table."
+    },
+    {
+      "word": "organize",
+      "pos": "v.",
+      "enDef": "To plan and arrange an event or put things in neat order.",
+      "zh": "籌辦／整理",
+      "sentence": "Our class will organize a fun book sale at school."
+    },
+    {
+      "word": "uniform",
+      "pos": "n.",
+      "enDef": "Special matching clothes worn by students, police, or workers.",
+      "zh": "制服",
+      "sentence": "Students wear a clean school uniform on Mondays."
+    },
+    {
+      "word": "wig",
+      "pos": "n.",
+      "enDef": "Fake hair worn on the head for a costume or show.",
+      "zh": "假髮",
+      "sentence": "The funny clown wore a curly rainbow wig."
+    },
+    {
+      "word": "charity",
+      "pos": "n.",
+      "enDef": "An organization or event that raises money to help people in need.",
+      "zh": "慈善機構／慈善活動",
+      "sentence": "We sold cookies to raise money for a children's charity."
+    }
+  ]
+}

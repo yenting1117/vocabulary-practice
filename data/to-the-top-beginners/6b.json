@@ -1,0 +1,79 @@
+{
+  "id": "6b",
+  "badge": "6B",
+  "title": "6b. Clothes & Costumes",
+  "bookId": "to-the-top-beginners",
+  "sectionId": "module-6",
+  "words": [
+    {
+      "word": "jacket",
+      "pos": "n.",
+      "enDef": "A short coat worn over other clothes to keep warm.",
+      "zh": "夾克／外套",
+      "sentence": "Put on your warm jacket before going outside."
+    },
+    {
+      "word": "skirt",
+      "pos": "n.",
+      "enDef": "A piece of clothing worn by girls or women that hangs from the waist.",
+      "zh": "裙子",
+      "sentence": "She is wearing a pretty blue skirt today."
+    },
+    {
+      "word": "dress",
+      "pos": "n.",
+      "enDef": "A one-piece piece of clothing that covers the body and legs.",
+      "zh": "洋裝／連身裙",
+      "sentence": "The princess wore a beautiful pink dress."
+    },
+    {
+      "word": "jeans",
+      "pos": "n.",
+      "enDef": "Strong pants usually made of blue denim cloth.",
+      "zh": "牛仔褲",
+      "sentence": "I like wearing comfortable blue jeans on weekends."
+    },
+    {
+      "word": "sweater",
+      "pos": "n.",
+      "enDef": "A warm knitted top with long sleeves worn in cold weather.",
+      "zh": "毛衣",
+      "sentence": "I wear a thick wool sweater in winter."
+    },
+    {
+      "word": "boots",
+      "pos": "n.",
+      "enDef": "Strong shoes that cover your feet and ankles or lower legs.",
+      "zh": "靴子",
+      "sentence": "Wear your rain boots when you jump in puddles."
+    },
+    {
+      "word": "incredible",
+      "pos": "adj.",
+      "enDef": "Amazing, wonderful, and hard to believe.",
+      "zh": "令人驚嘆的／極好的",
+      "sentence": "The magician did an incredible magic trick!"
+    },
+    {
+      "word": "torn",
+      "pos": "adj.",
+      "enDef": "Ripped or having holes in paper or cloth.",
+      "zh": "撕破的／破洞的",
+      "sentence": "He wore old, torn jeans for his pirate costume."
+    },
+    {
+      "word": "costume",
+      "pos": "n.",
+      "enDef": "Special clothes worn to look like someone or something else.",
+      "zh": "戲服／裝扮服裝",
+      "sentence": "My little brother wore a superhero costume."
+    },
+    {
+      "word": "Halloween",
+      "pos": "n.",
+      "enDef": "A fun holiday on October 31st when kids wear costumes.",
+      "zh": "萬聖節",
+      "sentence": "Children say 'Trick or treat!' on Halloween."
+    }
+  ]
+}

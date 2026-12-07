@@ -1,0 +1,79 @@
+{
+  "id": "5d",
+  "badge": "5D",
+  "title": "5d. Tastes & Special Foods",
+  "bookId": "to-the-top-beginners",
+  "sectionId": "module-5",
+  "words": [
+    {
+      "word": "butter",
+      "pos": "n.",
+      "enDef": "A soft yellow food made from cream, spread on bread.",
+      "zh": "奶油",
+      "sentence": "Put some yellow butter on your warm bread."
+    },
+    {
+      "word": "corn",
+      "pos": "n.",
+      "enDef": "A tall plant with sweet yellow seeds that people cook and eat.",
+      "zh": "玉米",
+      "sentence": "We love eating sweet yellow corn at a barbecue."
+    },
+    {
+      "word": "durian",
+      "pos": "n.",
+      "enDef": "A large tropical fruit with a spiky shell and a very strong smell.",
+      "zh": "榴槤",
+      "sentence": "Some people love durian, but others dislike its strong smell."
+    },
+    {
+      "word": "garlic",
+      "pos": "n.",
+      "enDef": "A small white bulb with a strong taste and smell used in cooking.",
+      "zh": "大蒜",
+      "sentence": "Mom cooks green vegetables with chopped garlic."
+    },
+    {
+      "word": "blood",
+      "pos": "n.",
+      "enDef": "The red liquid that flows inside the bodies of people and animals.",
+      "zh": "血液",
+      "sentence": "Our heart pumps red blood all around our body."
+    },
+    {
+      "word": "delicious",
+      "pos": "adj.",
+      "enDef": "Having a very good taste; yummy.",
+      "zh": "美味的",
+      "sentence": "Grandma's homemade cookies are really delicious!"
+    },
+    {
+      "word": "smell",
+      "pos": "v. / n.",
+      "enDef": "To sense something with your nose, or the scent of something.",
+      "zh": "聞起來／氣味",
+      "sentence": "These fresh flowers smell very sweet."
+    },
+    {
+      "word": "snail",
+      "pos": "n.",
+      "enDef": "A small slow animal with a round shell on its back.",
+      "zh": "蝸牛",
+      "sentence": "A little snail is moving slowly across the wet leaf."
+    },
+    {
+      "word": "taste",
+      "pos": "v. / n.",
+      "enDef": "To sense the flavor of food in your mouth.",
+      "zh": "品嚐／味道",
+      "sentence": "Does this lemon juice taste too sour?"
+    },
+    {
+      "word": "outside",
+      "pos": "adv. / prep.",
+      "enDef": "Not inside a building; in the open air.",
+      "zh": "在外面",
+      "sentence": "It is sunny today, so let's go play outside."
+    }
+  ]
+}

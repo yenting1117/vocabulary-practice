@@ -1,0 +1,79 @@
+{
+  "id": "6-top",
+  "badge": "6 TOP",
+  "title": "6 Top: Seasons & Weather",
+  "bookId": "to-the-top-beginners",
+  "sectionId": "module-6",
+  "words": [
+    {
+      "word": "spring",
+      "pos": "n.",
+      "enDef": "The season after winter when flowers bloom and trees turn green.",
+      "zh": "春天",
+      "sentence": "Colorful flowers bloom everywhere in spring."
+    },
+    {
+      "word": "summer",
+      "pos": "n.",
+      "enDef": "The warmest season of the year when kids have a long vacation.",
+      "zh": "夏天",
+      "sentence": "We go swimming at the beach every summer."
+    },
+    {
+      "word": "fall",
+      "pos": "n.",
+      "enDef": "The season after summer when leaves turn orange and drop.",
+      "zh": "秋天",
+      "sentence": "Red and yellow leaves fall from the trees in fall."
+    },
+    {
+      "word": "winter",
+      "pos": "n.",
+      "enDef": "The coldest season of the year when snow may fall.",
+      "zh": "冬天",
+      "sentence": "We wear warm coats and scarves in winter."
+    },
+    {
+      "word": "barbeque",
+      "pos": "n. / v.",
+      "enDef": "An outdoor party where food is cooked over hot coals or a grill.",
+      "zh": "烤肉（聚會）",
+      "sentence": "Our family had a fun barbeque in the backyard."
+    },
+    {
+      "word": "sunbathe",
+      "pos": "v.",
+      "enDef": "To sit or lie in the warm sunshine to get a tan.",
+      "zh": "曬日光浴",
+      "sentence": "People like to lie on the sand and sunbathe."
+    },
+    {
+      "word": "grill",
+      "pos": "v. / n.",
+      "enDef": "To cook food over direct fire or heat.",
+      "zh": "燒烤／烤架",
+      "sentence": "Dad likes to grill sausages and corn outside."
+    },
+    {
+      "word": "cloudy",
+      "pos": "adj.",
+      "enDef": "When the sky is full of gray or white clouds.",
+      "zh": "多雲的／陰天的",
+      "sentence": "The sky is cloudy today, so we cannot see the sun."
+    },
+    {
+      "word": "sunny",
+      "pos": "adj.",
+      "enDef": "Bright with lots of warm sunshine.",
+      "zh": "晴朗的",
+      "sentence": "It is a bright, sunny morning for a picnic."
+    },
+    {
+      "word": "snowing",
+      "pos": "v.",
+      "enDef": "Soft white ice crystals falling from the cold sky.",
+      "zh": "正在下雪",
+      "sentence": "Look out the window! It is snowing on the mountains."
+    }
+  ]
+}

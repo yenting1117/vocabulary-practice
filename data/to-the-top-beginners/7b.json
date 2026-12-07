@@ -1,0 +1,79 @@
+{
+  "id": "7b",
+  "badge": "7B",
+  "title": "7b. Trips & Adventures",
+  "bookId": "to-the-top-beginners",
+  "sectionId": "module-7",
+  "words": [
+    {
+      "word": "go on a picnic",
+      "pos": "v. phr.",
+      "enDef": "To take food outside and eat it on the grass.",
+      "zh": "去野餐",
+      "sentence": "Let's go on a picnic in the park this Sunday!"
+    },
+    {
+      "word": "go on a trip",
+      "pos": "v. phr.",
+      "enDef": "To travel somewhere for a short visit or vacation.",
+      "zh": "去旅行",
+      "sentence": "Our class will go on a trip to the science museum."
+    },
+    {
+      "word": "stay at a hotel",
+      "pos": "v. phr.",
+      "enDef": "To sleep in a paid room when traveling away from home.",
+      "zh": "住飯店",
+      "sentence": "We will stay at a hotel near the beach tonight."
+    },
+    {
+      "word": "goat",
+      "pos": "n.",
+      "enDef": "A farm animal with horns and a short tail that climbs well.",
+      "zh": "山羊",
+      "sentence": "The white goat is eating grass on the hill."
+    },
+    {
+      "word": "mistake",
+      "pos": "n.",
+      "enDef": "Something you do or write that is wrong.",
+      "zh": "錯誤",
+      "sentence": "Check your spelling so you don't make a mistake."
+    },
+    {
+      "word": "perfect",
+      "pos": "adj.",
+      "enDef": "Completely good with nothing wrong at all.",
+      "zh": "完美的",
+      "sentence": "The warm sunny weather is perfect for swimming."
+    },
+    {
+      "word": "remember",
+      "pos": "v.",
+      "enDef": "To keep something in your mind and not forget it.",
+      "zh": "記得",
+      "sentence": "Please remember to bring your water bottle tomorrow."
+    },
+    {
+      "word": "forget",
+      "pos": "v.",
+      "enDef": "To not remember something.",
+      "zh": "忘記",
+      "sentence": "Don't forget to do your English homework!"
+    },
+    {
+      "word": "famous sights",
+      "pos": "n. phr.",
+      "enDef": "Well-known places that tourists love to visit and see.",
+      "zh": "著名景點",
+      "sentence": "We took many photos of the famous sights in London."
+    },
+    {
+      "word": "ketchup",
+      "pos": "n.",
+      "enDef": "A thick, sweet red sauce made from tomatoes.",
+      "zh": "番茄醬",
+      "sentence": "I like dipping my French fries in red ketchup."
+    }
+  ]
+}

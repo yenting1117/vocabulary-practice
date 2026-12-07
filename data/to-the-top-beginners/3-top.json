@@ -1,0 +1,79 @@
+{
+  "id": "3-top",
+  "badge": "3 TOP",
+  "title": "3 Top: In my spare time",
+  "bookId": "to-the-top-beginners",
+  "sectionId": "module-3",
+  "words": [
+    {
+      "word": "difficult",
+      "pos": "adj.",
+      "enDef": "Hard to do or understand; not easy.",
+      "zh": "困難的",
+      "sentence": "This math homework is very difficult."
+    },
+    {
+      "word": "go rock climbing",
+      "pos": "v. phr.",
+      "enDef": "To climb up steep rocks or a climbing wall as a sport.",
+      "zh": "去攀岩",
+      "sentence": "We go rock climbing at the sports center."
+    },
+    {
+      "word": "go rollerblading",
+      "pos": "v. phr.",
+      "enDef": "To skate using boots with a single row of small wheels.",
+      "zh": "去溜直排輪",
+      "sentence": "The kids go rollerblading in the park."
+    },
+    {
+      "word": "go shopping",
+      "pos": "v. phr.",
+      "enDef": "To visit stores to look at and buy things.",
+      "zh": "去購物",
+      "sentence": "My mom and I go shopping on Sunday."
+    },
+    {
+      "word": "go skateboarding",
+      "pos": "v. phr.",
+      "enDef": "To ride on a board with small wheels.",
+      "zh": "去玩滑板",
+      "sentence": "He likes to go skateboarding with his friends."
+    },
+    {
+      "word": "hobby",
+      "pos": "n.",
+      "enDef": "An activity you enjoy doing in your free time.",
+      "zh": "嗜好",
+      "sentence": "Drawing animals is my favorite hobby."
+    },
+    {
+      "word": "spare time",
+      "pos": "n. phr.",
+      "enDef": "Free time when you are not working or studying.",
+      "zh": "空閒時間",
+      "sentence": "I read comic books in my spare time."
+    },
+    {
+      "word": "Internet cafe",
+      "pos": "n. phr.",
+      "enDef": "A place where people pay to use computers and the Internet.",
+      "zh": "網咖",
+      "sentence": "Some people play online games at an Internet cafe."
+    },
+    {
+      "word": "surf the Net",
+      "pos": "v. phr.",
+      "enDef": "To look at different websites on the Internet.",
+      "zh": "上網瀏覽",
+      "sentence": "I surf the Net to find information for school."
+    },
+    {
+      "word": "afraid of",
+      "pos": "adj. phr.",
+      "enDef": "Feeling scared or frightened of something.",
+      "zh": "害怕⋯⋯",
+      "sentence": "My little sister is afraid of big dogs."
+    }
+  ]
+}

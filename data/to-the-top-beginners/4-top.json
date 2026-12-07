@@ -1,0 +1,79 @@
+{
+  "id": "4-top",
+  "badge": "4 TOP",
+  "title": "4 Top: Around the House & City",
+  "bookId": "to-the-top-beginners",
+  "sectionId": "module-4",
+  "words": [
+    {
+      "word": "stairs",
+      "pos": "n.",
+      "enDef": "A set of steps that you walk up or down to go from one floor to another.",
+      "zh": "樓梯",
+      "sentence": "Please walk slowly when you go down the stairs."
+    },
+    {
+      "word": "basement",
+      "pos": "n.",
+      "enDef": "A floor or room in a building that is below the ground.",
+      "zh": "地下室",
+      "sentence": "Dad parks our car in the basement of our building."
+    },
+    {
+      "word": "kitchen",
+      "pos": "n.",
+      "enDef": "A room where people cook and prepare food.",
+      "zh": "廚房",
+      "sentence": "Mom is cooking dinner in the kitchen."
+    },
+    {
+      "word": "dining room",
+      "pos": "n. phr.",
+      "enDef": "A room in a house where people sit together to eat meals.",
+      "zh": "餐廳（家中的）",
+      "sentence": "Our family eats dinner together in the dining room."
+    },
+    {
+      "word": "apartment",
+      "pos": "n.",
+      "enDef": "A set of rooms for living in, usually on one floor of a larger building.",
+      "zh": "公寓",
+      "sentence": "My aunt lives in a nice apartment on the fifth floor."
+    },
+    {
+      "word": "avenue",
+      "pos": "n.",
+      "enDef": "A wide street in a town or city, often with trees along the sides.",
+      "zh": "大道；林蔭大道",
+      "sentence": "Many buses drive down this wide avenue."
+    },
+    {
+      "word": "yard",
+      "pos": "n.",
+      "enDef": "An open area of grass or land next to a house.",
+      "zh": "院子；庭院",
+      "sentence": "Our dog likes to run and play in the yard."
+    },
+    {
+      "word": "president",
+      "pos": "n.",
+      "enDef": "The leader of a country or a large organization.",
+      "zh": "總統；總裁",
+      "sentence": "The president works in a big office building."
+    },
+    {
+      "word": "building",
+      "pos": "n.",
+      "enDef": "A structure with walls and a roof, such as a house, school, or office.",
+      "zh": "建築物；大樓",
+      "sentence": "That tall glass building has twenty floors."
+    },
+    {
+      "word": "office",
+      "pos": "n.",
+      "enDef": "A room or building where people work at desks.",
+      "zh": "辦公室",
+      "sentence": "My dad goes to his office every morning."
+    }
+  ]
+}

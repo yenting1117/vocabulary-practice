@@ -1,0 +1,79 @@
+{
+  "id": "6a",
+  "badge": "6A",
+  "title": "6a. Special Days & Dates",
+  "bookId": "to-the-top-beginners",
+  "sectionId": "module-6",
+  "words": [
+    {
+      "word": "special",
+      "pos": "adj.",
+      "enDef": "Better or more important than usual.",
+      "zh": "特別的",
+      "sentence": "Today is a special day because it is Mom's birthday."
+    },
+    {
+      "word": "birthday",
+      "pos": "n.",
+      "enDef": "The day each year when you celebrate being born.",
+      "zh": "生日",
+      "sentence": "We sing a happy song on my friend's birthday."
+    },
+    {
+      "word": "candle",
+      "pos": "n.",
+      "enDef": "A stick of wax with a string that burns to give light.",
+      "zh": "蠟燭",
+      "sentence": "Make a wish and blow out the candle on your cupcake!"
+    },
+    {
+      "word": "celebrate",
+      "pos": "v.",
+      "enDef": "To do something fun for a special day or happy event.",
+      "zh": "慶祝",
+      "sentence": "We celebrate New Year's Day with fireworks."
+    },
+    {
+      "word": "pie",
+      "pos": "n.",
+      "enDef": "A baked dish with fruit or meat inside a pastry crust.",
+      "zh": "派／餡餅",
+      "sentence": "Grandma baked a warm apple pie for us."
+    },
+    {
+      "word": "candy",
+      "pos": "n.",
+      "enDef": "Sweet food made with sugar, like lollipops or gummies.",
+      "zh": "糖果",
+      "sentence": "Kids get lots of sweet candy on Halloween."
+    },
+    {
+      "word": "date",
+      "pos": "n.",
+      "enDef": "A specific day of the month or year.",
+      "zh": "日期",
+      "sentence": "What is the date today? It is May tenth."
+    },
+    {
+      "word": "tenth",
+      "pos": "ord. num.",
+      "enDef": "Number 10 in order (10th).",
+      "zh": "第十（的）",
+      "sentence": "My birthday is on October tenth."
+    },
+    {
+      "word": "twentieth",
+      "pos": "ord. num.",
+      "enDef": "Number 20 in order (20th).",
+      "zh": "第二十（的）",
+      "sentence": "Our school trip is on the twentieth of June."
+    },
+    {
+      "word": "thirty-first",
+      "pos": "ord. num.",
+      "enDef": "Number 31 in order (31st), the last day of some months.",
+      "zh": "第三十一（的）",
+      "sentence": "Halloween is on October thirty-first."
+    }
+  ]
+}

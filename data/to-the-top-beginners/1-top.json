@@ -1,0 +1,93 @@
+{
+  "id": "1-top",
+  "badge": "1 TOP",
+  "title": "1 Top: School Sports",
+  "bookId": "to-the-top-beginners",
+  "sectionId": "module-1",
+  "words": [
+    {
+      "word": "sport",
+      "pos": "n.",
+      "enDef": "A game or physical activity with rules, like soccer or tennis.",
+      "zh": "運動",
+      "sentence": "Basketball is my favorite sport."
+    },
+    {
+      "word": "address",
+      "pos": "n.",
+      "enDef": "The number and street name where someone lives.",
+      "zh": "地址",
+      "sentence": "Write your name and address on the envelope."
+    },
+    {
+      "word": "fan",
+      "pos": "n.",
+      "enDef": "Someone who likes a sport, team, or singer very much.",
+      "zh": "迷／粉絲",
+      "sentence": "My dad is a big fan of baseball."
+    },
+    {
+      "word": "letter",
+      "pos": "n.",
+      "enDef": "A written message sent to someone in an envelope.",
+      "zh": "信件",
+      "sentence": "I wrote a letter to my pen pal."
+    },
+    {
+      "word": "volleyball",
+      "pos": "n.",
+      "enDef": "A sport where two teams hit a ball over a high net with their hands.",
+      "zh": "排球",
+      "sentence": "The girls are playing volleyball in the gym."
+    },
+    {
+      "word": "baseball",
+      "pos": "n.",
+      "enDef": "A sport where players hit a small ball with a bat and run around bases.",
+      "zh": "棒球",
+      "sentence": "He hits the ball hard in baseball."
+    },
+    {
+      "word": "basketball",
+      "pos": "n.",
+      "enDef": "A sport where players throw a large ball through a high hoop.",
+      "zh": "籃球",
+      "sentence": "Tall players are often good at basketball."
+    },
+    {
+      "word": "gymnastics",
+      "pos": "n.",
+      "enDef": "A sport with jumping, balancing, and turning on mats or bars.",
+      "zh": "體操",
+      "sentence": "She can do a handstand in gymnastics."
+    },
+    {
+      "word": "soccer",
+      "pos": "n.",
+      "enDef": "A sport where two teams kick a ball to score goals.",
+      "zh": "足球",
+      "sentence": "We kick the ball on the soccer field."
+    },
+    {
+      "word": "swimming",
+      "pos": "n.",
+      "enDef": "The sport of moving through water using your arms and legs.",
+      "zh": "游泳",
+      "sentence": "I go swimming in the pool every summer."
+    },
+    {
+      "word": "tennis",
+      "pos": "n.",
+      "enDef": "A sport where players hit a ball over a net using rackets.",
+      "zh": "網球",
+      "sentence": "You need a racket and a yellow ball to play tennis."
+    },
+    {
+      "word": "track and field",
+      "pos": "n.",
+      "enDef": "Sports that include running races, jumping, and throwing.",
+      "zh": "田徑運動",
+      "sentence": "Our school has a track and field day every year."
+    }
+  ]
+}

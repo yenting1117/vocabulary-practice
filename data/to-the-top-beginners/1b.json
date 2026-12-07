@@ -1,0 +1,86 @@
+{
+  "id": "1b",
+  "badge": "1B",
+  "title": "1b. First day at school",
+  "bookId": "to-the-top-beginners",
+  "sectionId": "module-1",
+  "words": [
+    {
+      "word": "age",
+      "pos": "n.",
+      "enDef": "How old someone or something is.",
+      "zh": "年齡",
+      "sentence": "What is your age? I am ten years old."
+    },
+    {
+      "word": "classmate",
+      "pos": "n.",
+      "enDef": "A student who is in the same class as you.",
+      "zh": "同班同學",
+      "sentence": "Tom is my classmate in English class."
+    },
+    {
+      "word": "friend",
+      "pos": "n.",
+      "enDef": "Someone you like and enjoy spending time with.",
+      "zh": "朋友",
+      "sentence": "Amy is my best friend at school."
+    },
+    {
+      "word": "boy",
+      "pos": "n.",
+      "enDef": "A male child or young man.",
+      "zh": "男孩",
+      "sentence": "The boy is playing soccer on the grass."
+    },
+    {
+      "word": "girl",
+      "pos": "n.",
+      "enDef": "A female child or young woman.",
+      "zh": "女孩",
+      "sentence": "The girl has a pink schoolbag."
+    },
+    {
+      "word": "man",
+      "pos": "n.",
+      "enDef": "An adult male person.",
+      "zh": "男人",
+      "sentence": "That tall man is our new PE teacher."
+    },
+    {
+      "word": "woman",
+      "pos": "n.",
+      "enDef": "An adult female person.",
+      "zh": "女人",
+      "sentence": "The woman in the classroom is my mom."
+    },
+    {
+      "word": "school",
+      "pos": "n.",
+      "enDef": "A place where children go to learn.",
+      "zh": "學校",
+      "sentence": "I walk to school every morning."
+    },
+    {
+      "word": "teacher",
+      "pos": "n.",
+      "enDef": "A person whose job is to teach students.",
+      "zh": "老師",
+      "sentence": "Our English teacher is very kind."
+    },
+    {
+      "word": "student",
+      "pos": "n.",
+      "enDef": "A person who is studying at a school.",
+      "zh": "學生",
+      "sentence": "I am a student in grade five."
+    },
+    {
+      "word": "too",
+      "pos": "adv.",
+      "enDef": "Also; as well.",
+      "zh": "也",
+      "sentence": "I like music, and my sister likes it too."
+    }
+  ]
+}

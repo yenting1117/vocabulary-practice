@@ -1,0 +1,93 @@
+{
+  "id": "2d",
+  "badge": "2D",
+  "title": "2d. People and animals",
+  "bookId": "to-the-top-beginners",
+  "sectionId": "module-2",
+  "words": [
+    {
+      "word": "wing",
+      "pos": "n.",
+      "enDef": "One of the body parts that a bird, insect, or fairy uses to fly.",
+      "zh": "翅膀",
+      "sentence": "The bird hurt its left wing."
+    },
+    {
+      "word": "tail",
+      "pos": "n.",
+      "enDef": "The long part at the back of an animal's body.",
+      "zh": "尾巴",
+      "sentence": "Our dog wags its tail when it is happy."
+    },
+    {
+      "word": "tongue",
+      "pos": "n.",
+      "enDef": "The soft moving part inside your mouth used for tasting and speaking.",
+      "zh": "舌頭",
+      "sentence": "A frog catches flies with its long tongue."
+    },
+    {
+      "word": "mythical",
+      "pos": "adj.",
+      "enDef": "Existing only in old stories and legends, not real.",
+      "zh": "神話的／傳說中的",
+      "sentence": "Dragons and unicorns are mythical animals."
+    },
+    {
+      "word": "creature",
+      "pos": "n.",
+      "enDef": "Any living animal or imaginary monster.",
+      "zh": "生物",
+      "sentence": "The blue whale is a huge sea creature."
+    },
+    {
+      "word": "mermaid",
+      "pos": "n.",
+      "enDef": "An imaginary sea creature with a woman's body and a fish's tail.",
+      "zh": "美人魚",
+      "sentence": "Ariel is a famous mermaid in a fairy tale."
+    },
+    {
+      "word": "fairy",
+      "pos": "n.",
+      "enDef": "A small imaginary person with wings and magic powers.",
+      "zh": "小精靈／仙女",
+      "sentence": "The little fairy has shiny wings."
+    },
+    {
+      "word": "lion",
+      "pos": "n.",
+      "enDef": "A large wild cat known as the king of the jungle.",
+      "zh": "獅子",
+      "sentence": "The lion has a loud roar."
+    },
+    {
+      "word": "butterfly",
+      "pos": "n.",
+      "enDef": "An insect with large, colorful wings.",
+      "zh": "蝴蝶",
+      "sentence": "A yellow butterfly landed on the flower."
+    },
+    {
+      "word": "snake",
+      "pos": "n.",
+      "enDef": "A long, thin reptile with no legs.",
+      "zh": "蛇",
+      "sentence": "A snake moves quietly through the grass."
+    },
+    {
+      "word": "ostrich",
+      "pos": "n.",
+      "enDef": "A very large bird with long legs that runs fast but cannot fly.",
+      "zh": "鴕鳥",
+      "sentence": "An ostrich is the biggest bird in the world."
+    },
+    {
+      "word": "parrot",
+      "pos": "n.",
+      "enDef": "A colorful bird that can learn to copy human words.",
+      "zh": "鸚鵡",
+      "sentence": "The green parrot can say 'Hello!'"
+    }
+  ]
+}

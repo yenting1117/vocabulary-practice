@@ -1,0 +1,79 @@
+{
+  "id": "7d",
+  "badge": "7D",
+  "title": "7d. Seaside & The Past",
+  "bookId": "to-the-top-beginners",
+  "sectionId": "module-7",
+  "words": [
+    {
+      "word": "become",
+      "pos": "v.",
+      "enDef": "To start to be something or grow into something.",
+      "zh": "成為／變成",
+      "sentence": "I want to become a pilot when I grow up."
+    },
+    {
+      "word": "in the past",
+      "pos": "prep. phr.",
+      "enDef": "In earlier times; long ago.",
+      "zh": "在過去",
+      "sentence": "People rode horses instead of cars in the past."
+    },
+    {
+      "word": "pony",
+      "pos": "n.",
+      "enDef": "A small horse.",
+      "zh": "小馬",
+      "sentence": "The little girl rode a cute brown pony at the farm."
+    },
+    {
+      "word": "donkey",
+      "pos": "n.",
+      "enDef": "An animal like a small horse with long ears.",
+      "zh": "驢子",
+      "sentence": "A gray donkey has much longer ears than a horse."
+    },
+    {
+      "word": "railway",
+      "pos": "n.",
+      "enDef": "The metal tracks that trains run on.",
+      "zh": "鐵路",
+      "sentence": "The fast train travels along the metal railway."
+    },
+    {
+      "word": "resort",
+      "pos": "n.",
+      "enDef": "A holiday place where people stay to relax and have fun.",
+      "zh": "度假勝地／度假村",
+      "sentence": "We stayed at a sunny beach resort during vacation."
+    },
+    {
+      "word": "ride",
+      "pos": "v. / n.",
+      "enDef": "To sit on and travel on a bike, horse, or train.",
+      "zh": "騎／搭乘",
+      "sentence": "I like to ride my bicycle in the park."
+    },
+    {
+      "word": "seaside",
+      "pos": "n.",
+      "enDef": "An area by the sea or beach where people go on holiday.",
+      "zh": "海邊／海濱",
+      "sentence": "We built sandcastles by the sunny seaside."
+    },
+    {
+      "word": "suntan",
+      "pos": "n.",
+      "enDef": "Brown skin color from spending time in the warm sun.",
+      "zh": "曬黑的膚色",
+      "sentence": "He got a nice suntan after playing at the beach."
+    },
+    {
+      "word": "thousand",
+      "pos": "num.",
+      "enDef": "The number 1,000.",
+      "zh": "一千",
+      "sentence": "There are one thousand meters in a kilometer."
+    }
+  ]
+}

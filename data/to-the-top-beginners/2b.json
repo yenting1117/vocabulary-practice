@@ -1,0 +1,79 @@
+{
+  "id": "2b",
+  "badge": "2B",
+  "title": "2b. Famous People",
+  "bookId": "to-the-top-beginners",
+  "sectionId": "module-2",
+  "words": [
+    {
+      "word": "famous",
+      "pos": "adj.",
+      "enDef": "Known and recognized by very many people.",
+      "zh": "有名的",
+      "sentence": "He is a famous singer around the world."
+    },
+    {
+      "word": "chubby",
+      "pos": "adj.",
+      "enDef": "Slightly fat in a cute or healthy way.",
+      "zh": "圓胖的／肉肉的",
+      "sentence": "The baby has cute, chubby cheeks."
+    },
+    {
+      "word": "blond",
+      "pos": "adj.",
+      "enDef": "Having light yellow or gold hair.",
+      "zh": "金髮的",
+      "sentence": "The girl in the movie has long blond hair."
+    },
+    {
+      "word": "slim",
+      "pos": "adj.",
+      "enDef": "Thin in an attractive and healthy way.",
+      "zh": "苗條的／纖細的",
+      "sentence": "The dancer is tall and slim."
+    },
+    {
+      "word": "beautiful",
+      "pos": "adj.",
+      "enDef": "Very pretty and nice to look at.",
+      "zh": "美麗的",
+      "sentence": "The princess wears a beautiful dress."
+    },
+    {
+      "word": "actress",
+      "pos": "n.",
+      "enDef": "A woman or girl who acts in movies or plays.",
+      "zh": "女演員",
+      "sentence": "She is a famous actress in Hollywood."
+    },
+    {
+      "word": "movie",
+      "pos": "n.",
+      "enDef": "A story shown in moving pictures at a theater or on TV.",
+      "zh": "電影",
+      "sentence": "We watch a funny movie on Friday night."
+    },
+    {
+      "word": "model",
+      "pos": "n.",
+      "enDef": "A person whose job is to wear clothes for photos or fashion shows.",
+      "zh": "模特兒",
+      "sentence": "The model wears cool clothes in the magazine."
+    },
+    {
+      "word": "don't",
+      "pos": "v.",
+      "enDef": "Short form of 'do not', used with I, you, we, or they.",
+      "zh": "不（do not 的縮寫）",
+      "sentence": "I don't like scary horror movies."
+    },
+    {
+      "word": "doesn't",
+      "pos": "v.",
+      "enDef": "Short form of 'does not', used with he, she, or it.",
+      "zh": "不（does not 的縮寫）",
+      "sentence": "He doesn't have a brother."
+    }
+  ]
+}

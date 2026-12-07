@@ -1,0 +1,93 @@
+{
+  "id": "3c",
+  "badge": "3C",
+  "title": "3c. Do you enjoy listening to music?",
+  "bookId": "to-the-top-beginners",
+  "sectionId": "module-3",
+  "words": [
+    {
+      "word": "classical",
+      "pos": "adj.",
+      "enDef": "Old, traditional music like Mozart or Beethoven.",
+      "zh": "古典的",
+      "sentence": "Beethoven wrote a lot of classical music."
+    },
+    {
+      "word": "band",
+      "pos": "n.",
+      "enDef": "A small group of people who play music together.",
+      "zh": "樂團",
+      "sentence": "He plays guitar in a rock band."
+    },
+    {
+      "word": "talent contest",
+      "pos": "n. phr.",
+      "enDef": "A show where people show what they can do best to win.",
+      "zh": "才藝競賽",
+      "sentence": "I will sing a song in the school talent contest."
+    },
+    {
+      "word": "enjoy",
+      "pos": "v.",
+      "enDef": "To like doing something very much.",
+      "zh": "享受／喜愛",
+      "sentence": "I enjoy swimming in the pool."
+    },
+    {
+      "word": "hate",
+      "pos": "v.",
+      "enDef": "To dislike something very much.",
+      "zh": "討厭",
+      "sentence": "I hate studying for long tests."
+    },
+    {
+      "word": "love",
+      "pos": "v.",
+      "enDef": "To like something a lot.",
+      "zh": "熱愛／非常喜歡",
+      "sentence": "I love going to the movies with my friends."
+    },
+    {
+      "word": "musical instrument",
+      "pos": "n. phr.",
+      "enDef": "Something you play to make music, like a piano or guitar.",
+      "zh": "樂器",
+      "sentence": "Can you play any musical instrument?"
+    },
+    {
+      "word": "piano",
+      "pos": "n.",
+      "enDef": "A big instrument with black and white keys played with fingers.",
+      "zh": "鋼琴",
+      "sentence": "She plays the piano every evening."
+    },
+    {
+      "word": "saxophone",
+      "pos": "n.",
+      "enDef": "A shiny metal music instrument you blow into, often in jazz.",
+      "zh": "薩克斯風",
+      "sentence": "My uncle owns a shiny saxophone."
+    },
+    {
+      "word": "drums",
+      "pos": "n.",
+      "enDef": "Round instruments you hit with sticks to make a beat.",
+      "zh": "鼓",
+      "sentence": "My cousin is good at playing the drums."
+    },
+    {
+      "word": "violin",
+      "pos": "n.",
+      "enDef": "A wooden string instrument played with a bow under your chin.",
+      "zh": "小提琴",
+      "sentence": "She plays the violin very well."
+    },
+    {
+      "word": "guitar",
+      "pos": "n.",
+      "enDef": "A string instrument with six strings played with your fingers.",
+      "zh": "吉他",
+      "sentence": "My dad has a brown guitar."
+    }
+  ]
+}

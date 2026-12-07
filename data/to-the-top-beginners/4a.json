@@ -1,0 +1,93 @@
+{
+  "id": "4a",
+  "badge": "4A",
+  "title": "4a. Moving house",
+  "bookId": "to-the-top-beginners",
+  "sectionId": "module-4",
+  "words": [
+    {
+      "word": "armchair",
+      "pos": "n.",
+      "enDef": "A big, soft chair with side parts to rest your arms.",
+      "zh": "扶手椅",
+      "sentence": "Grandpa sits in the soft armchair to read."
+    },
+    {
+      "word": "bookcase",
+      "pos": "n.",
+      "enDef": "A piece of furniture with shelves for holding books.",
+      "zh": "書櫃",
+      "sentence": "I put all my storybooks in the bookcase."
+    },
+    {
+      "word": "closet",
+      "pos": "n.",
+      "enDef": "A small room or cupboard for keeping clothes.",
+      "zh": "衣櫃",
+      "sentence": "Hang your clean jackets inside the closet."
+    },
+    {
+      "word": "lamp",
+      "pos": "n.",
+      "enDef": "A light that sits on a desk or table.",
+      "zh": "檯燈",
+      "sentence": "Turn on the lamp when you read at night."
+    },
+    {
+      "word": "refrigerator",
+      "pos": "n.",
+      "enDef": "A large kitchen appliance that keeps food and drinks cold.",
+      "zh": "冰箱",
+      "sentence": "Put the milk and fruit in the refrigerator."
+    },
+    {
+      "word": "stove",
+      "pos": "n.",
+      "enDef": "A kitchen appliance used for cooking food with heat.",
+      "zh": "瓦斯爐／爐子",
+      "sentence": "Mom cooks hot soup on the stove."
+    },
+    {
+      "word": "washing machine",
+      "pos": "n. phr.",
+      "enDef": "A machine that washes dirty clothes.",
+      "zh": "洗衣機",
+      "sentence": "Put your dirty socks in the washing machine."
+    },
+    {
+      "word": "under",
+      "pos": "prep.",
+      "enDef": "Below or beneath something.",
+      "zh": "在⋯⋯下面",
+      "sentence": "The cat is sleeping under the wooden table."
+    },
+    {
+      "word": "between",
+      "pos": "prep.",
+      "enDef": "In the space separating two things or people.",
+      "zh": "在⋯⋯之間",
+      "sentence": "The bank is between the park and the school."
+    },
+    {
+      "word": "behind",
+      "pos": "prep.",
+      "enDef": "At or toward the back of something.",
+      "zh": "在⋯⋯後面",
+      "sentence": "The dog is hiding behind the big tree."
+    },
+    {
+      "word": "in front of",
+      "pos": "prep. phr.",
+      "enDef": "Facing or ahead of something.",
+      "zh": "在⋯⋯前面",
+      "sentence": "A red car is parked in front of our house."
+    },
+    {
+      "word": "across",
+      "pos": "prep. / adv.",
+      "enDef": "On the other side of a street or area.",
+      "zh": "在對面／橫越",
+      "sentence": "The bakery is right across the street."
+    }
+  ]
+}

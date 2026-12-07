@@ -1,0 +1,79 @@
+{
+  "id": "8a",
+  "badge": "8A",
+  "title": "8a. Traveling in Europe",
+  "bookId": "to-the-top-beginners",
+  "sectionId": "module-8",
+  "words": [
+    {
+      "word": "Europe",
+      "pos": "n.",
+      "enDef": "A continent with countries like England, France, Spain, and Germany.",
+      "zh": "歐洲",
+      "sentence": "France, Italy, and Spain are countries in Europe."
+    },
+    {
+      "word": "pack",
+      "pos": "v.",
+      "enDef": "To put clothes and things into a suitcase or bag for a trip.",
+      "zh": "打包／收拾行李",
+      "sentence": "Help me pack my clothes into the suitcase tonight."
+    },
+    {
+      "word": "go on a trip",
+      "pos": "v. phr.",
+      "enDef": "To travel to another place for fun or learning.",
+      "zh": "去旅行",
+      "sentence": "My family will go on a trip to Europe next month."
+    },
+    {
+      "word": "arrive",
+      "pos": "v.",
+      "enDef": "To reach a city, airport, or destination.",
+      "zh": "抵達",
+      "sentence": "What time does our airplane arrive in Paris?"
+    },
+    {
+      "word": "stop",
+      "pos": "v. / n.",
+      "enDef": "To visit a place briefly during a journey, or a bus/train station.",
+      "zh": "停留／站牌",
+      "sentence": "Our tour bus will stop in Madrid for two days."
+    },
+    {
+      "word": "tomorrow",
+      "pos": "adv. / n.",
+      "enDef": "The day after today.",
+      "zh": "明天",
+      "sentence": "Today is Friday, so tomorrow will be Saturday."
+    },
+    {
+      "word": "Madrid",
+      "pos": "n.",
+      "enDef": "The capital city of Spain.",
+      "zh": "馬德里（西班牙首都）",
+      "sentence": "Madrid is the big capital city of Spain."
+    },
+    {
+      "word": "London",
+      "pos": "n.",
+      "enDef": "The capital city of England and the United Kingdom.",
+      "zh": "倫敦（英國首都）",
+      "sentence": "Big Ben is a famous clock tower in London."
+    },
+    {
+      "word": "Paris",
+      "pos": "n.",
+      "enDef": "The capital city of France, famous for the Eiffel Tower.",
+      "zh": "巴黎（法國首都）",
+      "sentence": "We want to see the Eiffel Tower in Paris."
+    },
+    {
+      "word": "Berlin",
+      "pos": "n.",
+      "enDef": "The capital city of Germany.",
+      "zh": "柏林（德國首都）",
+      "sentence": "Berlin is a famous city in Germany."
+    }
+  ]
+}

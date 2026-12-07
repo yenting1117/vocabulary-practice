@@ -1,0 +1,79 @@
+{
+  "id": "8c",
+  "badge": "8C",
+  "title": "8c. Oceania & New Zealand",
+  "bookId": "to-the-top-beginners",
+  "sectionId": "module-8",
+  "words": [
+    {
+      "word": "Oceania",
+      "pos": "n.",
+      "enDef": "The region including Australia, New Zealand, and nearby Pacific islands.",
+      "zh": "大洋洲",
+      "sentence": "Australia and New Zealand are in Oceania."
+    },
+    {
+      "word": "kiwi",
+      "pos": "n.",
+      "enDef": "A small brown bird from New Zealand that cannot fly, or a green fruit.",
+      "zh": "奇異鳥／奇異果",
+      "sentence": "The kiwi is a special bird that lives in New Zealand."
+    },
+    {
+      "word": "native",
+      "pos": "adj.",
+      "enDef": "Naturally living or born in a particular place.",
+      "zh": "原生的／當地的",
+      "sentence": "Kangaroos are native animals of Australia."
+    },
+    {
+      "word": "rugby",
+      "pos": "n.",
+      "enDef": "A team sport played with an oval ball that players carry and kick.",
+      "zh": "橄欖球",
+      "sentence": "Rugby is the most popular sport in New Zealand."
+    },
+    {
+      "word": "population",
+      "pos": "n.",
+      "enDef": "The total number of people living in a city or country.",
+      "zh": "人口",
+      "sentence": "Taiwan has a population of about twenty-three million."
+    },
+    {
+      "word": "noisy",
+      "pos": "adj.",
+      "enDef": "Making a lot of loud sounds; not quiet.",
+      "zh": "吵雜的",
+      "sentence": "The city street is very noisy with cars and buses."
+    },
+    {
+      "word": "quiet",
+      "pos": "adj.",
+      "enDef": "Making very little or no noise; peaceful.",
+      "zh": "安靜的",
+      "sentence": "The countryside farm is peaceful and quiet."
+    },
+    {
+      "word": "sheep",
+      "pos": "n.",
+      "enDef": "A farm animal with thick white wool coat.",
+      "zh": "綿羊（單複數同形）",
+      "sentence": "There are millions of white sheep on farms in New Zealand."
+    },
+    {
+      "word": "million",
+      "pos": "num.",
+      "enDef": "The number 1,000,000 (a thousand thousand).",
+      "zh": "一百萬",
+      "sentence": "More than five million people live in New Zealand."
+    },
+    {
+      "word": "New Zealand",
+      "pos": "n.",
+      "enDef": "An island country in Oceania famous for sheep, kiwis, and green hills.",
+      "zh": "紐西蘭",
+      "sentence": "New Zealand is a beautiful country with mountains and lakes."
+    }
+  ]
+}

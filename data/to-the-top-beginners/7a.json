@@ -1,0 +1,79 @@
+{
+  "id": "7a",
+  "badge": "7A",
+  "title": "7a. Nature & Holidays",
+  "bookId": "to-the-top-beginners",
+  "sectionId": "module-7",
+  "words": [
+    {
+      "word": "arrive",
+      "pos": "v.",
+      "enDef": "To reach the place you are traveling to.",
+      "zh": "到達",
+      "sentence": "Our train will arrive at the station at ten o'clock."
+    },
+    {
+      "word": "by the river",
+      "pos": "prep. phr.",
+      "enDef": "Next to a large stream of flowing water.",
+      "zh": "在河邊",
+      "sentence": "We sat on the grass by the river to eat lunch."
+    },
+    {
+      "word": "forest",
+      "pos": "n.",
+      "enDef": "A large area of land covered with many tall trees.",
+      "zh": "森林",
+      "sentence": "Bears, deer, and birds live in the green forest."
+    },
+    {
+      "word": "go for a walk",
+      "pos": "v. phr.",
+      "enDef": "To walk outside slowly for exercise or fun.",
+      "zh": "去散步",
+      "sentence": "My grandparents go for a walk in the park every evening."
+    },
+    {
+      "word": "go on holiday",
+      "pos": "v. phr.",
+      "enDef": "To travel away from home for a vacation or rest.",
+      "zh": "去度假",
+      "sentence": "We will go on holiday to Japan this summer."
+    },
+    {
+      "word": "national park",
+      "pos": "n. phr.",
+      "enDef": "A large area of natural land protected by the government.",
+      "zh": "國家公園",
+      "sentence": "We saw tall mountains and waterfalls in the national park."
+    },
+    {
+      "word": "lake",
+      "pos": "n.",
+      "enDef": "A large area of water surrounded by land.",
+      "zh": "湖泊",
+      "sentence": "Ducks are swimming in the calm blue lake."
+    },
+    {
+      "word": "mountain",
+      "pos": "n.",
+      "enDef": "A very high hill, often with rocks or snow at the top.",
+      "zh": "高山",
+      "sentence": "Jade Mountain is the highest mountain in Taiwan."
+    },
+    {
+      "word": "town",
+      "pos": "n.",
+      "enDef": "A place with houses and shops that is smaller than a city.",
+      "zh": "城鎮",
+      "sentence": "My grandma lives in a quiet small town."
+    },
+    {
+      "word": "village",
+      "pos": "n.",
+      "enDef": "A very small group of houses in the countryside.",
+      "zh": "村莊",
+      "sentence": "Only two hundred people live in that mountain village."
+    }
+  ]
+}

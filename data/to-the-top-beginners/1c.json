@@ -1,0 +1,79 @@
+{
+  "id": "1c",
+  "badge": "1C",
+  "title": "1c. What's your favorite subject?",
+  "bookId": "to-the-top-beginners",
+  "sectionId": "module-1",
+  "words": [
+    {
+      "word": "favorite",
+      "pos": "adj.",
+      "enDef": "Liked more than all others.",
+      "zh": "最喜愛的",
+      "sentence": "Blue is my favorite color."
+    },
+    {
+      "word": "subject",
+      "pos": "n.",
+      "enDef": "Something you study at school, like Math or Art.",
+      "zh": "科目",
+      "sentence": "What is your favorite school subject?"
+    },
+    {
+      "word": "Geography",
+      "pos": "n.",
+      "enDef": "The study of countries, maps, mountains, and rivers.",
+      "zh": "地理",
+      "sentence": "We look at world maps in Geography class."
+    },
+    {
+      "word": "Math",
+      "pos": "n.",
+      "enDef": "The study of numbers, shapes, and counting.",
+      "zh": "數學",
+      "sentence": "I like solving number puzzles in Math."
+    },
+    {
+      "word": "History",
+      "pos": "n.",
+      "enDef": "The study of people and events from the past.",
+      "zh": "歷史",
+      "sentence": "We read stories about old kings in History."
+    },
+    {
+      "word": "Gym",
+      "pos": "n.",
+      "enDef": "Physical education class where you exercise and play sports.",
+      "zh": "體育課",
+      "sentence": "We run and play basketball in Gym."
+    },
+    {
+      "word": "Art",
+      "pos": "n.",
+      "enDef": "The school subject where you draw and paint pictures.",
+      "zh": "美術",
+      "sentence": "I love drawing animals in Art class."
+    },
+    {
+      "word": "Music",
+      "pos": "n.",
+      "enDef": "The school subject where you sing and play instruments.",
+      "zh": "音樂",
+      "sentence": "We sing songs together in Music class."
+    },
+    {
+      "word": "Science",
+      "pos": "n.",
+      "enDef": "The study of nature, animals, plants, and experiments.",
+      "zh": "自然／科學",
+      "sentence": "We learn about plants and animals in Science."
+    },
+    {
+      "word": "good at",
+      "pos": "adj. phr.",
+      "enDef": "Able to do something very well.",
+      "zh": "擅長於⋯⋯",
+      "sentence": "My sister is very good at drawing."
+    }
+  ]
+}

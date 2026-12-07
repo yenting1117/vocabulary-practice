@@ -1,0 +1,81 @@
+{
+  "id": "5a",
+  "badge": "5A",
+  "title": "5a. Food & Ingredients",
+  "bookId": "to-the-top-beginners",
+  "sectionId": "module-5",
+  "words": [
+    {
+      "word": "carrot",
+      "pos": "n.",
+      "enDef": "A long, thin orange vegetable that grows under the ground.",
+      "zh": "紅蘿蔔",
+      "sentence": "The cute rabbit is eating a fresh orange carrot."
+    },
+    {
+      "word": "chocolate",
+      "pos": "n.",
+      "enDef": "A sweet brown food made from cocoa beans.",
+      "zh": "巧克力",
+      "sentence": "My sister loves eating sweet dark chocolate."
+    },
+    {
+      "word": "dairy",
+      "pos": "n. / adj.",
+      "enDef": "Foods made from milk, such as cheese, butter, and yogurt.",
+      "zh": "乳製品（的）",
+      "sentence": "Milk, cheese, and yogurt are healthy dairy foods."
+    },
+    {
+      "word": "dessert",
+      "pos": "n.",
+      "enDef": "Sweet food eaten at the end of a meal, like cake or ice cream.",
+      "zh": "甜點",
+      "sentence": "We had strawberry ice cream for dessert after dinner."
+    },
+    {
+      "word": "extra",
+      "pos": "adj.",
+      "enDef": "More than usual or more than what is included.",
+      "zh": "額外的",
+      "sentence": "Can I have extra cheese on my pizza, please?"
+    },
+    {
+      "word": "mushroom",
+      "pos": "n.",
+      "enDef": "A soft fungus with a round top that people cook and eat.",
+      "zh": "蘑菇／香菇",
+      "sentence": "Mom puts sliced mushroom and onions in the soup."
+    },
+    {
+      "word": "pepper",
+      "pos": "n.",
+      "enDef": "A red, green, or yellow vegetable, or a spicy black powder.",
+      "zh": "甜椒／胡椒",
+      "sentence": "Dad cuts a red pepper for our salad."
+    },
+    {
+      "word": "sausage",
+      "pos": "n.",
+      "enDef": "Chopped meat inside a thin skin, often grilled or fried.",
+      "zh": "香腸",
+      "sentence": "I had an egg and a grilled sausage for breakfast."
+    },
+    {
+      "word": "a / an",
+      "pos": "art.",
+      "enDef": "Words used before a singular countable noun ('an' before vowel sounds).",
+      "zh": "一個（不定冠詞）",
+      "sentence": "I eat a banana and an apple every morning.",
+      "answerOverride": "an",
+      "displaySentence": "I eat a banana and ______ apple every morning. (提示：a / an)"
+    },
+    {
+      "word": "vegetarian",
+      "pos": "n. / adj.",
+      "enDef": "A person who does not eat any meat or fish.",
+      "zh": "素食者／素食的",
+      "sentence": "My aunt is a vegetarian, so she only eats vegetables and fruit."
+    }
+  ]
+}

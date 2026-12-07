@@ -1,0 +1,93 @@
+{
+  "id": "4b",
+  "badge": "4B",
+  "title": "4b. My neighborhood",
+  "bookId": "to-the-top-beginners",
+  "sectionId": "module-4",
+  "words": [
+    {
+      "word": "bank",
+      "pos": "n.",
+      "enDef": "A place where people keep, borrow, or exchange money.",
+      "zh": "銀行",
+      "sentence": "My dad goes to the bank to get some money."
+    },
+    {
+      "word": "bookstore",
+      "pos": "n.",
+      "enDef": "A shop that sells books.",
+      "zh": "書店",
+      "sentence": "I buy new notebooks at the bookstore."
+    },
+    {
+      "word": "fire station",
+      "pos": "n. phr.",
+      "enDef": "A building where firefighters and fire trucks stay.",
+      "zh": "消防局",
+      "sentence": "The red fire trucks are at the fire station."
+    },
+    {
+      "word": "gas station",
+      "pos": "n. phr.",
+      "enDef": "A place where drivers buy fuel for their cars.",
+      "zh": "加油站",
+      "sentence": "Dad stops at the gas station to get gas."
+    },
+    {
+      "word": "hospital",
+      "pos": "n.",
+      "enDef": "A place where doctors and nurses care for sick or hurt people.",
+      "zh": "醫院",
+      "sentence": "Sick people go to the hospital to see a doctor."
+    },
+    {
+      "word": "library",
+      "pos": "n.",
+      "enDef": "A quiet place where people can read and borrow books.",
+      "zh": "圖書館",
+      "sentence": "We borrow picture books from the library."
+    },
+    {
+      "word": "neighborhood",
+      "pos": "n.",
+      "enDef": "The area of a town or city around where you live.",
+      "zh": "鄰近地區／社區",
+      "sentence": "Our neighborhood is very quiet and clean."
+    },
+    {
+      "word": "police station",
+      "pos": "n. phr.",
+      "enDef": "The office where police officers work.",
+      "zh": "警察局",
+      "sentence": "A police officer works at the police station."
+    },
+    {
+      "word": "post office",
+      "pos": "n. phr.",
+      "enDef": "A place where you buy stamps and send letters or packages.",
+      "zh": "郵局",
+      "sentence": "Mom goes to the post office to mail a letter."
+    },
+    {
+      "word": "shopping mall",
+      "pos": "n. phr.",
+      "enDef": "A large indoor building with many stores and restaurants.",
+      "zh": "購物中心",
+      "sentence": "We go to the shopping mall on rainy days."
+    },
+    {
+      "word": "fast food",
+      "pos": "n. phr.",
+      "enDef": "Food that is made and served quickly, like burgers and fries.",
+      "zh": "速食",
+      "sentence": "Burgers and fries are popular fast food."
+    },
+    {
+      "word": "movie theater",
+      "pos": "n. phr.",
+      "enDef": "A building with large screens where people watch movies.",
+      "zh": "電影院",
+      "sentence": "We eat popcorn at the movie theater."
+    }
+  ]
+}

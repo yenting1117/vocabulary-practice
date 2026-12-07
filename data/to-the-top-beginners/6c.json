@@ -1,0 +1,79 @@
+{
+  "id": "6c",
+  "badge": "6C",
+  "title": "6c. Holidays & Festivals",
+  "bookId": "to-the-top-beginners",
+  "sectionId": "module-6",
+  "words": [
+    {
+      "word": "decorate",
+      "pos": "v.",
+      "enDef": "To make a place look pretty by adding lights, ribbons, or pictures.",
+      "zh": "裝飾",
+      "sentence": "We decorate our house with lights for the holiday."
+    },
+    {
+      "word": "cranberry",
+      "pos": "n.",
+      "enDef": "A small, sour red berry often made into sauce.",
+      "zh": "蔓越莓",
+      "sentence": "We eat sweet red cranberry sauce with turkey."
+    },
+    {
+      "word": "Mother's Day",
+      "pos": "n. phr.",
+      "enDef": "A special day in May to thank and celebrate mothers.",
+      "zh": "母親節",
+      "sentence": "I gave Mom a card and flowers on Mother's Day."
+    },
+    {
+      "word": "poem",
+      "pos": "n.",
+      "enDef": "A piece of writing with short lines and words that often rhyme.",
+      "zh": "詩",
+      "sentence": "I wrote a short, sweet poem for my mother."
+    },
+    {
+      "word": "prepare",
+      "pos": "v.",
+      "enDef": "To get ready or make food and things ready for an event.",
+      "zh": "準備",
+      "sentence": "Dad and Mom prepare a big dinner for the family."
+    },
+    {
+      "word": "pumpkin",
+      "pos": "n.",
+      "enDef": "A large round orange vegetable used for pies and Halloween.",
+      "zh": "南瓜",
+      "sentence": "We carve a funny face into a big orange pumpkin."
+    },
+    {
+      "word": "stuffing",
+      "pos": "n.",
+      "enDef": "A tasty bread and herb mixture cooked inside a turkey.",
+      "zh": "火雞填料／餡料",
+      "sentence": "Grandma makes delicious bread stuffing for Thanksgiving."
+    },
+    {
+      "word": "Thanksgiving",
+      "pos": "n.",
+      "enDef": "An autumn holiday when families gather to give thanks and share a meal.",
+      "zh": "感恩節",
+      "sentence": "Families eat turkey together on Thanksgiving."
+    },
+    {
+      "word": "turkey",
+      "pos": "n.",
+      "enDef": "A large bird eaten as a special meal on Thanksgiving.",
+      "zh": "火雞",
+      "sentence": "Mom roasted a big golden turkey in the oven."
+    },
+    {
+      "word": "sauce",
+      "pos": "n.",
+      "enDef": "A thick liquid served on food to add flavor.",
+      "zh": "醬汁",
+      "sentence": "I like red tomato sauce on my pasta."
+    }
+  ]
+}

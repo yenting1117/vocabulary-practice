@@ -1,0 +1,79 @@
+{
+  "id": "5c",
+  "badge": "5C",
+  "title": "5c. Eating Habits & Containers",
+  "bookId": "to-the-top-beginners",
+  "sectionId": "module-5",
+  "words": [
+    {
+      "word": "coffee",
+      "pos": "n.",
+      "enDef": "A hot brown drink made from roasted coffee beans.",
+      "zh": "咖啡",
+      "sentence": "My dad drinks a hot cup of coffee every morning."
+    },
+    {
+      "word": "junk food",
+      "pos": "n. phr.",
+      "enDef": "Food that is unhealthy because it has lots of sugar, salt, or fat.",
+      "zh": "垃圾食物",
+      "sentence": "Chips and candy are junk food, so don't eat too much."
+    },
+    {
+      "word": "nickname",
+      "pos": "n.",
+      "enDef": "A fun or short name given to someone by friends or family.",
+      "zh": "綽號／小名",
+      "sentence": "His name is Robert, and his nickname is Bobby."
+    },
+    {
+      "word": "healthy",
+      "pos": "adj.",
+      "enDef": "Good for your body and helping you stay strong and well.",
+      "zh": "健康的",
+      "sentence": "Eating fruit and vegetables keeps you strong and healthy."
+    },
+    {
+      "word": "toast",
+      "pos": "n.",
+      "enDef": "Slices of bread made brown and crisp by heating.",
+      "zh": "烤吐司",
+      "sentence": "I like eating warm toast with strawberry jam."
+    },
+    {
+      "word": "cereal",
+      "pos": "n.",
+      "enDef": "Breakfast food made from grains, usually eaten with cold milk.",
+      "zh": "早餐麥片",
+      "sentence": "She eats a bowl of crunchy cereal with milk."
+    },
+    {
+      "word": "a bottle of",
+      "pos": "phr.",
+      "enDef": "A glass or plastic container full of liquid like water or juice.",
+      "zh": "一瓶⋯⋯",
+      "sentence": "I bring a bottle of water to soccer practice."
+    },
+    {
+      "word": "a glass of",
+      "pos": "phr.",
+      "enDef": "A drinking cup filled with milk, juice, or water.",
+      "zh": "一杯⋯⋯（玻璃杯）",
+      "sentence": "Please drink a glass of warm milk before bed."
+    },
+    {
+      "word": "a piece of",
+      "pos": "phr.",
+      "enDef": "One slice or portion cut from a larger food like cake or pizza.",
+      "zh": "一片／一塊⋯⋯",
+      "sentence": "Would you like a piece of birthday cake?"
+    },
+    {
+      "word": "a bar of",
+      "pos": "phr.",
+      "enDef": "A solid rectangular block of chocolate or soap.",
+      "zh": "一條／一塊⋯⋯",
+      "sentence": "Grandma gave me a bar of sweet milk chocolate."
+    }
+  ]
+}

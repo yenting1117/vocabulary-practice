@@ -1,0 +1,191 @@
+{
+  "id": "1a",
+  "badge": "1A",
+  "title": "1a. Students from around the world",
+  "bookId": "to-the-top-beginners",
+  "sectionId": "module-1",
+  "words": [
+    {
+      "word": "country",
+      "pos": "n.",
+      "enDef": "An area of land with its own people and government.",
+      "zh": "國家",
+      "sentence": "Taiwan is a beautiful country."
+    },
+    {
+      "word": "nationality",
+      "pos": "n.",
+      "enDef": "The country that you belong to.",
+      "zh": "國籍",
+      "sentence": "What is your nationality?"
+    },
+    {
+      "word": "world",
+      "pos": "n.",
+      "enDef": "The earth and all the countries and people on it.",
+      "zh": "世界",
+      "sentence": "There are many countries around the world."
+    },
+    {
+      "word": "flag",
+      "pos": "n.",
+      "enDef": "A piece of cloth with special colors and shapes for a country.",
+      "zh": "國旗",
+      "sentence": "Every country has its own flag."
+    },
+    {
+      "word": "first name",
+      "pos": "n.",
+      "enDef": "The name that was given to you when you were born.",
+      "zh": "名字",
+      "sentence": "My first name is Kevin."
+    },
+    {
+      "word": "last name",
+      "pos": "n.",
+      "enDef": "Your family name that comes after your first name.",
+      "zh": "姓氏",
+      "sentence": "Her last name is Chen."
+    },
+    {
+      "word": "Italy",
+      "pos": "n.",
+      "enDef": "A country in Europe famous for pizza and pasta.",
+      "zh": "義大利",
+      "sentence": "Rome is a big city in Italy."
+    },
+    {
+      "word": "Italian",
+      "pos": "adj. / n.",
+      "enDef": "From Italy, or a person from Italy.",
+      "zh": "義大利的／義大利人",
+      "sentence": "My friend Marco is Italian."
+    },
+    {
+      "word": "Mexico",
+      "pos": "n.",
+      "enDef": "A country in North America south of the USA.",
+      "zh": "墨西哥",
+      "sentence": "Tacos are popular food in Mexico."
+    },
+    {
+      "word": "Mexican",
+      "pos": "adj. / n.",
+      "enDef": "From Mexico, or a person from Mexico.",
+      "zh": "墨西哥的／墨西哥人",
+      "sentence": "Carlos is a Mexican student."
+    },
+    {
+      "word": "Egypt",
+      "pos": "n.",
+      "enDef": "A country in Africa famous for the pyramids.",
+      "zh": "埃及",
+      "sentence": "We want to see the pyramids in Egypt."
+    },
+    {
+      "word": "Egyptian",
+      "pos": "adj. / n.",
+      "enDef": "From Egypt, or a person from Egypt.",
+      "zh": "埃及的／埃及人",
+      "sentence": "My new classmate is Egyptian."
+    },
+    {
+      "word": "Spain",
+      "pos": "n.",
+      "enDef": "A country in Europe where people speak Spanish.",
+      "zh": "西班牙",
+      "sentence": "Madrid is the capital of Spain."
+    },
+    {
+      "word": "Spanish",
+      "pos": "adj. / n.",
+      "enDef": "From Spain, or the language spoken in Spain.",
+      "zh": "西班牙的／西班牙語",
+      "sentence": "Maria speaks Spanish very well."
+    },
+    {
+      "word": "China",
+      "pos": "n.",
+      "enDef": "A very large country in East Asia.",
+      "zh": "中國",
+      "sentence": "Pandas live in China."
+    },
+    {
+      "word": "Chinese",
+      "pos": "adj. / n.",
+      "enDef": "From China, or the Chinese language.",
+      "zh": "中國的／中文",
+      "sentence": "We can write Chinese characters."
+    },
+    {
+      "word": "Poland",
+      "pos": "n.",
+      "enDef": "A country in Central Europe.",
+      "zh": "波蘭",
+      "sentence": "Anna comes from Poland."
+    },
+    {
+      "word": "Polish",
+      "pos": "adj. / n.",
+      "enDef": "From Poland, or a person from Poland.",
+      "zh": "波蘭的／波蘭人",
+      "sentence": "She is a Polish singer."
+    },
+    {
+      "word": "Brazil",
+      "pos": "n.",
+      "enDef": "The largest country in South America.",
+      "zh": "巴西",
+      "sentence": "Soccer is very popular in Brazil."
+    },
+    {
+      "word": "Brazilian",
+      "pos": "adj. / n.",
+      "enDef": "From Brazil, or a person from Brazil.",
+      "zh": "巴西的／巴西人",
+      "sentence": "Neymar is a famous Brazilian soccer player."
+    },
+    {
+      "word": "Greece",
+      "pos": "n.",
+      "enDef": "A country in southern Europe with many islands.",
+      "zh": "希臘",
+      "sentence": "Athens is an old city in Greece."
+    },
+    {
+      "word": "Greek",
+      "pos": "adj. / n.",
+      "enDef": "From Greece, or a person from Greece.",
+      "zh": "希臘的／希臘人",
+      "sentence": "We like eating Greek salad."
+    },
+    {
+      "word": "England",
+      "pos": "n.",
+      "enDef": "A country that is part of the United Kingdom.",
+      "zh": "英格蘭／英國",
+      "sentence": "London is the capital of England."
+    },
+    {
+      "word": "English",
+      "pos": "adj. / n.",
+      "enDef": "From England, or the English language.",
+      "zh": "英國的／英文",
+      "sentence": "We learn English at school."
+    },
+    {
+      "word": "Taiwan",
+      "pos": "n.",
+      "enDef": "A beautiful island country in East Asia.",
+      "zh": "台灣",
+      "sentence": "I live in Taiwan with my family."
+    },
+    {
+      "word": "Taiwanese",
+      "pos": "adj. / n.",
+      "enDef": "From Taiwan, or a person from Taiwan.",
+      "zh": "台灣的／台灣人",
+      "sentence": "Bubble tea is a famous Taiwanese drink."
+    }
+  ]
+}

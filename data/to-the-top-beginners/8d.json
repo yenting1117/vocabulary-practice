@@ -1,0 +1,79 @@
+{
+  "id": "8d",
+  "badge": "8D",
+  "title": "8d. South America & Rainforests",
+  "bookId": "to-the-top-beginners",
+  "sectionId": "module-8",
+  "words": [
+    {
+      "word": "carnival",
+      "pos": "n.",
+      "enDef": "A big, colorful street festival with music, dancing, and costumes.",
+      "zh": "嘉年華會",
+      "sentence": "People dance in colorful costumes at the Brazil carnival."
+    },
+    {
+      "word": "official language",
+      "pos": "n. phr.",
+      "enDef": "The main language used by a country's government and schools.",
+      "zh": "官方語言",
+      "sentence": "Portuguese is the official language of Brazil."
+    },
+    {
+      "word": "piranha",
+      "pos": "n.",
+      "enDef": "A small South American river fish with very sharp teeth.",
+      "zh": "食人魚",
+      "sentence": "A piranha is a river fish with rows of sharp teeth."
+    },
+    {
+      "word": "Portuguese",
+      "pos": "n. / adj.",
+      "enDef": "The language spoken in Portugal and Brazil.",
+      "zh": "葡萄牙語（的）",
+      "sentence": "People in Brazil speak Portuguese."
+    },
+    {
+      "word": "rainforest",
+      "pos": "n.",
+      "enDef": "A thick, warm forest where it rains almost every day.",
+      "zh": "熱帶雨林",
+      "sentence": "Many colorful birds and monkeys live in the Amazon rainforest."
+    },
+    {
+      "word": "tattoo",
+      "pos": "n.",
+      "enDef": "A permanent picture or pattern drawn on a person's skin.",
+      "zh": "刺青／紋身",
+      "sentence": "The warrior had a traditional tribal tattoo on his arm."
+    },
+    {
+      "word": "toucan",
+      "pos": "n.",
+      "enDef": "A tropical bird with a huge, brightly colored beak.",
+      "zh": "大嘴鳥／巨嘴鳥",
+      "sentence": "The toucan has a huge orange and yellow beak."
+    },
+    {
+      "word": "jewelry",
+      "pos": "n.",
+      "enDef": "Pretty things people wear, such as necklaces, rings, and bracelets.",
+      "zh": "珠寶／首飾",
+      "sentence": "She wears shiny gold jewelry for the festival."
+    },
+    {
+      "word": "tribe",
+      "pos": "n.",
+      "enDef": "A group of people living together with the same traditions and language.",
+      "zh": "部落",
+      "sentence": "A native tribe lives deep inside the rainforest."
+    },
+    {
+      "word": "dangerous",
+      "pos": "adj.",
+      "enDef": "Able to hurt or harm you; not safe.",
+      "zh": "危險的",
+      "sentence": "Swimming near sharp-toothed fish is very dangerous."
+    }
+  ]
+}
