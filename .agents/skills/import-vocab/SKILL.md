@@ -23,10 +23,11 @@ quality for a 10-year-old learner in Taiwan and zero regressions in the app.
 
 ## Step-by-Step Procedure
 
-### 1. Clarify Target Book & Scope (Only If Ambiguous)
+### 1. Clarify Target Child, Book & Scope (Only If Ambiguous)
 If the user has not already stated it, briefly confirm:
+- **Which child** this book is for: `victoria`, `amelia`, or both (`["victoria", "amelia"]`).
 - **Book title & semester** (e.g. `To The Top 1`, `2026 下學期`, or adding to an existing book).
-- Whether previous semester books should be marked `"archived": true` (still accessible via "顯示歷年教材" in the drawer) and whether the new book should become `defaultBookId`.
+- Whether previous semester books for that child should be marked `"archived": true` (still accessible via "顯示歷年教材" in the drawer) and whether the new book should become `defaultBookId`.
 
 ### 2. Extract Words Accurately from Photos
 When reading one or more photos of textbook vocabulary pages:
@@ -101,6 +102,7 @@ Add or update the book inside `books[]`, ensuring `wordCount` matches `words.len
   "title": "To The Top 1",
   "subtitle": "2026 下學期 · Module 1–8",
   "semester": "2026 下學期",
+  "for": ["victoria"],
   "archived": false,
   "defaultUnitId": "1a",
   "sections": [

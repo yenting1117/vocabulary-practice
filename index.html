@@ -134,6 +134,39 @@
         .animate-pop {
             animation: pop-star 0.38s ease-out;
         }
+        @keyframes pet-breathe {
+            0%, 100% { transform: translateY(0) scale(1); }
+            50% { transform: translateY(-5px) scale(1.02); }
+        }
+        @keyframes pet-wiggle {
+            0%, 100% { transform: rotate(0deg) scale(1.04); }
+            25% { transform: rotate(-6deg) scale(1.07); }
+            75% { transform: rotate(6deg) scale(1.07); }
+        }
+        @keyframes pet-blink {
+            0%, 92%, 100% { transform: scaleY(1); }
+            96% { transform: scaleY(0.12); }
+        }
+        @keyframes float-up-fade {
+            0% { transform: translateY(8px) scale(0.7); opacity: 0; }
+            25% { opacity: 1; }
+            100% { transform: translateY(-56px) scale(1.2); opacity: 0; }
+        }
+        .pet-idle-anim {
+            animation: pet-breathe 3s ease-in-out infinite;
+        }
+        .pet-wiggle {
+            animation: pet-wiggle 0.42s ease-in-out infinite !important;
+        }
+        .pet-eye-blink {
+            transform-box: fill-box;
+            transform-origin: center;
+            animation: pet-blink 4.2s infinite;
+        }
+        .pet-float-fx {
+            position: absolute;
+            animation: float-up-fade 1s ease-out forwards;
+        }
     </style>
 </head>
 <body class="min-h-screen flex flex-col">
@@ -143,43 +176,60 @@
 
     <!-- Slim Sticky Top Header -->
     <header class="bg-white/95 backdrop-blur-md border-b border-slate-200/90 sticky top-0 z-30 shadow-xs">
-        <div class="max-w-5xl mx-auto px-3 sm:px-6 h-16 flex items-center justify-between gap-2 sm:gap-4">
-            <!-- Left: Unit Drawer Trigger + Quick Stepper -->
-            <div class="flex items-center gap-1.5 sm:gap-2.5 min-w-0">
+        <div class="max-w-5xl mx-auto px-3 sm:px-6 h-16 flex items-center justify-between gap-1.5 sm:gap-3">
+            <!-- Left: Profile Switcher + Unit Drawer + Quick Stepper -->
+            <div class="flex items-center gap-1.5 sm:gap-2 min-w-0">
+                <button onclick="openProfileChooser()" id="btn-profile-pill" title="切換小朋友"
+                    class="flex items-center gap-1.5 px-2.5 sm:px-3 py-2 rounded-2xl bg-indigo-50 hover:bg-indigo-100 border border-indigo-200/80 text-indigo-900 font-black text-xs sm:text-sm transition shrink-0">
+                    <span id="header-profile-emoji">👧</span>
+                    <span id="header-profile-name" class="max-w-[74px] sm:max-w-[100px] truncate">Victoria</span>
+                    <span class="text-[10px] text-indigo-400">▾</span>
+                </button>
+
                 <button onclick="openDrawer()" id="btn-open-drawer"
-                    class="flex items-center gap-2 px-3 sm:px-4 py-2 rounded-2xl bg-brand-600 hover:bg-brand-700 active:scale-95 text-white font-extrabold text-sm shadow-sm transition shrink-0">
+                    class="flex items-center gap-1.5 px-2.5 sm:px-3.5 py-2 rounded-2xl bg-brand-600 hover:bg-brand-700 active:scale-95 text-white font-extrabold text-xs sm:text-sm shadow-sm transition shrink-0">
                     <span>📚</span>
-                    <span>選擇單元</span>
+                    <span class="hidden sm:inline">選擇單元</span>
                 </button>
 
                 <div class="flex items-center bg-slate-100 rounded-2xl p-1 gap-0.5 shrink-0">
                     <button onclick="navigateAdjacentUnit(-1)" id="btn-prev-unit" title="上一課"
-                        class="w-9 h-9 rounded-xl flex items-center justify-center text-slate-600 hover:bg-white hover:text-brand-700 hover:shadow-xs disabled:opacity-30 disabled:pointer-events-none font-extrabold transition">
+                        class="w-8 h-8 sm:w-9 sm:h-9 rounded-xl flex items-center justify-center text-slate-600 hover:bg-white hover:text-brand-700 hover:shadow-xs disabled:opacity-30 disabled:pointer-events-none font-extrabold transition">
                         ◀
                     </button>
                     <button onclick="openDrawer()" id="header-unit-pill"
-                        class="px-2.5 sm:px-3 py-1.5 rounded-xl text-xs sm:text-sm font-black text-slate-800 hover:bg-white transition truncate max-w-[110px] sm:max-w-[200px]">
+                        class="px-2 sm:px-3 py-1 rounded-xl text-xs sm:text-sm font-black text-slate-800 hover:bg-white transition truncate max-w-[72px] sm:max-w-[150px]">
                         載入中...
                     </button>
                     <button onclick="navigateAdjacentUnit(1)" id="btn-next-unit" title="下一課"
-                        class="w-9 h-9 rounded-xl flex items-center justify-center text-slate-600 hover:bg-white hover:text-brand-700 hover:shadow-xs disabled:opacity-30 disabled:pointer-events-none font-extrabold transition">
+                        class="w-8 h-8 sm:w-9 sm:h-9 rounded-xl flex items-center justify-center text-slate-600 hover:bg-white hover:text-brand-700 hover:shadow-xs disabled:opacity-30 disabled:pointer-events-none font-extrabold transition">
                         ▶
                     </button>
                 </div>
             </div>
 
-            <!-- Right: Rewards Pill + Sound Toggle -->
+            <!-- Right: Pet Room + Coins + Stars + Sound -->
             <div class="flex items-center gap-1.5 sm:gap-2 shrink-0">
+                <button onclick="openPetRoom()" id="btn-pet-room"
+                    class="relative flex items-center gap-1.5 px-2.5 sm:px-3.5 py-2 rounded-2xl bg-amber-100/90 hover:bg-amber-200/90 border border-amber-300/80 text-amber-950 font-black text-xs sm:text-sm transition shadow-2xs active:scale-95">
+                    <span id="header-pet-emoji" class="text-base leading-none">🐾</span>
+                    <span class="hidden md:inline" id="header-pet-label">寵物小屋</span>
+                    <span class="px-1.5 py-0.5 rounded-lg bg-white/80 text-amber-700 font-black text-xs flex items-center gap-0.5">
+                        <span>🪙</span><span id="header-coin-count">0</span>
+                    </span>
+                    <span id="header-pet-dot" class="hidden absolute -top-1 -right-1 w-3 h-3 rounded-full bg-rose-500 ring-2 ring-white animate-pulse"></span>
+                </button>
+
                 <button onclick="openAchievementsModal()" id="btn-rewards-pill"
-                    class="flex items-center gap-2 px-3 py-2 rounded-2xl bg-amber-50 hover:bg-amber-100 border border-amber-200/80 text-amber-900 font-extrabold text-xs sm:text-sm transition shadow-2xs">
+                    class="flex items-center gap-1.5 px-2.5 sm:px-3 py-2 rounded-2xl bg-slate-100 hover:bg-slate-200 text-slate-800 font-extrabold text-xs sm:text-sm transition">
                     <span id="header-rank-icon">🌱</span>
                     <span class="flex items-center gap-0.5"><span>⭐</span><span id="header-star-count">0</span></span>
-                    <span class="hidden sm:inline text-amber-300">|</span>
-                    <span class="hidden sm:flex items-center gap-0.5 text-orange-600"><span>🔥</span><span id="header-streak-count">0</span><span>天</span></span>
+                    <span class="hidden lg:inline text-slate-300">|</span>
+                    <span class="hidden lg:flex items-center gap-0.5 text-orange-600"><span>🔥</span><span id="header-streak-count">0</span><span>天</span></span>
                 </button>
 
                 <button onclick="toggleSound()" id="btn-sound-toggle" title="音效開關"
-                    class="w-10 h-10 rounded-2xl bg-slate-100 hover:bg-slate-200 text-slate-700 flex items-center justify-center text-base transition">
+                    class="w-9 h-9 sm:w-10 sm:h-10 rounded-2xl bg-slate-100 hover:bg-slate-200 text-slate-700 flex items-center justify-center text-base transition">
                     🔊
                 </button>
             </div>
@@ -214,11 +264,16 @@
 
         <!-- Book Selector Tabs -->
         <div class="px-4 pt-3 pb-2 border-b border-slate-100 space-y-2.5">
-            <div class="flex items-center justify-between">
-                <span class="text-[11px] font-extrabold uppercase tracking-wider text-slate-400">教材 / 學期書櫃</span>
-                <button id="btn-toggle-archived" onclick="toggleShowArchived()" class="hidden text-xs font-bold text-brand-600 hover:text-brand-800">
-                    顯示歷年教材
-                </button>
+            <div class="flex items-center justify-between gap-2">
+                <span id="drawer-bookshelf-title" class="text-[11px] font-extrabold uppercase tracking-wider text-slate-400">教材 / 學期書櫃</span>
+                <div class="flex items-center gap-2">
+                    <button id="btn-toggle-other-books" onclick="toggleOtherKidsBooks()" class="hidden text-xs font-bold text-rose-600 hover:text-rose-800">
+                        顯示其他人的教材
+                    </button>
+                    <button id="btn-toggle-archived" onclick="toggleShowArchived()" class="hidden text-xs font-bold text-brand-600 hover:text-brand-800">
+                        顯示歷年教材
+                    </button>
+                </div>
             </div>
             <div id="drawer-books-list" class="flex gap-2 overflow-x-auto no-scrollbar pb-1">
                 <!-- Rendered by JS -->
@@ -237,11 +292,12 @@
     <!-- Main Content Container -->
     <main class="flex-1 max-w-5xl w-full mx-auto px-3.5 sm:px-6 py-5 sm:py-6">
 
-        <!-- Loading / Error Banner -->
-        <div id="app-status-banner" class="hidden mb-5 rounded-3xl p-6 bg-white border border-slate-200 shadow-sm text-center space-y-3">
-            <div id="app-status-icon" class="text-3xl">⏳</div>
-            <h3 id="app-status-title" class="text-lg font-extrabold text-slate-800">正在載入單字庫...</h3>
+        <!-- Loading / Error / Empty Bookshelf Banner -->
+        <div id="app-status-banner" class="hidden mb-5 rounded-3xl p-6 sm:p-8 bg-white border border-slate-200 shadow-sm text-center space-y-3.5">
+            <div id="app-status-icon" class="text-4xl">⏳</div>
+            <h3 id="app-status-title" class="text-lg sm:text-xl font-black text-slate-800">正在載入單字庫...</h3>
             <p id="app-status-body" class="text-sm text-slate-500 max-w-lg mx-auto leading-relaxed"></p>
+            <div id="app-status-actions" class="hidden pt-1 flex flex-wrap justify-center gap-2.5"></div>
         </div>
 
         <!-- Pinned Weekly Quick-Return Banner (only shown if browsing another unit) -->
@@ -422,8 +478,13 @@
                     <div id="def-score-badge" class="text-xs uppercase tracking-wider font-extrabold text-indigo-200">英譯寫字成績結算</div>
                     <div id="def-score-text" class="text-2xl sm:text-3xl font-black mt-1">答對 10 / 12 題！</div>
                     <p id="def-score-sub" class="text-sm text-indigo-100 mt-1"></p>
+                    <div id="def-coin-reward" class="hidden mt-2 inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/20 text-amber-200 text-xs sm:text-sm font-black"></div>
                 </div>
                 <div class="flex flex-wrap justify-center gap-2.5">
+                    <button onclick="openPetRoom()"
+                        class="px-4 py-3 rounded-2xl bg-white/15 hover:bg-white/25 border border-white/30 text-white font-extrabold text-sm transition">
+                        🐾 去寵物小屋
+                    </button>
                     <button onclick="retryMissed('def')" id="btn-def-retry-missed"
                         class="px-5 py-3 rounded-2xl bg-white text-brand-700 font-extrabold text-sm hover:bg-indigo-50 transition shadow">
                         💪 只重練錯題
@@ -488,8 +549,13 @@
                     <div id="sentence-score-badge" class="text-xs uppercase tracking-wider font-extrabold text-emerald-100">句子填空成績結算</div>
                     <div id="sentence-score-text" class="text-2xl sm:text-3xl font-black mt-1">答對 12 / 12 題！</div>
                     <p id="sentence-score-sub" class="text-sm text-emerald-50 mt-1"></p>
+                    <div id="sentence-coin-reward" class="hidden mt-2 inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/20 text-amber-200 text-xs sm:text-sm font-black"></div>
                 </div>
                 <div class="flex flex-wrap justify-center gap-2.5">
+                    <button onclick="openPetRoom()"
+                        class="px-4 py-3 rounded-2xl bg-white/15 hover:bg-white/25 border border-white/30 text-white font-extrabold text-sm transition">
+                        🐾 去寵物小屋
+                    </button>
                     <button onclick="retryMissed('sentence')" id="btn-sentence-retry-missed"
                         class="px-5 py-3 rounded-2xl bg-white text-emerald-700 font-extrabold text-sm hover:bg-emerald-50 transition shadow">
                         💪 只重練錯題
@@ -554,8 +620,13 @@
                     <div id="listen-score-badge" class="text-xs uppercase tracking-wider font-extrabold text-sky-100">聽寫測驗成績結算</div>
                     <div id="listen-score-text" class="text-2xl sm:text-3xl font-black mt-1">答對 12 / 12 題！</div>
                     <p id="listen-score-sub" class="text-sm text-sky-50 mt-1"></p>
+                    <div id="listen-coin-reward" class="hidden mt-2 inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/20 text-amber-200 text-xs sm:text-sm font-black"></div>
                 </div>
                 <div class="flex flex-wrap justify-center gap-2.5">
+                    <button onclick="openPetRoom()"
+                        class="px-4 py-3 rounded-2xl bg-white/15 hover:bg-white/25 border border-white/30 text-white font-extrabold text-sm transition">
+                        🐾 去寵物小屋
+                    </button>
                     <button onclick="retryMissed('listen')" id="btn-listen-retry-missed"
                         class="px-5 py-3 rounded-2xl bg-white text-sky-700 font-extrabold text-sm hover:bg-sky-50 transition shadow">
                         💪 只重練錯題
@@ -583,12 +654,244 @@
 
     </main>
 
+    <!-- ==================== PROFILE CHOOSER OVERLAY (Shown on every page open) ==================== -->
+    <div id="profile-chooser-overlay"
+        class="fixed inset-0 z-[70] bg-gradient-to-br from-indigo-600/95 via-brand-600/95 to-sky-500/95 backdrop-blur-md flex items-center justify-center p-4 overflow-y-auto">
+        <div class="bg-white rounded-[2rem] max-w-xl w-full p-6 sm:p-8 shadow-2xl space-y-6 text-center my-auto">
+            <div class="flex flex-col items-center gap-2">
+                <img src="./assets/icon-192.png" alt="單字探險室" class="w-16 h-16 rounded-2xl shadow-md">
+                <h2 class="text-2xl sm:text-3xl font-black text-slate-800 tracking-tight">今天是誰要練習呢？</h2>
+                <p class="text-sm text-slate-500 font-medium">選自己的名字進入單字探險室，賺金幣照顧專屬小寵物！</p>
+            </div>
+
+            <div id="profile-chooser-cards" class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <!-- Rendered by JS for Victoria & Amelia -->
+            </div>
+
+            <div class="pt-1 flex items-center justify-center gap-4 text-xs">
+                <button type="button" onclick="openBackupModal()"
+                    class="px-3.5 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-600 font-bold transition">
+                    💾 備份 / 還原雙人進度碼
+                </button>
+                <button type="button" id="btn-close-profile-chooser" onclick="closeProfileChooser()"
+                    class="hidden px-3.5 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-600 font-bold transition">
+                    返回目前畫面
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== PET ADOPTION MODAL (First time per kid) ==================== -->
+    <div id="pet-adopt-modal"
+        class="hidden fixed inset-0 z-[65] bg-slate-900/60 backdrop-blur-[3px] flex items-center justify-center p-4 overflow-y-auto">
+        <div class="bg-white rounded-[2rem] max-w-xl w-full p-6 sm:p-7 shadow-2xl space-y-5 my-auto border border-slate-100">
+            <div class="text-center space-y-1">
+                <div class="inline-block px-3 py-1 rounded-full bg-amber-100 text-amber-800 font-black text-xs">🎁 歡迎禮物</div>
+                <h3 class="text-xl sm:text-2xl font-black text-slate-800">
+                    <span id="adopt-modal-kid-name">Victoria</span>，選一隻你的電子寵物吧！
+                </h3>
+                <p class="text-xs sm:text-sm text-slate-500">背單字可以賺金幣 🪙，買零食餵牠、幫牠抓抓和打掃房間喔！</p>
+            </div>
+
+            <div id="adopt-species-grid" class="grid grid-cols-2 sm:grid-cols-3 gap-3">
+                <!-- Rendered by js/pet.js -->
+            </div>
+
+            <div class="bg-slate-50 rounded-2xl p-3.5 border border-slate-200/80 space-y-1.5">
+                <label for="adopt-pet-name" class="block text-xs font-extrabold text-slate-600">幫你的小夥伴取個可愛的名字：</label>
+                <input id="adopt-pet-name" type="text" maxlength="12" placeholder="輸入寵物名字..."
+                    class="w-full rounded-xl border-2 border-slate-200 bg-white px-4 py-2.5 text-base font-black text-slate-800 focus:outline-none focus:border-brand-500">
+            </div>
+
+            <div class="flex flex-col sm:flex-row gap-2.5">
+                <button type="button" onclick="confirmAdoptPet()"
+                    class="flex-1 py-3.5 rounded-2xl bg-brand-600 hover:bg-brand-700 active:scale-98 text-white font-black text-base shadow-md transition">
+                    🎉 就決定是你了！開始領養
+                </button>
+                <button type="button" onclick="closeAdoptModal()"
+                    class="sm:w-auto px-4 py-3.5 rounded-2xl bg-slate-100 hover:bg-slate-200 text-slate-600 font-bold text-sm transition">
+                    晚點再選
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== PET ROOM MODAL (Snacks, Scratch, Clean ONLY) ==================== -->
+    <div id="pet-room-modal" onclick="if(event.target===this) closePetRoom()"
+        class="hidden fixed inset-0 z-[60] bg-slate-900/55 backdrop-blur-[3px] flex items-center justify-center p-3 sm:p-4 overflow-y-auto">
+        <div class="bg-white rounded-[2rem] max-w-lg w-full shadow-2xl overflow-hidden my-auto border border-slate-100">
+            <!-- Top Info Bar -->
+            <div class="px-5 py-4 bg-gradient-to-r from-amber-50 to-orange-50 border-b border-amber-100 flex items-center justify-between gap-2">
+                <div class="min-w-0">
+                    <div id="pet-room-owner" class="text-[11px] font-extrabold text-amber-700">Victoria 的寵物小屋</div>
+                    <div class="flex items-center gap-2 mt-0.5">
+                        <h3 id="pet-room-name" class="text-xl font-black text-slate-800 truncate">麻糬</h3>
+                        <button type="button" onclick="promptRenamePet()" title="幫寵物改名"
+                            class="text-xs px-2 py-0.5 rounded-lg bg-white/80 hover:bg-white border border-amber-200 text-slate-600 font-bold">
+                            ✏️ 改名
+                        </button>
+                        <span id="pet-room-level" class="px-2.5 py-0.5 rounded-full bg-amber-400 text-slate-900 font-black text-xs">Lv.1</span>
+                    </div>
+                </div>
+                <div class="flex items-center gap-2 shrink-0">
+                    <div class="px-3 py-1.5 rounded-xl bg-white border border-amber-200 shadow-2xs font-black text-sm text-amber-700 flex items-center gap-1">
+                        <span>🪙</span><span id="pet-room-coins">0</span>
+                    </div>
+                    <button type="button" onclick="closePetRoom()" aria-label="關閉寵物小屋"
+                        class="w-9 h-9 rounded-xl bg-white hover:bg-slate-100 border border-slate-200 text-slate-600 font-extrabold flex items-center justify-center">
+                        ✕
+                    </button>
+                </div>
+            </div>
+
+            <!-- Inline Rename Bar (hidden by default) -->
+            <div id="pet-rename-box" class="hidden px-5 py-2.5 bg-amber-100/70 border-b border-amber-200 flex items-center gap-2">
+                <input id="pet-rename-input" type="text" maxlength="12"
+                    onkeydown="if(event.key==='Enter') savePetRename();"
+                    class="flex-1 rounded-xl border border-amber-300 bg-white px-3 py-1.5 text-sm font-bold text-slate-800 focus:outline-none">
+                <button type="button" onclick="savePetRename()" class="px-3.5 py-1.5 rounded-xl bg-brand-600 text-white font-extrabold text-xs">儲存</button>
+                <button type="button" onclick="document.getElementById('pet-rename-box').classList.add('hidden')" class="px-2.5 py-1.5 rounded-xl bg-white text-slate-600 font-bold text-xs">取消</button>
+            </div>
+
+            <div class="p-4 sm:p-5 space-y-4">
+                <!-- XP Progress Strip -->
+                <div class="flex items-center gap-3">
+                    <span id="pet-room-xp-text" class="text-xs font-extrabold text-slate-500 whitespace-nowrap">親密度 0/40</span>
+                    <div class="flex-1 h-2 bg-slate-100 rounded-full overflow-hidden">
+                        <div id="pet-room-xp-bar" class="h-full bg-gradient-to-r from-amber-400 to-orange-500 rounded-full transition-all duration-300" style="width: 0%"></div>
+                    </div>
+                </div>
+
+                <!-- Interactive Cozy Room Stage -->
+                <div class="relative rounded-3xl bg-gradient-to-b from-sky-50 via-amber-50/40 to-amber-100/70 border border-amber-200/70 pt-4 pb-5 px-4 flex flex-col items-center overflow-hidden select-none">
+                    <!-- Cozy Window Decoration -->
+                    <div class="absolute top-3 right-5 w-14 h-14 rounded-2xl bg-sky-200/60 border-4 border-white/90 shadow-inner pointer-events-none">
+                        <div class="absolute inset-x-0 top-1/2 h-1 bg-white/80"></div>
+                        <div class="absolute inset-y-0 left-1/2 w-1 bg-white/80"></div>
+                    </div>
+
+                    <!-- Pet Speech Bubble -->
+                    <div id="pet-speech-bubble"
+                        class="relative z-10 mb-2 px-4 py-2 rounded-2xl bg-white/95 border border-slate-200/80 shadow-xs text-xs sm:text-sm font-extrabold text-slate-700 text-center max-w-[92%]">
+                        今天一起努力背單字吧！🌟
+                    </div>
+
+                    <!-- Floor Rug -->
+                    <div class="absolute bottom-3 w-64 h-12 rounded-full bg-rose-200/45 border border-rose-200/60 pointer-events-none"></div>
+
+                    <!-- Interactive Pet Character (Tap or Rub with Apple Pencil / Finger!) -->
+                    <div id="pet-stage-character"
+                        onclick="petScratchAction(false)"
+                        onpointermove="if(event.buttons>0 || event.pointerType==='touch' || event.pointerType==='pen'){ petScratchAction(true); }"
+                        title="點一下或滑動幫牠抓抓！"
+                        class="relative z-10 cursor-pointer pet-idle-anim touch-none">
+                        <!-- SVG rendered by js/pet.js -->
+                    </div>
+
+                    <!-- Floor Crumbs / Dirt Layer -->
+                    <div id="pet-dirt-layer" class="absolute inset-0 z-20 pointer-events-none [&>button]:pointer-events-auto"></div>
+
+                    <!-- Floating Particle FX Layer (Hearts / Snacks / Bubbles / Sparkles) -->
+                    <div id="pet-fx-layer" class="absolute inset-0 z-30 pointer-events-none overflow-hidden"></div>
+
+                    <div class="relative z-10 mt-1 text-[11px] font-bold text-amber-800/70">
+                        💡 用手指或 Apple Pencil 點點寵物就可以幫牠抓抓喔！
+                    </div>
+                </div>
+
+                <!-- 3 Gentle Status Meters -->
+                <div class="grid grid-cols-3 gap-2.5">
+                    <div class="bg-slate-50 rounded-2xl p-2.5 border border-slate-100 space-y-1.5">
+                        <div class="flex items-center justify-between text-xs font-extrabold">
+                            <span class="text-slate-600">🍖 飽足</span>
+                            <span id="pet-val-hunger" class="text-orange-600">80%</span>
+                        </div>
+                        <div class="h-2 bg-slate-200 rounded-full overflow-hidden">
+                            <div id="pet-bar-hunger" class="h-full bg-orange-400 rounded-full transition-all duration-300" style="width: 80%"></div>
+                        </div>
+                    </div>
+                    <div class="bg-slate-50 rounded-2xl p-2.5 border border-slate-100 space-y-1.5">
+                        <div class="flex items-center justify-between text-xs font-extrabold">
+                            <span class="text-slate-600">💕 開心</span>
+                            <span id="pet-val-happy" class="text-pink-600">85%</span>
+                        </div>
+                        <div class="h-2 bg-slate-200 rounded-full overflow-hidden">
+                            <div id="pet-bar-happy" class="h-full bg-pink-400 rounded-full transition-all duration-300" style="width: 85%"></div>
+                        </div>
+                    </div>
+                    <div class="bg-slate-50 rounded-2xl p-2.5 border border-slate-100 space-y-1.5">
+                        <div class="flex items-center justify-between text-xs font-extrabold">
+                            <span class="text-slate-600">✨ 整潔</span>
+                            <span id="pet-val-clean" class="text-sky-600">88%</span>
+                        </div>
+                        <div class="h-2 bg-slate-200 rounded-full overflow-hidden">
+                            <div id="pet-bar-clean" class="h-full bg-sky-400 rounded-full transition-all duration-300" style="width: 88%"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Care Section 1: Snacks (Spend Coins) -->
+                <div class="space-y-2">
+                    <div class="text-xs font-black text-slate-600">🍪 餵牠吃零食（使用練習賺到的金幣）</div>
+                    <div id="pet-snacks-grid" class="grid grid-cols-3 gap-2">
+                        <!-- Rendered by js/pet.js -->
+                    </div>
+                </div>
+
+                <!-- Care Section 2: Scratch & Clean -->
+                <div class="space-y-2">
+                    <div class="text-xs font-black text-slate-600">✋ 抓抓與打掃照顧</div>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                        <button type="button" onclick="petScratchAction(false)"
+                            class="px-4 py-3 rounded-2xl bg-pink-100 hover:bg-pink-200 active:scale-95 text-pink-900 font-extrabold text-xs sm:text-sm transition flex items-center justify-center gap-1.5">
+                            <span>✋</span><span>幫牠抓抓下巴（免費）</span>
+                        </button>
+                        <button type="button" id="btn-pet-bath" onclick="givePetBubbleBath()"
+                            class="px-4 py-3 rounded-2xl bg-sky-500 hover:bg-sky-600 active:scale-95 text-white font-extrabold text-xs sm:text-sm shadow-sm transition flex items-center justify-center gap-1.5">
+                            <span>🫧</span><span>香香泡泡澡 · 🪙 20</span>
+                        </button>
+                    </div>
+                    <button type="button" id="btn-pet-sweep" onclick="cleanPetFloor(3)"
+                        class="w-full px-4 py-2.5 rounded-2xl bg-emerald-50 hover:bg-emerald-100 border border-emerald-200 text-emerald-800 font-extrabold text-xs sm:text-sm transition">
+                        🧹 拿掃把打掃（免費）
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== BACKUP / RESTORE MODAL ==================== -->
+    <div id="backup-modal" onclick="if(event.target===this) closeBackupModal()"
+        class="hidden fixed inset-0 z-[80] bg-slate-900/55 backdrop-blur-[2px] flex items-center justify-center p-4">
+        <div class="bg-white rounded-3xl max-w-md w-full p-6 shadow-2xl space-y-4">
+            <div class="flex items-center justify-between">
+                <h3 class="text-lg font-black text-slate-800">💾 備份 / 還原雙人進度</h3>
+                <button onclick="closeBackupModal()" class="w-8 h-8 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-600 font-extrabold">✕</button>
+            </div>
+            <p class="text-xs text-slate-500 leading-relaxed">
+                包含 Victoria 與 Amelia 的所有星星、金幣與寵物進度。建議偶爾點「複製備份碼」存在備忘錄裡，換 iPad 或清除快取也不怕不見！
+            </p>
+            <textarea id="backup-code-textarea" rows="4" placeholder="貼上備份碼即可還原..."
+                class="w-full rounded-2xl border border-slate-300 p-3 text-xs font-mono text-slate-700 focus:outline-none focus:ring-2 focus:ring-brand-500"></textarea>
+            <div class="flex flex-wrap gap-2">
+                <button type="button" onclick="copyBackupCode()"
+                    class="flex-1 py-2.5 rounded-xl bg-brand-600 hover:bg-brand-700 text-white font-extrabold text-xs sm:text-sm transition">
+                    📋 複製目前備份碼
+                </button>
+                <button type="button" onclick="restoreBackupCode()"
+                    class="flex-1 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold text-xs sm:text-sm transition">
+                    📥 套用貼上的備份碼
+                </button>
+            </div>
+        </div>
+    </div>
+
     <!-- Achievements Modal -->
     <div id="achievements-modal" onclick="if(event.target===this) closeAchievementsModal()"
         class="hidden fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-[2px] flex items-center justify-center p-4">
         <div class="bg-white rounded-3xl max-w-md w-full p-6 shadow-2xl space-y-5 border border-slate-100">
             <div class="flex items-center justify-between">
-                <h3 class="text-lg font-black text-slate-800">🏆 我的單字探險成就</h3>
+                <h3 id="ach-modal-title" class="text-lg font-black text-slate-800">🏆 我的單字探險成就</h3>
                 <button onclick="closeAchievementsModal()" class="w-8 h-8 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-600 font-extrabold">✕</button>
             </div>
 
@@ -644,9 +947,16 @@
         </div>
     </div>
 
+    <script src="./js/pet.js"></script>
     <script>
         // ==================== STORAGE & CONFIG ====================
-        const STATE_STORAGE_KEY = "vocab_adventure_state_v1";
+        const LEGACY_STATE_KEY_V1 = "vocab_adventure_state_v1";
+        const STORAGE_KEY_V2 = "vocab_adventure_profiles_v2";
+
+        const PROFILES = [
+            { id: "victoria", name: "Victoria", badgeClass: "from-indigo-500 to-violet-500", pillBg: "bg-indigo-50 border-indigo-200 text-indigo-900" },
+            { id: "amelia",   name: "Amelia",   badgeClass: "from-pink-500 to-amber-400",   pillBg: "bg-pink-50 border-pink-200 text-pink-900" }
+        ];
 
         const RANKS = [
             { min: 0,  icon: "🌱", title: "單字新手" },
@@ -661,15 +971,18 @@
         let catalog = null;
         const unitDataCache = new Map();
 
+        let activeProfileId = "victoria";
+        let hasChosenProfileThisSession = false;
         let currentBookId = null;
         let currentUnitId = null;
         let currentUnitData = null;
-        let currentMode = "study"; // 'study' | 'def-quiz' | 'sentence-quiz' | 'listen-quiz'
+        let currentMode = "study"; // 'study' | 'listen-quiz' | 'def-quiz' | 'sentence-quiz'
 
         // Bookshelf Drawer UI state
         let drawerSelectedBookId = null;
         let expandedSectionIds = new Set();
         let showArchivedBooks = false;
+        let includeOtherKidsBooks = false;
 
         // Study & Quiz UI options
         let hideZh = false;
@@ -686,25 +999,52 @@
         let sentenceIsRetryRound = false;
         let listenIsRetryRound = false;
 
-        // Persisted Learner State (localStorage on this device)
-        let userState = {
-            lastBookId: null,
-            lastUnitId: null,
-            pinnedBookId: null,
-            pinnedUnitId: null,
+        function createEmptyProfileState() {
+            return {
+                lastBookId: null,
+                lastUnitId: null,
+                pinnedBookId: null,
+                pinnedUnitId: null,
+                streak: 0,
+                lastPracticeDate: null,
+                coins: 30, // Welcome pocket coins so kids can feed their new pet right away!
+                dailyCoinClaims: {}, // `${YYYY-MM-DD}::${bookId}::${unitId}::${stage}` -> { claimed: bool, retryClaimed: bool }
+                progress: {},
+                pet: null
+            };
+        }
+
+        let appStorage = {
+            version: 2,
             soundEnabled: true,
-            streak: 0,
-            lastPracticeDate: null, // YYYY-MM-DD
-            progress: {} // key `${bookId}::${unitId}` -> { study: bool, def: 0|1|2, sentence: 0|1|2 }
+            profiles: {
+                victoria: createEmptyProfileState(),
+                amelia: createEmptyProfileState()
+            }
         };
+
+        // Live pointer to active child's state
+        let userState = appStorage.profiles.victoria;
+
+        function getActiveProfileMeta() {
+            return PROFILES.find(p => p.id === activeProfileId) || PROFILES[0];
+        }
+
+        function getActiveProfileState() {
+            if (!appStorage.profiles[activeProfileId]) {
+                appStorage.profiles[activeProfileId] = createEmptyProfileState();
+            }
+            userState = appStorage.profiles[activeProfileId];
+            return userState;
+        }
 
         // ==================== INITIALIZATION ====================
         async function initApp() {
-            loadUserState();
+            loadAppStorage();
             updateSoundButton();
-            renderRewardsUI();
-
-            showStatusBanner("⏳", "正在打開單字書櫃...", "請稍等一下喔！");
+            renderProfileChooserCards();
+            // Always show the welcome chooser on page open!
+            document.getElementById("profile-chooser-overlay").classList.remove("hidden");
 
             try {
                 const res = await fetch("./data/catalog.json", { cache: "no-cache" });
@@ -712,27 +1052,226 @@
                 catalog = await res.json();
             } catch (err) {
                 console.error("Failed to load catalog.json:", err);
+                document.getElementById("profile-chooser-overlay").classList.add("hidden");
                 const isFileProto = window.location.protocol === "file:";
                 showStatusBanner(
                     "⚠️",
                     "無法讀取單字書櫃檔案",
                     isFileProto
-                        ? "您目前是直接雙擊本機 HTML 檔案開啟，瀏覽器會限制讀取 data/catalog.json。請改用 GitHub Pages 網址，或在專案資料夾執行簡易本機伺服器（例如 npx serve）後再開啟喔！"
+                        ? "您目前是直接雙擊本機 HTML 檔案開啟，瀏覽器會限制讀取 data/catalog.json。請雙擊資料夾內的 preview.bat，或改用 GitHub Pages 網址開啟喔！"
                         : "讀取 data/catalog.json 時發生錯誤，請確認網路連線後重新整理頁面。"
                 );
+                return;
+            }
+        }
+
+        function loadAppStorage() {
+            try {
+                const rawV2 = localStorage.getItem(STORAGE_KEY_V2);
+                if (rawV2) {
+                    const parsed = JSON.parse(rawV2);
+                    appStorage.soundEnabled = parsed.soundEnabled !== false;
+                    PROFILES.forEach(p => {
+                        appStorage.profiles[p.id] = {
+                            ...createEmptyProfileState(),
+                            ...(parsed.profiles?.[p.id] || {}),
+                            progress: parsed.profiles?.[p.id]?.progress || {},
+                            dailyCoinClaims: parsed.profiles?.[p.id]?.dailyCoinClaims || {}
+                        };
+                    });
+                    userState = getActiveProfileState();
+                    return;
+                }
+
+                // Seamless migration from v1 -> Victoria's profile!
+                const rawV1 = localStorage.getItem(LEGACY_STATE_KEY_V1);
+                if (rawV1) {
+                    const v1 = JSON.parse(rawV1);
+                    appStorage.soundEnabled = v1.soundEnabled !== false;
+                    const vState = createEmptyProfileState();
+                    vState.lastBookId = v1.lastBookId || null;
+                    vState.lastUnitId = v1.lastUnitId || null;
+                    vState.pinnedBookId = v1.pinnedBookId || null;
+                    vState.pinnedUnitId = v1.pinnedUnitId || null;
+                    vState.streak = Number(v1.streak || 0);
+                    vState.lastPracticeDate = v1.lastPracticeDate || null;
+                    vState.progress = v1.progress || {};
+                    // Reward bonus coins for stars already earned before pet update!
+                    const prevStars = Object.values(vState.progress).reduce((acc, pr) =>
+                        acc + (pr.study ? 1 : 0) + (pr.listen > 0 ? 1 : 0) + (pr.def > 0 ? 1 : 0) + (pr.sentence > 0 ? 1 : 0), 0
+                    );
+                    vState.coins = 30 + prevStars * 15;
+                    appStorage.profiles.victoria = vState;
+                    saveAppStorage();
+                }
+            } catch (e) {
+                console.warn("Could not load saved profiles:", e);
+            }
+            userState = getActiveProfileState();
+        }
+
+        function saveAppStorage() {
+            try {
+                localStorage.setItem(STORAGE_KEY_V2, JSON.stringify(appStorage));
+            } catch (e) {
+                console.warn("Could not save profiles:", e);
+            }
+        }
+
+        function saveUserState() {
+            saveAppStorage();
+        }
+
+        // ==================== PROFILE SWITCHER & WELCOME SCREEN ====================
+        function openProfileChooser() {
+            renderProfileChooserCards();
+            document.getElementById("btn-close-profile-chooser").classList.toggle("hidden", !hasChosenProfileThisSession);
+            document.getElementById("profile-chooser-overlay").classList.remove("hidden");
+        }
+
+        function closeProfileChooser() {
+            if (!hasChosenProfileThisSession) return;
+            document.getElementById("profile-chooser-overlay").classList.add("hidden");
+        }
+
+        function computeProfileSummary(profileId) {
+            const st = appStorage.profiles[profileId] || createEmptyProfileState();
+            let totalStars = 0;
+            Object.values(st.progress || {}).forEach(p => {
+                if (p.study) totalStars += 1;
+                if (p.listen > 0) totalStars += 1;
+                if (p.def > 0) totalStars += 1;
+                if (p.sentence > 0) totalStars += 1;
+            });
+            return { totalStars, coins: st.coins || 0, streak: st.streak || 0, pet: st.pet };
+        }
+
+        function renderProfileChooserCards() {
+            const container = document.getElementById("profile-chooser-cards");
+            if (!container) return;
+            container.innerHTML = PROFILES.map(meta => {
+                const info = computeProfileSummary(meta.id);
+                const petHtml = info.pet
+                    ? `<div class="w-24 h-24 mx-auto">${window.renderPetSvg(info.pet.species, "happy", "w-24 h-24")}</div>
+                       <div class="text-xs font-extrabold text-amber-700 bg-amber-50 border border-amber-200 px-2.5 py-0.5 rounded-full inline-block">
+                           ${window.PET_CATALOG[info.pet.species]?.emoji || "🐾"} ${escapeHtml(info.pet.name)} · Lv.${info.pet.level || 1}
+                       </div>`
+                    : `<div class="w-24 h-24 mx-auto rounded-3xl bg-gradient-to-br ${meta.badgeClass} text-white flex items-center justify-center text-4xl font-black shadow-md">
+                           ${meta.name[0]}
+                       </div>
+                       <div class="text-xs font-extrabold text-brand-700 bg-brand-50 border border-brand-200 px-2.5 py-0.5 rounded-full inline-block">
+                           🎁 還沒領養小寵物
+                       </div>`;
+
+                return `
+                    <button type="button" onclick="chooseProfile('${meta.id}')"
+                        class="group p-5 rounded-3xl border-2 border-slate-200 hover:border-brand-500 hover:bg-brand-50/40 bg-white shadow-sm hover:shadow-lg active:scale-98 transition flex flex-col items-center gap-2.5">
+                        ${petHtml}
+                        <div class="text-2xl font-black text-slate-800 group-hover:text-brand-700">${escapeHtml(meta.name)}</div>
+                        <div class="flex items-center justify-center gap-3 text-xs font-extrabold text-slate-500">
+                            <span>⭐ ${info.totalStars}</span>
+                            <span>🪙 ${info.coins}</span>
+                            <span>🔥 ${info.streak}天</span>
+                        </div>
+                    </button>
+                `;
+            }).join("");
+        }
+
+        async function chooseProfile(profileId) {
+            activeProfileId = profileId;
+            hasChosenProfileThisSession = true;
+            includeOtherKidsBooks = false;
+            expandedSectionIds.clear();
+            userState = getActiveProfileState();
+
+            if (userState.pet) {
+                window.refreshPetStatus(userState.pet);
+                saveAppStorage();
+            }
+
+            document.getElementById("profile-chooser-overlay").classList.add("hidden");
+            renderProfileHeaderUI();
+            renderRewardsUI();
+
+            await loadInitialUnitForActiveProfile();
+
+            // First-time pet adoption prompt if this kid hasn't picked a pet yet!
+            if (!userState.pet) {
+                openAdoptModal();
+            }
+        }
+
+        function renderProfileHeaderUI() {
+            const meta = getActiveProfileMeta();
+            const st = getActiveProfileState();
+            const pill = document.getElementById("btn-profile-pill");
+            pill.className = `flex items-center gap-1.5 px-2.5 sm:px-3 py-2 rounded-2xl border font-black text-xs sm:text-sm transition shrink-0 hover:brightness-95 ${meta.pillBg}`;
+            document.getElementById("header-profile-name").textContent = meta.name;
+            document.getElementById("header-profile-emoji").textContent = st.pet
+                ? (window.PET_CATALOG[st.pet.species]?.emoji || "🐾")
+                : "👧";
+
+            document.getElementById("header-coin-count").textContent = st.coins || 0;
+            document.getElementById("header-pet-emoji").textContent = st.pet
+                ? (window.PET_CATALOG[st.pet.species]?.emoji || "🐾")
+                : "🎁";
+            document.getElementById("header-pet-label").textContent = st.pet ? st.pet.name : "領養寵物";
+            document.getElementById("header-pet-dot").classList.toggle("hidden", !window.petNeedsAttention(st.pet));
+
+            const achTitle = document.getElementById("ach-modal-title");
+            if (achTitle) achTitle.textContent = `🏆 ${meta.name} 的單字探險成就`;
+        }
+
+        // ==================== BOOK OWNERSHIP & INITIAL UNIT ====================
+        function bookMatchesProfile(book, profileId) {
+            if (!book) return false;
+            if (!Array.isArray(book.for) || book.for.length === 0) return true;
+            return book.for.includes(profileId);
+        }
+
+        function getBooksForActiveProfile(includeOthers = includeOtherKidsBooks) {
+            if (!catalog || !Array.isArray(catalog.books)) return [];
+            if (includeOthers) return catalog.books;
+            return catalog.books.filter(b => bookMatchesProfile(b, activeProfileId));
+        }
+
+        async function loadInitialUnitForActiveProfile() {
+            if (!catalog) return;
+            const ownBooks = getBooksForActiveProfile(false);
+            const pool = includeOtherKidsBooks ? catalog.books : ownBooks;
+
+            if (pool.length === 0) {
+                currentBookId = null;
+                currentUnitId = null;
+                currentUnitData = null;
+                document.getElementById("header-unit-pill").textContent = "尚無教材";
+                document.getElementById("btn-prev-unit").disabled = true;
+                document.getElementById("btn-next-unit").disabled = true;
+                document.getElementById("pinned-return-bar").classList.add("hidden");
+
+                const meta = getActiveProfileMeta();
+                showStatusBanner(
+                    "📚",
+                    `目前還沒有 ${meta.name} 的專屬單字課本喔！`,
+                    "之後拍好課本照片就能直接幫你建進書櫃；現在也可以先借用姊妹的教材來練習、賺金幣照顧小寵物！",
+                    `<button type="button" onclick="enableBorrowBooks()"
+                        class="px-5 py-3 rounded-2xl bg-brand-600 hover:bg-brand-700 text-white font-extrabold text-sm shadow-md transition">
+                        👀 先借用 Victoria 的教材練習賺金幣 →
+                     </button>
+                     <button type="button" onclick="openPetRoom()"
+                        class="px-5 py-3 rounded-2xl bg-amber-100 hover:bg-amber-200 text-amber-900 font-extrabold text-sm transition">
+                        🐾 去寵物小屋看看
+                     </button>`
+                );
+                renderDrawer();
                 return;
             }
 
             hideStatusBanner();
 
-            // Determine initial book & unit:
-            // Priority: last visited (if still exists) -> pinned (if exists) -> catalog default
             let targetBookId = userState.lastBookId || userState.pinnedBookId || catalog.defaultBookId;
-            let targetBook = findBook(targetBookId) || catalog.books.find(b => !b.archived) || catalog.books[0];
-            if (!targetBook) {
-                showStatusBanner("📚", "書櫃目前是空的", "請先透過教材建檔流程新增至少一本單字書。");
-                return;
-            }
+            let targetBook = pool.find(b => b.id === targetBookId) || pool.find(b => !b.archived) || pool[0];
 
             const allUnits = getFlatUnits(targetBook);
             let targetUnitId = (targetBook.id === userState.lastBookId && userState.lastUnitId)
@@ -744,33 +1283,81 @@
             }
 
             drawerSelectedBookId = targetBook.id;
+            currentMode = "study";
             if (targetUnitId) {
                 await selectUnit(targetBook.id, targetUnitId);
             }
             renderRewardsUI();
         }
 
-        function loadUserState() {
+        async function enableBorrowBooks() {
+            includeOtherKidsBooks = true;
+            await loadInitialUnitForActiveProfile();
+            showToast("📚 已開啟借用教材模式，練習賺到的星星與金幣一樣都會記在你的帳號喔！");
+        }
+
+        function toggleOtherKidsBooks() {
+            includeOtherKidsBooks = !includeOtherKidsBooks;
+            renderDrawer();
+        }
+
+        // ==================== BACKUP & RESTORE ====================
+        function openBackupModal() {
+            const ta = document.getElementById("backup-code-textarea");
+            if (ta) ta.value = JSON.stringify(appStorage);
+            document.getElementById("backup-modal").classList.remove("hidden");
+        }
+
+        function closeBackupModal() {
+            document.getElementById("backup-modal").classList.add("hidden");
+        }
+
+        async function copyBackupCode() {
+            const ta = document.getElementById("backup-code-textarea");
+            if (!ta) return;
+            ta.value = JSON.stringify(appStorage);
+            ta.select();
             try {
-                const raw = localStorage.getItem(STATE_STORAGE_KEY);
-                if (raw) {
-                    const parsed = JSON.parse(raw);
-                    userState = {
-                        ...userState,
-                        ...parsed,
-                        progress: parsed.progress || {}
-                    };
-                }
+                await navigator.clipboard.writeText(ta.value);
+                showToast("📋 已複製備份碼！可以貼到備忘錄保存喔。");
             } catch (e) {
-                console.warn("Could not read saved state:", e);
+                document.execCommand("copy");
+                showToast("📋 已複製備份碼！");
             }
         }
 
-        function saveUserState() {
+        function restoreBackupCode() {
+            const ta = document.getElementById("backup-code-textarea");
+            if (!ta || !ta.value.trim()) {
+                showToast("請先貼上備份碼再按套用喔！");
+                return;
+            }
             try {
-                localStorage.setItem(STATE_STORAGE_KEY, JSON.stringify(userState));
-            } catch (e) {
-                console.warn("Could not save state:", e);
+                const parsed = JSON.parse(ta.value.trim());
+                if (!parsed || typeof parsed !== "object" || !parsed.profiles) {
+                    throw new Error("invalid format");
+                }
+                PROFILES.forEach(p => {
+                    appStorage.profiles[p.id] = {
+                        ...createEmptyProfileState(),
+                        ...(parsed.profiles[p.id] || {}),
+                        progress: parsed.profiles[p.id]?.progress || {},
+                        dailyCoinClaims: parsed.profiles[p.id]?.dailyCoinClaims || {}
+                    };
+                });
+                if (typeof parsed.soundEnabled === "boolean") {
+                    appStorage.soundEnabled = parsed.soundEnabled;
+                }
+                userState = getActiveProfileState();
+                saveAppStorage();
+                updateSoundButton();
+                renderProfileChooserCards();
+                renderProfileHeaderUI();
+                renderRewardsUI();
+                closeBackupModal();
+                showToast("✅ 已成功還原 Victoria 與 Amelia 的進度與寵物！");
+            } catch (err) {
+                showToast("⚠️ 備份碼格式不正確，請確認有完整複製喔！");
             }
         }
 
@@ -821,6 +1408,7 @@
             const meta = findUnitMeta(bookId, unitId);
             if (!book || !meta) return;
 
+            hideStatusBanner();
             currentBookId = bookId;
             currentUnitId = unitId;
             drawerSelectedBookId = bookId;
@@ -1041,32 +1629,47 @@
                 pinnedBox.classList.add("hidden");
             }
 
-            // 2. Book list
-            const hasArchived = catalog.books.some(b => b.archived);
+            // 2. Book list (respects kid ownership + optional borrow toggle)
+            const shelfTitle = document.getElementById("drawer-bookshelf-title");
+            if (shelfTitle) shelfTitle.textContent = `${getActiveProfileMeta().name} 的教材書櫃`;
+
+            const hasOtherBooks = catalog.books.some(b => !bookMatchesProfile(b, activeProfileId));
+            const otherBtn = document.getElementById("btn-toggle-other-books");
+            if (otherBtn) {
+                otherBtn.classList.toggle("hidden", !hasOtherBooks);
+                otherBtn.textContent = includeOtherKidsBooks ? "只看我的教材" : "借用其他人的教材";
+            }
+
+            const baseBooks = getBooksForActiveProfile(includeOtherKidsBooks);
+            const hasArchived = baseBooks.some(b => b.archived);
             const archBtn = document.getElementById("btn-toggle-archived");
             archBtn.classList.toggle("hidden", !hasArchived);
             archBtn.textContent = showArchivedBooks ? "隱藏歷年教材" : "顯示歷年教材";
 
-            const visibleBooks = catalog.books.filter(b => showArchivedBooks || !b.archived || b.id === currentBookId);
+            const visibleBooks = baseBooks.filter(b => showArchivedBooks || !b.archived || b.id === currentBookId);
             if (!visibleBooks.some(b => b.id === drawerSelectedBookId)) {
-                drawerSelectedBookId = visibleBooks[0]?.id;
+                drawerSelectedBookId = visibleBooks[0]?.id || null;
             }
 
             const booksEl = document.getElementById("drawer-books-list");
-            booksEl.innerHTML = visibleBooks.map(book => {
-                const active = book.id === drawerSelectedBookId;
-                return `
-                    <button onclick="selectDrawerBook('${escapeJs(book.id)}')"
-                        class="px-3.5 py-2 rounded-xl text-xs font-extrabold whitespace-nowrap border transition flex items-center gap-1.5 ${
-                            active
-                                ? "bg-brand-600 text-white border-brand-600 shadow-xs"
-                                : "bg-white text-slate-700 border-slate-200 hover:border-brand-300"
-                        }">
-                        <span>${book.archived ? "📦" : "📘"}</span>
-                        <span>${escapeHtml(book.title)}</span>
-                    </button>
-                `;
-            }).join("");
+            if (visibleBooks.length === 0) {
+                booksEl.innerHTML = `<div class="text-xs text-slate-400 font-bold py-1">目前還沒有專屬教材，點右上角「借用其他人的教材」即可先試練！</div>`;
+            } else {
+                booksEl.innerHTML = visibleBooks.map(book => {
+                    const active = book.id === drawerSelectedBookId;
+                    return `
+                        <button onclick="selectDrawerBook('${escapeJs(book.id)}')"
+                            class="px-3.5 py-2 rounded-xl text-xs font-extrabold whitespace-nowrap border transition flex items-center gap-1.5 ${
+                                active
+                                    ? "bg-brand-600 text-white border-brand-600 shadow-xs"
+                                    : "bg-white text-slate-700 border-slate-200 hover:border-brand-300"
+                            }">
+                            <span>${book.archived ? "📦" : "📘"}</span>
+                            <span>${escapeHtml(book.title)}</span>
+                        </button>
+                    `;
+                }).join("");
+            }
 
             // 3. Selected Book Summary & Sections
             const selectedBook = findBook(drawerSelectedBookId);
@@ -1354,19 +1957,19 @@
         }
 
         function toggleSound() {
-            userState.soundEnabled = !userState.soundEnabled;
-            saveUserState();
+            appStorage.soundEnabled = !appStorage.soundEnabled;
+            saveAppStorage();
             updateSoundButton();
-            if (userState.soundEnabled) playChime("pop");
+            if (appStorage.soundEnabled) playChime("pop");
         }
 
         function updateSoundButton() {
-            document.getElementById("btn-sound-toggle").textContent = userState.soundEnabled ? "🔊" : "🔇";
+            document.getElementById("btn-sound-toggle").textContent = appStorage.soundEnabled ? "🔊" : "🔇";
         }
 
         let audioCtx = null;
         function playChime(kind) {
-            if (!userState.soundEnabled) return;
+            if (!appStorage.soundEnabled) return;
             try {
                 const AudioContextClass = window.AudioContext || window.webkitAudioContext;
                 if (!AudioContextClass) return;
@@ -1480,9 +2083,76 @@
             document.getElementById("study-table-wrap").classList.toggle("hidden", !isTableLayout);
         }
 
+        // ==================== DAILY COIN ECONOMY (Anti-Farm, Encourages Reviewing Old Units) ====================
+        function dailyClaimKey(stage) {
+            return `${getTodayStr()}::${currentBookId}::${currentUnitId}::${stage}`;
+        }
+
+        function awardStudyCoins() {
+            if (!currentBookId || !currentUnitId) return 0;
+            const key = dailyClaimKey("study");
+            const claims = userState.dailyCoinClaims || (userState.dailyCoinClaims = {});
+            if (claims[key]?.claimed) return 0;
+            claims[key] = { claimed: true, retryClaimed: false };
+            userState.coins = (userState.coins || 0) + 10;
+            saveAppStorage();
+            renderProfileHeaderUI();
+            return 10;
+        }
+
+        function awardQuizCoins(stage, correctCount, total, scorePct, isRetry) {
+            if (!currentBookId || !currentUnitId) return { coins: 0, message: "" };
+            const key = dailyClaimKey(stage);
+            const claims = userState.dailyCoinClaims || (userState.dailyCoinClaims = {});
+            const rec = claims[key] || { claimed: false, retryClaimed: false };
+
+            if (isRetry) {
+                if (correctCount === total && !rec.retryClaimed) {
+                    rec.retryClaimed = true;
+                    claims[key] = rec;
+                    userState.coins = (userState.coins || 0) + 10;
+                    saveAppStorage();
+                    renderProfileHeaderUI();
+                    return { coins: 10, message: "🪙 訂正全對獎勵 +10 金幣！" };
+                }
+                return { coins: 0, message: "" };
+            }
+
+            if (rec.claimed) {
+                return {
+                    coins: 0,
+                    message: "🪙 今天這關的金幣已經領滿囉！挑戰其他關卡或回去複習舊單元可以再賺金幣！"
+                };
+            }
+
+            let earned = correctCount * 2;
+            if (correctCount === total) {
+                earned += 30;
+            } else if (scorePct >= 80) {
+                earned += 15;
+            }
+
+            if (earned > 0) {
+                rec.claimed = true;
+                claims[key] = rec;
+                userState.coins = (userState.coins || 0) + earned;
+                saveAppStorage();
+                renderProfileHeaderUI();
+                return { coins: earned, message: `🪙 太棒了！獲得 +${earned} 金幣！` };
+            }
+            return { coins: 0, message: "再試一次把單字寫對，就能賺金幣買零食給寵物喔！" };
+        }
+
         function completeStudyAndProceed() {
             const newlyEarned = awardUnitStar("study", 1);
-            if (newlyEarned) {
+            const earnedCoins = awardStudyCoins();
+            if (newlyEarned && earnedCoins > 0) {
+                playChime("pop");
+                showToast(`⭐ 預習完成獲得第 1 顆星星，再賺 +${earnedCoins} 🪙 金幣！`);
+            } else if (earnedCoins > 0) {
+                playChime("pop");
+                showToast(`🪙 今日預習複習完成，獲得 +${earnedCoins} 金幣！`);
+            } else if (newlyEarned) {
                 playChime("pop");
                 showToast("⭐ 太棒了！預習完成，獲得第 1 顆星星！");
             }
@@ -1990,6 +2660,17 @@
                 retryBtn.classList.remove("hidden");
             }
 
+            const coinResult = awardQuizCoins(type, correctCount, total, scorePct, isRetry);
+            const coinEl = document.getElementById(`${type}-coin-reward`);
+            if (coinEl) {
+                if (coinResult.message) {
+                    coinEl.textContent = coinResult.message;
+                    coinEl.classList.remove("hidden");
+                } else {
+                    coinEl.classList.add("hidden");
+                }
+            }
+
             banner.scrollIntoView({ behavior: "smooth", block: "center" });
         }
 
@@ -2085,10 +2766,15 @@
         }
 
         // ==================== UI UTILITIES ====================
-        function showStatusBanner(icon, title, body) {
+        function showStatusBanner(icon, title, body, actionsHtml = "") {
             document.getElementById("app-status-icon").textContent = icon;
             document.getElementById("app-status-title").textContent = title;
             document.getElementById("app-status-body").textContent = body;
+            const actionsEl = document.getElementById("app-status-actions");
+            if (actionsEl) {
+                actionsEl.innerHTML = actionsHtml || "";
+                actionsEl.classList.toggle("hidden", !actionsHtml);
+            }
             document.getElementById("app-status-banner").classList.remove("hidden");
             document.getElementById("unit-header-card").classList.add("hidden");
             ["study", "def-quiz", "sentence-quiz", "listen-quiz"].forEach(v => {
@@ -2148,6 +2834,8 @@
             if (e.key === "Escape") {
                 closeDrawer();
                 closeAchievementsModal();
+                closePetRoom();
+                closeBackupModal();
                 closeModal();
             }
         });

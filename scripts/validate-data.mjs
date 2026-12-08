@@ -48,6 +48,12 @@ for (const book of catalog.books || []) {
   }
   bookIds.add(book.id);
 
+  if (book.for !== undefined) {
+    if (!Array.isArray(book.for) || book.for.length === 0) {
+      fail(`Book '${book.id}' has an invalid 'for' field; expected a non-empty array like ["victoria"] or ["amelia"].`);
+    }
+  }
+
   const unitIdsInBook = new Set();
   for (const section of book.sections || []) {
     if (!section.id || !section.title) {
