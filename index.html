@@ -291,24 +291,30 @@
                 </div>
             </div>
 
-            <!-- 3-Stage Mode Navigation -->
-            <div class="grid grid-cols-3 gap-1.5 sm:gap-2 bg-slate-100 p-1.5 rounded-2xl">
+            <!-- 4-Stage Mode Navigation -->
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-1.5 sm:gap-2 bg-slate-100 p-1.5 rounded-2xl">
                 <button onclick="switchMode('study')" id="tab-study"
-                    class="px-2 sm:px-4 py-3 rounded-xl text-xs sm:text-sm font-extrabold transition flex items-center justify-center gap-1.5 bg-white text-brand-700 shadow-xs">
+                    class="px-2 sm:px-3 py-3 rounded-xl text-xs sm:text-sm font-extrabold transition flex items-center justify-center gap-1.5 bg-white text-brand-700 shadow-xs">
                     <span>📖</span>
                     <span>1. 單字卡</span>
                     <span id="tab-star-study" class="text-xs"></span>
                 </button>
+                <button onclick="switchMode('listen-quiz')" id="tab-listen-quiz"
+                    class="px-2 sm:px-3 py-3 rounded-xl text-xs sm:text-sm font-extrabold transition flex items-center justify-center gap-1.5 text-slate-600 hover:text-slate-900">
+                    <span>🔊</span>
+                    <span>2. 聽寫測驗</span>
+                    <span id="tab-star-listen" class="text-xs"></span>
+                </button>
                 <button onclick="switchMode('def-quiz')" id="tab-def-quiz"
-                    class="px-2 sm:px-4 py-3 rounded-xl text-xs sm:text-sm font-extrabold transition flex items-center justify-center gap-1.5 text-slate-600 hover:text-slate-900">
+                    class="px-2 sm:px-3 py-3 rounded-xl text-xs sm:text-sm font-extrabold transition flex items-center justify-center gap-1.5 text-slate-600 hover:text-slate-900">
                     <span>✍️</span>
-                    <span>2. 英譯寫字</span>
+                    <span>3. 英譯寫字</span>
                     <span id="tab-star-def" class="text-xs"></span>
                 </button>
                 <button onclick="switchMode('sentence-quiz')" id="tab-sentence-quiz"
-                    class="px-2 sm:px-4 py-3 rounded-xl text-xs sm:text-sm font-extrabold transition flex items-center justify-center gap-1.5 text-slate-600 hover:text-slate-900">
+                    class="px-2 sm:px-3 py-3 rounded-xl text-xs sm:text-sm font-extrabold transition flex items-center justify-center gap-1.5 text-slate-600 hover:text-slate-900">
                     <span>🧩</span>
-                    <span>3. 句子填空</span>
+                    <span>4. 句子填空</span>
                     <span id="tab-star-sentence" class="text-xs"></span>
                 </button>
             </div>
@@ -368,21 +374,21 @@
             <div class="bg-gradient-to-r from-indigo-50 to-brand-50 border border-brand-200/70 rounded-3xl p-5 flex flex-col sm:flex-row items-center justify-between gap-4">
                 <div class="text-center sm:text-left">
                     <div id="study-complete-title" class="font-black text-slate-800 text-base sm:text-lg">都看熟並聽過發音了嗎？</div>
-                    <p id="study-complete-sub" class="text-xs sm:text-sm text-slate-600 mt-0.5">點擊按鈕收集第 1 顆 ⭐，馬上挑戰「英譯寫單字」！</p>
+                    <p id="study-complete-sub" class="text-xs sm:text-sm text-slate-600 mt-0.5">點擊按鈕收集第 1 顆 ⭐，馬上挑戰「聽寫測驗」！</p>
                 </div>
                 <button onclick="completeStudyAndProceed()" id="btn-complete-study"
                     class="w-full sm:w-auto px-6 py-3.5 rounded-2xl bg-brand-600 hover:bg-brand-700 active:scale-98 text-white font-extrabold text-sm sm:text-base shadow-md transition">
-                    ⭐ 我預習完了！開始練習一 →
+                    ⭐ 我預習完了！開始聽寫測驗 →
                 </button>
             </div>
         </section>
 
-        <!-- ==================== VIEW 2: PRACTICE 1 (ENGLISH DEF -> WORD) ==================== -->
+        <!-- ==================== VIEW 3: PRACTICE 2 (ENGLISH DEF -> WORD) ==================== -->
         <section id="view-def-quiz" class="hidden space-y-5">
             <div class="bg-white rounded-3xl p-4 sm:p-5 border border-slate-200/80 shadow-2xs space-y-3.5">
                 <div class="flex flex-wrap items-center justify-between gap-3">
                     <div>
-                        <h3 class="font-black text-slate-800 text-base sm:text-lg">練習一：看（聽）英文釋義寫單字</h3>
+                        <h3 class="font-black text-slate-800 text-base sm:text-lg">練習二：看（聽）英文釋義寫單字</h3>
                         <p class="text-xs sm:text-sm text-slate-500 mt-0.5">用 Apple Pencil 直接在白色大格子裡手寫，或用鍵盤輸入，全部完成後再按最下方「送出批改」喔！</p>
                     </div>
                     <div class="flex flex-wrap items-center gap-2">
@@ -413,7 +419,7 @@
             <!-- Score Summary Banner -->
             <div id="def-score-banner" class="hidden rounded-3xl p-5 sm:p-6 bg-gradient-to-r from-brand-600 to-indigo-600 text-white shadow-lg flex flex-col sm:flex-row items-center justify-between gap-4">
                 <div class="text-center sm:text-left">
-                    <div id="def-score-badge" class="text-xs uppercase tracking-wider font-extrabold text-indigo-200">練習一成績結算</div>
+                    <div id="def-score-badge" class="text-xs uppercase tracking-wider font-extrabold text-indigo-200">英譯寫字成績結算</div>
                     <div id="def-score-text" class="text-2xl sm:text-3xl font-black mt-1">答對 10 / 12 題！</div>
                     <p id="def-score-sub" class="text-sm text-indigo-100 mt-1"></p>
                 </div>
@@ -424,7 +430,7 @@
                     </button>
                     <button onclick="switchMode('sentence-quiz')"
                         class="px-5 py-3 rounded-2xl bg-amber-400 text-slate-900 font-extrabold text-sm hover:bg-amber-300 transition shadow">
-                        前往練習二：句子填空 →
+                        前往練習三：句子填空 →
                     </button>
                 </div>
             </div>
@@ -443,12 +449,12 @@
             </div>
         </section>
 
-        <!-- ==================== VIEW 3: PRACTICE 2 (SENTENCE FILL-IN-THE-BLANK) ==================== -->
+        <!-- ==================== VIEW 4: PRACTICE 3 (SENTENCE FILL-IN-THE-BLANK) ==================== -->
         <section id="view-sentence-quiz" class="hidden space-y-5">
             <div class="bg-white rounded-3xl p-4 sm:p-5 border border-slate-200/80 shadow-2xs space-y-3.5">
                 <div class="flex flex-wrap items-center justify-between gap-3">
                     <div>
-                        <h3 class="font-black text-slate-800 text-base sm:text-lg">練習二：句子填空測驗</h3>
+                        <h3 class="font-black text-slate-800 text-base sm:text-lg">練習三：句子填空測驗</h3>
                         <p class="text-xs sm:text-sm text-slate-500 mt-0.5">讀一讀句子，在大格子裡寫出最符合句意的單字或片語，全部完成後一起對答案！</p>
                     </div>
                     <div class="flex flex-wrap items-center gap-2">
@@ -479,7 +485,7 @@
             <!-- Score Summary Banner -->
             <div id="sentence-score-banner" class="hidden rounded-3xl p-5 sm:p-6 bg-gradient-to-r from-emerald-600 to-teal-600 text-white shadow-lg flex flex-col sm:flex-row items-center justify-between gap-4">
                 <div class="text-center sm:text-left">
-                    <div id="sentence-score-badge" class="text-xs uppercase tracking-wider font-extrabold text-emerald-100">練習二成績結算</div>
+                    <div id="sentence-score-badge" class="text-xs uppercase tracking-wider font-extrabold text-emerald-100">句子填空成績結算</div>
                     <div id="sentence-score-text" class="text-2xl sm:text-3xl font-black mt-1">答對 12 / 12 題！</div>
                     <p id="sentence-score-sub" class="text-sm text-emerald-50 mt-1"></p>
                 </div>
@@ -504,6 +510,72 @@
             <div class="flex flex-col items-center gap-2 pt-3 pb-10">
                 <button onclick="requestGradeQuiz('sentence')"
                     class="w-full sm:w-auto min-w-[260px] px-8 py-4 rounded-2xl bg-emerald-600 hover:bg-emerald-700 active:scale-98 text-white font-black text-base sm:text-lg shadow-lg transition">
+                    ✅ 全部寫完了，送出批改！
+                </button>
+            </div>
+        </section>
+
+        <!-- ==================== VIEW 2: PRACTICE 1 (DICTATION / LISTEN & SPELL) ==================== -->
+        <section id="view-listen-quiz" class="hidden space-y-5">
+            <div class="bg-white rounded-3xl p-4 sm:p-5 border border-slate-200/80 shadow-2xs space-y-3.5">
+                <div class="flex flex-wrap items-center justify-between gap-3">
+                    <div>
+                        <h3 class="font-black text-slate-800 text-base sm:text-lg">練習一：英文聽寫測驗</h3>
+                        <p class="text-xs sm:text-sm text-slate-500 mt-0.5">點每題前面的「🔊」藍色大喇叭聽發音，把聽到的英文單字寫在大格子裡，全部寫完再一起對答案！</p>
+                    </div>
+                    <div class="flex flex-wrap items-center gap-2">
+                        <button onclick="toggleSpeechRate()" id="btn-speech-rate-listen"
+                            class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-indigo-50 text-brand-700 hover:bg-indigo-100 transition">
+                            🐢 語速：正常
+                        </button>
+                        <button onclick="shuffleQuiz('listen')"
+                            class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition">
+                            🔀 打亂順序
+                        </button>
+                        <button onclick="resetQuiz('listen')"
+                            class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition">
+                            🔄 全部重寫
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Live Filled Progress Bar -->
+                <div class="flex items-center gap-3 pt-1">
+                    <div class="flex-1 h-2.5 bg-slate-100 rounded-full overflow-hidden">
+                        <div id="listen-progress-bar" class="h-full bg-sky-500 rounded-full transition-all duration-300" style="width: 0%"></div>
+                    </div>
+                    <span id="listen-progress-label" class="text-xs font-extrabold text-slate-500 whitespace-nowrap">已寫 0 / 0 題</span>
+                </div>
+            </div>
+
+            <!-- Score Summary Banner -->
+            <div id="listen-score-banner" class="hidden rounded-3xl p-5 sm:p-6 bg-gradient-to-r from-sky-600 to-indigo-600 text-white shadow-lg flex flex-col sm:flex-row items-center justify-between gap-4">
+                <div class="text-center sm:text-left">
+                    <div id="listen-score-badge" class="text-xs uppercase tracking-wider font-extrabold text-sky-100">聽寫測驗成績結算</div>
+                    <div id="listen-score-text" class="text-2xl sm:text-3xl font-black mt-1">答對 12 / 12 題！</div>
+                    <p id="listen-score-sub" class="text-sm text-sky-50 mt-1"></p>
+                </div>
+                <div class="flex flex-wrap justify-center gap-2.5">
+                    <button onclick="retryMissed('listen')" id="btn-listen-retry-missed"
+                        class="px-5 py-3 rounded-2xl bg-white text-sky-700 font-extrabold text-sm hover:bg-sky-50 transition shadow">
+                        💪 只重練錯題
+                    </button>
+                    <button onclick="switchMode('def-quiz')"
+                        class="px-5 py-3 rounded-2xl bg-amber-300 text-slate-900 font-extrabold text-sm hover:bg-amber-200 transition shadow">
+                        前往練習二：英譯寫字 →
+                    </button>
+                </div>
+            </div>
+
+            <!-- Dictation Questions List -->
+            <div id="listen-questions-container" class="space-y-5">
+                <!-- Rendered by JS -->
+            </div>
+
+            <!-- Bottom Submit Bar -->
+            <div class="flex flex-col items-center gap-2 pt-3 pb-10">
+                <button onclick="requestGradeQuiz('listen')"
+                    class="w-full sm:w-auto min-w-[260px] px-8 py-4 rounded-2xl bg-sky-600 hover:bg-sky-700 active:scale-98 text-white font-black text-base sm:text-lg shadow-lg transition">
                     ✅ 全部寫完了，送出批改！
                 </button>
             </div>
@@ -549,7 +621,7 @@
 
             <div class="text-xs text-slate-500 bg-slate-50 rounded-2xl p-3.5 leading-relaxed">
                 <strong>怎麼收集星星？</strong><br>
-                每個單元有 <strong>3 顆星</strong>：預習完單字卡（1⭐）、練習一達標 80%（1⭐，滿分升級 🌟）、練習二達標 80%（1⭐，滿分升級 🌟）！
+                每個單元有 <strong>4 顆星</strong>：預習單字卡（1⭐）、聽寫測驗達標（1⭐）、英譯寫字達標（1⭐）、句子填空達標（1⭐）！測驗滿分還會升級閃亮金星 🌟！
             </div>
 
             <button onclick="closeAchievementsModal()"
@@ -592,7 +664,7 @@
         let currentBookId = null;
         let currentUnitId = null;
         let currentUnitData = null;
-        let currentMode = "study"; // 'study' | 'def-quiz' | 'sentence-quiz'
+        let currentMode = "study"; // 'study' | 'def-quiz' | 'sentence-quiz' | 'listen-quiz'
 
         // Bookshelf Drawer UI state
         let drawerSelectedBookId = null;
@@ -609,8 +681,10 @@
         // Active Quiz State
         let defQuizOrder = [];
         let sentenceQuizOrder = [];
+        let listenQuizOrder = [];
         let defIsRetryRound = false;
         let sentenceIsRetryRound = false;
+        let listenIsRetryRound = false;
 
         // Persisted Learner State (localStorage on this device)
         let userState = {
@@ -731,13 +805,14 @@
             return {
                 study: Boolean(p?.study),
                 def: Number(p?.def || 0),
-                sentence: Number(p?.sentence || 0)
+                sentence: Number(p?.sentence || 0),
+                listen: Number(p?.listen || 0)
             };
         }
 
         function countUnitStars(bookId, unitId) {
             const p = getUnitProgress(bookId, unitId);
-            return (p.study ? 1 : 0) + (p.def > 0 ? 1 : 0) + (p.sentence > 0 ? 1 : 0);
+            return (p.study ? 1 : 0) + (p.def > 0 ? 1 : 0) + (p.sentence > 0 ? 1 : 0) + (p.listen > 0 ? 1 : 0);
         }
 
         // ==================== SELECT & LOAD UNIT ====================
@@ -783,18 +858,21 @@
 
             const words = currentUnitData.words || [];
             document.getElementById("current-course-meta").textContent =
-                `共 ${words.length} 個單字／片語・建議先看「單字卡」聽發音，再完成兩項練習收集 3 顆星！`;
+                `共 ${words.length} 個單字／片語・先看「單字卡」聽發音，再完成三項複習考收集 4 顆星！`;
 
             // Reset quiz order for the new unit
             defQuizOrder = words.map((_, i) => i);
             sentenceQuizOrder = words.map((_, i) => i);
+            listenQuizOrder = words.map((_, i) => i);
             defIsRetryRound = false;
             sentenceIsRetryRound = false;
+            listenIsRetryRound = false;
 
             renderUnitStarsStrip();
             renderStudyCards();
             renderDefQuiz();
             renderSentenceQuiz();
+            renderListenQuiz();
             renderDrawer();
             switchMode(currentMode, false);
         }
@@ -1001,7 +1079,7 @@
             }
 
             const flatUnits = getFlatUnits(selectedBook);
-            const bookMaxStars = flatUnits.length * 3;
+            const bookMaxStars = flatUnits.length * 4;
             const bookEarnedStars = flatUnits.reduce((acc, u) => acc + countUnitStars(selectedBook.id, u.id), 0);
             summaryEl.innerHTML = `
                 <span class="font-bold text-slate-600 truncate">${escapeHtml(selectedBook.subtitle || selectedBook.semester || "")}</span>
@@ -1013,7 +1091,7 @@
                 const isExpanded = expandedSectionIds.has(secKey);
                 const units = sec.units || [];
                 const secStars = units.reduce((acc, u) => acc + countUnitStars(selectedBook.id, u.id), 0);
-                const secMax = units.length * 3;
+                const secMax = units.length * 4;
                 const secComplete = secMax > 0 && secStars === secMax;
 
                 return `
@@ -1079,15 +1157,16 @@
 
         function renderMiniStars(p) {
             const s1 = p.study ? "⭐" : "☆";
-            const s2 = p.def === 2 ? "🌟" : (p.def === 1 ? "⭐" : "☆");
-            const s3 = p.sentence === 2 ? "🌟" : (p.sentence === 1 ? "⭐" : "☆");
-            return `${s1}${s2}${s3}`;
+            const s2 = p.listen === 2 ? "🌟" : (p.listen === 1 ? "⭐" : "☆");
+            const s3 = p.def === 2 ? "🌟" : (p.def === 1 ? "⭐" : "☆");
+            const s4 = p.sentence === 2 ? "🌟" : (p.sentence === 1 ? "⭐" : "☆");
+            return `${s1}${s2}${s3}${s4}`;
         }
 
         // ==================== MODE SWITCHER ====================
         function switchMode(mode, scrollTop = true) {
             currentMode = mode;
-            const views = ["study", "def-quiz", "sentence-quiz"];
+            const views = ["study", "def-quiz", "sentence-quiz", "listen-quiz"];
             views.forEach(v => {
                 document.getElementById(`view-${v}`).classList.toggle("hidden", v !== mode);
             });
@@ -1095,9 +1174,9 @@
             views.forEach(t => {
                 const btn = document.getElementById(`tab-${t}`);
                 if (t === mode) {
-                    btn.className = "px-2 sm:px-4 py-3 rounded-xl text-xs sm:text-sm font-extrabold transition flex items-center justify-center gap-1.5 bg-white text-brand-700 shadow-xs";
+                    btn.className = "px-2 sm:px-3 py-3 rounded-xl text-xs sm:text-sm font-extrabold transition flex items-center justify-center gap-1.5 bg-white text-brand-700 shadow-xs";
                 } else {
-                    btn.className = "px-2 sm:px-4 py-3 rounded-xl text-xs sm:text-sm font-extrabold transition flex items-center justify-center gap-1.5 text-slate-600 hover:text-slate-900";
+                    btn.className = "px-2 sm:px-3 py-3 rounded-xl text-xs sm:text-sm font-extrabold transition flex items-center justify-center gap-1.5 text-slate-600 hover:text-slate-900";
                 }
             });
 
@@ -1110,7 +1189,7 @@
         function toggleSpeechRate() {
             slowSpeech = !slowSpeech;
             const label = slowSpeech ? "🐢 語速：慢速清晰" : "🐢 語速：正常";
-            ["btn-speech-rate", "btn-speech-rate-def"].forEach(id => {
+            ["btn-speech-rate", "btn-speech-rate-def", "btn-speech-rate-listen"].forEach(id => {
                 const el = document.getElementById(id);
                 if (!el) return;
                 el.textContent = label;
@@ -1164,8 +1243,10 @@
                 if (p.study) totalStars += 1;
                 if (p.def > 0) totalStars += 1;
                 if (p.sentence > 0) totalStars += 1;
+                if (p.listen > 0) totalStars += 1;
                 if (p.def === 2) perfectStars += 1;
                 if (p.sentence === 2) perfectStars += 1;
+                if (p.listen === 2) perfectStars += 1;
             });
 
             let rankIdx = 0;
@@ -1211,12 +1292,13 @@
             strip.innerHTML = `
                 <span class="text-slate-500">本課集星</span>
                 <span class="text-sm tracking-tight">${renderMiniStars(p)}</span>
-                <span class="${count === 3 ? "text-emerald-600" : "text-amber-600"}">${count}/3</span>
+                <span class="${count === 4 ? "text-emerald-600" : "text-amber-600"}">${count}/4</span>
             `;
 
             document.getElementById("tab-star-study").textContent = p.study ? "⭐" : "";
             document.getElementById("tab-star-def").textContent = p.def === 2 ? "🌟" : (p.def === 1 ? "⭐" : "");
             document.getElementById("tab-star-sentence").textContent = p.sentence === 2 ? "🌟" : (p.sentence === 1 ? "⭐" : "");
+            document.getElementById("tab-star-listen").textContent = p.listen === 2 ? "🌟" : (p.listen === 1 ? "⭐" : "");
 
             // Update study CTA text if already earned
             const studyBtn = document.getElementById("btn-complete-study");
@@ -1224,12 +1306,12 @@
             const studySub = document.getElementById("study-complete-sub");
             if (p.study) {
                 studyTitle.textContent = "⭐ 本課預習星已入手！";
-                studySub.textContent = "隨時可以再複習，或直接前往練習一挑戰拼字！";
-                studyBtn.textContent = "前往練習一：英譯寫字 →";
+                studySub.textContent = "隨時可以再複習，或直接前往練習一挑戰聽寫！";
+                studyBtn.textContent = "前往練習一：聽寫測驗 →";
             } else {
                 studyTitle.textContent = "都看熟並聽過發音了嗎？";
-                studySub.textContent = "點擊按鈕收集第 1 顆 ⭐，馬上挑戰「英譯寫單字」！";
-                studyBtn.textContent = "⭐ 我預習完了！開始練習一 →";
+                studySub.textContent = "點擊按鈕收集第 1 顆 ⭐，馬上挑戰「聽寫測驗」！";
+                studyBtn.textContent = "⭐ 我預習完了！開始聽寫測驗 →";
             }
         }
 
@@ -1247,6 +1329,9 @@
                 upgraded = true;
             } else if (kind === "sentence" && level > existing.sentence) {
                 existing.sentence = level;
+                upgraded = true;
+            } else if (kind === "listen" && level > existing.listen) {
+                existing.listen = level;
                 upgraded = true;
             }
 
@@ -1401,7 +1486,7 @@
                 playChime("pop");
                 showToast("⭐ 太棒了！預習完成，獲得第 1 顆星星！");
             }
-            switchMode("def-quiz");
+            switchMode("listen-quiz");
         }
 
         function renderStudyCards() {
@@ -1627,7 +1712,119 @@
             updateQuizProgress("sentence");
         }
 
+        // ==================== VIEW 4: PRACTICE 3 (DICTATION / LISTEN & SPELL) ====================
+        function speakDictationWord(qNum, text, forceSlow = false) {
+            const btn = document.getElementById(`listen-speaker-${qNum}`);
+            if (btn) {
+                btn.classList.add("ring-4", "ring-sky-200", "scale-95");
+                setTimeout(() => btn.classList.remove("ring-4", "ring-sky-200", "scale-95"), 420);
+            }
+            if (forceSlow) {
+                if (!("speechSynthesis" in window)) {
+                    showToast("您的瀏覽器不支援語音朗讀功能。");
+                    return;
+                }
+                window.speechSynthesis.cancel();
+                const utterance = new SpeechSynthesisUtterance(String(text || "").replace(/\.\.\./g, " "));
+                utterance.lang = "en-US";
+                utterance.rate = 0.65;
+                window.speechSynthesis.speak(utterance);
+            } else {
+                speakText(text, 0.88);
+            }
+        }
+
+        function renderListenQuiz() {
+            const words = currentUnitData?.words || [];
+            const container = document.getElementById("listen-questions-container");
+            document.getElementById("listen-score-banner").classList.add("hidden");
+
+            container.innerHTML = listenQuizOrder.map((wordIdx, qNum) => {
+                const item = words[wordIdx];
+                if (!item) return "";
+                const spokenTarget = getExpectedAnswer(item, "listen");
+                const letterHint = buildLetterCountHint(spokenTarget);
+
+                return `
+                    <div id="listen-card-${qNum}" class="bg-white rounded-3xl p-5 sm:p-6 border-2 border-slate-200/80 shadow-2xs transition space-y-3.5">
+                        <div class="flex flex-wrap items-center gap-2">
+                            <span class="px-3 py-1 rounded-full bg-sky-100 text-sky-800 font-black text-xs">第 ${qNum + 1} 題</span>
+                            <span class="px-2.5 py-0.5 rounded-lg bg-slate-100 text-slate-600 font-bold text-xs">${escapeHtml(item.pos)}</span>
+                            <button type="button" onclick="speakDictationWord(${qNum}, '${escapeJs(spokenTarget)}', true)"
+                                class="px-3 py-1.5 rounded-xl bg-sky-50 hover:bg-sky-100 text-sky-700 font-extrabold text-xs transition">
+                                🐢 慢速再唸一次
+                            </button>
+                            <button type="button" onclick="toggleSingleHint('listen-zh-hint-${qNum}')"
+                                class="px-3 py-1.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-extrabold text-xs transition">
+                                🔍 中文提示
+                            </button>
+                            <button type="button" onclick="toggleSingleHint('listen-letter-hint-${qNum}')"
+                                class="px-3 py-1.5 rounded-xl bg-amber-50 hover:bg-amber-100 text-amber-800 font-extrabold text-xs transition">
+                                💡 字數提示
+                            </button>
+                        </div>
+
+                        <div class="flex flex-wrap gap-2">
+                            <p id="listen-zh-hint-${qNum}" class="hidden text-xs sm:text-sm font-bold text-slate-600 bg-slate-100 px-3 py-1.5 rounded-xl">
+                                中文意思：${escapeHtml(item.zh)}
+                            </p>
+                            <p id="listen-letter-hint-${qNum}" class="hidden text-xs sm:text-sm font-mono font-bold text-amber-800 bg-amber-50 border border-amber-200/70 px-3 py-1.5 rounded-xl">
+                                提示：${escapeHtml(letterHint)}
+                            </p>
+                        </div>
+
+                        <!-- Front Big Speaker Button + Large Apple Pencil Scribble Input Box -->
+                        <div class="space-y-2">
+                            <div class="flex items-center gap-3">
+                                <button type="button" id="listen-speaker-${qNum}"
+                                    onclick="speakDictationWord(${qNum}, '${escapeJs(spokenTarget)}', false)"
+                                    title="點擊聽發音"
+                                    aria-label="播放第 ${qNum + 1} 題單字發音"
+                                    class="w-[60px] h-[60px] sm:w-[66px] sm:h-[66px] rounded-2xl bg-sky-500 hover:bg-sky-600 active:scale-95 text-white text-2xl sm:text-3xl shadow-md flex items-center justify-center shrink-0 transition">
+                                    🔊
+                                </button>
+                                <div class="relative flex-1 flex items-center">
+                                    <input type="text" id="listen-input-${qNum}" data-word-idx="${wordIdx}"
+                                        inputmode="text" autocomplete="off" autocorrect="off" autocapitalize="none" spellcheck="false" enterkeyhint="next"
+                                        placeholder="點左邊喇叭聽發音，寫下聽到的單字..."
+                                        oninput="onQuizInput('listen', ${qNum})"
+                                        onkeydown="if(event.key==='Enter'){ event.preventDefault(); focusNextInput('listen-input-', ${qNum + 1}); }"
+                                        class="pencil-input w-full rounded-2xl border-2 border-slate-300/90 bg-slate-50/40 focus:bg-white pl-5 pr-14 py-3.5 font-extrabold text-slate-800 placeholder:text-slate-300 placeholder:font-semibold focus:outline-none focus:border-sky-500 focus:ring-4 focus:ring-sky-100 transition">
+                                    <button type="button" id="listen-clear-${qNum}" onclick="clearQuizInput('listen', ${qNum})" title="清除重寫"
+                                        class="hidden absolute right-3 w-9 h-9 rounded-xl bg-slate-200/80 hover:bg-slate-300 text-slate-600 font-extrabold text-sm flex items-center justify-center transition">
+                                        ✕
+                                    </button>
+                                </div>
+                            </div>
+                            <div id="listen-feedback-${qNum}" class="hidden text-sm font-extrabold px-1 flex flex-wrap items-center gap-2"></div>
+                        </div>
+                    </div>
+                `;
+            }).join("");
+
+            updateQuizProgress("listen");
+        }
+
         // ==================== INPUT HELPERS & PROGRESS ====================
+        function getQuizOrder(type) {
+            if (type === "def") return defQuizOrder;
+            if (type === "sentence") return sentenceQuizOrder;
+            return listenQuizOrder;
+        }
+
+        function getQuizIsRetry(type) {
+            if (type === "def") return defIsRetryRound;
+            if (type === "sentence") return sentenceIsRetryRound;
+            return listenIsRetryRound;
+        }
+
+        function getExpectedAnswer(item, type) {
+            if ((type === "sentence" || type === "listen") && item.answerOverride) {
+                return item.answerOverride;
+            }
+            return item.word;
+        }
+
         function onQuizInput(type, qNum) {
             const inputEl = document.getElementById(`${type}-input-${qNum}`);
             const clearBtn = document.getElementById(`${type}-clear-${qNum}`);
@@ -1646,7 +1843,7 @@
         }
 
         function updateQuizProgress(type) {
-            const order = type === "def" ? defQuizOrder : sentenceQuizOrder;
+            const order = getQuizOrder(type);
             const total = order.length;
             let filled = 0;
             order.forEach((_, qNum) => {
@@ -1673,13 +1870,13 @@
         function isAnswerMatch(userValRaw, item, type) {
             const userVal = normalizeAnswer(userValRaw);
             if (!userVal) return false;
-            const expected = type === "sentence" && item.answerOverride ? item.answerOverride : item.word;
+            const expected = getExpectedAnswer(item, type);
             const candidates = [expected, ...(item.acceptedAnswers || [])];
             return candidates.some(ans => normalizeAnswer(ans) === userVal);
         }
 
         function requestGradeQuiz(type) {
-            const order = type === "def" ? defQuizOrder : sentenceQuizOrder;
+            const order = getQuizOrder(type);
             let emptyCount = 0;
             let firstEmptyIdx = -1;
             order.forEach((_, qNum) => {
@@ -1716,8 +1913,8 @@
 
         function gradeQuiz(type) {
             const words = currentUnitData?.words || [];
-            const order = type === "def" ? defQuizOrder : sentenceQuizOrder;
-            const isRetry = type === "def" ? defIsRetryRound : sentenceIsRetryRound;
+            const order = getQuizOrder(type);
+            const isRetry = getQuizIsRetry(type);
             let correctCount = 0;
 
             order.forEach((wordIdx, qNum) => {
@@ -1727,7 +1924,7 @@
                 const fbEl = document.getElementById(`${type}-feedback-${qNum}`);
                 if (!inputEl || !item) return;
 
-                const expected = type === "sentence" && item.answerOverride ? item.answerOverride : item.word;
+                const expected = getExpectedAnswer(item, type);
                 const isCorrect = isAnswerMatch(inputEl.value, item, type);
 
                 fbEl.classList.remove("hidden");
@@ -1766,7 +1963,7 @@
             banner.classList.remove("hidden");
             scoreText.textContent = `答對 ${correctCount} / ${total} 題！（${scorePct} 分）`;
 
-            const starKind = type === "def" ? "def" : "sentence";
+            const starKind = type;
             if (correctCount === total) {
                 const level = isRetry ? 1 : 2;
                 awardUnitStar(starKind, level);
@@ -1798,7 +1995,7 @@
 
         function retryMissed(type) {
             const words = currentUnitData?.words || [];
-            const order = type === "def" ? defQuizOrder : sentenceQuizOrder;
+            const order = getQuizOrder(type);
             const missedIndices = [];
 
             order.forEach((wordIdx, qNum) => {
@@ -1815,10 +2012,14 @@
                 defQuizOrder = missedIndices;
                 defIsRetryRound = true;
                 renderDefQuiz();
-            } else {
+            } else if (type === "sentence") {
                 sentenceQuizOrder = missedIndices;
                 sentenceIsRetryRound = true;
                 renderSentenceQuiz();
+            } else {
+                listenQuizOrder = missedIndices;
+                listenIsRetryRound = true;
+                renderListenQuiz();
             }
             showToast(`💪 已篩選出 ${missedIndices.length} 題錯題，把它們收服就過關！`);
             window.scrollTo({ top: 0, behavior: "smooth" });
@@ -1835,10 +2036,14 @@
                 defQuizOrder = arr;
                 defIsRetryRound = false;
                 renderDefQuiz();
-            } else {
+            } else if (type === "sentence") {
                 sentenceQuizOrder = arr;
                 sentenceIsRetryRound = false;
                 renderSentenceQuiz();
+            } else {
+                listenQuizOrder = arr;
+                listenIsRetryRound = false;
+                renderListenQuiz();
             }
         }
 
@@ -1849,10 +2054,14 @@
                 defQuizOrder = arr;
                 defIsRetryRound = false;
                 renderDefQuiz();
-            } else {
+            } else if (type === "sentence") {
                 sentenceQuizOrder = arr;
                 sentenceIsRetryRound = false;
                 renderSentenceQuiz();
+            } else {
+                listenQuizOrder = arr;
+                listenIsRetryRound = false;
+                renderListenQuiz();
             }
         }
 
@@ -1882,7 +2091,7 @@
             document.getElementById("app-status-body").textContent = body;
             document.getElementById("app-status-banner").classList.remove("hidden");
             document.getElementById("unit-header-card").classList.add("hidden");
-            ["study", "def-quiz", "sentence-quiz"].forEach(v => {
+            ["study", "def-quiz", "sentence-quiz", "listen-quiz"].forEach(v => {
                 document.getElementById(`view-${v}`).classList.add("hidden");
             });
         }
