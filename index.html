@@ -1402,14 +1402,17 @@
             return (p.study ? 1 : 0) + (p.def > 0 ? 1 : 0) + (p.sentence > 0 ? 1 : 0) + (p.listen > 0 ? 1 : 0);
         }
 
+        function hasDistinctUnitTitle(meta) {
+            if (!meta) return false;
+            const badge = String(meta.badge || meta.id || "").trim();
+            const title = String(meta.title || "").trim();
+            return Boolean(title && title.toUpperCase() !== badge.toUpperCase());
+        }
+
         function formatUnitDisplayTitle(meta) {
             if (!meta) return "";
             const badge = String(meta.badge || meta.id || "").trim();
-            const title = String(meta.title || "").trim();
-            if (!title || title.toUpperCase() === badge.toUpperCase()) {
-                return `單元 ${badge}`;
-            }
-            return title;
+            return hasDistinctUnitTitle(meta) ? String(meta.title).trim() : `單元 ${badge}`;
         }
 
         // ==================== SELECT & LOAD UNIT ====================
@@ -1432,7 +1435,9 @@
             document.getElementById("header-unit-pill").textContent = meta.badge;
             document.getElementById("current-book-label").textContent = book.title;
             document.getElementById("current-section-label").textContent = meta.sectionTitle;
-            document.getElementById("current-course-badge").textContent = meta.badge;
+            const badgeEl = document.getElementById("current-course-badge");
+            badgeEl.textContent = meta.badge;
+            badgeEl.classList.toggle("hidden", !hasDistinctUnitTitle(meta));
             document.getElementById("current-course-title").textContent = formatUnitDisplayTitle(meta);
             updateAdjacentButtons();
             updatePinnedUI();
@@ -1736,14 +1741,15 @@
                                             isCurrent ? "bg-brand-50/90" : "hover:bg-slate-50"
                                         }">
                                         <div class="flex items-center gap-2.5 min-w-0">
-                                            <span class="px-2 py-0.5 rounded-lg text-[11px] font-black shrink-0 ${
+                                            <span class="px-2.5 py-1 rounded-lg text-xs font-black shrink-0 ${
                                                 isCurrent ? "bg-brand-600 text-white" : "bg-slate-100 text-slate-700"
                                             }">${escapeHtml(u.badge)}</span>
                                             <div class="min-w-0">
-                                                <div class="text-xs sm:text-sm font-extrabold ${isCurrent ? "text-brand-700" : "text-slate-800"} truncate">
-                                                    ${escapeHtml(formatUnitDisplayTitle(u))}
-                                                </div>
-                                                <div class="text-[11px] text-slate-400 font-medium">${u.wordCount} 個單字</div>
+                                                ${hasDistinctUnitTitle(u)
+                                                    ? `<div class="text-xs sm:text-sm font-extrabold ${isCurrent ? "text-brand-700" : "text-slate-800"} truncate">${escapeHtml(u.title)}</div>
+                                                       <div class="text-[11px] text-slate-400 font-medium">${u.wordCount} 個單字</div>`
+                                                    : `<div class="text-xs font-bold ${isCurrent ? "text-brand-700" : "text-slate-500"}">${u.wordCount} 個單字</div>`
+                                                }
                                             </div>
                                         </div>
 
