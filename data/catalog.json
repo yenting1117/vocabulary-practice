@@ -7,7 +7,9 @@
       "title": "To The Top Beginners",
       "subtitle": "基礎英文單字課本 · Module 1–8",
       "semester": "主教材",
-      "for": ["victoria"],
+      "for": [
+        "victoria"
+      ],
       "archived": false,
       "defaultUnitId": "5a",
       "sections": [
@@ -18,35 +20,35 @@
             {
               "id": "1a",
               "badge": "1A",
-              "title": "1a. Students from around the world",
+              "title": "1A",
               "wordCount": 26,
               "file": "data/to-the-top-beginners/1a.json"
             },
             {
               "id": "1b",
               "badge": "1B",
-              "title": "1b. First day at school",
+              "title": "1B",
               "wordCount": 11,
               "file": "data/to-the-top-beginners/1b.json"
             },
             {
               "id": "1c",
               "badge": "1C",
-              "title": "1c. What's your favorite subject?",
+              "title": "1C",
               "wordCount": 10,
               "file": "data/to-the-top-beginners/1c.json"
             },
             {
               "id": "1d",
               "badge": "1D",
-              "title": "1d. What time is it?",
+              "title": "1D",
               "wordCount": 10,
               "file": "data/to-the-top-beginners/1d.json"
             },
             {
               "id": "1-top",
               "badge": "1 TOP",
-              "title": "1 Top: School Sports",
+              "title": "1 TOP",
               "wordCount": 12,
               "file": "data/to-the-top-beginners/1-top.json"
             }
@@ -59,35 +61,35 @@
             {
               "id": "2a",
               "badge": "2A",
-              "title": "2a. My Family",
+              "title": "2A",
               "wordCount": 12,
               "file": "data/to-the-top-beginners/2a.json"
             },
             {
               "id": "2b",
               "badge": "2B",
-              "title": "2b. Famous People",
+              "title": "2B",
               "wordCount": 10,
               "file": "data/to-the-top-beginners/2b.json"
             },
             {
               "id": "2c",
               "badge": "2C",
-              "title": "2c. My things",
+              "title": "2C",
               "wordCount": 16,
               "file": "data/to-the-top-beginners/2c.json"
             },
             {
               "id": "2d",
               "badge": "2D",
-              "title": "2d. People and animals",
+              "title": "2D",
               "wordCount": 12,
               "file": "data/to-the-top-beginners/2d.json"
             },
             {
               "id": "2-top",
               "badge": "2 TOP",
-              "title": "2 Top: My best friend",
+              "title": "2 TOP",
               "wordCount": 10,
               "file": "data/to-the-top-beginners/2-top.json"
             }
@@ -100,35 +102,35 @@
             {
               "id": "3a",
               "badge": "3A",
-              "title": "3a. After School",
+              "title": "3A",
               "wordCount": 12,
               "file": "data/to-the-top-beginners/3a.json"
             },
             {
               "id": "3b",
               "badge": "3B",
-              "title": "3b. Do you go to the movies?",
+              "title": "3B",
               "wordCount": 11,
               "file": "data/to-the-top-beginners/3b.json"
             },
             {
               "id": "3c",
               "badge": "3C",
-              "title": "3c. Do you enjoy listening to music?",
+              "title": "3C",
               "wordCount": 12,
               "file": "data/to-the-top-beginners/3c.json"
             },
             {
               "id": "3d",
               "badge": "3D",
-              "title": "3d. Daily Routine",
+              "title": "3D",
               "wordCount": 12,
               "file": "data/to-the-top-beginners/3d.json"
             },
             {
               "id": "3-top",
               "badge": "3 TOP",
-              "title": "3 Top: In my spare time",
+              "title": "3 TOP",
               "wordCount": 10,
               "file": "data/to-the-top-beginners/3-top.json"
             }
@@ -141,35 +143,35 @@
             {
               "id": "4a",
               "badge": "4A",
-              "title": "4a. Moving house",
+              "title": "4A",
               "wordCount": 12,
               "file": "data/to-the-top-beginners/4a.json"
             },
             {
               "id": "4b",
               "badge": "4B",
-              "title": "4b. My neighborhood",
+              "title": "4B",
               "wordCount": 12,
               "file": "data/to-the-top-beginners/4b.json"
             },
             {
               "id": "4c",
               "badge": "4C",
-              "title": "4c. Around Town",
+              "title": "4C",
               "wordCount": 10,
               "file": "data/to-the-top-beginners/4c.json"
             },
             {
               "id": "4d",
               "badge": "4D",
-              "title": "4d. Famous Places",
+              "title": "4D",
               "wordCount": 10,
               "file": "data/to-the-top-beginners/4d.json"
             },
             {
               "id": "4-top",
               "badge": "4 TOP",
-              "title": "4 Top: Around the House & City",
+              "title": "4 TOP",
               "wordCount": 10,
               "file": "data/to-the-top-beginners/4-top.json"
             }
@@ -182,35 +184,35 @@
             {
               "id": "5a",
               "badge": "5A",
-              "title": "5a. Food & Ingredients",
+              "title": "5A",
               "wordCount": 10,
               "file": "data/to-the-top-beginners/5a.json"
             },
             {
               "id": "5b",
               "badge": "5B",
-              "title": "5b. Meals & Drinks",
+              "title": "5B",
               "wordCount": 10,
               "file": "data/to-the-top-beginners/5b.json"
             },
             {
               "id": "5c",
               "badge": "5C",
-              "title": "5c. Eating Habits & Containers",
+              "title": "5C",
               "wordCount": 10,
               "file": "data/to-the-top-beginners/5c.json"
             },
             {
               "id": "5d",
               "badge": "5D",
-              "title": "5d. Tastes & Special Foods",
+              "title": "5D",
               "wordCount": 10,
               "file": "data/to-the-top-beginners/5d.json"
             },
             {
               "id": "5-top",
               "badge": "5 TOP",
-              "title": "5 Top: Ordering Food",
+              "title": "5 TOP",
               "wordCount": 10,
               "file": "data/to-the-top-beginners/5-top.json"
             }
@@ -223,35 +225,35 @@
             {
               "id": "6a",
               "badge": "6A",
-              "title": "6a. Special Days & Dates",
+              "title": "6A",
               "wordCount": 10,
               "file": "data/to-the-top-beginners/6a.json"
             },
             {
               "id": "6b",
               "badge": "6B",
-              "title": "6b. Clothes & Costumes",
+              "title": "6B",
               "wordCount": 10,
               "file": "data/to-the-top-beginners/6b.json"
             },
             {
               "id": "6c",
               "badge": "6C",
-              "title": "6c. Holidays & Festivals",
+              "title": "6C",
               "wordCount": 10,
               "file": "data/to-the-top-beginners/6c.json"
             },
             {
               "id": "6d",
               "badge": "6D",
-              "title": "6d. Jobs & Helping Others",
+              "title": "6D",
               "wordCount": 10,
               "file": "data/to-the-top-beginners/6d.json"
             },
             {
               "id": "6-top",
               "badge": "6 TOP",
-              "title": "6 Top: Seasons & Weather",
+              "title": "6 TOP",
               "wordCount": 10,
               "file": "data/to-the-top-beginners/6-top.json"
             }
@@ -264,35 +266,35 @@
             {
               "id": "7a",
               "badge": "7A",
-              "title": "7a. Nature & Holidays",
+              "title": "7A",
               "wordCount": 10,
               "file": "data/to-the-top-beginners/7a.json"
             },
             {
               "id": "7b",
               "badge": "7B",
-              "title": "7b. Trips & Adventures",
+              "title": "7B",
               "wordCount": 10,
               "file": "data/to-the-top-beginners/7b.json"
             },
             {
               "id": "7c",
               "badge": "7C",
-              "title": "7c. Winter & Emergencies",
+              "title": "7C",
               "wordCount": 10,
               "file": "data/to-the-top-beginners/7c.json"
             },
             {
               "id": "7d",
               "badge": "7D",
-              "title": "7d. Seaside & The Past",
+              "title": "7D",
               "wordCount": 10,
               "file": "data/to-the-top-beginners/7d.json"
             },
             {
               "id": "7-top",
               "badge": "7 TOP",
-              "title": "7 Top: Camping Adventure",
+              "title": "7 TOP",
               "wordCount": 10,
               "file": "data/to-the-top-beginners/7-top.json"
             }
@@ -305,35 +307,35 @@
             {
               "id": "8a",
               "badge": "8A",
-              "title": "8a. Traveling in Europe",
+              "title": "8A",
               "wordCount": 10,
               "file": "data/to-the-top-beginners/8a.json"
             },
             {
               "id": "8b",
               "badge": "8B",
-              "title": "8b. Continents & Directions",
+              "title": "8B",
               "wordCount": 10,
               "file": "data/to-the-top-beginners/8b.json"
             },
             {
               "id": "8c",
               "badge": "8C",
-              "title": "8c. Oceania & New Zealand",
+              "title": "8C",
               "wordCount": 10,
               "file": "data/to-the-top-beginners/8c.json"
             },
             {
               "id": "8d",
               "badge": "8D",
-              "title": "8d. South America & Rainforests",
+              "title": "8D",
               "wordCount": 10,
               "file": "data/to-the-top-beginners/8d.json"
             },
             {
               "id": "8-top",
               "badge": "8 TOP",
-              "title": "8 Top: Exploring Africa",
+              "title": "8 TOP",
               "wordCount": 10,
               "file": "data/to-the-top-beginners/8-top.json"
             }

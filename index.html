@@ -1402,6 +1402,16 @@
             return (p.study ? 1 : 0) + (p.def > 0 ? 1 : 0) + (p.sentence > 0 ? 1 : 0) + (p.listen > 0 ? 1 : 0);
         }
 
+        function formatUnitDisplayTitle(meta) {
+            if (!meta) return "";
+            const badge = String(meta.badge || meta.id || "").trim();
+            const title = String(meta.title || "").trim();
+            if (!title || title.toUpperCase() === badge.toUpperCase()) {
+                return `單元 ${badge}`;
+            }
+            return title;
+        }
+
         // ==================== SELECT & LOAD UNIT ====================
         async function selectUnit(bookId, unitId) {
             const book = findBook(bookId);
@@ -1423,7 +1433,7 @@
             document.getElementById("current-book-label").textContent = book.title;
             document.getElementById("current-section-label").textContent = meta.sectionTitle;
             document.getElementById("current-course-badge").textContent = meta.badge;
-            document.getElementById("current-course-title").textContent = meta.title;
+            document.getElementById("current-course-title").textContent = formatUnitDisplayTitle(meta);
             updateAdjacentButtons();
             updatePinnedUI();
 
@@ -1548,7 +1558,7 @@
 
             if (pinnedMeta && !isCurrentPinned) {
                 document.getElementById("pinned-return-text").textContent =
-                    `本週進度：${pinnedMeta.badge} · ${pinnedMeta.title}`;
+                    `本週進度：${formatUnitDisplayTitle(pinnedMeta)}`;
                 returnBar.classList.remove("hidden");
             } else {
                 returnBar.classList.add("hidden");
@@ -1619,7 +1629,7 @@
                         class="w-full text-left p-3 rounded-2xl bg-amber-50 hover:bg-amber-100 border border-amber-200 flex items-center justify-between gap-2 transition">
                         <div class="min-w-0">
                             <div class="text-[11px] font-extrabold text-amber-700">📌 本週重點進度</div>
-                            <div class="text-sm font-black text-slate-800 truncate">${escapeHtml(pinnedMeta.title)}</div>
+                            <div class="text-sm font-black text-slate-800 truncate">${escapeHtml(formatUnitDisplayTitle(pinnedMeta))}</div>
                             <div class="text-[11px] text-slate-500 truncate">${escapeHtml(pinnedBook?.title || "")}</div>
                         </div>
                         <span class="px-2.5 py-1 rounded-xl bg-amber-500 text-white text-xs font-extrabold shrink-0">前往 →</span>
@@ -1731,7 +1741,7 @@
                                             }">${escapeHtml(u.badge)}</span>
                                             <div class="min-w-0">
                                                 <div class="text-xs sm:text-sm font-extrabold ${isCurrent ? "text-brand-700" : "text-slate-800"} truncate">
-                                                    ${escapeHtml(u.title)}
+                                                    ${escapeHtml(formatUnitDisplayTitle(u))}
                                                 </div>
                                                 <div class="text-[11px] text-slate-400 font-medium">${u.wordCount} 個單字</div>
                                             </div>

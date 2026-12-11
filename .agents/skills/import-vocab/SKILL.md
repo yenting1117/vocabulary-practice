@@ -72,13 +72,14 @@ Before writing files (or right before finalizing a large multi-page batch), pres
 - `<section-id>`: lowercase kebab-case, e.g. `module-1`, `unit-1`, `midterm-1`.
 - `<unit-slug>`: lowercase kebab-case, e.g. `1a`, `1-top`, `week-01`.
 - `badge`: short uppercase display pill, e.g. `1A`, `1 TOP`, `W1`.
+- `title`: **Do NOT copy copyrighted textbook lesson titles** into the repo — simply set `title` equal to `badge` (e.g. `"1A"`, `"1B"`, `"1 TOP"`). The web app automatically formats it cleanly as `單元 1A`.
 
 #### Unit file schema (`data/<book-slug>/<unit-slug>.json`)
 ```json
 {
   "id": "1a",
   "badge": "1A",
-  "title": "1a. Unit Title Here",
+  "title": "1A",
   "bookId": "to-the-top-1",
   "sectionId": "module-1",
   "words": [
@@ -113,7 +114,7 @@ Add or update the book inside `books[]`, ensuring `wordCount` matches `words.len
         {
           "id": "1a",
           "badge": "1A",
-          "title": "1a. Unit Title Here",
+          "title": "1A",
           "wordCount": 12,
           "file": "data/to-the-top-1/1a.json"
         }
