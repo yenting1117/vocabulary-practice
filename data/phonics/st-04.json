@@ -1,0 +1,44 @@
+{
+  "id": "st-04",
+  "badge": "#4",
+  "title": "#4",
+  "bookId": "phonics",
+  "sectionId": "long-i",
+  "words": [
+    {
+      "word": "five",
+      "pos": "num.",
+      "enDef": "The number 5, coming right after four.",
+      "zh": "五",
+      "sentence": "I have five fingers on each hand."
+    },
+    {
+      "word": "hive",
+      "pos": "n.",
+      "enDef": "The cozy home where honeybees live and make honey.",
+      "zh": "蜂窩／蜂巢",
+      "sentence": "Bees live in the hive."
+    },
+    {
+      "word": "dive",
+      "pos": "v.",
+      "enDef": "To jump headfirst into a pool or the sea.",
+      "zh": "跳水／潛水",
+      "sentence": "It's fun to dive into the water."
+    },
+    {
+      "word": "like",
+      "pos": "v.",
+      "enDef": "To enjoy something or think it is nice.",
+      "zh": "喜歡",
+      "sentence": "I like to eat cheese."
+    },
+    {
+      "word": "bike",
+      "pos": "n.",
+      "enDef": "A two-wheeled vehicle you pedal with your feet; a bicycle.",
+      "zh": "腳踏車",
+      "sentence": "I can ride a bike."
+    }
+  ]
+}

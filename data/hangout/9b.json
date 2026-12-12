@@ -1,0 +1,84 @@
+{
+  "id": "9b",
+  "badge": "9B",
+  "title": "9B",
+  "bookId": "hangout",
+  "sectionId": "unit-9",
+  "words": [
+    {
+      "word": "airport",
+      "pos": "n.",
+      "enDef": "A large place where airplanes take off and land for travelers.",
+      "zh": "機場",
+      "sentence": "We need to bring our passport when we go to the airport."
+    },
+    {
+      "word": "hospital",
+      "pos": "n.",
+      "enDef": "A building where doctors and nurses care for sick or hurt people.",
+      "zh": "醫院",
+      "sentence": "If you don't feel well, you can go to the hospital."
+    },
+    {
+      "word": "restaurant",
+      "pos": "n.",
+      "enDef": "A place where you sit at a table and order cooked meals.",
+      "zh": "餐廳",
+      "sentence": "The waiter works at the restaurant."
+    },
+    {
+      "word": "flower shop",
+      "pos": "n.",
+      "enDef": "A pretty store where people buy fresh bouquets and plants.",
+      "zh": "花店",
+      "sentence": "You can buy flowers at the flower shop."
+    },
+    {
+      "word": "theater",
+      "pos": "n.",
+      "enDef": "A large room with a stage or screen for watching plays or movies.",
+      "zh": "劇院／電影院",
+      "sentence": "There is a stage in the theater."
+    },
+    {
+      "word": "vegetable",
+      "pos": "n.",
+      "enDef": "A healthy plant food like carrots, broccoli, or spinach.",
+      "zh": "蔬菜",
+      "sentence": "We eat vegetables and fruit to stay healthy.",
+      "answerOverride": "vegetables",
+      "acceptedAnswers": [
+        "vegetable",
+        "vegetables"
+      ]
+    },
+    {
+      "word": "grocery store",
+      "pos": "n.",
+      "enDef": "A shop where people buy everyday food and kitchen items.",
+      "zh": "雜貨店／生鮮超市",
+      "sentence": "We can buy food at the grocery store."
+    },
+    {
+      "word": "building",
+      "pos": "n.",
+      "enDef": "A structure with walls and a roof, like a tower, school, or house.",
+      "zh": "建築物／大樓",
+      "sentence": "Taipei 101 is a tall building."
+    },
+    {
+      "word": "spoon",
+      "pos": "n.",
+      "enDef": "A small round utensil with a handle used to eat soup or ice cream.",
+      "zh": "湯匙",
+      "sentence": "I use a spoon to eat."
+    },
+    {
+      "word": "slide",
+      "pos": "n.",
+      "enDef": "A smooth sloped playground toy that kids sit on and glide down.",
+      "zh": "溜滑梯",
+      "sentence": "There is a slide at the park."
+    }
+  ]
+}

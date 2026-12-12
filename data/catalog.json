@@ -342,6 +342,488 @@
           ]
         }
       ]
+    },
+    {
+      "id": "hangout",
+      "title": "Hang Out",
+      "subtitle": "Amelia 單字本 · Unit 1–10",
+      "semester": "Amelia 教材",
+      "for": [
+        "amelia"
+      ],
+      "archived": false,
+      "defaultUnitId": "1a",
+      "sections": [
+        {
+          "id": "unit-1",
+          "title": "Unit 1",
+          "units": [
+            {
+              "id": "1a",
+              "badge": "1A",
+              "title": "1A",
+              "wordCount": 10,
+              "file": "data/hangout/1a.json"
+            },
+            {
+              "id": "1b",
+              "badge": "1B",
+              "title": "1B",
+              "wordCount": 10,
+              "file": "data/hangout/1b.json"
+            }
+          ]
+        },
+        {
+          "id": "unit-2",
+          "title": "Unit 2",
+          "units": [
+            {
+              "id": "2a",
+              "badge": "2A",
+              "title": "2A",
+              "wordCount": 10,
+              "file": "data/hangout/2a.json"
+            },
+            {
+              "id": "2b",
+              "badge": "2B",
+              "title": "2B",
+              "wordCount": 10,
+              "file": "data/hangout/2b.json"
+            }
+          ]
+        },
+        {
+          "id": "unit-3",
+          "title": "Unit 3",
+          "units": [
+            {
+              "id": "3a",
+              "badge": "3A",
+              "title": "3A",
+              "wordCount": 10,
+              "file": "data/hangout/3a.json"
+            },
+            {
+              "id": "3b",
+              "badge": "3B",
+              "title": "3B",
+              "wordCount": 10,
+              "file": "data/hangout/3b.json"
+            }
+          ]
+        },
+        {
+          "id": "unit-4",
+          "title": "Unit 4",
+          "units": [
+            {
+              "id": "4a",
+              "badge": "4A",
+              "title": "4A",
+              "wordCount": 10,
+              "file": "data/hangout/4a.json"
+            },
+            {
+              "id": "4b",
+              "badge": "4B",
+              "title": "4B",
+              "wordCount": 10,
+              "file": "data/hangout/4b.json"
+            }
+          ]
+        },
+        {
+          "id": "unit-5",
+          "title": "Unit 5",
+          "units": [
+            {
+              "id": "5a",
+              "badge": "5A",
+              "title": "5A",
+              "wordCount": 10,
+              "file": "data/hangout/5a.json"
+            },
+            {
+              "id": "5b",
+              "badge": "5B",
+              "title": "5B",
+              "wordCount": 10,
+              "file": "data/hangout/5b.json"
+            }
+          ]
+        },
+        {
+          "id": "unit-6",
+          "title": "Unit 6",
+          "units": [
+            {
+              "id": "6a",
+              "badge": "6A",
+              "title": "6A",
+              "wordCount": 10,
+              "file": "data/hangout/6a.json"
+            },
+            {
+              "id": "6b",
+              "badge": "6B",
+              "title": "6B",
+              "wordCount": 10,
+              "file": "data/hangout/6b.json"
+            }
+          ]
+        },
+        {
+          "id": "unit-7",
+          "title": "Unit 7",
+          "units": [
+            {
+              "id": "7a",
+              "badge": "7A",
+              "title": "7A",
+              "wordCount": 10,
+              "file": "data/hangout/7a.json"
+            },
+            {
+              "id": "7b",
+              "badge": "7B",
+              "title": "7B",
+              "wordCount": 10,
+              "file": "data/hangout/7b.json"
+            }
+          ]
+        },
+        {
+          "id": "unit-8",
+          "title": "Unit 8",
+          "units": [
+            {
+              "id": "8a",
+              "badge": "8A",
+              "title": "8A",
+              "wordCount": 10,
+              "file": "data/hangout/8a.json"
+            },
+            {
+              "id": "8b",
+              "badge": "8B",
+              "title": "8B",
+              "wordCount": 10,
+              "file": "data/hangout/8b.json"
+            }
+          ]
+        },
+        {
+          "id": "unit-9",
+          "title": "Unit 9",
+          "units": [
+            {
+              "id": "9a",
+              "badge": "9A",
+              "title": "9A",
+              "wordCount": 10,
+              "file": "data/hangout/9a.json"
+            },
+            {
+              "id": "9b",
+              "badge": "9B",
+              "title": "9B",
+              "wordCount": 10,
+              "file": "data/hangout/9b.json"
+            }
+          ]
+        },
+        {
+          "id": "unit-10",
+          "title": "Unit 10",
+          "units": [
+            {
+              "id": "10a",
+              "badge": "10A",
+              "title": "10A",
+              "wordCount": 10,
+              "file": "data/hangout/10a.json"
+            },
+            {
+              "id": "10b",
+              "badge": "10B",
+              "title": "10B",
+              "wordCount": 10,
+              "file": "data/hangout/10b.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phonics",
+      "title": "Phonics",
+      "subtitle": "Amelia 自然發音拼字 · #1–#28",
+      "semester": "Amelia 教材",
+      "for": [
+        "amelia"
+      ],
+      "archived": false,
+      "defaultUnitId": "st-01",
+      "sections": [
+        {
+          "id": "long-a",
+          "title": "Long Vowel A (#1–#3)",
+          "units": [
+            {
+              "id": "st-01",
+              "badge": "#1",
+              "title": "#1",
+              "wordCount": 5,
+              "file": "data/phonics/st-01.json"
+            },
+            {
+              "id": "st-02",
+              "badge": "#2",
+              "title": "#2",
+              "wordCount": 5,
+              "file": "data/phonics/st-02.json"
+            },
+            {
+              "id": "st-03",
+              "badge": "#3",
+              "title": "#3",
+              "wordCount": 5,
+              "file": "data/phonics/st-03.json"
+            }
+          ]
+        },
+        {
+          "id": "long-i",
+          "title": "Long Vowel I (#4–#6)",
+          "units": [
+            {
+              "id": "st-04",
+              "badge": "#4",
+              "title": "#4",
+              "wordCount": 5,
+              "file": "data/phonics/st-04.json"
+            },
+            {
+              "id": "st-05",
+              "badge": "#5",
+              "title": "#5",
+              "wordCount": 5,
+              "file": "data/phonics/st-05.json"
+            },
+            {
+              "id": "st-06",
+              "badge": "#6",
+              "title": "#6",
+              "wordCount": 5,
+              "file": "data/phonics/st-06.json"
+            }
+          ]
+        },
+        {
+          "id": "long-o",
+          "title": "Long Vowel O (#7–#9)",
+          "units": [
+            {
+              "id": "st-07",
+              "badge": "#7",
+              "title": "#7",
+              "wordCount": 5,
+              "file": "data/phonics/st-07.json"
+            },
+            {
+              "id": "st-08",
+              "badge": "#8",
+              "title": "#8",
+              "wordCount": 5,
+              "file": "data/phonics/st-08.json"
+            },
+            {
+              "id": "st-09",
+              "badge": "#9",
+              "title": "#9",
+              "wordCount": 5,
+              "file": "data/phonics/st-09.json"
+            }
+          ]
+        },
+        {
+          "id": "review-aio",
+          "title": "Long A/I/O Review (#10)",
+          "units": [
+            {
+              "id": "st-10",
+              "badge": "#10",
+              "title": "#10",
+              "wordCount": 5,
+              "file": "data/phonics/st-10.json"
+            }
+          ]
+        },
+        {
+          "id": "long-u",
+          "title": "Long Vowel U (#11–#13)",
+          "units": [
+            {
+              "id": "st-11",
+              "badge": "#11",
+              "title": "#11",
+              "wordCount": 5,
+              "file": "data/phonics/st-11.json"
+            },
+            {
+              "id": "st-12",
+              "badge": "#12",
+              "title": "#12",
+              "wordCount": 5,
+              "file": "data/phonics/st-12.json"
+            },
+            {
+              "id": "st-13",
+              "badge": "#13",
+              "title": "#13",
+              "wordCount": 5,
+              "file": "data/phonics/st-13.json"
+            }
+          ]
+        },
+        {
+          "id": "long-e",
+          "title": "Long Vowel E (#14–#16)",
+          "units": [
+            {
+              "id": "st-14",
+              "badge": "#14",
+              "title": "#14",
+              "wordCount": 5,
+              "file": "data/phonics/st-14.json"
+            },
+            {
+              "id": "st-15",
+              "badge": "#15",
+              "title": "#15",
+              "wordCount": 5,
+              "file": "data/phonics/st-15.json"
+            },
+            {
+              "id": "st-16",
+              "badge": "#16",
+              "title": "#16",
+              "wordCount": 5,
+              "file": "data/phonics/st-16.json"
+            }
+          ]
+        },
+        {
+          "id": "y-long-ei",
+          "title": "Y as Long E/I (#17–#18)",
+          "units": [
+            {
+              "id": "st-17",
+              "badge": "#17",
+              "title": "#17",
+              "wordCount": 5,
+              "file": "data/phonics/st-17.json"
+            },
+            {
+              "id": "st-18",
+              "badge": "#18",
+              "title": "#18",
+              "wordCount": 5,
+              "file": "data/phonics/st-18.json"
+            }
+          ]
+        },
+        {
+          "id": "blends",
+          "title": "Blends (#19–#22)",
+          "units": [
+            {
+              "id": "st-19",
+              "badge": "#19",
+              "title": "#19",
+              "wordCount": 5,
+              "file": "data/phonics/st-19.json"
+            },
+            {
+              "id": "st-20",
+              "badge": "#20",
+              "title": "#20",
+              "wordCount": 5,
+              "file": "data/phonics/st-20.json"
+            },
+            {
+              "id": "st-21",
+              "badge": "#21",
+              "title": "#21",
+              "wordCount": 5,
+              "file": "data/phonics/st-21.json"
+            },
+            {
+              "id": "st-22",
+              "badge": "#22",
+              "title": "#22",
+              "wordCount": 5,
+              "file": "data/phonics/st-22.json"
+            }
+          ]
+        },
+        {
+          "id": "digraphs",
+          "title": "Digraphs (#23–#25)",
+          "units": [
+            {
+              "id": "st-23",
+              "badge": "#23",
+              "title": "#23",
+              "wordCount": 5,
+              "file": "data/phonics/st-23.json"
+            },
+            {
+              "id": "st-24",
+              "badge": "#24",
+              "title": "#24",
+              "wordCount": 5,
+              "file": "data/phonics/st-24.json"
+            },
+            {
+              "id": "st-25",
+              "badge": "#25",
+              "title": "#25",
+              "wordCount": 5,
+              "file": "data/phonics/st-25.json"
+            }
+          ]
+        },
+        {
+          "id": "word-forms",
+          "title": "Compounds & Forms (#26–#28)",
+          "units": [
+            {
+              "id": "st-26",
+              "badge": "#26",
+              "title": "#26",
+              "wordCount": 5,
+              "file": "data/phonics/st-26.json"
+            },
+            {
+              "id": "st-27",
+              "badge": "#27",
+              "title": "#27",
+              "wordCount": 5,
+              "file": "data/phonics/st-27.json"
+            },
+            {
+              "id": "st-28",
+              "badge": "#28",
+              "title": "#28",
+              "wordCount": 5,
+              "file": "data/phonics/st-28.json"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

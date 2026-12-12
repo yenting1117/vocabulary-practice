@@ -1,0 +1,4 @@
+# Local temporary textbook photos (never push to GitHub)
+temp-photos/
+.DS_Store
+Thumbs.db

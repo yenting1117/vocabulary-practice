@@ -1,0 +1,54 @@
+{
+  "id": "st-14",
+  "badge": "#14",
+  "title": "#14",
+  "bookId": "phonics",
+  "sectionId": "long-e",
+  "words": [
+    {
+      "word": "team",
+      "pos": "n.",
+      "enDef": "A group of players or students working together toward one goal.",
+      "zh": "團隊／隊伍",
+      "sentence": "The teacher puts us into teams every month.",
+      "answerOverride": "teams",
+      "acceptedAnswers": [
+        "team",
+        "teams"
+      ]
+    },
+    {
+      "word": "jeans",
+      "pos": "n.",
+      "enDef": "Sturdy casual pants made of blue denim cloth.",
+      "zh": "牛仔褲",
+      "sentence": "She likes to wear jeans."
+    },
+    {
+      "word": "bean",
+      "pos": "n.",
+      "enDef": "A small edible seed from a plant that people cook and eat.",
+      "zh": "豆子",
+      "sentence": "I like to eat beans.",
+      "answerOverride": "beans",
+      "acceptedAnswers": [
+        "bean",
+        "beans"
+      ]
+    },
+    {
+      "word": "beach",
+      "pos": "n.",
+      "enDef": "A sandy sunny shore right next to the ocean.",
+      "zh": "海灘",
+      "sentence": "We can swim at the beach."
+    },
+    {
+      "word": "peel",
+      "pos": "v.",
+      "enDef": "To take the outer skin off a fruit like an apple or banana.",
+      "zh": "削皮／剝皮",
+      "sentence": "I peel the apple with a knife."
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "st-02",
+  "badge": "#2",
+  "title": "#2",
+  "bookId": "phonics",
+  "sectionId": "long-a",
+  "words": [
+    {
+      "word": "save",
+      "pos": "v.",
+      "enDef": "To keep money safely so you can use it later.",
+      "zh": "存錢／節省",
+      "sentence": "You can save your money in the piggy bank."
+    },
+    {
+      "word": "crate",
+      "pos": "n.",
+      "enDef": "A sturdy wooden or plastic box for storing or moving things.",
+      "zh": "木箱／收納箱",
+      "sentence": "All my toys are in the crate."
+    },
+    {
+      "word": "make",
+      "pos": "v.",
+      "enDef": "To create, build, or bake something new.",
+      "zh": "製作／做",
+      "sentence": "The baker will make a cake."
+    },
+    {
+      "word": "cage",
+      "pos": "n.",
+      "enDef": "An enclosure made of bars or wire for keeping a bird or animal.",
+      "zh": "籠子",
+      "sentence": "You can keep a peacock in the cage."
+    },
+    {
+      "word": "game",
+      "pos": "n.",
+      "enDef": "A fun activity with rules that people play to win or enjoy.",
+      "zh": "遊戲",
+      "sentence": "I like to play games.",
+      "answerOverride": "games",
+      "acceptedAnswers": [
+        "game",
+        "games"
+      ]
+    }
+  ]
+}

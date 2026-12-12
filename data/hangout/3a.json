@@ -1,0 +1,98 @@
+{
+  "id": "3a",
+  "badge": "3A",
+  "title": "3A",
+  "bookId": "hangout",
+  "sectionId": "unit-3",
+  "words": [
+    {
+      "word": "cupboard",
+      "pos": "n.",
+      "enDef": "A cabinet with shelves and doors for storing dishes or food.",
+      "zh": "櫥櫃",
+      "sentence": "There are cups in the cupboard."
+    },
+    {
+      "word": "whiteboard",
+      "pos": "n.",
+      "enDef": "A smooth glossy board in class that teachers write on with markers.",
+      "zh": "白板",
+      "sentence": "There is a whiteboard in the classroom."
+    },
+    {
+      "word": "easel",
+      "pos": "n.",
+      "enDef": "A tall wooden stand that holds up a canvas or paper while painting.",
+      "zh": "畫架",
+      "sentence": "I use an easel when I paint."
+    },
+    {
+      "word": "poster",
+      "pos": "n.",
+      "enDef": "A large printed picture put up on a wall.",
+      "zh": "海報",
+      "sentence": "There are posters on the wall.",
+      "answerOverride": "posters",
+      "acceptedAnswers": [
+        "poster",
+        "posters"
+      ]
+    },
+    {
+      "word": "bookcase",
+      "pos": "n.",
+      "enDef": "A piece of furniture with shelves for holding books.",
+      "zh": "書櫃",
+      "sentence": "I put the books in the bookcase."
+    },
+    {
+      "word": "picture",
+      "pos": "n.",
+      "enDef": "A photo, drawing, or painting of someone or something.",
+      "zh": "照片／圖畫",
+      "sentence": "Let's take a picture!"
+    },
+    {
+      "word": "desk",
+      "pos": "n.",
+      "enDef": "A table where you sit to read, write, and do homework.",
+      "zh": "書桌",
+      "sentence": "I do my homework at my desk."
+    },
+    {
+      "word": "chair",
+      "pos": "n.",
+      "enDef": "A seat with four legs and a back for one person.",
+      "zh": "椅子",
+      "sentence": "I sit on my chair."
+    },
+    {
+      "word": "these / those",
+      "pos": "pron.",
+      "enDef": "Words used to point to more than one thing near or far.",
+      "zh": "這些／那些",
+      "sentence": "These are my books.",
+      "answerOverride": "These",
+      "acceptedAnswers": [
+        "These",
+        "these / those",
+        "these",
+        "those"
+      ]
+    },
+    {
+      "word": "this / that",
+      "pos": "pron.",
+      "enDef": "Words used to point to one thing near or far.",
+      "zh": "這個／那個",
+      "sentence": "This is your book.",
+      "answerOverride": "This",
+      "acceptedAnswers": [
+        "This",
+        "this / that",
+        "this",
+        "that"
+      ]
+    }
+  ]
+}

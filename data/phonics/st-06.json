@@ -1,0 +1,44 @@
+{
+  "id": "st-06",
+  "badge": "#6",
+  "title": "#6",
+  "bookId": "phonics",
+  "sectionId": "long-i",
+  "words": [
+    {
+      "word": "night",
+      "pos": "n.",
+      "enDef": "The dark time of day when the moon is out and people sleep.",
+      "zh": "夜晚",
+      "sentence": "We sleep at night."
+    },
+    {
+      "word": "fire",
+      "pos": "n.",
+      "enDef": "Bright hot flames that give warmth and light.",
+      "zh": "火",
+      "sentence": "We need to make a fire when we go camping."
+    },
+    {
+      "word": "kite",
+      "pos": "n.",
+      "enDef": "A light colorful toy on a long string that flies in the wind.",
+      "zh": "風箏",
+      "sentence": "I can fly a kite."
+    },
+    {
+      "word": "hide",
+      "pos": "v.",
+      "enDef": "To go somewhere secret so other people cannot see you.",
+      "zh": "躲藏",
+      "sentence": "I like to play hide and seek."
+    },
+    {
+      "word": "mine",
+      "pos": "n.",
+      "enDef": "A deep tunnel dug underground to find gold, coal, or jewels.",
+      "zh": "礦坑／礦場",
+      "sentence": "There is a mine for gold."
+    }
+  ]
+}

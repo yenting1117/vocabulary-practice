@@ -1,0 +1,44 @@
+{
+  "id": "st-24",
+  "badge": "#24",
+  "title": "#24",
+  "bookId": "phonics",
+  "sectionId": "digraphs",
+  "words": [
+    {
+      "word": "whistle",
+      "pos": "n.",
+      "enDef": "A tiny instrument you blow to make a sharp, clear sound.",
+      "zh": "哨子",
+      "sentence": "The teacher will blow the whistle when the game starts."
+    },
+    {
+      "word": "whip",
+      "pos": "n.",
+      "enDef": "A long flexible leather cord with a handle.",
+      "zh": "鞭子",
+      "sentence": "The cowboy will use a whip."
+    },
+    {
+      "word": "chess",
+      "pos": "n.",
+      "enDef": "A smart two-player board game with kings, queens, and knights.",
+      "zh": "西洋棋",
+      "sentence": "I like to play chess."
+    },
+    {
+      "word": "chair",
+      "pos": "n.",
+      "enDef": "A seat with four legs and a back for one person.",
+      "zh": "椅子",
+      "sentence": "I sit on a chair."
+    },
+    {
+      "word": "check",
+      "pos": "v.",
+      "enDef": "To look carefully over work to make sure it is right.",
+      "zh": "檢查／批改",
+      "sentence": "The teacher will check our homework."
+    }
+  ]
+}

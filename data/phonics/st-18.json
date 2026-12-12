@@ -1,0 +1,44 @@
+{
+  "id": "st-18",
+  "badge": "#18",
+  "title": "#18",
+  "bookId": "phonics",
+  "sectionId": "y-long-ei",
+  "words": [
+    {
+      "word": "city",
+      "pos": "n.",
+      "enDef": "A large town with many buildings, streets, and people.",
+      "zh": "城市",
+      "sentence": "Taiwan is a country, Taipei is a city."
+    },
+    {
+      "word": "dry",
+      "pos": "v.",
+      "enDef": "To remove water with a towel or hairdryer so something isn't wet.",
+      "zh": "擦乾／吹乾",
+      "sentence": "I dry my hair after I wash it."
+    },
+    {
+      "word": "candy",
+      "pos": "n.",
+      "enDef": "A sweet sugary treat like lollipops or gummies.",
+      "zh": "糖果",
+      "sentence": "Candy tastes sweet."
+    },
+    {
+      "word": "bunny",
+      "pos": "n.",
+      "enDef": "A cute, friendly name for a small furry rabbit.",
+      "zh": "小兔子",
+      "sentence": "The bunny can hop."
+    },
+    {
+      "word": "fly",
+      "pos": "n.",
+      "enDef": "A tiny buzzing insect with six legs and two wings.",
+      "zh": "蒼蠅",
+      "sentence": "The fly has six legs and two wings."
+    }
+  ]
+}

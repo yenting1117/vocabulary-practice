@@ -1,0 +1,44 @@
+{
+  "id": "st-21",
+  "badge": "#21",
+  "title": "#21",
+  "bookId": "phonics",
+  "sectionId": "blends",
+  "words": [
+    {
+      "word": "stop",
+      "pos": "v.",
+      "enDef": "To quit moving and stay completely still.",
+      "zh": "停止",
+      "sentence": "We need to stop at the stop sign."
+    },
+    {
+      "word": "scrub",
+      "pos": "v.",
+      "enDef": "To rub something hard with soap and water to clean it well.",
+      "zh": "用力刷洗",
+      "sentence": "I scrub my desk with some soap and water."
+    },
+    {
+      "word": "swim",
+      "pos": "v.",
+      "enDef": "To move through water using your arms and legs.",
+      "zh": "游泳",
+      "sentence": "I like to swim in the sea."
+    },
+    {
+      "word": "skirt",
+      "pos": "n.",
+      "enDef": "A piece of clothing that hangs down from the waist.",
+      "zh": "裙子",
+      "sentence": "She wears a skirt."
+    },
+    {
+      "word": "slide",
+      "pos": "n.",
+      "enDef": "A smooth sloped playground toy that kids sit on and glide down.",
+      "zh": "溜滑梯",
+      "sentence": "There is a slide in the park."
+    }
+  ]
+}

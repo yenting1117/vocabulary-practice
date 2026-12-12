@@ -1,0 +1,44 @@
+{
+  "id": "st-28",
+  "badge": "#28",
+  "title": "#28",
+  "bookId": "phonics",
+  "sectionId": "word-forms",
+  "words": [
+    {
+      "word": "planting",
+      "pos": "v.",
+      "enDef": "Putting seeds or flowers into soil so they can grow.",
+      "zh": "正在種植",
+      "sentence": "The boy is planting a flower."
+    },
+    {
+      "word": "spilled",
+      "pos": "v.",
+      "enDef": "Accidentally let water or a drink fall out of a cup.",
+      "zh": "打翻了／灑出來了",
+      "sentence": "I spilled the water on the floor."
+    },
+    {
+      "word": "plays",
+      "pos": "v.",
+      "enDef": "Has fun with toys or friends (used with he/she).",
+      "zh": "玩耍（第三人稱單數）",
+      "sentence": "She plays with her friends."
+    },
+    {
+      "word": "growing",
+      "pos": "v.",
+      "enDef": "Getting taller and bigger little by little.",
+      "zh": "正在長大／生長",
+      "sentence": "The little tree is growing tall."
+    },
+    {
+      "word": "crawled",
+      "pos": "v.",
+      "enDef": "Moved forward on hands and knees like a baby.",
+      "zh": "爬行了",
+      "sentence": "The baby crawled on the floor."
+    }
+  ]
+}

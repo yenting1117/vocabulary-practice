@@ -1,0 +1,54 @@
+{
+  "id": "st-01",
+  "badge": "#1",
+  "title": "#1",
+  "bookId": "phonics",
+  "sectionId": "long-a",
+  "words": [
+    {
+      "word": "gate",
+      "pos": "n.",
+      "enDef": "An outdoor door in a fence or wall that opens and closes.",
+      "zh": "大門／柵門",
+      "sentence": "The gate can keep the bird in."
+    },
+    {
+      "word": "race",
+      "pos": "n.",
+      "enDef": "A contest to see who can run or move the fastest.",
+      "zh": "賽跑／比賽",
+      "sentence": "If you don't run fast, you won't win the race."
+    },
+    {
+      "word": "plate",
+      "pos": "n.",
+      "enDef": "A flat round dish that you put food on to eat.",
+      "zh": "盤子",
+      "sentence": "We wash the plates after dinner.",
+      "answerOverride": "plates",
+      "acceptedAnswers": [
+        "plate",
+        "plates"
+      ]
+    },
+    {
+      "word": "snake",
+      "pos": "n.",
+      "enDef": "A long thin reptile with no legs that glides on the ground.",
+      "zh": "蛇",
+      "sentence": "Snakes can't run, they slither.",
+      "answerOverride": "Snakes",
+      "acceptedAnswers": [
+        "snake",
+        "Snakes"
+      ]
+    },
+    {
+      "word": "late",
+      "pos": "adj.",
+      "enDef": "Arriving after the time you were supposed to be there.",
+      "zh": "遲到的",
+      "sentence": "Don't be late for school."
+    }
+  ]
+}

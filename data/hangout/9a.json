@@ -1,0 +1,84 @@
+{
+  "id": "9a",
+  "badge": "9A",
+  "title": "9A",
+  "bookId": "hangout",
+  "sectionId": "unit-9",
+  "words": [
+    {
+      "word": "actor",
+      "pos": "n.",
+      "enDef": "A person who performs roles in movies, TV shows, or plays.",
+      "zh": "演員",
+      "sentence": "There are many actors in the movie.",
+      "answerOverride": "actors",
+      "acceptedAnswers": [
+        "actor",
+        "actors"
+      ]
+    },
+    {
+      "word": "businessman",
+      "pos": "n.",
+      "enDef": "A man who works in a company or runs a business.",
+      "zh": "商人／上班族",
+      "sentence": "The businessman goes to work by MRT."
+    },
+    {
+      "word": "cook",
+      "pos": "n.",
+      "enDef": "A person whose job is preparing delicious food in a kitchen.",
+      "zh": "廚師",
+      "sentence": "The cook works in a restaurant."
+    },
+    {
+      "word": "doctor",
+      "pos": "n.",
+      "enDef": "A trained person who helps sick people get healthy again.",
+      "zh": "醫生",
+      "sentence": "The doctor works in the hospital."
+    },
+    {
+      "word": "farmer",
+      "pos": "n.",
+      "enDef": "A person who grows crops and takes care of animals on a farm.",
+      "zh": "農夫",
+      "sentence": "The farmer works on a farm."
+    },
+    {
+      "word": "pilot",
+      "pos": "n.",
+      "enDef": "A person trained to fly an airplane safely in the sky.",
+      "zh": "機師／飛行員",
+      "sentence": "The pilot flies an airplane."
+    },
+    {
+      "word": "police officer",
+      "pos": "n.",
+      "enDef": "A person who keeps the city safe and helps people follow laws.",
+      "zh": "警察",
+      "sentence": "The police officer works at the police station."
+    },
+    {
+      "word": "florist",
+      "pos": "n.",
+      "enDef": "A person who arranges and sells pretty flowers in a shop.",
+      "zh": "花店老闆／花藝師",
+      "sentence": "The florist works in a flower shop."
+    },
+    {
+      "word": "busy",
+      "pos": "adj.",
+      "enDef": "Having a lot of things to do and no free time right now.",
+      "zh": "忙碌的",
+      "sentence": "I'm sorry but I'm busy right now."
+    },
+    {
+      "word": "job",
+      "pos": "n.",
+      "enDef": "The regular work a person does to earn money.",
+      "zh": "工作／職業",
+      "sentence": "What is your dream job?"
+    }
+  ]
+}

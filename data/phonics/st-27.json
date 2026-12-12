@@ -1,0 +1,44 @@
+{
+  "id": "st-27",
+  "badge": "#27",
+  "title": "#27",
+  "bookId": "phonics",
+  "sectionId": "word-forms",
+  "words": [
+    {
+      "word": "we're",
+      "pos": "contr.",
+      "enDef": "Short form of 'we are'.",
+      "zh": "我們是（we are 縮寫）",
+      "sentence": "We're not teachers, we're students."
+    },
+    {
+      "word": "they're",
+      "pos": "contr.",
+      "enDef": "Short form of 'they are'.",
+      "zh": "他們是（they are 縮寫）",
+      "sentence": "They're my friends, I like playing with them."
+    },
+    {
+      "word": "it's",
+      "pos": "contr.",
+      "enDef": "Short form of 'it is'.",
+      "zh": "它是（it is 縮寫）",
+      "sentence": "It's Friday, tomorrow is Saturday."
+    },
+    {
+      "word": "you'll",
+      "pos": "contr.",
+      "enDef": "Short form of 'you will'.",
+      "zh": "你將會（you will 縮寫）",
+      "sentence": "You'll need to bring a pencil for class."
+    },
+    {
+      "word": "doesn't",
+      "pos": "contr.",
+      "enDef": "Short form of 'does not'.",
+      "zh": "不（does not 縮寫）",
+      "sentence": "My mom doesn't like spiders."
+    }
+  ]
+}

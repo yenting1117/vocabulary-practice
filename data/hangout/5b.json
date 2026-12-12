@@ -1,0 +1,94 @@
+{
+  "id": "5b",
+  "badge": "5B",
+  "title": "5B",
+  "bookId": "hangout",
+  "sectionId": "unit-5",
+  "words": [
+    {
+      "word": "treat",
+      "pos": "n. / v.",
+      "enDef": "A special sweet snack or fun surprise, like candy on Halloween.",
+      "zh": "點心／招待",
+      "sentence": "We trick or treat on Halloween."
+    },
+    {
+      "word": "snake",
+      "pos": "n.",
+      "enDef": "A long thin reptile with no legs that glides on the ground.",
+      "zh": "蛇",
+      "sentence": "Snakes can glide.",
+      "answerOverride": "Snakes",
+      "acceptedAnswers": [
+        "snake",
+        "Snakes"
+      ]
+    },
+    {
+      "word": "rabbit",
+      "pos": "n.",
+      "enDef": "A furry animal with long ears that loves to hop.",
+      "zh": "兔子",
+      "sentence": "Rabbits can hop.",
+      "answerOverride": "Rabbits",
+      "acceptedAnswers": [
+        "rabbit",
+        "Rabbits"
+      ]
+    },
+    {
+      "word": "horse",
+      "pos": "n.",
+      "enDef": "A large fast animal with four legs that people can ride.",
+      "zh": "馬",
+      "sentence": "Horses can run very fast.",
+      "answerOverride": "Horses",
+      "acceptedAnswers": [
+        "horse",
+        "Horses"
+      ]
+    },
+    {
+      "word": "exercise",
+      "pos": "v.",
+      "enDef": "To move and train your body to stay strong and healthy.",
+      "zh": "運動",
+      "sentence": "We exercise in P.E. class."
+    },
+    {
+      "word": "helmet",
+      "pos": "n.",
+      "enDef": "A hard protective hat you wear on your head when riding a bike.",
+      "zh": "安全帽",
+      "sentence": "You should wear a helmet when you ride."
+    },
+    {
+      "word": "trampoline",
+      "pos": "n.",
+      "enDef": "A big bouncy mat stretched on a frame for jumping high.",
+      "zh": "彈簧床",
+      "sentence": "We jump on the trampoline."
+    },
+    {
+      "word": "climb",
+      "pos": "v.",
+      "enDef": "To move up a tree, hill, or ladder using hands and feet.",
+      "zh": "爬／攀爬",
+      "sentence": "Monkeys like to climb on trees."
+    },
+    {
+      "word": "ride",
+      "pos": "v.",
+      "enDef": "To sit on and travel on a bike, horse, or scooter.",
+      "zh": "騎",
+      "sentence": "I can ride a bike."
+    },
+    {
+      "word": "bay",
+      "pos": "n.",
+      "enDef": "A curved part of the coast where the ocean comes into the land.",
+      "zh": "海灣",
+      "sentence": "You see the ocean at the bay."
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "st-05",
+  "badge": "#5",
+  "title": "#5",
+  "bookId": "phonics",
+  "sectionId": "long-i",
+  "words": [
+    {
+      "word": "pie",
+      "pos": "n.",
+      "enDef": "A baked dessert with fruit filling inside a flaky crust.",
+      "zh": "派／餡餅",
+      "sentence": "I like to eat apple pie."
+    },
+    {
+      "word": "tie",
+      "pos": "n.",
+      "enDef": "A long strip of cloth worn around a shirt collar.",
+      "zh": "領帶",
+      "sentence": "My dad wears a tie for work."
+    },
+    {
+      "word": "light",
+      "pos": "n.",
+      "enDef": "A lamp or brightness that lets you see in a dark room.",
+      "zh": "燈／光線",
+      "sentence": "Please turn on the lights.",
+      "answerOverride": "lights",
+      "acceptedAnswers": [
+        "light",
+        "lights"
+      ]
+    },
+    {
+      "word": "tight",
+      "pos": "adj.",
+      "enDef": "Fitting very closely on your body with little extra room.",
+      "zh": "緊的",
+      "sentence": "This T-shirt is too tight for him."
+    },
+    {
+      "word": "bride",
+      "pos": "n.",
+      "enDef": "A woman getting married on her wedding day.",
+      "zh": "新娘",
+      "sentence": "The bride wears a white dress."
+    }
+  ]
+}

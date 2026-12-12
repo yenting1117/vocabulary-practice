@@ -1,0 +1,44 @@
+{
+  "id": "st-25",
+  "badge": "#25",
+  "title": "#25",
+  "bookId": "phonics",
+  "sectionId": "digraphs",
+  "words": [
+    {
+      "word": "knife",
+      "pos": "n.",
+      "enDef": "A metal kitchen tool with a sharp edge used to cut food.",
+      "zh": "刀子",
+      "sentence": "We eat steak with a fork and a knife."
+    },
+    {
+      "word": "knit",
+      "pos": "v.",
+      "enDef": "To make scarves or sweaters by looping yarn with long needles.",
+      "zh": "編織",
+      "sentence": "My grandma knows how to knit."
+    },
+    {
+      "word": "knob",
+      "pos": "n.",
+      "enDef": "A round handle you turn to open a door.",
+      "zh": "門把／旋鈕",
+      "sentence": "You need to turn the door knob."
+    },
+    {
+      "word": "knight",
+      "pos": "n.",
+      "enDef": "A brave storybook soldier in shiny armor who protects a castle.",
+      "zh": "騎士",
+      "sentence": "The knight will protect the castle."
+    },
+    {
+      "word": "knot",
+      "pos": "n.",
+      "enDef": "A tied loop in a rope or shoelace.",
+      "zh": "結／繩結",
+      "sentence": "I can't untie this knot."
+    }
+  ]
+}

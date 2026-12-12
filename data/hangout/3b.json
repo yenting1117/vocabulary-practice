@@ -1,0 +1,79 @@
+{
+  "id": "3b",
+  "badge": "3B",
+  "title": "3B",
+  "bookId": "hangout",
+  "sectionId": "unit-3",
+  "words": [
+    {
+      "word": "a drawing",
+      "pos": "n. phr.",
+      "enDef": "A picture made with a pencil, pen, or crayon.",
+      "zh": "一幅畫",
+      "sentence": "I made a drawing in art class."
+    },
+    {
+      "word": "wastebasket",
+      "pos": "n.",
+      "enDef": "A small bin in a room where you throw trash.",
+      "zh": "垃圾桶",
+      "sentence": "Please throw the trash in the wastebasket."
+    },
+    {
+      "word": "calendar",
+      "pos": "n.",
+      "enDef": "A chart showing all the days, weeks, and months of the year.",
+      "zh": "月曆／日曆",
+      "sentence": "We can see the dates on the calendar."
+    },
+    {
+      "word": "mat",
+      "pos": "n.",
+      "enDef": "A small flat rug placed on the floor near a door.",
+      "zh": "地墊／腳踏墊",
+      "sentence": "There is a mat in front of the door."
+    },
+    {
+      "word": "map",
+      "pos": "n.",
+      "enDef": "A drawing of streets, cities, or countries to help find your way.",
+      "zh": "地圖",
+      "sentence": "We can use a map to find the way."
+    },
+    {
+      "word": "drawer",
+      "pos": "n.",
+      "enDef": "A sliding box inside a desk or cabinet for keeping things.",
+      "zh": "抽屜",
+      "sentence": "I put my books and pencils in my drawer."
+    },
+    {
+      "word": "clock",
+      "pos": "n.",
+      "enDef": "A round or square device on a wall or desk that tells the time.",
+      "zh": "時鐘",
+      "sentence": "There is a clock on the wall."
+    },
+    {
+      "word": "learning",
+      "pos": "n. / v.",
+      "enDef": "Getting new knowledge or skills by studying and practicing.",
+      "zh": "學習",
+      "sentence": "I like learning about science."
+    },
+    {
+      "word": "favorite",
+      "pos": "adj.",
+      "enDef": "Liked more than all the others.",
+      "zh": "最喜歡的",
+      "sentence": "My favorite color is blue."
+    },
+    {
+      "word": "teacher",
+      "pos": "n.",
+      "enDef": "A person at school whose job is to help students learn.",
+      "zh": "老師",
+      "sentence": "The math teacher teaches us math."
+    }
+  ]
+}

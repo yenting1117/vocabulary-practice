@@ -1,0 +1,101 @@
+{
+  "id": "2a",
+  "badge": "2A",
+  "title": "2A",
+  "bookId": "hangout",
+  "sectionId": "unit-2",
+  "words": [
+    {
+      "word": "video game",
+      "pos": "n.",
+      "enDef": "A fun game you play on a TV, computer, or tablet screen.",
+      "zh": "電動遊戲",
+      "sentence": "I like to play video games with my family.",
+      "answerOverride": "video games",
+      "acceptedAnswers": [
+        "video game",
+        "video games"
+      ]
+    },
+    {
+      "word": "puzzle",
+      "pos": "n.",
+      "enDef": "A game where you fit many small pieces together to make a picture.",
+      "zh": "拼圖",
+      "sentence": "I can do a four piece puzzle."
+    },
+    {
+      "word": "blocks",
+      "pos": "n.",
+      "enDef": "Small wooden or plastic shapes used to build towers and bridges.",
+      "zh": "積木",
+      "sentence": "I build a bridge with blocks."
+    },
+    {
+      "word": "is / are",
+      "pos": "v.",
+      "enDef": "Present-tense forms of the verb 'be' for one or more things.",
+      "zh": "是（be 動詞）",
+      "sentence": "It is a red airplane.",
+      "answerOverride": "is",
+      "acceptedAnswers": [
+        "is",
+        "is / are",
+        "is",
+        "are"
+      ]
+    },
+    {
+      "word": "jump rope",
+      "pos": "n. / v. phr.",
+      "enDef": "A long cord you swing and hop over for fun or exercise.",
+      "zh": "跳繩",
+      "sentence": "I can jump rope."
+    },
+    {
+      "word": "doll",
+      "pos": "n.",
+      "enDef": "A toy that looks like a small person or baby.",
+      "zh": "洋娃娃",
+      "sentence": "She has many dolls.",
+      "answerOverride": "dolls",
+      "acceptedAnswers": [
+        "doll",
+        "dolls"
+      ]
+    },
+    {
+      "word": "birthday",
+      "pos": "n.",
+      "enDef": "The special day each year when you celebrate being born.",
+      "zh": "生日",
+      "sentence": "I got a toy on my birthday."
+    },
+    {
+      "word": "presents",
+      "pos": "n.",
+      "enDef": "Wrapped gifts you give or get on special days.",
+      "zh": "禮物",
+      "sentence": "I got many presents on Christmas."
+    },
+    {
+      "word": "airplane",
+      "pos": "n.",
+      "enDef": "A big flying machine with wings that carries people through the sky.",
+      "zh": "飛機",
+      "sentence": "Airplanes fly in the sky.",
+      "answerOverride": "Airplanes",
+      "acceptedAnswers": [
+        "airplane",
+        "Airplanes"
+      ]
+    },
+    {
+      "word": "cards",
+      "pos": "n.",
+      "enDef": "Small stiff paper pieces with pictures or numbers used to play games.",
+      "zh": "紙牌／撲克牌",
+      "sentence": "He likes to play cards."
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "id": "2b",
+  "badge": "2B",
+  "title": "2B",
+  "bookId": "hangout",
+  "sectionId": "unit-2",
+  "words": [
+    {
+      "word": "baseball glove",
+      "pos": "n.",
+      "enDef": "A big padded mitt worn on one hand to catch a ball.",
+      "zh": "棒球手套",
+      "sentence": "We wear a baseball glove when we play baseball."
+    },
+    {
+      "word": "board game",
+      "pos": "n.",
+      "enDef": "A tabletop game played on a flat printed surface with pieces.",
+      "zh": "桌遊／棋盤遊戲",
+      "sentence": "Chess is a board game."
+    },
+    {
+      "word": "rollerblades",
+      "pos": "n.",
+      "enDef": "Boots with a single row of small wheels on the bottom.",
+      "zh": "直排輪",
+      "sentence": "We wear rollerblades on our feet."
+    },
+    {
+      "word": "hula hoop",
+      "pos": "n.",
+      "enDef": "A big plastic ring you spin around your waist.",
+      "zh": "呼拉圈",
+      "sentence": "I like playing with the hula hoop."
+    },
+    {
+      "word": "skateboard",
+      "pos": "n.",
+      "enDef": "A short flat board on four wheels that you stand on and ride.",
+      "zh": "滑板",
+      "sentence": "The skateboard has four wheels."
+    },
+    {
+      "word": "my",
+      "pos": "pron.",
+      "enDef": "Belonging to me.",
+      "zh": "我的",
+      "sentence": "This is my pencil."
+    },
+    {
+      "word": "your",
+      "pos": "pron.",
+      "enDef": "Belonging to you.",
+      "zh": "你的／你們的",
+      "sentence": "That is your pencil."
+    },
+    {
+      "word": "different",
+      "pos": "adj.",
+      "enDef": "Not the same as another thing.",
+      "zh": "不同的",
+      "sentence": "Skateboarding and rollerblading are not the same. They're different."
+    },
+    {
+      "word": "pony",
+      "pos": "n.",
+      "enDef": "A small kind of horse.",
+      "zh": "小馬",
+      "sentence": "A pony is a small horse."
+    },
+    {
+      "word": "wings",
+      "pos": "n.",
+      "enDef": "The two body parts that birds and butterflies use to fly.",
+      "zh": "翅膀",
+      "sentence": "Birds have wings."
+    }
+  ]
+}

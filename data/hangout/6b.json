@@ -1,0 +1,79 @@
+{
+  "id": "6b",
+  "badge": "6B",
+  "title": "6B",
+  "bookId": "hangout",
+  "sectionId": "unit-6",
+  "words": [
+    {
+      "word": "surprised",
+      "pos": "adj.",
+      "enDef": "Feeling amazed when something unexpected happens.",
+      "zh": "驚訝的",
+      "sentence": "I was surprised when my parents gave me a present!"
+    },
+    {
+      "word": "worried",
+      "pos": "adj.",
+      "enDef": "Feeling nervous because you think something bad might happen.",
+      "zh": "擔心的",
+      "sentence": "My parents were worried about me."
+    },
+    {
+      "word": "excited",
+      "pos": "adj.",
+      "enDef": "Feeling super happy and eager about something fun.",
+      "zh": "興奮的",
+      "sentence": "She is excited about the dance."
+    },
+    {
+      "word": "relaxed",
+      "pos": "adj.",
+      "enDef": "Feeling calm, cozy, and not stressed at all.",
+      "zh": "放鬆的",
+      "sentence": "He felt relaxed on the sofa."
+    },
+    {
+      "word": "scared",
+      "pos": "adj.",
+      "enDef": "Feeling afraid or frightened of something.",
+      "zh": "害怕的",
+      "sentence": "I am scared of the spider."
+    },
+    {
+      "word": "upset",
+      "pos": "adj.",
+      "enDef": "Feeling sad, disappointed, or bothered about something.",
+      "zh": "沮喪的／難過生氣的",
+      "sentence": "My mom was upset because I lost my pencil case."
+    },
+    {
+      "word": "share",
+      "pos": "v.",
+      "enDef": "To let others use or have part of what is yours.",
+      "zh": "分享",
+      "sentence": "I can share my toys with you."
+    },
+    {
+      "word": "is",
+      "pos": "v.",
+      "enDef": "Form of the verb 'be' used with he, she, it, or one thing.",
+      "zh": "是（單數用）",
+      "sentence": "The spider is very cool!"
+    },
+    {
+      "word": "am",
+      "pos": "v.",
+      "enDef": "Form of the verb 'be' used only with 'I'.",
+      "zh": "是（與 I 連用）",
+      "sentence": "I am playing with my friends."
+    },
+    {
+      "word": "are",
+      "pos": "v.",
+      "enDef": "Form of the verb 'be' used with you, we, they, or plural nouns.",
+      "zh": "是（複數／you 連用）",
+      "sentence": "They are having a party."
+    }
+  ]
+}

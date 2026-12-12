@@ -1,0 +1,103 @@
+{
+  "id": "1a",
+  "badge": "1A",
+  "title": "1A",
+  "bookId": "hangout",
+  "sectionId": "unit-1",
+  "words": [
+    {
+      "word": "backpack",
+      "pos": "n.",
+      "enDef": "A bag you carry on your back for school things.",
+      "zh": "後背包／書包",
+      "sentence": "I put my pencil in my backpack."
+    },
+    {
+      "word": "textbook",
+      "pos": "n.",
+      "enDef": "A book with lessons that students use in class.",
+      "zh": "課本",
+      "sentence": "I write in my textbook."
+    },
+    {
+      "word": "crayon",
+      "pos": "n.",
+      "enDef": "A colored wax stick used for drawing and coloring.",
+      "zh": "蠟筆",
+      "sentence": "I color with my crayons.",
+      "answerOverride": "crayons",
+      "acceptedAnswers": [
+        "crayon",
+        "crayons"
+      ]
+    },
+    {
+      "word": "eraser",
+      "pos": "n.",
+      "enDef": "A small rubber tool used to remove pencil marks.",
+      "zh": "橡皮擦",
+      "sentence": "I have an eraser and a textbook."
+    },
+    {
+      "word": "marker",
+      "pos": "n.",
+      "enDef": "A thick pen with bright ink used on paper or boards.",
+      "zh": "彩色筆／白板筆",
+      "sentence": "The teacher uses markers on the whiteboard.",
+      "answerOverride": "markers",
+      "acceptedAnswers": [
+        "marker",
+        "markers"
+      ]
+    },
+    {
+      "word": "stapler",
+      "pos": "n.",
+      "enDef": "A small tool that joins sheets of paper with metal pins.",
+      "zh": "釘書機",
+      "sentence": "I staple with a stapler."
+    },
+    {
+      "word": "notebook",
+      "pos": "n.",
+      "enDef": "A book of blank or lined paper for writing notes.",
+      "zh": "筆記本",
+      "sentence": "We do our writing in our notebook."
+    },
+    {
+      "word": "ruler",
+      "pos": "n.",
+      "enDef": "A straight tool used to measure length or draw lines.",
+      "zh": "尺",
+      "sentence": "I use my ruler to draw a line."
+    },
+    {
+      "word": "do / does",
+      "pos": "aux. v.",
+      "enDef": "Helping verbs used to ask questions in the present tense.",
+      "zh": "助動詞（疑問句用）",
+      "sentence": "Do you have a pencil?",
+      "answerOverride": "Do",
+      "acceptedAnswers": [
+        "Do",
+        "do / does",
+        "do",
+        "does"
+      ]
+    },
+    {
+      "word": "have / has",
+      "pos": "v.",
+      "enDef": "To own or hold something.",
+      "zh": "有／擁有",
+      "sentence": "She has a blue pencil.",
+      "answerOverride": "has",
+      "acceptedAnswers": [
+        "has",
+        "have / has",
+        "have",
+        "has"
+      ]
+    }
+  ]
+}

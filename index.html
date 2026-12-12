@@ -448,6 +448,10 @@
                         <p class="text-xs sm:text-sm text-slate-500 mt-0.5">用 Apple Pencil 直接在白色大格子裡手寫，或用鍵盤輸入，全部完成後再按最下方「送出批改」喔！</p>
                     </div>
                     <div class="flex flex-wrap items-center gap-2">
+                        <button onclick="toggleWordBank()" id="btn-word-bank-def"
+                            class="hidden px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-amber-100 text-amber-900 hover:bg-amber-200 transition">
+                            📋 單字庫：開啟中
+                        </button>
                         <button onclick="toggleSpeechRate()" id="btn-speech-rate-def"
                             class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-indigo-50 text-brand-700 hover:bg-indigo-100 transition">
                             🐢 語速：正常
@@ -496,6 +500,11 @@
                 </div>
             </div>
 
+            <!-- Amelia Word Bank (Hidden completely for Victoria) -->
+            <div id="def-word-bank" class="hidden md:sticky md:top-[70px] md:z-20 rounded-3xl p-4 bg-amber-50/95 backdrop-blur-sm border-2 border-amber-200 shadow-sm space-y-2">
+                <!-- Rendered by JS -->
+            </div>
+
             <!-- Questions List (Generous spacing for iPad palm rest) -->
             <div id="def-questions-container" class="space-y-5">
                 <!-- Rendered by JS -->
@@ -519,6 +528,10 @@
                         <p class="text-xs sm:text-sm text-slate-500 mt-0.5">讀一讀句子，在大格子裡寫出最符合句意的單字或片語，全部完成後一起對答案！</p>
                     </div>
                     <div class="flex flex-wrap items-center gap-2">
+                        <button onclick="toggleWordBank()" id="btn-word-bank-sentence"
+                            class="hidden px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-amber-100 text-amber-900 hover:bg-amber-200 transition">
+                            📋 單字庫：開啟中
+                        </button>
                         <button onclick="toggleFirstLastHint()" id="btn-toggle-fl-hint"
                             class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-amber-100 text-amber-800 hover:bg-amber-200 transition">
                             💡 首尾字母提示：開啟中
@@ -567,6 +580,11 @@
                 </div>
             </div>
 
+            <!-- Amelia Word Bank (Hidden completely for Victoria) -->
+            <div id="sentence-word-bank" class="hidden md:sticky md:top-[70px] md:z-20 rounded-3xl p-4 bg-amber-50/95 backdrop-blur-sm border-2 border-amber-200 shadow-sm space-y-2">
+                <!-- Rendered by JS -->
+            </div>
+
             <!-- Sentence Questions List -->
             <div id="sentence-questions-container" class="space-y-5">
                 <!-- Rendered by JS -->
@@ -590,6 +608,10 @@
                         <p class="text-xs sm:text-sm text-slate-500 mt-0.5">點每題前面的「🔊」藍色大喇叭聽發音，把聽到的英文單字寫在大格子裡，全部寫完再一起對答案！</p>
                     </div>
                     <div class="flex flex-wrap items-center gap-2">
+                        <button onclick="toggleWordBank()" id="btn-word-bank-listen"
+                            class="hidden px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-amber-100 text-amber-900 hover:bg-amber-200 transition">
+                            📋 單字庫：開啟中
+                        </button>
                         <button onclick="toggleSpeechRate()" id="btn-speech-rate-listen"
                             class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-indigo-50 text-brand-700 hover:bg-indigo-100 transition">
                             🐢 語速：正常
@@ -636,6 +658,11 @@
                         前往練習二：英譯寫字 →
                     </button>
                 </div>
+            </div>
+
+            <!-- Amelia Word Bank (Hidden completely for Victoria) -->
+            <div id="listen-word-bank" class="hidden md:sticky md:top-[70px] md:z-20 rounded-3xl p-4 bg-amber-50/95 backdrop-blur-sm border-2 border-amber-200 shadow-sm space-y-2">
+                <!-- Rendered by JS -->
             </div>
 
             <!-- Dictation Questions List -->
@@ -954,8 +981,8 @@
         const STORAGE_KEY_V2 = "vocab_adventure_profiles_v2";
 
         const PROFILES = [
-            { id: "victoria", name: "Victoria", badgeClass: "from-indigo-500 to-violet-500", pillBg: "bg-indigo-50 border-indigo-200 text-indigo-900" },
-            { id: "amelia",   name: "Amelia",   badgeClass: "from-pink-500 to-amber-400",   pillBg: "bg-pink-50 border-pink-200 text-pink-900" }
+            { id: "victoria", name: "Victoria", allowWordBank: false, badgeClass: "from-indigo-500 to-violet-500", pillBg: "bg-indigo-50 border-indigo-200 text-indigo-900" },
+            { id: "amelia",   name: "Amelia",   allowWordBank: true,  badgeClass: "from-pink-500 to-amber-400",   pillBg: "bg-pink-50 border-pink-200 text-pink-900" }
         ];
 
         const RANKS = [
@@ -990,6 +1017,8 @@
         let isTableLayout = false;
         let showFirstLastHint = true;
         let slowSpeech = false;
+        let wordBankEnabled = true;
+        let wordBankShuffledWords = { listen: [], def: [], sentence: [] };
 
         // Active Quiz State
         let defQuizOrder = [];
@@ -1182,6 +1211,7 @@
             activeProfileId = profileId;
             hasChosenProfileThisSession = true;
             includeOtherKidsBooks = false;
+            wordBankEnabled = canUseWordBank();
             expandedSectionIds.clear();
             userState = getActiveProfileState();
 
@@ -2299,6 +2329,7 @@
             }).join("");
 
             updateQuizProgress("def");
+            renderWordBank("def");
         }
 
         // ==================== VIEW 3: PRACTICE 2 (SENTENCE FILL-IN-THE-BLANK) ====================
@@ -2396,6 +2427,7 @@
             }).join("");
 
             updateQuizProgress("sentence");
+            renderWordBank("sentence");
         }
 
         // ==================== VIEW 4: PRACTICE 3 (DICTATION / LISTEN & SPELL) ====================
@@ -2489,6 +2521,115 @@
             }).join("");
 
             updateQuizProgress("listen");
+            renderWordBank("listen");
+        }
+
+        // ==================== AMELIA WORD BANK (Disabled & hidden for Victoria) ====================
+        function canUseWordBank() {
+            return Boolean(getActiveProfileMeta()?.allowWordBank);
+        }
+
+        function toggleWordBank() {
+            if (!canUseWordBank()) return;
+            wordBankEnabled = !wordBankEnabled;
+            syncWordBankButtons();
+            ["listen", "def", "sentence"].forEach(t => renderWordBank(t, false));
+        }
+
+        function syncWordBankButtons() {
+            const allowed = canUseWordBank();
+            ["listen", "def", "sentence"].forEach(t => {
+                const btn = document.getElementById(`btn-word-bank-${t}`);
+                if (!btn) return;
+                btn.classList.toggle("hidden", !allowed);
+                if (!allowed) return;
+                btn.textContent = wordBankEnabled ? "🙈 隱藏單字庫" : "📋 顯示單字庫";
+                btn.className = wordBankEnabled
+                    ? "px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-amber-100 text-amber-900 hover:bg-amber-200 transition"
+                    : "px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition";
+            });
+        }
+
+        function renderWordBank(type, reshuffle = true) {
+            syncWordBankButtons();
+            const box = document.getElementById(`${type}-word-bank`);
+            if (!box) return;
+
+            if (!canUseWordBank() || !wordBankEnabled) {
+                box.classList.add("hidden");
+                box.innerHTML = "";
+                return;
+            }
+
+            const words = currentUnitData?.words || [];
+            const order = getQuizOrder(type);
+            if (order.length === 0) {
+                box.classList.add("hidden");
+                return;
+            }
+
+            if (reshuffle || !wordBankShuffledWords[type] || wordBankShuffledWords[type].length !== order.length) {
+                const list = order
+                    .map(idx => words[idx])
+                    .filter(Boolean)
+                    .map(item => getExpectedAnswer(item, type));
+                for (let i = list.length - 1; i > 0; i--) {
+                    const j = Math.floor(Math.random() * (i + 1));
+                    [list[i], list[j]] = [list[j], list[i]];
+                }
+                wordBankShuffledWords[type] = list;
+            }
+
+            const bankWords = wordBankShuffledWords[type];
+            box.classList.remove("hidden");
+            box.innerHTML = `
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                    <span class="text-xs font-black text-amber-900 flex items-center gap-1.5">
+                        <span>📋</span><span>本課單字庫（看上面的字填進下面空格喔！）</span>
+                    </span>
+                    <div class="flex items-center gap-2">
+                        <span class="text-[11px] font-bold text-amber-700/80 hidden sm:inline">用過的字會自動劃掉</span>
+                        <button type="button" onclick="toggleWordBank()"
+                            class="px-2.5 py-1 rounded-xl bg-white hover:bg-amber-100 border border-amber-300 text-amber-900 font-extrabold text-xs transition shadow-2xs">
+                            🙈 隱藏字庫
+                        </button>
+                    </div>
+                </div>
+                <div class="flex flex-wrap gap-2 max-h-36 overflow-y-auto pt-0.5">
+                    ${bankWords.map((w, idx) => `
+                        <span id="${type}-wb-chip-${idx}" data-word="${escapeHtml(normalizeAnswer(w))}"
+                            class="px-3.5 py-1.5 rounded-xl bg-white border-2 border-amber-200 text-slate-800 font-black text-base sm:text-lg tracking-wide shadow-2xs transition">
+                            ${escapeHtml(w)}
+                        </span>
+                    `).join("")}
+                </div>
+            `;
+            updateWordBankUsedState(type);
+        }
+
+        function updateWordBankUsedState(type) {
+            if (!canUseWordBank() || !wordBankEnabled) return;
+            const order = getQuizOrder(type);
+            const usedCounts = new Map();
+            order.forEach((_, qNum) => {
+                const el = document.getElementById(`${type}-input-${qNum}`);
+                const norm = normalizeAnswer(el?.value || "");
+                if (norm) usedCounts.set(norm, (usedCounts.get(norm) || 0) + 1);
+            });
+
+            const bankWords = wordBankShuffledWords[type] || [];
+            bankWords.forEach((w, idx) => {
+                const chip = document.getElementById(`${type}-wb-chip-${idx}`);
+                if (!chip) return;
+                const norm = normalizeAnswer(w);
+                const avail = usedCounts.get(norm) || 0;
+                if (avail > 0) {
+                    usedCounts.set(norm, avail - 1);
+                    chip.className = "px-3.5 py-1.5 rounded-xl bg-emerald-50 border-2 border-emerald-200 text-emerald-700/70 line-through font-black text-base sm:text-lg tracking-wide transition";
+                } else {
+                    chip.className = "px-3.5 py-1.5 rounded-xl bg-white border-2 border-amber-200 text-slate-800 font-black text-base sm:text-lg tracking-wide shadow-2xs transition";
+                }
+            });
         }
 
         // ==================== INPUT HELPERS & PROGRESS ====================
@@ -2505,7 +2646,10 @@
         }
 
         function getExpectedAnswer(item, type) {
-            if ((type === "sentence" || type === "listen") && item.answerOverride) {
+            if (type === "sentence" && item.answerOverride) {
+                return item.answerOverride;
+            }
+            if (type === "listen" && item.answerOverride && /[\/()]/.test(item.word || "")) {
                 return item.answerOverride;
             }
             return item.word;
@@ -2518,6 +2662,7 @@
                 clearBtn.classList.toggle("hidden", inputEl.value.trim().length === 0);
             }
             updateQuizProgress(type);
+            updateWordBankUsedState(type);
         }
 
         function clearQuizInput(type, qNum) {
@@ -2557,7 +2702,7 @@
             const userVal = normalizeAnswer(userValRaw);
             if (!userVal) return false;
             const expected = getExpectedAnswer(item, type);
-            const candidates = [expected, ...(item.acceptedAnswers || [])];
+            const candidates = [expected, item.word, item.answerOverride, ...(item.acceptedAnswers || [])].filter(Boolean);
             return candidates.some(ans => normalizeAnswer(ans) === userVal);
         }
 

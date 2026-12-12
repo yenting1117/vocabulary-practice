@@ -1,0 +1,59 @@
+{
+  "id": "st-23",
+  "badge": "#23",
+  "title": "#23",
+  "bookId": "phonics",
+  "sectionId": "digraphs",
+  "words": [
+    {
+      "word": "thumb",
+      "pos": "n.",
+      "enDef": "The short thick finger on the side of your hand.",
+      "zh": "大拇指",
+      "sentence": "I have two thumbs.",
+      "answerOverride": "thumbs",
+      "acceptedAnswers": [
+        "thumb",
+        "thumbs"
+      ]
+    },
+    {
+      "word": "think",
+      "pos": "v.",
+      "enDef": "To use your brain to get ideas or solve a problem.",
+      "zh": "思考／想",
+      "sentence": "We think with our brains."
+    },
+    {
+      "word": "thorn",
+      "pos": "n.",
+      "enDef": "A tiny sharp point growing on the stem of a rose.",
+      "zh": "刺（植物的刺）",
+      "sentence": "There are thorns on the rose.",
+      "answerOverride": "thorns",
+      "acceptedAnswers": [
+        "thorn",
+        "thorns"
+      ]
+    },
+    {
+      "word": "shell",
+      "pos": "n.",
+      "enDef": "A hard pretty covering from sea creatures found on a beach.",
+      "zh": "貝殼",
+      "sentence": "You can collect shells at the beach.",
+      "answerOverride": "shells",
+      "acceptedAnswers": [
+        "shell",
+        "shells"
+      ]
+    },
+    {
+      "word": "shape",
+      "pos": "n.",
+      "enDef": "The outline form of something, like a circle, square, or triangle.",
+      "zh": "形狀",
+      "sentence": "A triangle is a shape with three sides."
+    }
+  ]
+}

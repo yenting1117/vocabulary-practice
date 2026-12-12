@@ -1,0 +1,44 @@
+{
+  "id": "st-19",
+  "badge": "#19",
+  "title": "#19",
+  "bookId": "phonics",
+  "sectionId": "blends",
+  "words": [
+    {
+      "word": "clown",
+      "pos": "n.",
+      "enDef": "A funny circus performer with bright clothes and a red nose.",
+      "zh": "小丑",
+      "sentence": "The clown works in a circus."
+    },
+    {
+      "word": "glass",
+      "pos": "n.",
+      "enDef": "A clear, breakable material used to make cups and windows.",
+      "zh": "玻璃／玻璃杯",
+      "sentence": "Be careful, the glass will break."
+    },
+    {
+      "word": "plane",
+      "pos": "n.",
+      "enDef": "A shorter everyday word for airplane.",
+      "zh": "飛機",
+      "sentence": "Plane is another way to say airplane."
+    },
+    {
+      "word": "flag",
+      "pos": "n.",
+      "enDef": "A colorful cloth symbol representing a country or team.",
+      "zh": "旗幟／國旗",
+      "sentence": "The Taiwan flag has three colors."
+    },
+    {
+      "word": "blouse",
+      "pos": "n.",
+      "enDef": "A light, pretty shirt worn by girls and women.",
+      "zh": "女式襯衫",
+      "sentence": "She is wearing a white blouse."
+    }
+  ]
+}

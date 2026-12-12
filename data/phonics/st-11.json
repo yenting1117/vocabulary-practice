@@ -1,0 +1,49 @@
+{
+  "id": "st-11",
+  "badge": "#11",
+  "title": "#11",
+  "bookId": "phonics",
+  "sectionId": "long-u",
+  "words": [
+    {
+      "word": "June",
+      "pos": "n.",
+      "enDef": "The sixth month of the year, when summer begins.",
+      "zh": "六月",
+      "sentence": "June is the sixth month in the year."
+    },
+    {
+      "word": "dune",
+      "pos": "n.",
+      "enDef": "A big hill of loose sand shaped by the wind in a desert.",
+      "zh": "沙丘",
+      "sentence": "You can see a dune in the desert."
+    },
+    {
+      "word": "tune",
+      "pos": "n.",
+      "enDef": "A pleasant musical melody that you can hum or listen to.",
+      "zh": "曲調／旋律",
+      "sentence": "I like to listen to the tunes.",
+      "answerOverride": "tunes",
+      "acceptedAnswers": [
+        "tune",
+        "tunes"
+      ]
+    },
+    {
+      "word": "tube",
+      "pos": "n.",
+      "enDef": "A soft squeezable cylinder container, like for toothpaste.",
+      "zh": "管狀容器／軟管",
+      "sentence": "There is a tube of toothpaste in the bathroom."
+    },
+    {
+      "word": "cube",
+      "pos": "n.",
+      "enDef": "A 3D box shape with six equal square sides, like a dice.",
+      "zh": "正方體／立方塊",
+      "sentence": "The cube has six sides."
+    }
+  ]
+}

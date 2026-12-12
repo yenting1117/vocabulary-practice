@@ -1,0 +1,49 @@
+{
+  "id": "st-17",
+  "badge": "#17",
+  "title": "#17",
+  "bookId": "phonics",
+  "sectionId": "y-long-ei",
+  "words": [
+    {
+      "word": "baby",
+      "pos": "n.",
+      "enDef": "A very young newborn child who is still learning to talk and walk.",
+      "zh": "嬰兒／小寶寶",
+      "sentence": "The baby will cry when she's hungry."
+    },
+    {
+      "word": "twenty",
+      "pos": "num.",
+      "enDef": "The number 20 (two tens).",
+      "zh": "二十",
+      "sentence": "I have twenty toys."
+    },
+    {
+      "word": "pony",
+      "pos": "n.",
+      "enDef": "A small kind of horse.",
+      "zh": "小馬",
+      "sentence": "I can ride a pony."
+    },
+    {
+      "word": "cry",
+      "pos": "v.",
+      "enDef": "To shed tears when you feel sad, hurt, or hungry.",
+      "zh": "哭泣",
+      "sentence": "He is crying because he got hurt.",
+      "answerOverride": "crying",
+      "acceptedAnswers": [
+        "cry",
+        "crying"
+      ]
+    },
+    {
+      "word": "fry",
+      "pos": "v.",
+      "enDef": "To cook food in hot oil in a pan.",
+      "zh": "煎／油炸",
+      "sentence": "I can fry shrimp in oil."
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "id": "10a",
+  "badge": "10A",
+  "title": "10A",
+  "bookId": "hangout",
+  "sectionId": "unit-10",
+  "words": [
+    {
+      "word": "speak",
+      "pos": "v.",
+      "enDef": "To say words out loud using your voice.",
+      "zh": "說話／發言",
+      "sentence": "Raise your hand before you speak."
+    },
+    {
+      "word": "juggle",
+      "pos": "v.",
+      "enDef": "To toss and catch three or more balls in the air at the same time.",
+      "zh": "雜耍／拋接",
+      "sentence": "The clown can juggle."
+    },
+    {
+      "word": "skate",
+      "pos": "v.",
+      "enDef": "To glide smoothly on ice or wheels using special boots.",
+      "zh": "溜冰／滑冰",
+      "sentence": "My brother likes to skate on ice."
+    },
+    {
+      "word": "cook",
+      "pos": "v.",
+      "enDef": "To heat and prepare tasty food in a kitchen.",
+      "zh": "煮飯／烹飪",
+      "sentence": "My mom can cook very well."
+    },
+    {
+      "word": "sing",
+      "pos": "v.",
+      "enDef": "To make musical sounds and tunes with your voice.",
+      "zh": "唱歌",
+      "sentence": "She can sing with a microphone."
+    },
+    {
+      "word": "bike",
+      "pos": "n.",
+      "enDef": "A two-wheeled vehicle you pedal with your feet; a bicycle.",
+      "zh": "腳踏車",
+      "sentence": "I can ride my bike at the park."
+    },
+    {
+      "word": "sew",
+      "pos": "v.",
+      "enDef": "To join pieces of cloth together using a needle and thread.",
+      "zh": "縫紉／縫補",
+      "sentence": "You sew with a needle."
+    },
+    {
+      "word": "picture",
+      "pos": "n.",
+      "enDef": "A photo, drawing, or painting of someone or something.",
+      "zh": "照片／圖畫",
+      "sentence": "This is a picture of my family."
+    },
+    {
+      "word": "ski",
+      "pos": "v.",
+      "enDef": "To glide down snowy hills on two long flat boards.",
+      "zh": "滑雪",
+      "sentence": "You can ski if there is enough snow."
+    },
+    {
+      "word": "surf",
+      "pos": "v.",
+      "enDef": "To stand on a board and ride ocean waves.",
+      "zh": "衝浪",
+      "sentence": "You can surf on a surfboard."
+    }
+  ]
+}

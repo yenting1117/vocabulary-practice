@@ -1,0 +1,44 @@
+{
+  "id": "st-22",
+  "badge": "#22",
+  "title": "#22",
+  "bookId": "phonics",
+  "sectionId": "blends",
+  "words": [
+    {
+      "word": "trunk",
+      "pos": "n.",
+      "enDef": "A large heavy storage chest with a lid for keeping old things.",
+      "zh": "大衣箱／儲物箱",
+      "sentence": "My grandpa has an old trunk in the attic."
+    },
+    {
+      "word": "lamp",
+      "pos": "n.",
+      "enDef": "A light that sits on a desk or table to help you read.",
+      "zh": "檯燈",
+      "sentence": "I turn on the lamp when I want to read."
+    },
+    {
+      "word": "ring",
+      "pos": "n.",
+      "enDef": "A small round piece of shiny jewelry worn on a finger.",
+      "zh": "戒指",
+      "sentence": "The ring is very shiny."
+    },
+    {
+      "word": "tent",
+      "pos": "n.",
+      "enDef": "A cloth shelter put up outdoors when families go camping.",
+      "zh": "帳篷",
+      "sentence": "We stay in a tent when we go camping."
+    },
+    {
+      "word": "mask",
+      "pos": "n.",
+      "enDef": "A covering worn over your face for costumes or protection.",
+      "zh": "面具／口罩",
+      "sentence": "I wear a mask on Halloween."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "st-12",
+  "badge": "#12",
+  "title": "#12",
+  "bookId": "phonics",
+  "sectionId": "long-u",
+  "words": [
+    {
+      "word": "blue",
+      "pos": "adj.",
+      "enDef": "The bright color of a clear daytime sky or the ocean.",
+      "zh": "藍色的",
+      "sentence": "The sky is blue."
+    },
+    {
+      "word": "glue",
+      "pos": "n.",
+      "enDef": "A sticky liquid or paste used to join paper or craft pieces.",
+      "zh": "膠水",
+      "sentence": "Glue is sticky."
+    },
+    {
+      "word": "juice",
+      "pos": "n.",
+      "enDef": "A sweet drink pressed from fresh fruits like apples or oranges.",
+      "zh": "果汁",
+      "sentence": "I like to drink apple juice."
+    },
+    {
+      "word": "suit",
+      "pos": "n.",
+      "enDef": "A matching formal jacket and pants worn to work or special events.",
+      "zh": "西裝／套裝",
+      "sentence": "My dad wears a suit to work."
+    },
+    {
+      "word": "fruit",
+      "pos": "n.",
+      "enDef": "Sweet natural food from plants, such as apples, bananas, or watermelon.",
+      "zh": "水果",
+      "sentence": "My favorite fruit is watermelon."
+    }
+  ]
+}

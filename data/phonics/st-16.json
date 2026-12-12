@@ -1,0 +1,49 @@
+{
+  "id": "st-16",
+  "badge": "#16",
+  "title": "#16",
+  "bookId": "phonics",
+  "sectionId": "long-e",
+  "words": [
+    {
+      "word": "seal",
+      "pos": "n.",
+      "enDef": "A cute ocean mammal with flippers that loves eating fish.",
+      "zh": "海豹",
+      "sentence": "The seal likes to eat fish."
+    },
+    {
+      "word": "meal",
+      "pos": "n.",
+      "enDef": "Food eaten together at breakfast, lunch, or dinner.",
+      "zh": "一餐／飯食",
+      "sentence": "I eat three meals every day.",
+      "answerOverride": "meals",
+      "acceptedAnswers": [
+        "meal",
+        "meals"
+      ]
+    },
+    {
+      "word": "jeep",
+      "pos": "n.",
+      "enDef": "A strong four-wheel car built for bumpy mountain roads.",
+      "zh": "吉普車",
+      "sentence": "We can drive a jeep in the mountains."
+    },
+    {
+      "word": "queen",
+      "pos": "n.",
+      "enDef": "A royal female ruler married to a king.",
+      "zh": "皇后／女王",
+      "sentence": "The queen is married to the king."
+    },
+    {
+      "word": "green",
+      "pos": "adj.",
+      "enDef": "The bright color of fresh grass, leaves, and frogs.",
+      "zh": "綠色的",
+      "sentence": "The frog is green."
+    }
+  ]
+}

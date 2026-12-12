@@ -1,0 +1,79 @@
+{
+  "id": "4b",
+  "badge": "4B",
+  "title": "4B",
+  "bookId": "hangout",
+  "sectionId": "unit-4",
+  "words": [
+    {
+      "word": "spend time",
+      "pos": "v. phr.",
+      "enDef": "To pass hours doing something enjoyable with someone.",
+      "zh": "花時間相處",
+      "sentence": "I spend time with my grandpa."
+    },
+    {
+      "word": "aunt",
+      "pos": "n.",
+      "enDef": "The sister of your mother or father.",
+      "zh": "阿姨／姑姑／伯母",
+      "sentence": "I have an aunt."
+    },
+    {
+      "word": "uncle",
+      "pos": "n.",
+      "enDef": "The brother of your mother or father.",
+      "zh": "叔叔／伯伯／舅舅",
+      "sentence": "I have an uncle."
+    },
+    {
+      "word": "grandparents",
+      "pos": "n.",
+      "enDef": "Your grandmother and grandfather together.",
+      "zh": "祖父母／外祖父母",
+      "sentence": "My grandparents live in Taipei."
+    },
+    {
+      "word": "cell phone",
+      "pos": "n.",
+      "enDef": "A small telephone you can carry in your pocket or bag.",
+      "zh": "手機",
+      "sentence": "We can call with our cell phone."
+    },
+    {
+      "word": "city",
+      "pos": "n.",
+      "enDef": "A large town with many buildings, streets, and people.",
+      "zh": "城市",
+      "sentence": "Taichung is a city."
+    },
+    {
+      "word": "celery",
+      "pos": "n.",
+      "enDef": "A crunchy green vegetable with long stalks.",
+      "zh": "芹菜",
+      "sentence": "I don't like to eat celery."
+    },
+    {
+      "word": "neighbor",
+      "pos": "n.",
+      "enDef": "A person who lives right next door or very close to your home.",
+      "zh": "鄰居",
+      "sentence": "I have a neighbor."
+    },
+    {
+      "word": "grandma",
+      "pos": "n.",
+      "enDef": "Your mother's or father's mom; grandmother.",
+      "zh": "奶奶／外婆",
+      "sentence": "My grandma has short hair."
+    },
+    {
+      "word": "grandpa",
+      "pos": "n.",
+      "enDef": "Your mother's or father's dad; grandfather.",
+      "zh": "爺爺／外公",
+      "sentence": "My grandpa has black hair."
+    }
+  ]
+}

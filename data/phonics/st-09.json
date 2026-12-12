@@ -1,0 +1,49 @@
+{
+  "id": "st-09",
+  "badge": "#9",
+  "title": "#9",
+  "bookId": "phonics",
+  "sectionId": "long-o",
+  "words": [
+    {
+      "word": "road",
+      "pos": "n.",
+      "enDef": "A paved path where cars, buses, and scooters drive.",
+      "zh": "道路／馬路",
+      "sentence": "We drive cars on the road."
+    },
+    {
+      "word": "bone",
+      "pos": "n.",
+      "enDef": "A hard white part inside a body that dogs love to chew.",
+      "zh": "骨頭",
+      "sentence": "Dogs love chewing on bones.",
+      "answerOverride": "bones",
+      "acceptedAnswers": [
+        "bone",
+        "bones"
+      ]
+    },
+    {
+      "word": "stove",
+      "pos": "n.",
+      "enDef": "A kitchen appliance with burners used for heating pots and cooking.",
+      "zh": "爐子／瓦斯爐",
+      "sentence": "The stove is in the kitchen."
+    },
+    {
+      "word": "rose",
+      "pos": "n.",
+      "enDef": "A sweet-smelling flower with soft petals and thorny stems.",
+      "zh": "玫瑰花",
+      "sentence": "Rose is a kind of flower."
+    },
+    {
+      "word": "coat",
+      "pos": "n.",
+      "enDef": "A warm heavy outer jacket worn in cool or windy weather.",
+      "zh": "外套／大衣",
+      "sentence": "We wear a coat when it's windy."
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "st-08",
+  "badge": "#8",
+  "title": "#8",
+  "bookId": "phonics",
+  "sectionId": "long-o",
+  "words": [
+    {
+      "word": "toad",
+      "pos": "n.",
+      "enDef": "A frog-like animal with bumpy skin that eats insects.",
+      "zh": "蟾蜍",
+      "sentence": "The toad likes to eat insects."
+    },
+    {
+      "word": "soap",
+      "pos": "n.",
+      "enDef": "A slippery bar or liquid that makes bubbles to wash away dirt.",
+      "zh": "肥皂",
+      "sentence": "I wash my hands with soap."
+    },
+    {
+      "word": "bowl",
+      "pos": "n.",
+      "enDef": "A deep round dish used for eating rice, soup, or cereal.",
+      "zh": "碗",
+      "sentence": "I can eat one bowl of rice."
+    },
+    {
+      "word": "mow",
+      "pos": "v.",
+      "enDef": "To cut grass short with a machine.",
+      "zh": "割草／除草",
+      "sentence": "I can mow the lawn."
+    },
+    {
+      "word": "snow",
+      "pos": "v. / n.",
+      "enDef": "Soft white frozen flakes that fall from the sky in winter.",
+      "zh": "下雪／雪",
+      "sentence": "It snows in the mountain.",
+      "answerOverride": "snows",
+      "acceptedAnswers": [
+        "snow",
+        "snows"
+      ]
+    }
+  ]
+}

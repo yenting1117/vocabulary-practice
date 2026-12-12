@@ -1,0 +1,49 @@
+{
+  "id": "st-20",
+  "badge": "#20",
+  "title": "#20",
+  "bookId": "phonics",
+  "sectionId": "blends",
+  "words": [
+    {
+      "word": "drill",
+      "pos": "v. / n.",
+      "enDef": "To make a round hole in a wall or wood using a spinning tool.",
+      "zh": "鑽孔／電鑽",
+      "sentence": "I drilled a hole on the wall.",
+      "answerOverride": "drilled",
+      "acceptedAnswers": [
+        "drill",
+        "drilled"
+      ]
+    },
+    {
+      "word": "crown",
+      "pos": "n.",
+      "enDef": "A shiny gold headpiece with jewels worn by a king or queen.",
+      "zh": "皇冠",
+      "sentence": "The king wears a crown."
+    },
+    {
+      "word": "train",
+      "pos": "n.",
+      "enDef": "A long line of connected rail cars that travels on tracks.",
+      "zh": "火車",
+      "sentence": "I can take the train to the park."
+    },
+    {
+      "word": "frame",
+      "pos": "n.",
+      "enDef": "A border made of wood or metal that holds a picture.",
+      "zh": "相框／畫框",
+      "sentence": "I put the picture in a frame."
+    },
+    {
+      "word": "brush",
+      "pos": "n.",
+      "enDef": "A tool with bristles used for painting or tidying hair.",
+      "zh": "刷子／畫筆",
+      "sentence": "I paint with a brush."
+    }
+  ]
+}

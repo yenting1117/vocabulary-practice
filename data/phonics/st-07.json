@@ -1,0 +1,49 @@
+{
+  "id": "st-07",
+  "badge": "#7",
+  "title": "#7",
+  "bookId": "phonics",
+  "sectionId": "long-o",
+  "words": [
+    {
+      "word": "hose",
+      "pos": "n.",
+      "enDef": "A long bendy rubber tube that sprays water.",
+      "zh": "水管",
+      "sentence": "Water comes out of the hose."
+    },
+    {
+      "word": "cone",
+      "pos": "n.",
+      "enDef": "A pointed triangle-like shape, such as a traffic marker or ice cream holder.",
+      "zh": "圓錐體／三角錐",
+      "sentence": "The cone is orange."
+    },
+    {
+      "word": "note",
+      "pos": "n.",
+      "enDef": "A written symbol that shows a musical sound to play.",
+      "zh": "音符／筆記",
+      "sentence": "I can read notes to play the piano.",
+      "answerOverride": "notes",
+      "acceptedAnswers": [
+        "note",
+        "notes"
+      ]
+    },
+    {
+      "word": "rope",
+      "pos": "n.",
+      "enDef": "A thick strong cord made of twisted threads used for tying.",
+      "zh": "繩子",
+      "sentence": "I can tie a horse with the rope."
+    },
+    {
+      "word": "smoke",
+      "pos": "n.",
+      "enDef": "Gray cloud that rises into the air when something burns.",
+      "zh": "煙／煙霧",
+      "sentence": "You should cover your nose when there is smoke."
+    }
+  ]
+}

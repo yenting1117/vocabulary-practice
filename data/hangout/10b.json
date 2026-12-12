@@ -1,0 +1,91 @@
+{
+  "id": "10b",
+  "badge": "10B",
+  "title": "10B",
+  "bookId": "hangout",
+  "sectionId": "unit-10",
+  "words": [
+    {
+      "word": "fix",
+      "pos": "v.",
+      "enDef": "To repair something that is broken so it works again.",
+      "zh": "修理",
+      "sentence": "The man is fixing the fridge.",
+      "answerOverride": "fixing",
+      "acceptedAnswers": [
+        "fix",
+        "fixing"
+      ]
+    },
+    {
+      "word": "guitar",
+      "pos": "n.",
+      "enDef": "A wooden musical instrument with six strings you strum.",
+      "zh": "吉他",
+      "sentence": "My brother can play the guitar."
+    },
+    {
+      "word": "amazing",
+      "pos": "adj.",
+      "enDef": "So wonderful and awesome that it surprises you.",
+      "zh": "令人驚嘆的／太棒的",
+      "sentence": "Getting a hundred on the test feels amazing."
+    },
+    {
+      "word": "hunt",
+      "pos": "v.",
+      "enDef": "To chase and catch wild animals for food.",
+      "zh": "打獵／獵捕",
+      "sentence": "Lions hunt for food."
+    },
+    {
+      "word": "energy",
+      "pos": "n.",
+      "enDef": "The strength and power your body needs to run, play, and think.",
+      "zh": "精力／活力",
+      "sentence": "You need to take a nap so you have more energy in the afternoon."
+    },
+    {
+      "word": "quiet",
+      "pos": "adj.",
+      "enDef": "Making very little or no sound at all.",
+      "zh": "安靜的",
+      "sentence": "You need to be quiet in the library."
+    },
+    {
+      "word": "loud",
+      "pos": "adj.",
+      "enDef": "Making a very big, noisy sound.",
+      "zh": "大聲的／吵雜的",
+      "sentence": "The noise is so loud."
+    },
+    {
+      "word": "jungle",
+      "pos": "n.",
+      "enDef": "A thick, hot tropical forest full of vines and wild animals.",
+      "zh": "叢林",
+      "sentence": "Monkeys live in the jungle."
+    },
+    {
+      "word": "smile",
+      "pos": "v.",
+      "enDef": "To curve your mouth upward to show you are happy.",
+      "zh": "微笑",
+      "sentence": "I smile when I am happy."
+    },
+    {
+      "word": "can / can't",
+      "pos": "aux. v.",
+      "enDef": "Words showing whether you are able or unable to do something.",
+      "zh": "會／不會（能／不能）",
+      "sentence": "I can swim.",
+      "answerOverride": "can",
+      "acceptedAnswers": [
+        "can",
+        "can / can't",
+        "can",
+        "can't"
+      ]
+    }
+  ]
+}

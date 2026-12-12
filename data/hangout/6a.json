@@ -1,0 +1,85 @@
+{
+  "id": "6a",
+  "badge": "6A",
+  "title": "6A",
+  "bookId": "hangout",
+  "sectionId": "unit-6",
+  "words": [
+    {
+      "word": "happy",
+      "pos": "adj.",
+      "enDef": "Feeling glad, cheerful, and smiling.",
+      "zh": "開心的",
+      "sentence": "I'm happy when I'm playing."
+    },
+    {
+      "word": "sad",
+      "pos": "adj.",
+      "enDef": "Feeling unhappy or wanting to cry.",
+      "zh": "難過的",
+      "sentence": "I'm sad when I get in trouble."
+    },
+    {
+      "word": "angry",
+      "pos": "adj.",
+      "enDef": "Feeling mad or upset when something unfair happens.",
+      "zh": "生氣的",
+      "sentence": "I'm angry when someone takes my toys."
+    },
+    {
+      "word": "tired",
+      "pos": "adj.",
+      "enDef": "Feeling sleepy and needing to rest.",
+      "zh": "累的／疲倦的",
+      "sentence": "I'm tired when I don't sleep."
+    },
+    {
+      "word": "hungry",
+      "pos": "adj.",
+      "enDef": "Wanting and needing food to eat.",
+      "zh": "肚子餓的",
+      "sentence": "I'm hungry, can I eat a banana?"
+    },
+    {
+      "word": "thirsty",
+      "pos": "adj.",
+      "enDef": "Wanting and needing water to drink.",
+      "zh": "口渴的",
+      "sentence": "I'm thirsty, can I drink water?"
+    },
+    {
+      "word": "bored",
+      "pos": "adj.",
+      "enDef": "Feeling uninterested because you have nothing fun to do.",
+      "zh": "無聊的",
+      "sentence": "I'm bored when I have nothing to do."
+    },
+    {
+      "word": "How are you?",
+      "pos": "phr.",
+      "enDef": "A friendly question asking someone how they feel today.",
+      "zh": "你好嗎？",
+      "sentence": "A: How are you? B: I am happy.",
+      "displaySentence": "A: ______ B: I am happy.",
+      "answerOverride": "How are you?",
+      "acceptedAnswers": [
+        "How are you?",
+        "How are you"
+      ]
+    },
+    {
+      "word": "museum",
+      "pos": "n.",
+      "enDef": "A building where you can see art, dinosaurs, or old history things.",
+      "zh": "博物館",
+      "sentence": "We can go to the museum to learn."
+    },
+    {
+      "word": "field trip",
+      "pos": "n.",
+      "enDef": "A fun school outing to visit and learn at a special place.",
+      "zh": "校外教學",
+      "sentence": "I want to go on a field trip to the museum."
+    }
+  ]
+}

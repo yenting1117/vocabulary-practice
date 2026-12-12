@@ -1,0 +1,79 @@
+{
+  "id": "7b",
+  "badge": "7B",
+  "title": "7B",
+  "bookId": "hangout",
+  "sectionId": "unit-7",
+  "words": [
+    {
+      "word": "shoes",
+      "pos": "n.",
+      "enDef": "Footwear you put on your feet before going outside.",
+      "zh": "鞋子",
+      "sentence": "We wear shoes on our feet."
+    },
+    {
+      "word": "ice cream",
+      "pos": "n.",
+      "enDef": "A cold, sweet frozen dessert made from milk and cream.",
+      "zh": "冰淇淋",
+      "sentence": "I eat ice cream in summer."
+    },
+    {
+      "word": "hurry up",
+      "pos": "v. phr.",
+      "enDef": "To move faster so you won't be late.",
+      "zh": "快一點",
+      "sentence": "A: Hurry up! B: Ok, I'm coming!"
+    },
+    {
+      "word": "living room",
+      "pos": "n.",
+      "enDef": "The main room in a home where the family sits on the sofa and relaxes.",
+      "zh": "客廳",
+      "sentence": "There is a TV in the living room."
+    },
+    {
+      "word": "dining room",
+      "pos": "n.",
+      "enDef": "The room in a home with a big table for eating meals together.",
+      "zh": "飯廳／餐廳",
+      "sentence": "There is a table in the dining room."
+    },
+    {
+      "word": "garage",
+      "pos": "n.",
+      "enDef": "A covered space or building where a family parks its car.",
+      "zh": "車庫",
+      "sentence": "We park the car in the garage."
+    },
+    {
+      "word": "backyard",
+      "pos": "n.",
+      "enDef": "An outdoor grassy space behind a house where kids can play.",
+      "zh": "後院",
+      "sentence": "I play in the backyard."
+    },
+    {
+      "word": "office",
+      "pos": "n.",
+      "enDef": "A room or building with desks where adults do their jobs.",
+      "zh": "辦公室",
+      "sentence": "My mom works in an office."
+    },
+    {
+      "word": "hall",
+      "pos": "n.",
+      "enDef": "A long indoor walkway connecting rooms in a building or school.",
+      "zh": "走廊",
+      "sentence": "Please don't run in the hall."
+    },
+    {
+      "word": "supermarket",
+      "pos": "n.",
+      "enDef": "A big store where families buy food, drinks, and groceries.",
+      "zh": "超級市場",
+      "sentence": "You can buy groceries at the supermarket."
+    }
+  ]
+}

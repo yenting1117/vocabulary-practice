@@ -1,0 +1,79 @@
+{
+  "id": "5a",
+  "badge": "5A",
+  "title": "5A",
+  "bookId": "hangout",
+  "sectionId": "unit-5",
+  "words": [
+    {
+      "word": "drink",
+      "pos": "v.",
+      "enDef": "To swallow water, milk, or juice through your mouth.",
+      "zh": "喝",
+      "sentence": "I drink water every day."
+    },
+    {
+      "word": "eat",
+      "pos": "v.",
+      "enDef": "To put food in your mouth, chew it, and swallow it.",
+      "zh": "吃",
+      "sentence": "I like to eat rice."
+    },
+    {
+      "word": "run",
+      "pos": "v.",
+      "enDef": "To move very fast on your legs.",
+      "zh": "跑",
+      "sentence": "I run at the park."
+    },
+    {
+      "word": "walk",
+      "pos": "v.",
+      "enDef": "To move along slowly by putting one foot in front of the other.",
+      "zh": "走／走路",
+      "sentence": "Snakes can't walk."
+    },
+    {
+      "word": "swim",
+      "pos": "v.",
+      "enDef": "To move through water using your arms and legs.",
+      "zh": "游泳",
+      "sentence": "I can swim."
+    },
+    {
+      "word": "fly",
+      "pos": "v.",
+      "enDef": "To move high through the air like a bird.",
+      "zh": "飛",
+      "sentence": "I can fly."
+    },
+    {
+      "word": "jump",
+      "pos": "v.",
+      "enDef": "To push off the ground and spring up into the air.",
+      "zh": "跳",
+      "sentence": "Frogs can jump very high."
+    },
+    {
+      "word": "sleep",
+      "pos": "v.",
+      "enDef": "To rest in bed with your eyes closed at night.",
+      "zh": "睡覺",
+      "sentence": "We sleep at night."
+    },
+    {
+      "word": "breakfast",
+      "pos": "n.",
+      "enDef": "The first meal you eat in the morning.",
+      "zh": "早餐",
+      "sentence": "We eat breakfast in the morning."
+    },
+    {
+      "word": "late",
+      "pos": "adj.",
+      "enDef": "Arriving after the time you were supposed to be there.",
+      "zh": "遲到的",
+      "sentence": "Don't be late for class!"
+    }
+  ]
+}

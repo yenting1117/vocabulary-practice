@@ -1,0 +1,44 @@
+{
+  "id": "st-15",
+  "badge": "#15",
+  "title": "#15",
+  "bookId": "phonics",
+  "sectionId": "long-e",
+  "words": [
+    {
+      "word": "tree",
+      "pos": "n.",
+      "enDef": "A tall plant with a wooden trunk, branches, and green leaves.",
+      "zh": "樹",
+      "sentence": "There are birds living in the tree."
+    },
+    {
+      "word": "need",
+      "pos": "v.",
+      "enDef": "To require something important that you cannot do without.",
+      "zh": "需要",
+      "sentence": "You need a pencil and eraser for class."
+    },
+    {
+      "word": "meat",
+      "pos": "n.",
+      "enDef": "Food such as chicken, beef, or pork that we cook before eating.",
+      "zh": "肉／肉類",
+      "sentence": "You need to cook the meat before you eat it."
+    },
+    {
+      "word": "seat",
+      "pos": "n.",
+      "enDef": "A chair or place where you sit down, like in a movie theater.",
+      "zh": "座位",
+      "sentence": "You must find your seat when you go watch a movie."
+    },
+    {
+      "word": "read",
+      "pos": "v.",
+      "enDef": "To look at written words in a book and understand them.",
+      "zh": "閱讀／看書",
+      "sentence": "I like to read books."
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "id": "1b",
+  "badge": "1B",
+  "title": "1B",
+  "bookId": "hangout",
+  "sectionId": "unit-1",
+  "words": [
+    {
+      "word": "glue stick",
+      "pos": "n.",
+      "enDef": "A solid stick of sticky paste in a tube for paper crafts.",
+      "zh": "口紅膠",
+      "sentence": "I use a glue stick in art class."
+    },
+    {
+      "word": "lunchbox",
+      "pos": "n.",
+      "enDef": "A small container used to carry your midday meal to school.",
+      "zh": "便當盒",
+      "sentence": "What color is your lunchbox? My lunch box is blue."
+    },
+    {
+      "word": "paintbrush",
+      "pos": "n.",
+      "enDef": "A brush with a handle used for putting color on paper.",
+      "zh": "水彩筆／畫筆",
+      "sentence": "I use a paintbrush to paint."
+    },
+    {
+      "word": "tablet",
+      "pos": "n.",
+      "enDef": "A flat touch-screen computer you can hold in your hands.",
+      "zh": "平板電腦",
+      "sentence": "I can play video games on my tablet."
+    },
+    {
+      "word": "video",
+      "pos": "n.",
+      "enDef": "Moving pictures with sound that you watch on a screen.",
+      "zh": "影片",
+      "sentence": "I like to watch videos.",
+      "answerOverride": "videos",
+      "acceptedAnswers": [
+        "video",
+        "videos"
+      ]
+    },
+    {
+      "word": "special",
+      "pos": "adj.",
+      "enDef": "Very important, loved, or different from usual.",
+      "zh": "特別的",
+      "sentence": "Mom is very special to me."
+    },
+    {
+      "word": "sharpener",
+      "pos": "n.",
+      "enDef": "A small tool that makes the tip of a pencil pointy.",
+      "zh": "削鉛筆機",
+      "sentence": "I use a pencil sharpener to sharpen the pencil."
+    },
+    {
+      "word": "cute",
+      "pos": "adj.",
+      "enDef": "Sweet, pretty, and adorable to look at.",
+      "zh": "可愛的",
+      "sentence": "Cats are very cute."
+    },
+    {
+      "word": "Tuesday",
+      "pos": "n.",
+      "enDef": "The day of the week right after Monday.",
+      "zh": "星期二",
+      "sentence": "We don't have English class on Tuesday."
+    },
+    {
+      "word": "forest",
+      "pos": "n.",
+      "enDef": "A large area of land covered with many tall trees.",
+      "zh": "森林",
+      "sentence": "There are many trees in the forest."
+    }
+  ]
+}

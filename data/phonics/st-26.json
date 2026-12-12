@@ -1,0 +1,49 @@
+{
+  "id": "st-26",
+  "badge": "#26",
+  "title": "#26",
+  "bookId": "phonics",
+  "sectionId": "word-forms",
+  "words": [
+    {
+      "word": "raincoat",
+      "pos": "n.",
+      "enDef": "A waterproof jacket worn outside on rainy days.",
+      "zh": "雨衣",
+      "sentence": "I wear a raincoat when it rains."
+    },
+    {
+      "word": "butterfly",
+      "pos": "n.",
+      "enDef": "A colorful flying insect with big pretty wings that visits flowers.",
+      "zh": "蝴蝶",
+      "sentence": "The butterfly likes flowers."
+    },
+    {
+      "word": "mailbox",
+      "pos": "n.",
+      "enDef": "A box outside or on the street where letters are delivered.",
+      "zh": "郵筒／信箱",
+      "sentence": "There is a mailbox on the street."
+    },
+    {
+      "word": "popcorn",
+      "pos": "n.",
+      "enDef": "Puffy, crunchy corn kernels eaten as a snack at movies.",
+      "zh": "爆米花",
+      "sentence": "I eat popcorn when I watch a movie."
+    },
+    {
+      "word": "shoelace",
+      "pos": "n.",
+      "enDef": "A long string tied in a bow to hold a shoe on your foot.",
+      "zh": "鞋帶",
+      "sentence": "I know how to tie my shoelaces.",
+      "answerOverride": "shoelaces",
+      "acceptedAnswers": [
+        "shoelace",
+        "shoelaces"
+      ]
+    }
+  ]
+}

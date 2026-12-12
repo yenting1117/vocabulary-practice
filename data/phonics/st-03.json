@@ -1,0 +1,54 @@
+{
+  "id": "st-03",
+  "badge": "#3",
+  "title": "#3",
+  "bookId": "phonics",
+  "sectionId": "long-a",
+  "words": [
+    {
+      "word": "lake",
+      "pos": "n.",
+      "enDef": "A large area of fresh water surrounded by land.",
+      "zh": "湖泊",
+      "sentence": "Lakes are water surrounded by land.",
+      "answerOverride": "Lakes",
+      "acceptedAnswers": [
+        "lake",
+        "Lakes"
+      ]
+    },
+    {
+      "word": "whale",
+      "pos": "n.",
+      "enDef": "A giant ocean mammal that breathes air and spouts water.",
+      "zh": "鯨魚",
+      "sentence": "Whales live in the ocean.",
+      "answerOverride": "Whales",
+      "acceptedAnswers": [
+        "whale",
+        "Whales"
+      ]
+    },
+    {
+      "word": "stage",
+      "pos": "n.",
+      "enDef": "A raised platform where people sing, dance, or play music.",
+      "zh": "舞台",
+      "sentence": "We can play piano on the stage."
+    },
+    {
+      "word": "mail",
+      "pos": "n.",
+      "enDef": "Letters and packages sent through the post office.",
+      "zh": "信件／郵件",
+      "sentence": "We take our mail to the post office."
+    },
+    {
+      "word": "tail",
+      "pos": "n.",
+      "enDef": "The long flexible part sticking out at the back of an animal.",
+      "zh": "尾巴",
+      "sentence": "A cat has a tail."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "st-10",
+  "badge": "#10",
+  "title": "#10",
+  "bookId": "phonics",
+  "sectionId": "review-aio",
+  "words": [
+    {
+      "word": "tape",
+      "pos": "n.",
+      "enDef": "A thin sticky strip used to stick paper or wrap gifts.",
+      "zh": "膠帶",
+      "sentence": "I use tape to stick the paper on the book."
+    },
+    {
+      "word": "robe",
+      "pos": "n.",
+      "enDef": "A soft loose coat worn after a bath or over pajamas.",
+      "zh": "浴袍／長袍",
+      "sentence": "I wear a robe after I wash my body."
+    },
+    {
+      "word": "time",
+      "pos": "n.",
+      "enDef": "What clocks measure in hours and minutes.",
+      "zh": "時間",
+      "sentence": "A: What time is it? B: It's 2 o'clock."
+    },
+    {
+      "word": "nail",
+      "pos": "n.",
+      "enDef": "A small pointed metal pin you hammer into wood or metal.",
+      "zh": "釘子",
+      "sentence": "There is a nail on the metal."
+    },
+    {
+      "word": "hope",
+      "pos": "v.",
+      "enDef": "To wish and look forward to something good happening.",
+      "zh": "希望",
+      "sentence": "I hope I can get 100 on the test."
+    }
+  ]
+}

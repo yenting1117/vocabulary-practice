@@ -1,0 +1,106 @@
+{
+  "id": "8b",
+  "badge": "8B",
+  "title": "8B",
+  "bookId": "hangout",
+  "sectionId": "unit-8",
+  "words": [
+    {
+      "word": "hand",
+      "pos": "n.",
+      "enDef": "The body part at the end of your arm with five fingers.",
+      "zh": "手",
+      "sentence": "Please wash your hands with soap.",
+      "answerOverride": "hands",
+      "acceptedAnswers": [
+        "hand",
+        "hands"
+      ]
+    },
+    {
+      "word": "foot / feet",
+      "pos": "n.",
+      "enDef": "The bottom part of your leg that you stand and walk on.",
+      "zh": "腳（單／複數）",
+      "sentence": "I have two feet.",
+      "answerOverride": "feet",
+      "acceptedAnswers": [
+        "feet",
+        "foot / feet",
+        "foot",
+        "feet"
+      ]
+    },
+    {
+      "word": "curly",
+      "pos": "adj.",
+      "enDef": "Shaped in soft loops, waves, or rings.",
+      "zh": "捲的（頭髮）",
+      "sentence": "She has curly hair."
+    },
+    {
+      "word": "straight",
+      "pos": "adj.",
+      "enDef": "Smooth and flat without any curls or bends.",
+      "zh": "直的",
+      "sentence": "We have straight hair."
+    },
+    {
+      "word": "arm",
+      "pos": "n.",
+      "enDef": "The long body part connecting your shoulder to your hand.",
+      "zh": "手臂",
+      "sentence": "I have two arms.",
+      "answerOverride": "arms",
+      "acceptedAnswers": [
+        "arm",
+        "arms"
+      ]
+    },
+    {
+      "word": "finger",
+      "pos": "n.",
+      "enDef": "One of the five long thin parts at the end of each hand.",
+      "zh": "手指",
+      "sentence": "I have ten fingers.",
+      "answerOverride": "fingers",
+      "acceptedAnswers": [
+        "finger",
+        "fingers"
+      ]
+    },
+    {
+      "word": "shark",
+      "pos": "n.",
+      "enDef": "A huge ocean fish with sharp teeth and a tall fin.",
+      "zh": "鯊魚",
+      "sentence": "Sharks live in the ocean.",
+      "answerOverride": "Sharks",
+      "acceptedAnswers": [
+        "shark",
+        "Sharks"
+      ]
+    },
+    {
+      "word": "tail",
+      "pos": "n.",
+      "enDef": "The long flexible part sticking out at the back of an animal.",
+      "zh": "尾巴",
+      "sentence": "The dog has a tail."
+    },
+    {
+      "word": "sloth",
+      "pos": "n.",
+      "enDef": "A furry tree animal that hangs upside down and moves very slowly.",
+      "zh": "樹懶",
+      "sentence": "The sloth moves very slowly."
+    },
+    {
+      "word": "ocean",
+      "pos": "n.",
+      "enDef": "A huge body of salty blue water covering most of the Earth.",
+      "zh": "海洋",
+      "sentence": "The ocean is blue and beautiful."
+    }
+  ]
+}

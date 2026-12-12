@@ -1,0 +1,79 @@
+{
+  "id": "4a",
+  "badge": "4A",
+  "title": "4A",
+  "bookId": "hangout",
+  "sectionId": "unit-4",
+  "words": [
+    {
+      "word": "mother",
+      "pos": "n.",
+      "enDef": "A female parent; mom.",
+      "zh": "媽媽／母親",
+      "sentence": "My mother is very kind."
+    },
+    {
+      "word": "father",
+      "pos": "n.",
+      "enDef": "A male parent; dad.",
+      "zh": "爸爸／父親",
+      "sentence": "My father is very strong."
+    },
+    {
+      "word": "sister",
+      "pos": "n.",
+      "enDef": "A girl who has the same parents as you.",
+      "zh": "姊姊／妹妹",
+      "sentence": "I have a sister."
+    },
+    {
+      "word": "brother",
+      "pos": "n.",
+      "enDef": "A boy who has the same parents as you.",
+      "zh": "哥哥／弟弟",
+      "sentence": "I don't have a brother."
+    },
+    {
+      "word": "parents",
+      "pos": "n.",
+      "enDef": "Your mother and father together.",
+      "zh": "父母",
+      "sentence": "I live with my parents."
+    },
+    {
+      "word": "children",
+      "pos": "n.",
+      "enDef": "Young boys and girls; more than one child.",
+      "zh": "孩子們／小朋友",
+      "sentence": "There are many children at the park."
+    },
+    {
+      "word": "family",
+      "pos": "n.",
+      "enDef": "Your parents, brothers, sisters, and relatives together.",
+      "zh": "家人／家庭",
+      "sentence": "There are many people in my family."
+    },
+    {
+      "word": "friend",
+      "pos": "n.",
+      "enDef": "Someone you like and enjoy playing with.",
+      "zh": "朋友",
+      "sentence": "I like to play with my friend."
+    },
+    {
+      "word": "isn't",
+      "pos": "v.",
+      "enDef": "Short form of 'is not'.",
+      "zh": "不是（is not 縮寫）",
+      "sentence": "It isn't a pencil. It's a pen."
+    },
+    {
+      "word": "aren't",
+      "pos": "v.",
+      "enDef": "Short form of 'are not'.",
+      "zh": "不是（are not 縮寫）",
+      "sentence": "We aren't playing, we are doing our homework."
+    }
+  ]
+}

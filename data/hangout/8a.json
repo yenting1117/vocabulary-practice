@@ -1,0 +1,101 @@
+{
+  "id": "8a",
+  "badge": "8A",
+  "title": "8A",
+  "bookId": "hangout",
+  "sectionId": "unit-8",
+  "words": [
+    {
+      "word": "ear",
+      "pos": "n.",
+      "enDef": "One of the two body parts on the sides of your head that hear sound.",
+      "zh": "耳朵",
+      "sentence": "I hear with my ears.",
+      "answerOverride": "ears",
+      "acceptedAnswers": [
+        "ear",
+        "ears"
+      ]
+    },
+    {
+      "word": "eye",
+      "pos": "n.",
+      "enDef": "One of the two body parts on your face that let you see.",
+      "zh": "眼睛",
+      "sentence": "I see with my eyes.",
+      "answerOverride": "eyes",
+      "acceptedAnswers": [
+        "eye",
+        "eyes"
+      ]
+    },
+    {
+      "word": "nose",
+      "pos": "n.",
+      "enDef": "The body part in the middle of your face used to breathe and smell.",
+      "zh": "鼻子",
+      "sentence": "I smell with my nose."
+    },
+    {
+      "word": "mouth",
+      "pos": "n.",
+      "enDef": "The opening on your face used for speaking, smiling, and eating.",
+      "zh": "嘴巴",
+      "sentence": "I have a mouth."
+    },
+    {
+      "word": "tooth / teeth",
+      "pos": "n.",
+      "enDef": "The hard white parts inside your mouth used for biting and chewing.",
+      "zh": "牙齒（單／複數）",
+      "sentence": "I brush my teeth in the morning.",
+      "answerOverride": "teeth",
+      "acceptedAnswers": [
+        "teeth",
+        "tooth / teeth",
+        "tooth",
+        "teeth"
+      ]
+    },
+    {
+      "word": "head",
+      "pos": "n.",
+      "enDef": "The top part of your body where your brain, hair, and face are.",
+      "zh": "頭",
+      "sentence": "We wear a hat on our head."
+    },
+    {
+      "word": "face",
+      "pos": "n.",
+      "enDef": "The front part of your head with your eyes, nose, and mouth.",
+      "zh": "臉",
+      "sentence": "Please wash your face."
+    },
+    {
+      "word": "hair",
+      "pos": "n.",
+      "enDef": "The thin strands growing on top of your head.",
+      "zh": "頭髮",
+      "sentence": "I brush my hair with a comb."
+    },
+    {
+      "word": "costume",
+      "pos": "n.",
+      "enDef": "Special dress-up clothes worn for Halloween or a school play.",
+      "zh": "裝扮服裝／戲服",
+      "sentence": "A: Which costume will you wear? B: I will be a witch."
+    },
+    {
+      "word": "monster",
+      "pos": "n.",
+      "enDef": "A big imaginary scary creature in stories or cartoons.",
+      "zh": "怪獸／怪物",
+      "sentence": "Monsters are scary!",
+      "answerOverride": "Monsters",
+      "acceptedAnswers": [
+        "monster",
+        "Monsters"
+      ]
+    }
+  ]
+}

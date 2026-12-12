@@ -1,0 +1,49 @@
+{
+  "id": "st-13",
+  "badge": "#13",
+  "title": "#13",
+  "bookId": "phonics",
+  "sectionId": "long-u",
+  "words": [
+    {
+      "word": "flute",
+      "pos": "n.",
+      "enDef": "A slender silver wind instrument you blow across to make high music.",
+      "zh": "長笛",
+      "sentence": "I know how to play the flute."
+    },
+    {
+      "word": "rule",
+      "pos": "n.",
+      "enDef": "An instruction that tells everyone what is allowed in class or a game.",
+      "zh": "規則／規定",
+      "sentence": "We follow the rules in school.",
+      "answerOverride": "rules",
+      "acceptedAnswers": [
+        "rule",
+        "rules"
+      ]
+    },
+    {
+      "word": "tuba",
+      "pos": "n.",
+      "enDef": "A huge brass horn instrument that plays very deep low notes.",
+      "zh": "低音號",
+      "sentence": "I know how to play the tuba."
+    },
+    {
+      "word": "ruler",
+      "pos": "n.",
+      "enDef": "A straight tool used to measure length or draw lines.",
+      "zh": "尺",
+      "sentence": "I use a ruler to draw a straight line."
+    },
+    {
+      "word": "use",
+      "pos": "v.",
+      "enDef": "To hold or operate a tool to get something done.",
+      "zh": "使用",
+      "sentence": "We use a pencil to write our homework."
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "id": "7a",
+  "badge": "7A",
+  "title": "7A",
+  "bookId": "hangout",
+  "sectionId": "unit-7",
+  "words": [
+    {
+      "word": "listen",
+      "pos": "v.",
+      "enDef": "To pay attention with your ears to music or someone talking.",
+      "zh": "聽／聆聽",
+      "sentence": "I like to listen to music."
+    },
+    {
+      "word": "watch TV",
+      "pos": "v. phr.",
+      "enDef": "To look at shows or cartoons on a television screen.",
+      "zh": "看電視",
+      "sentence": "I like to watch TV."
+    },
+    {
+      "word": "read",
+      "pos": "v.",
+      "enDef": "To look at written words in a book and understand them.",
+      "zh": "閱讀／看書",
+      "sentence": "I like to read."
+    },
+    {
+      "word": "study",
+      "pos": "v.",
+      "enDef": "To review lessons and practice hard for a class or test.",
+      "zh": "讀書／溫習",
+      "sentence": "We have to study for the test."
+    },
+    {
+      "word": "play soccer",
+      "pos": "v. phr.",
+      "enDef": "To kick a ball on a field with teammates to score goals.",
+      "zh": "踢足球",
+      "sentence": "I play soccer on the field."
+    },
+    {
+      "word": "use the computer",
+      "pos": "v. phr.",
+      "enDef": "To work, learn, or watch videos on a desktop or laptop.",
+      "zh": "使用電腦",
+      "sentence": "I use the computer to watch videos."
+    },
+    {
+      "word": "homework",
+      "pos": "n.",
+      "enDef": "Schoolwork that teachers ask you to finish at home.",
+      "zh": "家庭作業",
+      "sentence": "I do my homework every day."
+    },
+    {
+      "word": "doing",
+      "pos": "v.",
+      "enDef": "The '-ing' form of 'do', showing an action happening right now.",
+      "zh": "正在做",
+      "sentence": "A: What is she doing? B: She is doing her homework."
+    },
+    {
+      "word": "kitchen",
+      "pos": "n.",
+      "enDef": "The room in a house where people cook meals.",
+      "zh": "廚房",
+      "sentence": "My mom is cooking in the kitchen."
+    },
+    {
+      "word": "bedroom",
+      "pos": "n.",
+      "enDef": "The room in a house where you sleep in your bed.",
+      "zh": "臥室",
+      "sentence": "We are sleeping in our bedroom."
+    }
+  ]
+}
