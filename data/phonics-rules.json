@@ -1,0 +1,1103 @@
+{
+  "version": 2,
+  "stages": [
+    {
+      "id": "stage-1-short-vowels",
+      "level": 1,
+      "icon": "🌱",
+      "title": "Lv.1 短母音暖身 (CVC)",
+      "shortTitle": "短母音",
+      "color": "emerald",
+      "summary": "快速分辨 a / e / i / o / u 五個短母音，尤其最常搞混的 a vs e、i vs e、o vs u！",
+      "rules": [
+        {
+          "id": "short-a",
+          "pattern": "a",
+          "soundHint": "短 a（嘴巴張大 /æ/）",
+          "tip": "單獨一個 a 夾在兩個子音中間，嘴巴張大唸短音 /æ/！",
+          "examples": [
+            { "word": "cat", "zh": "貓", "markup": "c{hl:a}t", "blank": "c ___ t" },
+            { "word": "hat", "zh": "帽子", "markup": "h{hl:a}t", "blank": "h ___ t" },
+            { "word": "map", "zh": "地圖", "markup": "m{hl:a}p", "blank": "m ___ p" },
+            { "word": "bag", "zh": "袋子", "markup": "b{hl:a}g", "blank": "b ___ g" },
+            { "word": "fan", "zh": "電風扇", "markup": "f{hl:a}n", "blank": "f ___ n" }
+          ]
+        },
+        {
+          "id": "short-e",
+          "pattern": "e",
+          "soundHint": "短 e（嘴角微開 /ɛ/）",
+          "tip": "單獨一個 e 在中間，嘴巴輕鬆微開唸 /ɛ/，比 a 嘴巴小！",
+          "examples": [
+            { "word": "bed", "zh": "床", "markup": "b{hl:e}d", "blank": "b ___ d" },
+            { "word": "pen", "zh": "原子筆", "markup": "p{hl:e}n", "blank": "p ___ n" },
+            { "word": "red", "zh": "紅色", "markup": "r{hl:e}d", "blank": "r ___ d" },
+            { "word": "wet", "zh": "濕的", "markup": "w{hl:e}t", "blank": "w ___ t" },
+            { "word": "hen", "zh": "母雞", "markup": "h{hl:e}n", "blank": "h ___ n" }
+          ]
+        },
+        {
+          "id": "short-i",
+          "pattern": "i",
+          "soundHint": "短 i（短促 /ɪ/）",
+          "tip": "單獨一個 i 在中間，唸短促輕快的 /ɪ/，像小豬叫！",
+          "examples": [
+            { "word": "pig", "zh": "豬", "markup": "p{hl:i}g", "blank": "p ___ g" },
+            { "word": "sit", "zh": "坐下", "markup": "s{hl:i}t", "blank": "s ___ t" },
+            { "word": "fin", "zh": "魚鰭", "markup": "f{hl:i}n", "blank": "f ___ n" },
+            { "word": "zip", "zh": "拉鍊", "markup": "z{hl:i}p", "blank": "z ___ p" },
+            { "word": "lid", "zh": "蓋子", "markup": "l{hl:i}d", "blank": "l ___ d" }
+          ]
+        },
+        {
+          "id": "short-o",
+          "pattern": "o",
+          "soundHint": "短 o（張口唸「阿」/ɑ/）",
+          "tip": "單獨一個 o 在中間，像看醫生張大嘴唸 /ɑ/！",
+          "examples": [
+            { "word": "dog", "zh": "狗", "markup": "d{hl:o}g", "blank": "d ___ g" },
+            { "word": "hot", "zh": "熱的", "markup": "h{hl:o}t", "blank": "h ___ t" },
+            { "word": "box", "zh": "箱子", "markup": "b{hl:o}x", "blank": "b ___ x" },
+            { "word": "mop", "zh": "拖把", "markup": "m{hl:o}p", "blank": "m ___ p" },
+            { "word": "pot", "zh": "鍋子", "markup": "p{hl:o}t", "blank": "p ___ t" }
+          ]
+        },
+        {
+          "id": "short-u",
+          "pattern": "u",
+          "soundHint": "短 u（輕輕「額」/ʌ/）",
+          "tip": "單獨一個 u 在中間，放鬆嘴巴短短唸一聲 /ʌ/！",
+          "examples": [
+            { "word": "sun", "zh": "太陽", "markup": "s{hl:u}n", "blank": "s ___ n" },
+            { "word": "cup", "zh": "杯子", "markup": "c{hl:u}p", "blank": "c ___ p" },
+            { "word": "bug", "zh": "蟲子", "markup": "b{hl:u}g", "blank": "b ___ g" },
+            { "word": "mud", "zh": "泥巴", "markup": "m{hl:u}d", "blank": "m ___ d" },
+            { "word": "bus", "zh": "公車", "markup": "b{hl:u}s", "blank": "b ___ s" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stage-2-magic-e",
+      "level": 2,
+      "icon": "✨",
+      "title": "Lv.2 魔法 e 變身 (Magic E)",
+      "shortTitle": "魔法 e",
+      "color": "indigo",
+      "summary": "字尾不發音的魔法 e，會讓前面的母音變成長音（唸出字母自己的名字）！",
+      "magicPairs": [
+        { "short": "cap", "shortZh": "鴨舌帽", "long": "cape", "longZh": "披風", "vowel": "a" },
+        { "short": "mad", "shortZh": "生氣的", "long": "made", "longZh": "製作了", "vowel": "a" },
+        { "short": "kit", "shortZh": "工具組", "long": "kite", "longZh": "風箏", "vowel": "i" },
+        { "short": "bit", "shortZh": "一點點", "long": "bite", "longZh": "咬一口", "vowel": "i" },
+        { "short": "hop", "shortZh": "單腳跳", "long": "hope", "longZh": "希望", "vowel": "o" },
+        { "short": "not", "shortZh": "不是", "long": "note", "longZh": "音符／便條", "vowel": "o" },
+        { "short": "cub", "shortZh": "小熊幼獸", "long": "cube", "longZh": "正方體", "vowel": "u" },
+        { "short": "tub", "shortZh": "浴缸", "long": "tube", "longZh": "軟管", "vowel": "u" }
+      ],
+      "rules": [
+        {
+          "id": "magic-ae",
+          "pattern": "a_e",
+          "soundHint": "長 A（唸字母 A /eɪ/）",
+          "tip": "字尾有不發音的魔法 e，前面 a 就唸字母本音 A！",
+          "examples": [
+            { "word": "gate", "zh": "大門", "markup": "g{hl:a}t{magic:e}", "blank": "g ___ t ___" },
+            { "word": "cake", "zh": "蛋糕", "markup": "c{hl:a}k{magic:e}", "blank": "c ___ k ___" },
+            { "word": "cave", "zh": "洞穴", "markup": "c{hl:a}v{magic:e}", "blank": "c ___ v ___" },
+            { "word": "wave", "zh": "海浪／揮手", "markup": "w{hl:a}v{magic:e}", "blank": "w ___ v ___" },
+            { "word": "lake", "zh": "湖泊", "markup": "l{hl:a}k{magic:e}", "blank": "l ___ k ___" }
+          ]
+        },
+        {
+          "id": "magic-ie",
+          "pattern": "i_e",
+          "soundHint": "長 I（唸字母 I /aɪ/）",
+          "tip": "魔法 e 讓前面的 i 變長音，唸字母本音 I！",
+          "examples": [
+            { "word": "kite", "zh": "風箏", "markup": "k{hl:i}t{magic:e}", "blank": "k ___ t ___" },
+            { "word": "bike", "zh": "腳踏車", "markup": "b{hl:i}k{magic:e}", "blank": "b ___ k ___" },
+            { "word": "pine", "zh": "松樹", "markup": "p{hl:i}n{magic:e}", "blank": "p ___ n ___" },
+            { "word": "slide", "zh": "溜滑梯", "markup": "sl{hl:i}d{magic:e}", "blank": "sl ___ d ___" },
+            { "word": "five", "zh": "五", "markup": "f{hl:i}v{magic:e}", "blank": "f ___ v ___" }
+          ]
+        },
+        {
+          "id": "magic-oe",
+          "pattern": "o_e",
+          "soundHint": "長 O（唸字母 O /oʊ/）",
+          "tip": "魔法 e 讓前面的 o 變長音，圓嘴唸字母本音 O！",
+          "examples": [
+            { "word": "rope", "zh": "繩子", "markup": "r{hl:o}p{magic:e}", "blank": "r ___ p ___" },
+            { "word": "bone", "zh": "骨頭", "markup": "b{hl:o}n{magic:e}", "blank": "b ___ n ___" },
+            { "word": "home", "zh": "家", "markup": "h{hl:o}m{magic:e}", "blank": "h ___ m ___" },
+            { "word": "globe", "zh": "地球儀", "markup": "gl{hl:o}b{magic:e}", "blank": "gl ___ b ___" },
+            { "word": "cone", "zh": "甜筒／三角錐", "markup": "c{hl:o}n{magic:e}", "blank": "c ___ n ___" }
+          ]
+        },
+        {
+          "id": "magic-ue",
+          "pattern": "u_e",
+          "soundHint": "長 U（唸 /juː/ 或 /uː/）",
+          "tip": "魔法 e 讓前面的 u 變長音，唸「優」或「烏」！",
+          "examples": [
+            { "word": "cube", "zh": "正方體", "markup": "c{hl:u}b{magic:e}", "blank": "c ___ b ___" },
+            { "word": "flute", "zh": "長笛", "markup": "fl{hl:u}t{magic:e}", "blank": "fl ___ t ___" },
+            { "word": "mule", "zh": "騾子", "markup": "m{hl:u}l{magic:e}", "blank": "m ___ l ___" },
+            { "word": "dune", "zh": "沙丘", "markup": "d{hl:u}n{magic:e}", "blank": "d ___ n ___" },
+            { "word": "tune", "zh": "旋律", "markup": "t{hl:u}n{magic:e}", "blank": "t ___ n ___" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stage-3-vowel-teams",
+      "level": 3,
+      "icon": "🤝",
+      "title": "Lv.3 長母音團隊 (Vowel Teams)",
+      "shortTitle": "母音團隊",
+      "color": "sky",
+      "summary": "兩個母音手牽手時，通常是前面唸長音、後面不開口！加上字尾 y 變身規則。",
+      "rules": [
+        {
+          "id": "vt-ai",
+          "group": "ai / ay（同唸長 A）",
+          "groupNote": "ai 和 ay 是同一組，兩個都唸長音 A /eɪ/！差別在 ai 常躲在字中間，ay 常站在字尾。",
+          "pattern": "ai",
+          "soundHint": "長 A（唸 /eɪ/）",
+          "tip": "ai 常躲在單字中間，前面的 a 唸長音 A、i 不開口！",
+          "examples": [
+            { "word": "rain", "zh": "下雨", "markup": "r{hl:ai}n", "blank": "r ___ n", "answer": "ai" },
+            { "word": "mail", "zh": "信件", "markup": "m{hl:ai}l", "blank": "m ___ l", "answer": "ai" },
+            { "word": "tail", "zh": "尾巴", "markup": "t{hl:ai}l", "blank": "t ___ l", "answer": "ai" },
+            { "word": "train", "zh": "火車", "markup": "tr{hl:ai}n", "blank": "tr ___ n", "answer": "ai" },
+            { "word": "snail", "zh": "蝸牛", "markup": "sn{hl:ai}l", "blank": "sn ___ l", "answer": "ai" }
+          ]
+        },
+        {
+          "id": "vt-ay",
+          "group": "ai / ay（同唸長 A）",
+          "pattern": "ay",
+          "soundHint": "長 A（唸 /eɪ/）",
+          "tip": "ay 很喜歡站在字尾，看到字尾 ay 直接唸長音 A！",
+          "examples": [
+            { "word": "play", "zh": "玩耍", "markup": "pl{hl:ay}", "blank": "pl ___", "answer": "ay" },
+            { "word": "tray", "zh": "托盤", "markup": "tr{hl:ay}", "blank": "tr ___", "answer": "ay" },
+            { "word": "day", "zh": "白天／一天", "markup": "d{hl:ay}", "blank": "d ___", "answer": "ay" },
+            { "word": "say", "zh": "說話", "markup": "s{hl:ay}", "blank": "s ___", "answer": "ay" },
+            { "word": "gray", "zh": "灰色", "markup": "gr{hl:ay}", "blank": "gr ___", "answer": "ay" }
+          ]
+        },
+        {
+          "id": "vt-ee",
+          "group": "ee / ea（同唸長 E）",
+          "groupNote": "ee 和 ea 是同一組，牽手時都拉長微笑唸長音 E /iː/！",
+          "pattern": "ee",
+          "soundHint": "長 E（唸 /iː/）",
+          "tip": "雙胞胎 ee 手牽手，拉長微笑唸長音 E！",
+          "examples": [
+            { "word": "tree", "zh": "樹", "markup": "tr{hl:ee}", "blank": "tr ___", "answer": "ee" },
+            { "word": "seed", "zh": "種子", "markup": "s{hl:ee}d", "blank": "s ___ d", "answer": "ee" },
+            { "word": "jeep", "zh": "吉普車", "markup": "j{hl:ee}p", "blank": "j ___ p", "answer": "ee" },
+            { "word": "bee", "zh": "蜜蜂", "markup": "b{hl:ee}", "blank": "b ___", "answer": "ee" },
+            { "word": "feet", "zh": "雙腳", "markup": "f{hl:ee}t", "blank": "f ___ t", "answer": "ee" }
+          ]
+        },
+        {
+          "id": "vt-ea",
+          "group": "ee / ea（同唸長 E）",
+          "pattern": "ea",
+          "soundHint": "長 E（唸 /iː/）",
+          "tip": "ea 在一起時最常唸長音 E，a 乖乖安靜！",
+          "examples": [
+            { "word": "leaf", "zh": "葉子", "markup": "l{hl:ea}f", "blank": "l ___ f", "answer": "ea" },
+            { "word": "peach", "zh": "桃子", "markup": "p{hl:ea}ch", "blank": "p ___ ch", "answer": "ea" },
+            { "word": "tea", "zh": "茶", "markup": "t{hl:ea}", "blank": "t ___", "answer": "ea" },
+            { "word": "seal", "zh": "海豹", "markup": "s{hl:ea}l", "blank": "s ___ l", "answer": "ea" },
+            { "word": "read", "zh": "閱讀", "markup": "r{hl:ea}d", "blank": "r ___ d", "answer": "ea" }
+          ]
+        },
+        {
+          "id": "vt-oa",
+          "group": "oa / ow（同唸長 O）",
+          "groupNote": "oa 和 ow（字尾）是同一組，都唸圓圓的長音 O /oʊ/！oa 常在字中間，ow 常在字尾。",
+          "pattern": "oa",
+          "soundHint": "長 O（唸 /oʊ/）",
+          "tip": "oa 常站在字中間，前面的 o 圓嘴唸長音 O！",
+          "examples": [
+            { "word": "boat", "zh": "小船", "markup": "b{hl:oa}t", "blank": "b ___ t", "answer": "oa" },
+            { "word": "soap", "zh": "肥皂", "markup": "s{hl:oa}p", "blank": "s ___ p", "answer": "oa" },
+            { "word": "coat", "zh": "外套", "markup": "c{hl:oa}t", "blank": "c ___ t", "answer": "oa" },
+            { "word": "goat", "zh": "山羊", "markup": "g{hl:oa}t", "blank": "g ___ t", "answer": "oa" },
+            { "word": "road", "zh": "馬路", "markup": "r{hl:oa}d", "blank": "r ___ d", "answer": "oa" }
+          ]
+        },
+        {
+          "id": "vt-ow",
+          "group": "oa / ow（同唸長 O）",
+          "pattern": "ow (長 O)",
+          "soundHint": "長 O（唸 /oʊ/）",
+          "tip": "ow 在字尾（如 snow、slow）常唸圓圓的長音 O！",
+          "examples": [
+            { "word": "snow", "zh": "雪", "markup": "sn{hl:ow}", "blank": "sn ___", "answer": "ow" },
+            { "word": "glow", "zh": "發光", "markup": "gl{hl:ow}", "blank": "gl ___", "answer": "ow" },
+            { "word": "bowl", "zh": "碗", "markup": "b{hl:ow}l", "blank": "b ___ l", "answer": "ow" },
+            { "word": "grow", "zh": "長大", "markup": "gr{hl:ow}", "blank": "gr ___", "answer": "ow" },
+            { "word": "slow", "zh": "慢的", "markup": "sl{hl:ow}", "blank": "sl ___", "answer": "ow" }
+          ]
+        },
+        {
+          "id": "vt-igh",
+          "group": "igh / ie（同唸長 I）",
+          "groupNote": "igh（gh 不發音）和字尾 ie 是同一組，兩個都唸長音 I /aɪ/！",
+          "pattern": "igh",
+          "soundHint": "長 I（唸 /aɪ/）",
+          "tip": "igh 裡的 gh 不發音，只唸前面大大的長音 I！",
+          "examples": [
+            { "word": "night", "zh": "夜晚", "markup": "n{hl:i}{silent:gh}t", "blank": "n ___ t", "answer": "igh" },
+            { "word": "light", "zh": "燈光", "markup": "l{hl:i}{silent:gh}t", "blank": "l ___ t", "answer": "igh" },
+            { "word": "high", "zh": "高的", "markup": "h{hl:i}{silent:gh}", "blank": "h ___", "answer": "igh" },
+            { "word": "right", "zh": "右邊／正確", "markup": "r{hl:i}{silent:gh}t", "blank": "r ___ t", "answer": "igh" },
+            { "word": "bright", "zh": "明亮的", "markup": "br{hl:i}{silent:gh}t", "blank": "br ___ t", "answer": "igh" }
+          ]
+        },
+        {
+          "id": "vt-ie",
+          "group": "igh / ie（同唸長 I）",
+          "pattern": "ie",
+          "soundHint": "長 I（唸 /aɪ/）",
+          "tip": "字尾看到 ie（如 pie、fries），前面 i 唸長音 I！",
+          "examples": [
+            { "word": "pie", "zh": "派", "markup": "p{hl:ie}", "blank": "p ___", "answer": "ie" },
+            { "word": "tie", "zh": "領帶", "markup": "t{hl:ie}", "blank": "t ___", "answer": "ie" },
+            { "word": "lie", "zh": "躺下", "markup": "l{hl:ie}", "blank": "l ___", "answer": "ie" },
+            { "word": "fries", "zh": "薯條", "markup": "fr{hl:ie}s", "blank": "fr ___ s", "answer": "ie" },
+            { "word": "cries", "zh": "哭泣", "markup": "cr{hl:ie}s", "blank": "cr ___ s", "answer": "ie" }
+          ]
+        },
+        {
+          "id": "vt-ue",
+          "group": "ue / ui（同唸長 U）",
+          "groupNote": "ue（常在字尾）和 ui（常在字中）是同一組，都唸長音 U（/uː/ 或 /juː/）！",
+          "pattern": "ue",
+          "soundHint": "長 U（唸 /uː/ 或 /juː/）",
+          "tip": "字尾 ue 手牽手時，常唸長音「烏」/uː/ 或「優」/juː/！",
+          "examples": [
+            { "word": "blue", "zh": "藍色", "markup": "bl{hl:ue}", "blank": "bl ___", "answer": "ue" },
+            { "word": "glue", "zh": "膠水", "markup": "gl{hl:ue}", "blank": "gl ___", "answer": "ue" },
+            { "word": "clue", "zh": "線索", "markup": "cl{hl:ue}", "blank": "cl ___", "answer": "ue" },
+            { "word": "true", "zh": "真的", "markup": "tr{hl:ue}", "blank": "tr ___", "answer": "ue" },
+            { "word": "rescue", "zh": "救援", "markup": "resc{hl:ue}", "blank": "resc ___", "answer": "ue" }
+          ]
+        },
+        {
+          "id": "vt-ui",
+          "group": "ue / ui（同唸長 U）",
+          "pattern": "ui",
+          "soundHint": "長 U（唸 /uː/）",
+          "tip": "ui 躲在字中間（如 fruit、juice），一起唸長音「烏」/uː/！",
+          "examples": [
+            { "word": "fruit", "zh": "水果", "markup": "fr{hl:ui}t", "blank": "fr ___ t", "answer": "ui" },
+            { "word": "suit", "zh": "西裝", "markup": "s{hl:ui}t", "blank": "s ___ t", "answer": "ui" },
+            { "word": "juice", "zh": "果汁", "markup": "j{hl:ui}ce", "blank": "j ___ ce", "answer": "ui" },
+            { "word": "cruise", "zh": "郵輪", "markup": "cr{hl:ui}se", "blank": "cr ___ se", "answer": "ui" },
+            { "word": "bruise", "zh": "瘀青", "markup": "br{hl:ui}se", "blank": "br ___ se", "answer": "ui" }
+          ]
+        },
+        {
+          "id": "vt-y-i",
+          "group": "字尾 y（長 I vs 長 E）",
+          "groupNote": "同樣是字尾 y，看字的長短決定發音：短短一音節唸長 I（sky），兩音節長字唸長 E（baby）！",
+          "pattern": "字尾 y (長 I)",
+          "soundHint": "短字字尾 y 唸長 I /aɪ/",
+          "tip": "短短只有一個音節的字（如 sky、cry），字尾 y 唸長音 I！",
+          "examples": [
+            { "word": "sky", "zh": "天空", "markup": "sk{hl:y}", "blank": "sk ___", "answer": "y" },
+            { "word": "cry", "zh": "哭泣", "markup": "cr{hl:y}", "blank": "cr ___", "answer": "y" },
+            { "word": "fly", "zh": "飛", "markup": "fl{hl:y}", "blank": "fl ___", "answer": "y" },
+            { "word": "dry", "zh": "乾的", "markup": "dr{hl:y}", "blank": "dr ___", "answer": "y" },
+            { "word": "shy", "zh": "害羞的", "markup": "sh{hl:y}", "blank": "sh ___", "answer": "y" }
+          ]
+        },
+        {
+          "id": "vt-y-e",
+          "group": "字尾 y（長 I vs 長 E）",
+          "pattern": "字尾 y (長 E)",
+          "soundHint": "長字字尾 y 唸長 E /iː/",
+          "tip": "兩個音節以上的長字（如 baby、sunny），字尾 y 唸長音 E！",
+          "examples": [
+            { "word": "sunny", "zh": "晴朗的", "markup": "sunn{hl:y}", "blank": "sunn ___", "answer": "y" },
+            { "word": "puppy", "zh": "小狗", "markup": "pupp{hl:y}", "blank": "pupp ___", "answer": "y" },
+            { "word": "baby", "zh": "小寶寶", "markup": "bab{hl:y}", "blank": "bab ___", "answer": "y" },
+            { "word": "candy", "zh": "糖果", "markup": "cand{hl:y}", "blank": "cand ___", "answer": "y" },
+            { "word": "happy", "zh": "開心的", "markup": "happ{hl:y}", "blank": "happ ___", "answer": "y" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stage-4-blends",
+      "level": 4,
+      "icon": "🛝",
+      "title": "Lv.4 子音滑梯 (Blends)",
+      "shortTitle": "子音群",
+      "color": "amber",
+      "summary": "兩個子音黏在一起「兩個音都要唸出來」，快速滑過去就像溜滑梯！完整收錄 L / R / S 開頭與字尾子音群共 23 組。",
+      "rules": [
+        {
+          "id": "bl-bl",
+          "group": "L-Blends（L 滑梯）",
+          "groupNote": "bl / cl / fl / gl / pl / sl 都是 L 滑梯家族：前面子音唸完立刻向上滑出 l！",
+          "pattern": "bl",
+          "soundHint": "b + l 滑音（/bl/）",
+          "tip": "先發輕輕的 b，舌頭馬上往上滑出 l 的音：bl-ock、bl-ue！",
+          "examples": [
+            { "word": "block", "zh": "積木", "markup": "{hl:bl}ock", "blank": "___ ock", "answer": "bl" },
+            { "word": "blue", "zh": "藍色", "markup": "{hl:bl}ue", "blank": "___ ue", "answer": "bl" },
+            { "word": "black", "zh": "黑色", "markup": "{hl:bl}ack", "blank": "___ ack", "answer": "bl" },
+            { "word": "blow", "zh": "吹氣", "markup": "{hl:bl}ow", "blank": "___ ow", "answer": "bl" },
+            { "word": "blanket", "zh": "毛毯", "markup": "{hl:bl}anket", "blank": "___ anket", "answer": "bl" }
+          ]
+        },
+        {
+          "id": "bl-cl",
+          "group": "L-Blends（L 滑梯）",
+          "pattern": "cl",
+          "soundHint": "c + l 滑音（/kl/）",
+          "tip": "先發清脆的 /k/，緊接著滑出 l 的音：cl-own、cl-ock！",
+          "examples": [
+            { "word": "clown", "zh": "小丑", "markup": "{hl:cl}own", "blank": "___ own", "answer": "cl" },
+            { "word": "clock", "zh": "時鐘", "markup": "{hl:cl}ock", "blank": "___ ock", "answer": "cl" },
+            { "word": "cloud", "zh": "雲朵", "markup": "{hl:cl}oud", "blank": "___ oud", "answer": "cl" },
+            { "word": "clap", "zh": "拍手", "markup": "{hl:cl}ap", "blank": "___ ap", "answer": "cl" },
+            { "word": "class", "zh": "班級", "markup": "{hl:cl}ass", "blank": "___ ass", "answer": "cl" }
+          ]
+        },
+        {
+          "id": "bl-fl",
+          "group": "L-Blends（L 滑梯）",
+          "pattern": "fl",
+          "soundHint": "f + l 滑音（/fl/）",
+          "tip": "上排牙齒輕咬下唇吹出 f，馬上滑進 l：fl-ag、fl-ower！",
+          "examples": [
+            { "word": "flag", "zh": "旗子", "markup": "{hl:fl}ag", "blank": "___ ag", "answer": "fl" },
+            { "word": "flower", "zh": "花朵", "markup": "{hl:fl}ower", "blank": "___ ower", "answer": "fl" },
+            { "word": "fly", "zh": "飛", "markup": "{hl:fl}y", "blank": "___ y", "answer": "fl" },
+            { "word": "floor", "zh": "地板", "markup": "{hl:fl}oor", "blank": "___ oor", "answer": "fl" },
+            { "word": "flute", "zh": "長笛", "markup": "{hl:fl}ute", "blank": "___ ute", "answer": "fl" }
+          ]
+        },
+        {
+          "id": "bl-gl",
+          "group": "L-Blends（L 滑梯）",
+          "pattern": "gl",
+          "soundHint": "g + l 滑音（/gl/）",
+          "tip": "先發厚實的 /g/，馬上滑出 l 的音：gl-ove、gl-ass！",
+          "examples": [
+            { "word": "glove", "zh": "手套", "markup": "{hl:gl}ove", "blank": "___ ove", "answer": "gl" },
+            { "word": "glass", "zh": "玻璃杯", "markup": "{hl:gl}ass", "blank": "___ ass", "answer": "gl" },
+            { "word": "glue", "zh": "膠水", "markup": "{hl:gl}ue", "blank": "___ ue", "answer": "gl" },
+            { "word": "globe", "zh": "地球儀", "markup": "{hl:gl}obe", "blank": "___ obe", "answer": "gl" },
+            { "word": "glow", "zh": "發光", "markup": "{hl:gl}ow", "blank": "___ ow", "answer": "gl" }
+          ]
+        },
+        {
+          "id": "bl-pl",
+          "group": "L-Blends（L 滑梯）",
+          "pattern": "pl",
+          "soundHint": "p + l 滑音（/pl/）",
+          "tip": "雙唇輕吐 p 的氣音，接著立刻滑出 l：pl-ane、pl-ay！",
+          "examples": [
+            { "word": "plane", "zh": "飛機", "markup": "{hl:pl}ane", "blank": "___ ane", "answer": "pl" },
+            { "word": "play", "zh": "玩耍", "markup": "{hl:pl}ay", "blank": "___ ay", "answer": "pl" },
+            { "word": "plate", "zh": "盤子", "markup": "{hl:pl}ate", "blank": "___ ate", "answer": "pl" },
+            { "word": "plant", "zh": "植物", "markup": "{hl:pl}ant", "blank": "___ ant", "answer": "pl" },
+            { "word": "plum", "zh": "李子", "markup": "{hl:pl}um", "blank": "___ um", "answer": "pl" }
+          ]
+        },
+        {
+          "id": "bl-sl",
+          "group": "L-Blends（L 滑梯）",
+          "pattern": "sl",
+          "soundHint": "s + l 滑音（/sl/）",
+          "tip": "輕輕吐出 s 的嘶聲，再滑上舌尖唸 l：sl-ide、sl-eep！",
+          "examples": [
+            { "word": "slide", "zh": "溜滑梯", "markup": "{hl:sl}ide", "blank": "___ ide", "answer": "sl" },
+            { "word": "sleep", "zh": "睡覺", "markup": "{hl:sl}eep", "blank": "___ eep", "answer": "sl" },
+            { "word": "slow", "zh": "慢的", "markup": "{hl:sl}ow", "blank": "___ ow", "answer": "sl" },
+            { "word": "sled", "zh": "雪橇", "markup": "{hl:sl}ed", "blank": "___ ed", "answer": "sl" },
+            { "word": "slice", "zh": "一片", "markup": "{hl:sl}ice", "blank": "___ ice", "answer": "sl" }
+          ]
+        },
+        {
+          "id": "bl-br",
+          "group": "R-Blends（R 滑梯）",
+          "groupNote": "br / cr / dr / fr / gr / tr 都是 R 滑梯家族：前面子音唸完立刻嘟嘴捲舌滑出 r！",
+          "pattern": "br",
+          "soundHint": "b + r 滑音（/br/）",
+          "tip": "b 接著微微嘟嘴捲舌滑出 r：br-ush、br-ead！",
+          "examples": [
+            { "word": "brush", "zh": "刷子", "markup": "{hl:br}ush", "blank": "___ ush", "answer": "br" },
+            { "word": "bread", "zh": "麵包", "markup": "{hl:br}ead", "blank": "___ ead", "answer": "br" },
+            { "word": "brown", "zh": "棕色", "markup": "{hl:br}own", "blank": "___ own", "answer": "br" },
+            { "word": "bridge", "zh": "橋", "markup": "{hl:br}idge", "blank": "___ idge", "answer": "br" },
+            { "word": "broom", "zh": "掃把", "markup": "{hl:br}oom", "blank": "___ oom", "answer": "br" }
+          ]
+        },
+        {
+          "id": "bl-cr",
+          "group": "R-Blends（R 滑梯）",
+          "pattern": "cr",
+          "soundHint": "c + r 滑音（/kr/）",
+          "tip": "清脆的 /k/ 馬上接捲舌的 r：cr-ab、cr-own！",
+          "examples": [
+            { "word": "crab", "zh": "螃蟹", "markup": "{hl:cr}ab", "blank": "___ ab", "answer": "cr" },
+            { "word": "crown", "zh": "皇冠", "markup": "{hl:cr}own", "blank": "___ own", "answer": "cr" },
+            { "word": "cry", "zh": "哭泣", "markup": "{hl:cr}y", "blank": "___ y", "answer": "cr" },
+            { "word": "crayon", "zh": "蠟筆", "markup": "{hl:cr}ayon", "blank": "___ ayon", "answer": "cr" },
+            { "word": "cross", "zh": "十字／穿越", "markup": "{hl:cr}oss", "blank": "___ oss", "answer": "cr" }
+          ]
+        },
+        {
+          "id": "bl-dr",
+          "group": "R-Blends（R 滑梯）",
+          "pattern": "dr",
+          "soundHint": "d + r 滑音（/dr/）",
+          "tip": "d 跟 r 黏在一起快速滑出（聽起來有點像「抓」）：dr-um、dr-aw！",
+          "examples": [
+            { "word": "drum", "zh": "鼓", "markup": "{hl:dr}um", "blank": "___ um", "answer": "dr" },
+            { "word": "draw", "zh": "畫畫", "markup": "{hl:dr}aw", "blank": "___ aw", "answer": "dr" },
+            { "word": "dress", "zh": "洋裝", "markup": "{hl:dr}ess", "blank": "___ ess", "answer": "dr" },
+            { "word": "drink", "zh": "喝", "markup": "{hl:dr}ink", "blank": "___ ink", "answer": "dr" },
+            { "word": "dragon", "zh": "龍", "markup": "{hl:dr}agon", "blank": "___ agon", "answer": "dr" }
+          ]
+        },
+        {
+          "id": "bl-fr",
+          "group": "R-Blends（R 滑梯）",
+          "pattern": "fr",
+          "soundHint": "f + r 滑音（/fr/）",
+          "tip": "輕輕吹出 f 的氣，馬上嘟嘴捲舌出 r：fr-og、fr-uit！",
+          "examples": [
+            { "word": "frog", "zh": "青蛙", "markup": "{hl:fr}og", "blank": "___ og", "answer": "fr" },
+            { "word": "fruit", "zh": "水果", "markup": "{hl:fr}uit", "blank": "___ uit", "answer": "fr" },
+            { "word": "friend", "zh": "朋友", "markup": "{hl:fr}iend", "blank": "___ iend", "answer": "fr" },
+            { "word": "fries", "zh": "薯條", "markup": "{hl:fr}ies", "blank": "___ ies", "answer": "fr" },
+            { "word": "frame", "zh": "相框", "markup": "{hl:fr}ame", "blank": "___ ame", "answer": "fr" }
+          ]
+        },
+        {
+          "id": "bl-gr",
+          "group": "R-Blends（R 滑梯）",
+          "pattern": "gr",
+          "soundHint": "g + r 滑音（/gr/）",
+          "tip": "像小老虎低吼一樣發出 g 接 r：gr-een、gr-ass！",
+          "examples": [
+            { "word": "green", "zh": "綠色", "markup": "{hl:gr}een", "blank": "___ een", "answer": "gr" },
+            { "word": "grass", "zh": "草地", "markup": "{hl:gr}ass", "blank": "___ ass", "answer": "gr" },
+            { "word": "grape", "zh": "葡萄", "markup": "{hl:gr}ape", "blank": "___ ape", "answer": "gr" },
+            { "word": "gray", "zh": "灰色", "markup": "{hl:gr}ay", "blank": "___ ay", "answer": "gr" },
+            { "word": "grin", "zh": "露齒笑", "markup": "{hl:gr}in", "blank": "___ in", "answer": "gr" }
+          ]
+        },
+        {
+          "id": "bl-tr",
+          "group": "R-Blends（R 滑梯）",
+          "pattern": "tr",
+          "soundHint": "t + r 滑音（/tr/）",
+          "tip": "t 跟 r 黏在一起快速滑出（像火車啟動）：tr-ain、tr-ee！",
+          "examples": [
+            { "word": "train", "zh": "火車", "markup": "{hl:tr}ain", "blank": "___ ain", "answer": "tr" },
+            { "word": "tree", "zh": "樹", "markup": "{hl:tr}ee", "blank": "___ ee", "answer": "tr" },
+            { "word": "truck", "zh": "卡車", "markup": "{hl:tr}uck", "blank": "___ uck", "answer": "tr" },
+            { "word": "tray", "zh": "托盤", "markup": "{hl:tr}ay", "blank": "___ ay", "answer": "tr" },
+            { "word": "trip", "zh": "旅行", "markup": "{hl:tr}ip", "blank": "___ ip", "answer": "tr" }
+          ]
+        },
+        {
+          "id": "bl-sk",
+          "group": "S-Blends（S 滑梯）",
+          "groupNote": "sk / sm / sn / sp / st / sw 都是 S 滑梯家族：先輕輕吐一聲 s，馬上接下一個子音！",
+          "pattern": "sk",
+          "soundHint": "s + k 滑音（/sk/）",
+          "tip": "先輕輕吐一聲 s，接著不送氣滑出 k：sk-y、sk-irt！",
+          "examples": [
+            { "word": "sky", "zh": "天空", "markup": "{hl:sk}y", "blank": "___ y", "answer": "sk" },
+            { "word": "skirt", "zh": "裙子", "markup": "{hl:sk}irt", "blank": "___ irt", "answer": "sk" },
+            { "word": "skate", "zh": "溜冰", "markup": "{hl:sk}ate", "blank": "___ ate", "answer": "sk" },
+            { "word": "skip", "zh": "跳繩／跳過", "markup": "{hl:sk}ip", "blank": "___ ip", "answer": "sk" },
+            { "word": "skin", "zh": "皮膚", "markup": "{hl:sk}in", "blank": "___ in", "answer": "sk" }
+          ]
+        },
+        {
+          "id": "bl-sm",
+          "group": "S-Blends（S 滑梯）",
+          "pattern": "sm",
+          "soundHint": "s + m 滑音（/sm/）",
+          "tip": "吐出 s 後雙唇輕閉發出 m：sm-ile、sm-all！",
+          "examples": [
+            { "word": "smile", "zh": "微笑", "markup": "{hl:sm}ile", "blank": "___ ile", "answer": "sm" },
+            { "word": "small", "zh": "小的", "markup": "{hl:sm}all", "blank": "___ all", "answer": "sm" },
+            { "word": "smell", "zh": "聞起來", "markup": "{hl:sm}ell", "blank": "___ ell", "answer": "sm" },
+            { "word": "smart", "zh": "聰明的", "markup": "{hl:sm}art", "blank": "___ art", "answer": "sm" },
+            { "word": "smoke", "zh": "煙", "markup": "{hl:sm}oke", "blank": "___ oke", "answer": "sm" }
+          ]
+        },
+        {
+          "id": "bl-sn",
+          "group": "S-Blends（S 滑梯）",
+          "pattern": "sn",
+          "soundHint": "s + n 滑音（/sn/）",
+          "tip": "先發小蛇嘶嘶聲 s，舌尖輕頂上顎接 n：sn-ake、sn-ow！",
+          "examples": [
+            { "word": "snake", "zh": "蛇", "markup": "{hl:sn}ake", "blank": "___ ake", "answer": "sn" },
+            { "word": "snow", "zh": "雪", "markup": "{hl:sn}ow", "blank": "___ ow", "answer": "sn" },
+            { "word": "snail", "zh": "蝸牛", "markup": "{hl:sn}ail", "blank": "___ ail", "answer": "sn" },
+            { "word": "snack", "zh": "點心", "markup": "{hl:sn}ack", "blank": "___ ack", "answer": "sn" },
+            { "word": "snap", "zh": "彈指／啪一聲", "markup": "{hl:sn}ap", "blank": "___ ap", "answer": "sn" }
+          ]
+        },
+        {
+          "id": "bl-sp",
+          "group": "S-Blends（S 滑梯）",
+          "pattern": "sp",
+          "soundHint": "s + p 滑音（/sp/）",
+          "tip": "s 後面接 p 會念得比較輕柔不噴氣：sp-oon、sp-ider！",
+          "examples": [
+            { "word": "spoon", "zh": "湯匙", "markup": "{hl:sp}oon", "blank": "___ oon", "answer": "sp" },
+            { "word": "spider", "zh": "蜘蛛", "markup": "{hl:sp}ider", "blank": "___ ider", "answer": "sp" },
+            { "word": "space", "zh": "太空", "markup": "{hl:sp}ace", "blank": "___ ace", "answer": "sp" },
+            { "word": "spin", "zh": "旋轉", "markup": "{hl:sp}in", "blank": "___ in", "answer": "sp" },
+            { "word": "spot", "zh": "斑點／地點", "markup": "{hl:sp}ot", "blank": "___ ot", "answer": "sp" }
+          ]
+        },
+        {
+          "id": "bl-st",
+          "group": "S-Blends（S 滑梯）",
+          "pattern": "st",
+          "soundHint": "s + t 滑音（/st/）",
+          "tip": "s 後面接 t 輕輕彈出來（不噴氣）：st-op、st-ar！",
+          "examples": [
+            { "word": "stop", "zh": "停止", "markup": "{hl:st}op", "blank": "___ op", "answer": "st" },
+            { "word": "star", "zh": "星星", "markup": "{hl:st}ar", "blank": "___ ar", "answer": "st" },
+            { "word": "step", "zh": "腳步／台階", "markup": "{hl:st}ep", "blank": "___ ep", "answer": "st" },
+            { "word": "stick", "zh": "木棍／黏住", "markup": "{hl:st}ick", "blank": "___ ick", "answer": "st" },
+            { "word": "stone", "zh": "石頭", "markup": "{hl:st}one", "blank": "___ one", "answer": "st" }
+          ]
+        },
+        {
+          "id": "bl-sw",
+          "group": "S-Blends（S 滑梯）",
+          "pattern": "sw",
+          "soundHint": "s + w 滑音（/sw/）",
+          "tip": "吐出 s 後立刻圓嘴滑出 w：sw-im、sw-ing！",
+          "examples": [
+            { "word": "swim", "zh": "游泳", "markup": "{hl:sw}im", "blank": "___ im", "answer": "sw" },
+            { "word": "swing", "zh": "盪鞦韆", "markup": "{hl:sw}ing", "blank": "___ ing", "answer": "sw" },
+            { "word": "sweet", "zh": "甜的", "markup": "{hl:sw}eet", "blank": "___ eet", "answer": "sw" },
+            { "word": "swan", "zh": "天鵝", "markup": "{hl:sw}an", "blank": "___ an", "answer": "sw" },
+            { "word": "sweep", "zh": "掃地", "markup": "{hl:sw}eep", "blank": "___ eep", "answer": "sw" }
+          ]
+        },
+        {
+          "id": "bl-end-mp",
+          "group": "字尾子音群",
+          "groupNote": "-mp / -nt / -nd / -nk / -sk 是字尾子音群家族：結尾兩個子音都要唸清楚，不能漏掉最後一個音！",
+          "pattern": "-mp",
+          "soundHint": "字尾 m + p（/mp/）",
+          "tip": "結尾先閉嘴唸 m，再輕輕彈出一個 p：la-mp、ju-mp！",
+          "examples": [
+            { "word": "lamp", "zh": "檯燈", "markup": "la{hl:mp}", "blank": "la ___", "answer": "mp" },
+            { "word": "jump", "zh": "跳躍", "markup": "ju{hl:mp}", "blank": "ju ___", "answer": "mp" },
+            { "word": "camp", "zh": "露營", "markup": "ca{hl:mp}", "blank": "ca ___", "answer": "mp" },
+            { "word": "stamp", "zh": "郵票", "markup": "sta{hl:mp}", "blank": "sta ___", "answer": "mp" },
+            { "word": "bump", "zh": "撞到", "markup": "bu{hl:mp}", "blank": "bu ___", "answer": "mp" }
+          ]
+        },
+        {
+          "id": "bl-end-nt",
+          "group": "字尾子音群",
+          "pattern": "-nt",
+          "soundHint": "字尾 n + t（/nt/）",
+          "tip": "結尾 n 和 t 都要唸出來，不要吃掉最後的 t：te-nt、a-nt！",
+          "examples": [
+            { "word": "tent", "zh": "帳篷", "markup": "te{hl:nt}", "blank": "te ___", "answer": "nt" },
+            { "word": "ant", "zh": "螞蟻", "markup": "a{hl:nt}", "blank": "a ___", "answer": "nt" },
+            { "word": "paint", "zh": "畫畫／油漆", "markup": "pai{hl:nt}", "blank": "pai ___", "answer": "nt" },
+            { "word": "mint", "zh": "薄荷", "markup": "mi{hl:nt}", "blank": "mi ___", "answer": "nt" },
+            { "word": "hunt", "zh": "尋找／打獵", "markup": "hu{hl:nt}", "blank": "hu ___", "answer": "nt" }
+          ]
+        },
+        {
+          "id": "bl-end-nd",
+          "group": "字尾子音群",
+          "pattern": "-nd",
+          "soundHint": "字尾 n + d（/nd/）",
+          "tip": "結尾唸完 n 後，舌尖再輕輕點一下發出 d：ha-nd、sa-nd！",
+          "examples": [
+            { "word": "hand", "zh": "手", "markup": "ha{hl:nd}", "blank": "ha ___", "answer": "nd" },
+            { "word": "sand", "zh": "沙子", "markup": "sa{hl:nd}", "blank": "sa ___", "answer": "nd" },
+            { "word": "wind", "zh": "風", "markup": "wi{hl:nd}", "blank": "wi ___", "answer": "nd" },
+            { "word": "pond", "zh": "池塘", "markup": "po{hl:nd}", "blank": "po ___", "answer": "nd" },
+            { "word": "band", "zh": "樂團／髮帶", "markup": "ba{hl:nd}", "blank": "ba ___", "answer": "nd" }
+          ]
+        },
+        {
+          "id": "bl-end-nk",
+          "group": "字尾子音群",
+          "pattern": "-nk",
+          "soundHint": "字尾 n + k（/ŋk/）",
+          "tip": "看到字尾 nk，先發鼻音「嗯」再接輕脆的 k：pi-nk、si-nk！",
+          "examples": [
+            { "word": "pink", "zh": "粉紅色", "markup": "pi{hl:nk}", "blank": "pi ___", "answer": "nk" },
+            { "word": "sink", "zh": "水槽", "markup": "si{hl:nk}", "blank": "si ___", "answer": "nk" },
+            { "word": "bank", "zh": "銀行", "markup": "ba{hl:nk}", "blank": "ba ___", "answer": "nk" },
+            { "word": "wink", "zh": "眨眼", "markup": "wi{hl:nk}", "blank": "wi ___", "answer": "nk" },
+            { "word": "tank", "zh": "水箱／坦克", "markup": "ta{hl:nk}", "blank": "ta ___", "answer": "nk" }
+          ]
+        },
+        {
+          "id": "bl-end-sk",
+          "group": "字尾子音群",
+          "pattern": "-sk",
+          "soundHint": "字尾 s + k（/sk/）",
+          "tip": "字尾 sk 先輕嘶一聲 s 再唸 k，不能漏掉最後的 k：ma-sk、de-sk！",
+          "examples": [
+            { "word": "mask", "zh": "面具／口罩", "markup": "ma{hl:sk}", "blank": "ma ___", "answer": "sk" },
+            { "word": "desk", "zh": "書桌", "markup": "de{hl:sk}", "blank": "de ___", "answer": "sk" },
+            { "word": "ask", "zh": "詢問", "markup": "a{hl:sk}", "blank": "a ___", "answer": "sk" },
+            { "word": "task", "zh": "任務", "markup": "ta{hl:sk}", "blank": "ta ___", "answer": "sk" },
+            { "word": "disk", "zh": "光碟／圓盤", "markup": "di{hl:sk}", "blank": "di ___", "answer": "sk" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stage-5-digraphs",
+      "level": 5,
+      "icon": "🧩",
+      "title": "Lv.5 合體子音＆無聲字母",
+      "shortTitle": "合體子音",
+      "color": "rose",
+      "summary": "兩個字母合體變成「一個全新發音」(sh/ch/th/wh/ph)，或是其中一個字躲起來不發音 (kn/wr/mb)！",
+      "rules": [
+        {
+          "id": "dg-sh",
+          "group": "合體子音（sh / ch / th / wh / ph）",
+          "groupNote": "sh、ch、th、wh、ph 都是「兩個字母合體變成一個新發音」，要一起看、不能拆開唸！",
+          "pattern": "sh",
+          "soundHint": "唸「噓～」/ʃ/",
+          "tip": "s 和 h 合體變成輕柔的「噓～」聲，像叫大家安靜！",
+          "examples": [
+            { "word": "shell", "zh": "貝殼", "markup": "{hl:sh}ell", "blank": "___ ell" },
+            { "word": "shark", "zh": "鯊魚", "markup": "{hl:sh}ark", "blank": "___ ark" },
+            { "word": "dish", "zh": "盤子／菜餚", "markup": "di{hl:sh}", "blank": "di ___" },
+            { "word": "ship", "zh": "大船", "markup": "{hl:sh}ip", "blank": "___ ip" },
+            { "word": "shop", "zh": "商店", "markup": "{hl:sh}op", "blank": "___ op" }
+          ]
+        },
+        {
+          "id": "dg-ch",
+          "group": "合體子音（sh / ch / th / wh / ph）",
+          "pattern": "ch",
+          "soundHint": "唸「吃」/tʃ/",
+          "tip": "c 和 h 合體像火車「ㄑㄧˋ ㄑㄧㄚˋ」清脆的 /tʃ/！",
+          "examples": [
+            { "word": "chess", "zh": "西洋棋", "markup": "{hl:ch}ess", "blank": "___ ess" },
+            { "word": "chair", "zh": "椅子", "markup": "{hl:ch}air", "blank": "___ air" },
+            { "word": "chick", "zh": "小雞", "markup": "{hl:ch}ick", "blank": "___ ick" },
+            { "word": "bench", "zh": "長椅", "markup": "ben{hl:ch}", "blank": "ben ___" },
+            { "word": "lunch", "zh": "午餐", "markup": "lun{hl:ch}", "blank": "lun ___" }
+          ]
+        },
+        {
+          "id": "dg-th",
+          "group": "合體子音（sh / ch / th / wh / ph）",
+          "pattern": "th",
+          "soundHint": "咬舌尖唸 /θ/ 或 /ð/",
+          "tip": "看到 th 要把舌尖輕輕伸到牙齒中間吹氣！",
+          "examples": [
+            { "word": "thank", "zh": "謝謝", "markup": "{hl:th}ank", "blank": "___ ank" },
+            { "word": "think", "zh": "思考", "markup": "{hl:th}ink", "blank": "___ ink" },
+            { "word": "bath", "zh": "洗澡", "markup": "ba{hl:th}", "blank": "ba ___" },
+            { "word": "three", "zh": "三", "markup": "{hl:th}ree", "blank": "___ ree" },
+            { "word": "math", "zh": "數學", "markup": "ma{hl:th}", "blank": "ma ___" }
+          ]
+        },
+        {
+          "id": "dg-wh",
+          "group": "合體子音（sh / ch / th / wh / ph）",
+          "pattern": "wh",
+          "soundHint": "wh 唸 /w/",
+          "tip": "wh 開頭通常只唸 w 的音 /w/，h 輕輕吹氣不搶戲！",
+          "examples": [
+            { "word": "whale", "zh": "鯨魚", "markup": "{hl:wh}ale", "blank": "___ ale", "answer": "wh" },
+            { "word": "wheel", "zh": "輪子", "markup": "{hl:wh}eel", "blank": "___ eel", "answer": "wh" },
+            { "word": "white", "zh": "白色", "markup": "{hl:wh}ite", "blank": "___ ite", "answer": "wh" },
+            { "word": "wheat", "zh": "小麥", "markup": "{hl:wh}eat", "blank": "___ eat", "answer": "wh" },
+            { "word": "whisper", "zh": "悄悄話", "markup": "{hl:wh}isper", "blank": "___ isper", "answer": "wh" }
+          ]
+        },
+        {
+          "id": "dg-ph",
+          "group": "合體子音（sh / ch / th / wh / ph）",
+          "pattern": "ph",
+          "soundHint": "ph 合體唸 /f/",
+          "tip": "看到 p 和 h 合體，不要唸 p，直接唸 /f/（像 phone、photo）！",
+          "examples": [
+            { "word": "phone", "zh": "電話", "markup": "{hl:ph}one", "blank": "___ one", "answer": "ph" },
+            { "word": "photo", "zh": "照片", "markup": "{hl:ph}oto", "blank": "___ oto", "answer": "ph" },
+            { "word": "dolphin", "zh": "海豚", "markup": "dol{hl:ph}in", "blank": "dol ___ in", "answer": "ph" },
+            { "word": "elephant", "zh": "大象", "markup": "ele{hl:ph}ant", "blank": "ele ___ ant", "answer": "ph" },
+            { "word": "graph", "zh": "圖表", "markup": "gra{hl:ph}", "blank": "gra ___", "answer": "ph" }
+          ]
+        },
+        {
+          "id": "dg-kn",
+          "group": "無聲字母家族（kn / wr / mb）",
+          "groupNote": "kn（k 不發音）、wr（w 不發音）、mb（b 不發音）都是同一類「躲貓貓無聲字母」！",
+          "pattern": "kn",
+          "soundHint": "無聲 k（只唸 /n/）",
+          "tip": "字首看到 kn，k 會躲起來不發音，直接從 n 開始唸！",
+          "examples": [
+            { "word": "knife", "zh": "刀子", "markup": "{silent:k}{hl:n}ife", "blank": "___ ife", "answer": "kn" },
+            { "word": "knight", "zh": "騎士", "markup": "{silent:k}{hl:n}ight", "blank": "___ ight", "answer": "kn" },
+            { "word": "knock", "zh": "敲門", "markup": "{silent:k}{hl:n}ock", "blank": "___ ock", "answer": "kn" },
+            { "word": "knee", "zh": "膝蓋", "markup": "{silent:k}{hl:n}ee", "blank": "___ ee", "answer": "kn" },
+            { "word": "knot", "zh": "繩結", "markup": "{silent:k}{hl:n}ot", "blank": "___ ot", "answer": "kn" }
+          ]
+        },
+        {
+          "id": "dg-wr",
+          "group": "無聲字母家族（kn / wr / mb）",
+          "pattern": "wr",
+          "soundHint": "無聲 w（只唸 /r/）",
+          "tip": "字首看到 wr，w 會躲起來不發音，直接從 r 開始唸！",
+          "examples": [
+            { "word": "write", "zh": "寫字", "markup": "{silent:w}{hl:r}ite", "blank": "___ ite", "answer": "wr" },
+            { "word": "wrist", "zh": "手腕", "markup": "{silent:w}{hl:r}ist", "blank": "___ ist", "answer": "wr" },
+            { "word": "wrap", "zh": "包裝", "markup": "{silent:w}{hl:r}ap", "blank": "___ ap", "answer": "wr" },
+            { "word": "wrong", "zh": "錯誤的", "markup": "{silent:w}{hl:r}ong", "blank": "___ ong", "answer": "wr" },
+            { "word": "wreath", "zh": "聖誕花圈", "markup": "{silent:w}{hl:r}eath", "blank": "___ eath", "answer": "wr" }
+          ]
+        },
+        {
+          "id": "dg-mb",
+          "group": "無聲字母家族（kn / wr / mb）",
+          "pattern": "mb",
+          "soundHint": "字尾無聲 b（只唸 /m/）",
+          "tip": "字尾看到 mb（如 lamb、comb），最後的 b 不發音，只唸 m！",
+          "examples": [
+            { "word": "lamb", "zh": "小綿羊", "markup": "la{hl:m}{silent:b}", "blank": "la ___", "answer": "mb" },
+            { "word": "comb", "zh": "梳子", "markup": "co{hl:m}{silent:b}", "blank": "co ___", "answer": "mb" },
+            { "word": "thumb", "zh": "大拇指", "markup": "thu{hl:m}{silent:b}", "blank": "thu ___", "answer": "mb" },
+            { "word": "climb", "zh": "攀爬", "markup": "cli{hl:m}{silent:b}", "blank": "cli ___", "answer": "mb" },
+            { "word": "crumb", "zh": "麵包屑", "markup": "cru{hl:m}{silent:b}", "blank": "cru ___", "answer": "mb" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stage-6-bossy-r",
+      "level": 6,
+      "icon": "🦁",
+      "title": "Lv.6 霸道 R 母音 (Bossy R)",
+      "shortTitle": "霸道 R",
+      "color": "orange",
+      "summary": "母音後面遇上霸道的 r 會立刻變音！特別收錄 share / chair 的 air・are 音。",
+      "rules": [
+        {
+          "id": "br-ar",
+          "group": "ar / or（獨立捲舌音）",
+          "groupNote": "a 遇上 r 唸「阿兒」/ɑr/，o 遇上 r 唸「喔兒」/ɔr/，兩者各唸自己的捲舌音！",
+          "pattern": "ar",
+          "soundHint": "像海盜唸「阿兒」/ɑr/",
+          "tip": "a 遇上霸道 r，捲舌唸 /ɑr/，像 car 和 star！",
+          "examples": [
+            { "word": "star", "zh": "星星", "markup": "st{hl:ar}", "blank": "st ___" },
+            { "word": "park", "zh": "公園", "markup": "p{hl:ar}k", "blank": "p ___ k" },
+            { "word": "scarf", "zh": "圍巾", "markup": "sc{hl:ar}f", "blank": "sc ___ f" },
+            { "word": "card", "zh": "卡片", "markup": "c{hl:ar}d", "blank": "c ___ d" },
+            { "word": "farm", "zh": "農場", "markup": "f{hl:ar}m", "blank": "f ___ m" }
+          ]
+        },
+        {
+          "id": "br-or",
+          "group": "ar / or（獨立捲舌音）",
+          "pattern": "or",
+          "soundHint": "唸「喔兒」/ɔr/",
+          "tip": "o 遇上霸道 r，圓嘴捲舌唸 /ɔr/，像 fork 和 storm！",
+          "examples": [
+            { "word": "fork", "zh": "叉子", "markup": "f{hl:or}k", "blank": "f ___ k" },
+            { "word": "corn", "zh": "玉米", "markup": "c{hl:or}n", "blank": "c ___ n" },
+            { "word": "storm", "zh": "暴風雨", "markup": "st{hl:or}m", "blank": "st ___ m" },
+            { "word": "horse", "zh": "馬", "markup": "h{hl:or}se", "blank": "h ___ se" },
+            { "word": "horn", "zh": "喇叭／獸角", "markup": "h{hl:or}n", "blank": "h ___ n" }
+          ]
+        },
+        {
+          "id": "br-er",
+          "group": "er / ir / ur（三胞胎同唸「兒」）",
+          "groupNote": "er、ir、ur 是同一組三胞胎！拼法不同，但捲舌唸起來完全一模一樣（/ɝ/）！",
+          "pattern": "er",
+          "soundHint": "捲舌唸「兒」/ɝ/",
+          "tip": "e 遇上霸道 r 唸捲舌音 /ɝ/，也常出現在字尾（tiger、water）！",
+          "examples": [
+            { "word": "fern", "zh": "蕨類植物", "markup": "f{hl:er}n", "blank": "f ___ n", "answer": "er" },
+            { "word": "her", "zh": "她的", "markup": "h{hl:er}", "blank": "h ___", "answer": "er" },
+            { "word": "germ", "zh": "細菌", "markup": "g{hl:er}m", "blank": "g ___ m", "answer": "er" },
+            { "word": "tiger", "zh": "老虎", "markup": "tig{hl:er}", "blank": "tig ___", "answer": "er" },
+            { "word": "water", "zh": "水", "markup": "wat{hl:er}", "blank": "wat ___", "answer": "er" }
+          ]
+        },
+        {
+          "id": "br-ir",
+          "group": "er / ir / ur（三胞胎同唸「兒」）",
+          "pattern": "ir",
+          "soundHint": "捲舌唸「兒」/ɝ/",
+          "tip": "i 遇上霸道 r 一樣捲舌唸 /ɝ/（跟 er、ur 是三胞胎同音）！",
+          "examples": [
+            { "word": "bird", "zh": "小鳥", "markup": "b{hl:ir}d", "blank": "b ___ d", "answer": "ir" },
+            { "word": "shirt", "zh": "襯衫", "markup": "sh{hl:ir}t", "blank": "sh ___ t", "answer": "ir" },
+            { "word": "girl", "zh": "女孩", "markup": "g{hl:ir}l", "blank": "g ___ l", "answer": "ir" },
+            { "word": "skirt", "zh": "裙子", "markup": "sk{hl:ir}t", "blank": "sk ___ t", "answer": "ir" },
+            { "word": "first", "zh": "第一", "markup": "f{hl:ir}st", "blank": "f ___ st", "answer": "ir" }
+          ]
+        },
+        {
+          "id": "br-ur",
+          "group": "er / ir / ur（三胞胎同唸「兒」）",
+          "pattern": "ur",
+          "soundHint": "捲舌唸「兒」/ɝ/",
+          "tip": "u 遇上霸道 r 也捲舌唸 /ɝ/，像 turtle、nurse、purple！",
+          "examples": [
+            { "word": "turtle", "zh": "烏龜", "markup": "t{hl:ur}tle", "blank": "t ___ tle", "answer": "ur" },
+            { "word": "nurse", "zh": "護理師", "markup": "n{hl:ur}se", "blank": "n ___ se", "answer": "ur" },
+            { "word": "burn", "zh": "燃燒", "markup": "b{hl:ur}n", "blank": "b ___ n", "answer": "ur" },
+            { "word": "turn", "zh": "轉彎", "markup": "t{hl:ur}n", "blank": "t ___ n", "answer": "ur" },
+            { "word": "purple", "zh": "紫色", "markup": "p{hl:ur}ple", "blank": "p ___ ple", "answer": "ur" }
+          ]
+        },
+        {
+          "id": "br-are",
+          "group": "are / air（同唸「愛兒」）",
+          "groupNote": "are 和 air 是同一組！像 share 和 chair 的尾音唸起來一模一樣，都是 /ɛr/！",
+          "pattern": "are",
+          "soundHint": "唸「愛兒」/ɛr/",
+          "tip": "看到字尾 are（如 share、care），捲舌唸 /ɛr/！",
+          "examples": [
+            { "word": "share", "zh": "分享", "markup": "sh{hl:are}", "blank": "sh ___", "answer": "are" },
+            { "word": "care", "zh": "關心／照顧", "markup": "c{hl:are}", "blank": "c ___", "answer": "are" },
+            { "word": "square", "zh": "正方形", "markup": "squ{hl:are}", "blank": "squ ___", "answer": "are" },
+            { "word": "dare", "zh": "敢於", "markup": "d{hl:are}", "blank": "d ___", "answer": "are" },
+            { "word": "stare", "zh": "盯著看", "markup": "st{hl:are}", "blank": "st ___", "answer": "are" }
+          ]
+        },
+        {
+          "id": "br-air",
+          "group": "are / air（同唸「愛兒」）",
+          "pattern": "air",
+          "soundHint": "唸「愛兒」/ɛr/",
+          "tip": "看到 air（如 chair、hair），跟 are 唸起來一模一樣，都是 /ɛr/！",
+          "examples": [
+            { "word": "chair", "zh": "椅子", "markup": "ch{hl:air}", "blank": "ch ___", "answer": "air" },
+            { "word": "stairs", "zh": "樓梯", "markup": "st{hl:air}s", "blank": "st ___ s", "answer": "air" },
+            { "word": "hair", "zh": "頭髮", "markup": "h{hl:air}", "blank": "h ___", "answer": "air" },
+            { "word": "pair", "zh": "一雙／一對", "markup": "p{hl:air}", "blank": "p ___", "answer": "air" },
+            { "word": "fair", "zh": "公平的／市集", "markup": "f{hl:air}", "blank": "f ___", "answer": "air" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stage-7-diphthongs",
+      "level": 7,
+      "icon": "🌊",
+      "title": "Lv.7 雙母音與特殊母音",
+      "shortTitle": "雙母音",
+      "color": "purple",
+      "summary": "最後一組進階母音：oi/oy、ou/ow、長短 oo、以及 au/aw，學完就能唸出大多數英文單字！",
+      "rules": [
+        {
+          "id": "dp-oi",
+          "group": "oi / oy（同唸「歐伊」）",
+          "groupNote": "oi 和 oy 是同一組，都唸滑音 /ɔɪ/！差別在 oi 常在字中間，oy 常在字尾。",
+          "pattern": "oi",
+          "soundHint": "唸「歐伊」/ɔɪ/",
+          "tip": "oi 常躲在字中間或開頭（如 coin、oil），唸滑音 /ɔɪ/！",
+          "examples": [
+            { "word": "coin", "zh": "硬幣", "markup": "c{hl:oi}n", "blank": "c ___ n", "answer": "oi" },
+            { "word": "boil", "zh": "煮沸", "markup": "b{hl:oi}l", "blank": "b ___ l", "answer": "oi" },
+            { "word": "soil", "zh": "土壤", "markup": "s{hl:oi}l", "blank": "s ___ l", "answer": "oi" },
+            { "word": "oil", "zh": "油", "markup": "{hl:oi}l", "blank": "___ l", "answer": "oi" },
+            { "word": "point", "zh": "指著／分數", "markup": "p{hl:oi}nt", "blank": "p ___ nt", "answer": "oi" }
+          ]
+        },
+        {
+          "id": "dp-oy",
+          "group": "oi / oy（同唸「歐伊」）",
+          "pattern": "oy",
+          "soundHint": "唸「歐伊」/ɔɪ/",
+          "tip": "oy 常站在字尾（如 boy、toy），跟 oi 一樣唸 /ɔɪ/！",
+          "examples": [
+            { "word": "boy", "zh": "男孩", "markup": "b{hl:oy}", "blank": "b ___", "answer": "oy" },
+            { "word": "toy", "zh": "玩具", "markup": "t{hl:oy}", "blank": "t ___", "answer": "oy" },
+            { "word": "joy", "zh": "喜悅", "markup": "j{hl:oy}", "blank": "j ___", "answer": "oy" },
+            { "word": "enjoy", "zh": "享受", "markup": "enj{hl:oy}", "blank": "enj ___", "answer": "oy" },
+            { "word": "royal", "zh": "皇家的", "markup": "r{hl:oy}al", "blank": "r ___ al", "answer": "oy" }
+          ]
+        },
+        {
+          "id": "dp-ou",
+          "group": "ou / ow（同唸「凹嗚」）",
+          "groupNote": "ou 和 ow（cow / crown）是同一組，都唸滑音「凹嗚」/aʊ/！",
+          "pattern": "ou",
+          "soundHint": "像叫「凹嗚」/aʊ/",
+          "tip": "ou 常躲在字中間，唸滑音「凹嗚」/aʊ/，像 cloud 和 house！",
+          "examples": [
+            { "word": "cloud", "zh": "雲朵", "markup": "cl{hl:ou}d", "blank": "cl ___ d", "answer": "ou" },
+            { "word": "mouse", "zh": "老鼠", "markup": "m{hl:ou}se", "blank": "m ___ se", "answer": "ou" },
+            { "word": "house", "zh": "房子", "markup": "h{hl:ou}se", "blank": "h ___ se", "answer": "ou" },
+            { "word": "loud", "zh": "大聲的", "markup": "l{hl:ou}d", "blank": "l ___ d", "answer": "ou" },
+            { "word": "shout", "zh": "大喊", "markup": "sh{hl:ou}t", "blank": "sh ___ t", "answer": "ou" }
+          ]
+        },
+        {
+          "id": "dp-ow",
+          "group": "ou / ow（同唸「凹嗚」）",
+          "pattern": "ow (凹嗚)",
+          "soundHint": "像叫「凹嗚」/aʊ/",
+          "tip": "ow 在 cow、owl、brown 裡唸滑音「凹嗚」/aʊ/！",
+          "examples": [
+            { "word": "cow", "zh": "乳牛", "markup": "c{hl:ow}", "blank": "c ___", "answer": "ow" },
+            { "word": "crown", "zh": "皇冠", "markup": "cr{hl:ow}n", "blank": "cr ___ n", "answer": "ow" },
+            { "word": "owl", "zh": "貓頭鷹", "markup": "{hl:ow}l", "blank": "___ l", "answer": "ow" },
+            { "word": "brown", "zh": "棕色", "markup": "br{hl:ow}n", "blank": "br ___ n", "answer": "ow" },
+            { "word": "clown", "zh": "小丑", "markup": "cl{hl:ow}n", "blank": "cl ___ n", "answer": "ow" }
+          ]
+        },
+        {
+          "id": "dp-oo-long",
+          "group": "oo 雙重發音（長 oo vs 短 oo）",
+          "groupNote": "同樣寫作 oo，有兩種常見發音：嘟嘴拉長的「烏～」（moon）與放鬆短短的「屋」（book）！",
+          "pattern": "長 oo",
+          "soundHint": "拉長唸「烏～」/uː/",
+          "tip": "長音 oo 嘟起嘴巴拉長唸 /uː/，像 moon、spoon、zoo！",
+          "examples": [
+            { "word": "moon", "zh": "月亮", "markup": "m{hl:oo}n", "blank": "m ___ n", "answer": "oo" },
+            { "word": "spoon", "zh": "湯匙", "markup": "sp{hl:oo}n", "blank": "sp ___ n", "answer": "oo" },
+            { "word": "pool", "zh": "泳池", "markup": "p{hl:oo}l", "blank": "p ___ l", "answer": "oo" },
+            { "word": "zoo", "zh": "動物園", "markup": "z{hl:oo}", "blank": "z ___", "answer": "oo" },
+            { "word": "boot", "zh": "靴子", "markup": "b{hl:oo}t", "blank": "b ___ t", "answer": "oo" }
+          ]
+        },
+        {
+          "id": "dp-oo-short",
+          "group": "oo 雙重發音（長 oo vs 短 oo）",
+          "pattern": "短 oo",
+          "soundHint": "短短唸「屋」/ʊ/",
+          "tip": "短音 oo 嘴巴放鬆短短唸一聲 /ʊ/，像 book、foot、good！",
+          "examples": [
+            { "word": "book", "zh": "書本", "markup": "b{hl:oo}k", "blank": "b ___ k", "answer": "oo" },
+            { "word": "wood", "zh": "木頭", "markup": "w{hl:oo}d", "blank": "w ___ d", "answer": "oo" },
+            { "word": "foot", "zh": "腳", "markup": "f{hl:oo}t", "blank": "f ___ t", "answer": "oo" },
+            { "word": "cook", "zh": "廚師／煮飯", "markup": "c{hl:oo}k", "blank": "c ___ k", "answer": "oo" },
+            { "word": "good", "zh": "好的", "markup": "g{hl:oo}d", "blank": "g ___ d", "answer": "oo" }
+          ]
+        },
+        {
+          "id": "dp-au",
+          "group": "au / aw（同唸「歐／奧」）",
+          "groupNote": "au 和 aw 是同一組，嘴唇微圓都唸 /ɔː/！差別在 au 常在字中間，aw 常在字尾。",
+          "pattern": "au",
+          "soundHint": "唸「歐／奧」/ɔː/",
+          "tip": "au 常在字中間或開頭（如 sauce、autumn），嘴唇微圓唸 /ɔː/！",
+          "examples": [
+            { "word": "sauce", "zh": "醬汁", "markup": "s{hl:au}ce", "blank": "s ___ ce", "answer": "au" },
+            { "word": "pause", "zh": "暫停", "markup": "p{hl:au}se", "blank": "p ___ se", "answer": "au" },
+            { "word": "launch", "zh": "發射", "markup": "l{hl:au}nch", "blank": "l ___ nch", "answer": "au" },
+            { "word": "autumn", "zh": "秋天", "markup": "{hl:au}tumn", "blank": "___ tumn", "answer": "au" },
+            { "word": "August", "zh": "八月", "markup": "{hl:Au}gust", "blank": "___ gust", "answer": "au" }
+          ]
+        },
+        {
+          "id": "dp-aw",
+          "group": "au / aw（同唸「歐／奧」）",
+          "pattern": "aw",
+          "soundHint": "唸「歐／奧」/ɔː/",
+          "tip": "aw 常站在字尾（如 draw、paw），跟 au 一樣唸 /ɔː/！",
+          "examples": [
+            { "word": "draw", "zh": "畫畫", "markup": "dr{hl:aw}", "blank": "dr ___", "answer": "aw" },
+            { "word": "paw", "zh": "動物爪子", "markup": "p{hl:aw}", "blank": "p ___", "answer": "aw" },
+            { "word": "hawk", "zh": "老鷹", "markup": "h{hl:aw}k", "blank": "h ___ k", "answer": "aw" },
+            { "word": "straw", "zh": "吸管", "markup": "str{hl:aw}", "blank": "str ___", "answer": "aw" },
+            { "word": "claw", "zh": "爪子／鉗子", "markup": "cl{hl:aw}", "blank": "cl ___", "answer": "aw" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stage-8-decoder",
+      "level": 8,
+      "icon": "🔍",
+      "title": "Lv.8 陌生字解碼實戰（合體＋例外）",
+      "shortTitle": "陌生字解碼",
+      "color": "teal",
+      "summary": "專治「看到沒學過的字唸不出來」！練習一眼拆出多規則合體字（knife, share, whale）與小心陷阱例外字（live, have, give）！",
+      "rules": [
+        {
+          "id": "dec-combo-silent",
+          "pattern": "無聲字 + 魔法 e",
+          "soundHint": "kn/wr + 長母音（如 knife, write）",
+          "tip": "看到長得複雜的字別怕，先找無聲字頭，再看尾端有沒有魔法 e！",
+          "examples": [
+            { "word": "knife", "zh": "刀子", "markup": "{silent:k}{hl:n}{hl:i}f{magic:e}", "blank": "___ ife", "answer": "kn" },
+            { "word": "write", "zh": "寫字", "markup": "{silent:w}{hl:r}{hl:i}t{magic:e}", "blank": "___ ite", "answer": "wr" },
+            { "word": "whale", "zh": "鯨魚", "markup": "{hl:wh}{hl:a}l{magic:e}", "blank": "___ ale", "answer": "wh" },
+            { "word": "phone", "zh": "電話", "markup": "{hl:ph}{hl:o}n{magic:e}", "blank": "___ one", "answer": "ph" },
+            { "word": "white", "zh": "白色", "markup": "{hl:wh}{hl:i}t{magic:e}", "blank": "___ ite", "answer": "wh" }
+          ]
+        },
+        {
+          "id": "dec-combo-digraph",
+          "pattern": "合體子音 + 特殊母音",
+          "soundHint": "sh/ch/th + are/i_e/ou（如 share, shine）",
+          "tip": "先唸出開頭合體子音（sh / ch / th），再把後面母音拼上去！",
+          "examples": [
+            { "word": "share", "zh": "分享", "markup": "{hl:sh}{hl:are}", "blank": "___ are", "answer": "sh" },
+            { "word": "shine", "zh": "閃耀", "markup": "{hl:sh}{hl:i}n{magic:e}", "blank": "___ ine", "answer": "sh" },
+            { "word": "chase", "zh": "追逐", "markup": "{hl:ch}{hl:a}s{magic:e}", "blank": "___ ase", "answer": "ch" },
+            { "word": "shout", "zh": "大喊", "markup": "{hl:sh}{hl:ou}t", "blank": "___ out", "answer": "sh" },
+            { "word": "shape", "zh": "形狀", "markup": "{hl:sh}{hl:a}p{magic:e}", "blank": "___ ape", "answer": "sh" }
+          ]
+        },
+        {
+          "id": "dec-combo-blend",
+          "pattern": "子音群 + 進階母音",
+          "soundHint": "br/st/cr/sp + igh/or/ow/oo",
+          "tip": "遇到陌生字先切兩半：前面滑梯子音 ＋ 後面母音團隊！",
+          "examples": [
+            { "word": "bright", "zh": "明亮的", "markup": "{hl:br}{hl:i}{silent:gh}t", "blank": "br ___ t", "answer": "igh" },
+            { "word": "storm", "zh": "暴風雨", "markup": "{hl:st}{hl:or}m", "blank": "st ___ m", "answer": "or" },
+            { "word": "crown", "zh": "皇冠", "markup": "{hl:cr}{hl:ow}n", "blank": "cr ___ n", "answer": "ow" },
+            { "word": "throat", "zh": "喉嚨", "markup": "{hl:thr}{hl:oa}t", "blank": "thr ___ t", "answer": "oa" },
+            { "word": "spoon", "zh": "湯匙", "markup": "{hl:sp}{hl:oo}n", "blank": "sp ___ n", "answer": "oo" }
+          ]
+        },
+        {
+          "id": "dec-tricky-e",
+          "pattern": "魔法 e 例外字",
+          "soundHint": "有字尾 e 但唸短音（live, have, give）",
+          "tip": "有幾個超高頻字結尾是 ve/me，魔法 e 會偷懶不變長音！特別記住 live、have、give、love、come！",
+          "examples": [
+            { "word": "live", "zh": "居住（短 i）", "markup": "l{hl:i}v{silent:e}", "blank": "l ___ ve", "answer": "i" },
+            { "word": "have", "zh": "擁有（短 a）", "markup": "h{hl:a}v{silent:e}", "blank": "h ___ ve", "answer": "a" },
+            { "word": "give", "zh": "給予（短 i）", "markup": "g{hl:i}v{silent:e}", "blank": "g ___ ve", "answer": "i" },
+            { "word": "love", "zh": "愛（短 u 音）", "markup": "l{hl:o}v{silent:e}", "blank": "l ___ ve", "answer": "o" },
+            { "word": "come", "zh": "來（短 u 音）", "markup": "c{hl:o}m{silent:e}", "blank": "c ___ me", "answer": "o" }
+          ]
+        }
+      ]
+    }
+  ]
+}

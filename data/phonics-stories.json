@@ -1,0 +1,810 @@
+{
+  "version": 1,
+  "stories": [
+    {
+      "id": "st-lv1-1",
+      "stageId": "stage-1-short-vowels",
+      "icon": "🐱",
+      "title": "Sam's Nap",
+      "titleZh": "山姆的午睡",
+      "focusLabel": "短母音 a / i / o",
+      "sentences": [
+        {
+          "en": "Sam has a fat cat. The cat sits on a mat.",
+          "zh": "山姆有一隻胖貓。那隻貓坐在墊子上。"
+        },
+        {
+          "en": "Sam taps the map. A dog can jog to the tap.",
+          "zh": "山姆輕拍地圖。一隻狗可以慢跑到水龍頭旁。"
+        },
+        {
+          "en": "Sam has a nap on the mat.",
+          "zh": "山姆在墊子上睡了個午覺。"
+        }
+      ],
+      "wordNotes": {
+        "sam": { "zh": "山姆（人名）", "markup": "S{hl:a}m" },
+        "has": { "zh": "有", "markup": "h{hl:a}s" },
+        "fat": { "zh": "胖的", "markup": "f{hl:a}t" },
+        "cat": { "zh": "貓", "markup": "c{hl:a}t" },
+        "sits": { "zh": "坐著", "markup": "s{hl:i}ts" },
+        "mat": { "zh": "墊子", "markup": "m{hl:a}t" },
+        "taps": { "zh": "輕拍", "markup": "t{hl:a}ps" },
+        "map": { "zh": "地圖", "markup": "m{hl:a}p" },
+        "dog": { "zh": "狗", "markup": "d{hl:o}g" },
+        "can": { "zh": "可以", "markup": "c{hl:a}n" },
+        "jog": { "zh": "慢跑", "markup": "j{hl:o}g" },
+        "tap": { "zh": "水龍頭", "markup": "t{hl:a}p" },
+        "nap": { "zh": "小睡／午睡", "markup": "n{hl:a}p" }
+      },
+      "questions": [
+        {
+          "q": "Where does Sam have a nap?",
+          "qZh": "山姆在哪裡睡午覺？",
+          "options": ["On a mat", "On a dog", "On a map"],
+          "answerIndex": 0
+        },
+        {
+          "q": "What can the dog do?",
+          "qZh": "小狗可以做什麼？",
+          "options": ["Tap the cat", "Jog to the tap", "Sit on a hat"],
+          "answerIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "st-lv1-2",
+      "stageId": "stage-1-short-vowels",
+      "icon": "🐞",
+      "title": "The Red Bug in the Cup",
+      "titleZh": "杯子裡的紅蟲子",
+      "focusLabel": "短母音 e / i / u",
+      "sentences": [
+        {
+          "en": "Ben has a red hen and a big pig.",
+          "zh": "班有一隻紅母雞和一隻大豬。"
+        },
+        {
+          "en": "A wet bug jumps into Ben's cup in the sun.",
+          "zh": "一隻濕答答的蟲子在陽光下跳進了班的杯子裡。"
+        },
+        {
+          "en": "Ben puts a lid on the cup and runs to his bed.",
+          "zh": "班把蓋子蓋在杯子上，然後跑回他的床邊。"
+        }
+      ],
+      "wordNotes": {
+        "ben": { "zh": "班（人名）", "markup": "B{hl:e}n" },
+        "red": { "zh": "紅色的", "markup": "r{hl:e}d" },
+        "hen": { "zh": "母雞", "markup": "h{hl:e}n" },
+        "big": { "zh": "大的", "markup": "b{hl:i}g" },
+        "pig": { "zh": "豬", "markup": "p{hl:i}g" },
+        "wet": { "zh": "濕的", "markup": "w{hl:e}t" },
+        "bug": { "zh": "蟲子", "markup": "b{hl:u}g" },
+        "jumps": { "zh": "跳", "markup": "j{hl:u}mps" },
+        "cup": { "zh": "杯子", "markup": "c{hl:u}p" },
+        "sun": { "zh": "太陽", "markup": "s{hl:u}n" },
+        "lid": { "zh": "蓋子", "markup": "l{hl:i}d" },
+        "runs": { "zh": "跑", "markup": "r{hl:u}ns" },
+        "bed": { "zh": "床", "markup": "b{hl:e}d" }
+      },
+      "questions": [
+        {
+          "q": "What jumps into Ben's cup?",
+          "qZh": "什麼跳進了班的杯子裡？",
+          "options": ["A big pig", "A wet bug", "A red hen"],
+          "answerIndex": 1
+        },
+        {
+          "q": "What does Ben put on the cup?",
+          "qZh": "班把什麼蓋在杯子上？",
+          "options": ["A lid", "A map", "A mat"],
+          "answerIndex": 0
+        }
+      ]
+    },
+    {
+      "id": "st-lv2-1",
+      "stageId": "stage-2-magic-e",
+      "icon": "🪁",
+      "title": "Kate's Bike and Kite",
+      "titleZh": "凱特的腳踏車與風箏",
+      "focusLabel": "魔法 e（a_e / i_e）",
+      "sentences": [
+        {
+          "en": "Kate can ride her bike to the big lake.",
+          "zh": "凱特可以騎她的腳踏車去大湖邊。"
+        },
+        {
+          "en": "She has a red cape and a nice kite.",
+          "zh": "她有一件紅披風和一個漂亮的風箏。"
+        },
+        {
+          "en": "At five, Kate eats cake by the gate and waves goodbye.",
+          "zh": "五點鐘時，凱特在大門旁吃蛋糕並揮手說再見。"
+        }
+      ],
+      "wordNotes": {
+        "kate": { "zh": "凱特（人名）", "markup": "K{hl:a}t{magic:e}" },
+        "ride": { "zh": "騎", "markup": "r{hl:i}d{magic:e}" },
+        "bike": { "zh": "腳踏車", "markup": "b{hl:i}k{magic:e}" },
+        "lake": { "zh": "湖泊", "markup": "l{hl:a}k{magic:e}" },
+        "cape": { "zh": "披風", "markup": "c{hl:a}p{magic:e}" },
+        "nice": { "zh": "美好的", "markup": "n{hl:i}c{magic:e}" },
+        "kite": { "zh": "風箏", "markup": "k{hl:i}t{magic:e}" },
+        "five": { "zh": "五（點）", "markup": "f{hl:i}v{magic:e}" },
+        "cake": { "zh": "蛋糕", "markup": "c{hl:a}k{magic:e}" },
+        "gate": { "zh": "大門", "markup": "g{hl:a}t{magic:e}" },
+        "waves": { "zh": "揮手", "markup": "w{hl:a}v{magic:e}s" }
+      },
+      "questions": [
+        {
+          "q": "How does Kate go to the lake?",
+          "qZh": "凱特怎麼去湖邊？",
+          "options": ["By bus", "She rides her bike", "She runs"],
+          "answerIndex": 1
+        },
+        {
+          "q": "What does Kate eat at five?",
+          "qZh": "凱特五點鐘吃了什麼？",
+          "options": ["Cake", "A cone", "A bone"],
+          "answerIndex": 0
+        }
+      ]
+    },
+    {
+      "id": "st-lv2-2",
+      "stageId": "stage-2-magic-e",
+      "icon": "🎵",
+      "title": "A Tune at Home",
+      "titleZh": "家裡的美妙旋律",
+      "focusLabel": "魔法 e（o_e / u_e）",
+      "sentences": [
+        {
+          "en": "Luke sits at home with a cute dog and a bone.",
+          "zh": "路克和一隻可愛小狗還有一根骨頭待在家裡。"
+        },
+        {
+          "en": "He has a shiny flute and plays a happy tune.",
+          "zh": "他有一支亮晶晶的長笛，吹著開心的旋律。"
+        },
+        {
+          "en": "Luke writes a note on a paper cube and puts it by the globe.",
+          "zh": "路克在紙正方體上寫了張便條，放在地球儀旁邊。"
+        }
+      ],
+      "wordNotes": {
+        "luke": { "zh": "路克（人名）", "markup": "L{hl:u}k{magic:e}" },
+        "home": { "zh": "家", "markup": "h{hl:o}m{magic:e}" },
+        "cute": { "zh": "可愛的", "markup": "c{hl:u}t{magic:e}" },
+        "bone": { "zh": "骨頭", "markup": "b{hl:o}n{magic:e}" },
+        "flute": { "zh": "長笛", "markup": "fl{hl:u}t{magic:e}" },
+        "tune": { "zh": "旋律", "markup": "t{hl:u}n{magic:e}" },
+        "note": { "zh": "便條／音符", "markup": "n{hl:o}t{magic:e}" },
+        "cube": { "zh": "正方體", "markup": "c{hl:u}b{magic:e}" },
+        "globe": { "zh": "地球儀", "markup": "gl{hl:o}b{magic:e}" }
+      },
+      "questions": [
+        {
+          "q": "What does Luke play at home?",
+          "qZh": "路克在家裡吹奏什麼？",
+          "options": ["A drum", "A flute", "A kite"],
+          "answerIndex": 1
+        },
+        {
+          "q": "Where does Luke put the paper cube?",
+          "qZh": "路克把紙正方體放在哪裡？",
+          "options": ["By the globe", "In the lake", "On a bike"],
+          "answerIndex": 0
+        }
+      ]
+    },
+    {
+      "id": "st-lv3-1",
+      "stageId": "stage-3-vowel-teams",
+      "icon": "⛵",
+      "title": "Rain on the Green Boat",
+      "titleZh": "綠船上的雨天",
+      "focusLabel": "ai / ay · ee / ea · oa",
+      "sentences": [
+        {
+          "en": "May sees gray rain fall on her green boat.",
+          "zh": "梅看見灰濛濛的雨落在她的綠船上。"
+        },
+        {
+          "en": "A little snail sits on a wet leaf by the tree.",
+          "zh": "一隻小蝸牛坐在樹旁的一片濕葉子上。"
+        },
+        {
+          "en": "May puts on her warm coat and sips hot tea with a sweet peach.",
+          "zh": "梅穿上溫暖的外套，啜飲熱茶並吃著甜甜的桃子。"
+        }
+      ],
+      "wordNotes": {
+        "may": { "zh": "梅（人名）", "markup": "M{hl:ay}" },
+        "sees": { "zh": "看見", "markup": "s{hl:ee}s" },
+        "gray": { "zh": "灰色的", "markup": "gr{hl:ay}" },
+        "rain": { "zh": "雨", "markup": "r{hl:ai}n" },
+        "green": { "zh": "綠色的", "markup": "gr{hl:ee}n" },
+        "boat": { "zh": "小船", "markup": "b{hl:oa}t" },
+        "snail": { "zh": "蝸牛", "markup": "sn{hl:ai}l" },
+        "leaf": { "zh": "葉子", "markup": "l{hl:ea}f" },
+        "tree": { "zh": "樹", "markup": "tr{hl:ee}" },
+        "coat": { "zh": "外套", "markup": "c{hl:oa}t" },
+        "tea": { "zh": "茶", "markup": "t{hl:ea}" },
+        "sweet": { "zh": "甜的", "markup": "sw{hl:ee}t" },
+        "peach": { "zh": "桃子", "markup": "p{hl:ea}ch" }
+      },
+      "questions": [
+        {
+          "q": "Where does the little snail sit?",
+          "qZh": "小蝸牛坐在哪裡？",
+          "options": ["On a coat", "On a wet leaf", "In hot tea"],
+          "answerIndex": 1
+        },
+        {
+          "q": "What does May eat with her hot tea?",
+          "qZh": "梅配著熱茶吃了什麼？",
+          "options": ["A sweet peach", "A red pie", "A blue candy"],
+          "answerIndex": 0
+        }
+      ]
+    },
+    {
+      "id": "st-lv3-2",
+      "stageId": "stage-3-vowel-teams",
+      "icon": "🌙",
+      "title": "A Bright Night Sky",
+      "titleZh": "明亮的夜空",
+      "focusLabel": "igh / ie · ue / ui · ow · 字尾 y",
+      "sentences": [
+        {
+          "en": "At night, a bright light glows high in the blue sky.",
+          "zh": "夜晚時，一道明亮的光在藍色的天空中高高發亮。"
+        },
+        {
+          "en": "A happy puppy runs in the white snow.",
+          "zh": "一隻開心的小狗在白雪中奔跑。"
+        },
+        {
+          "en": "Mom brings warm pie and fresh fruit juice on a blue tray.",
+          "zh": "媽媽用藍色托盤端來熱呼呼的派和新鮮果汁。"
+        }
+      ],
+      "wordNotes": {
+        "night": { "zh": "夜晚", "markup": "n{hl:i}{silent:gh}t" },
+        "bright": { "zh": "明亮的", "markup": "br{hl:i}{silent:gh}t" },
+        "light": { "zh": "光線", "markup": "l{hl:i}{silent:gh}t" },
+        "glows": { "zh": "發光", "markup": "gl{hl:ow}s" },
+        "high": { "zh": "高高地", "markup": "h{hl:i}{silent:gh}" },
+        "blue": { "zh": "藍色的", "markup": "bl{hl:ue}" },
+        "sky": { "zh": "天空", "markup": "sk{hl:y}" },
+        "happy": { "zh": "開心的", "markup": "happ{hl:y}" },
+        "puppy": { "zh": "小狗", "markup": "pupp{hl:y}" },
+        "snow": { "zh": "雪", "markup": "sn{hl:ow}" },
+        "pie": { "zh": "派", "markup": "p{hl:ie}" },
+        "fruit": { "zh": "水果", "markup": "fr{hl:ui}t" },
+        "juice": { "zh": "果汁", "markup": "j{hl:ui}ce" },
+        "tray": { "zh": "托盤", "markup": "tr{hl:ay}" }
+      },
+      "questions": [
+        {
+          "q": "Who runs in the white snow?",
+          "qZh": "誰在白雪中奔跑？",
+          "options": ["A happy puppy", "A little snail", "A big frog"],
+          "answerIndex": 0
+        },
+        {
+          "q": "What does Mom bring on the blue tray?",
+          "qZh": "媽媽在藍色托盤上端來什麼？",
+          "options": ["Soap and a coat", "Pie and fruit juice", "Tea and seeds"],
+          "answerIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "st-lv4-1",
+      "stageId": "stage-4-blends",
+      "icon": "🐸",
+      "title": "The Frog's Green Drum",
+      "titleZh": "青蛙的綠色小鼓",
+      "focusLabel": "L-Blends & R-Blends",
+      "sentences": [
+        {
+          "en": "A glad frog plays a green drum by a blue pond.",
+          "zh": "一隻開心的青蛙在藍色池塘邊打著綠色的鼓。"
+        },
+        {
+          "en": "A small crab claps and grins on the wet grass.",
+          "zh": "一隻小螃蟹在濕草地上拍手並露齒笑。"
+        },
+        {
+          "en": "A red truck and a fast train roll past the little flag.",
+          "zh": "一輛紅卡車和一列快車經過那面小旗子。"
+        }
+      ],
+      "wordNotes": {
+        "glad": { "zh": "高興的", "markup": "{hl:gl}ad" },
+        "frog": { "zh": "青蛙", "markup": "{hl:fr}og" },
+        "plays": { "zh": "打／彈奏", "markup": "{hl:pl}ays" },
+        "green": { "zh": "綠色的", "markup": "{hl:gr}een" },
+        "drum": { "zh": "鼓", "markup": "{hl:dr}um" },
+        "blue": { "zh": "藍色的", "markup": "{hl:bl}ue" },
+        "pond": { "zh": "池塘", "markup": "po{hl:nd}" },
+        "small": { "zh": "小的", "markup": "{hl:sm}all" },
+        "crab": { "zh": "螃蟹", "markup": "{hl:cr}ab" },
+        "claps": { "zh": "拍手", "markup": "{hl:cl}aps" },
+        "grins": { "zh": "露齒笑", "markup": "{hl:gr}ins" },
+        "grass": { "zh": "草地", "markup": "{hl:gr}ass" },
+        "truck": { "zh": "卡車", "markup": "{hl:tr}uck" },
+        "train": { "zh": "火車", "markup": "{hl:tr}ain" },
+        "flag": { "zh": "旗子", "markup": "{hl:fl}ag" }
+      },
+      "questions": [
+        {
+          "q": "What does the glad frog play?",
+          "qZh": "開心的青蛙在演奏什麼？",
+          "options": ["A blue flute", "A green drum", "A red bell"],
+          "answerIndex": 1
+        },
+        {
+          "q": "What does the small crab do on the grass?",
+          "qZh": "小螃蟹在草地上做什麼？",
+          "options": ["Sleeps in a tent", "Claps and grins", "Swims in the pond"],
+          "answerIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "st-lv4-2",
+      "stageId": "stage-4-blends",
+      "icon": "⛺",
+      "title": "Camp Under the Stars",
+      "titleZh": "星空下露營",
+      "focusLabel": "S-Blends & 字尾子音群",
+      "sentences": [
+        {
+          "en": "Stan sets up a pink tent at camp with a warm lamp.",
+          "zh": "史丹在營地搭起粉紅帳篷，點上一盞溫暖的檯燈。"
+        },
+        {
+          "en": "He stops to look at a bright star in the dark sky.",
+          "zh": "他停下來仰望暗夜天空中的一顆亮星。"
+        },
+        {
+          "en": "Stan smiles, eats a sweet snack with a spoon, and sleeps in the tent.",
+          "zh": "史丹微笑著，用湯匙吃甜甜的點心，然後在帳篷裡睡覺。"
+        }
+      ],
+      "wordNotes": {
+        "stan": { "zh": "史丹（人名）", "markup": "{hl:St}an" },
+        "pink": { "zh": "粉紅色的", "markup": "pi{hl:nk}" },
+        "tent": { "zh": "帳篷", "markup": "te{hl:nt}" },
+        "camp": { "zh": "露營", "markup": "ca{hl:mp}" },
+        "lamp": { "zh": "檯燈", "markup": "la{hl:mp}" },
+        "stops": { "zh": "停下來", "markup": "{hl:st}ops" },
+        "star": { "zh": "星星", "markup": "{hl:st}ar" },
+        "sky": { "zh": "天空", "markup": "{hl:sk}y" },
+        "smiles": { "zh": "微笑", "markup": "{hl:sm}iles" },
+        "sweet": { "zh": "甜的", "markup": "{hl:sw}eet" },
+        "snack": { "zh": "點心", "markup": "{hl:sn}ack" },
+        "spoon": { "zh": "湯匙", "markup": "{hl:sp}oon" },
+        "sleeps": { "zh": "睡覺", "markup": "{hl:sl}eeps" }
+      },
+      "questions": [
+        {
+          "q": "What color is Stan's tent?",
+          "qZh": "史丹的帳篷是什麼顏色的？",
+          "options": ["Green", "Pink", "Black"],
+          "answerIndex": 1
+        },
+        {
+          "q": "What does Stan use to eat his snack?",
+          "qZh": "史丹用什麼吃點心？",
+          "options": ["A spoon", "A brush", "A stick"],
+          "answerIndex": 0
+        }
+      ]
+    },
+    {
+      "id": "st-lv5-1",
+      "stageId": "stage-5-digraphs",
+      "icon": "🚢",
+      "title": "The Ship on the Dock",
+      "titleZh": "碼頭上的大船",
+      "focusLabel": "合體子音 sh / ch / th",
+      "sentences": [
+        {
+          "en": "Chad sees a big ship on the shop map.",
+          "zh": "查德在商店的地圖上看見一艘大船。"
+        },
+        {
+          "en": "This ship can rush past the duck on the dock.",
+          "zh": "這艘船可以飛快衝過碼頭上的鴨子。"
+        },
+        {
+          "en": "She shuts the shed and chats with Beth.",
+          "zh": "她關上小屋的門，和貝絲聊起天來。"
+        }
+      ],
+      "wordNotes": {
+        "chad": { "zh": "查德（人名）", "markup": "{hl:Ch}ad" },
+        "ship": { "zh": "大船", "markup": "{hl:sh}ip" },
+        "shop": { "zh": "商店", "markup": "{hl:sh}op" },
+        "this": { "zh": "這個", "markup": "{hl:Th}is" },
+        "rush": { "zh": "飛奔／衝過", "markup": "ru{hl:sh}" },
+        "duck": { "zh": "鴨子", "markup": "du{hl:ck}" },
+        "dock": { "zh": "碼頭", "markup": "do{hl:ck}" },
+        "she": { "zh": "她", "markup": "{hl:Sh}e" },
+        "shuts": { "zh": "關上", "markup": "{hl:sh}uts" },
+        "shed": { "zh": "小屋／棚子", "markup": "{hl:sh}ed" },
+        "chats": { "zh": "聊天", "markup": "{hl:ch}ats" },
+        "with": { "zh": "和……一起", "markup": "wi{hl:th}" },
+        "beth": { "zh": "貝絲（人名）", "markup": "Be{hl:th}" }
+      },
+      "questions": [
+        {
+          "q": "Where does Chad see the big ship?",
+          "qZh": "查德在哪裡看見大船？",
+          "options": ["On the shop map", "In the shed", "On a bench"],
+          "answerIndex": 0
+        },
+        {
+          "q": "Who does she chat with after shutting the shed?",
+          "qZh": "她關上小屋門後跟誰聊天？",
+          "options": ["A duck", "Beth", "A chick"],
+          "answerIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "st-lv5-2",
+      "stageId": "stage-5-digraphs",
+      "icon": "🐳",
+      "title": "The White Whale Photo",
+      "titleZh": "白鯨的照片",
+      "focusLabel": "wh / ph & 無聲字母 kn / wr / mb",
+      "sentences": [
+        {
+          "en": "A brave knight knocks on the door and takes out his phone.",
+          "zh": "一位勇敢的騎士敲敲門，拿出他的手機。"
+        },
+        {
+          "en": "He shows a photo of a white whale and a cute dolphin.",
+          "zh": "他秀出一張白鯨和可愛海豚的照片。"
+        },
+        {
+          "en": "Then he writes a wish on a card and wraps a wreath for a little lamb.",
+          "zh": "接著他在卡片上寫下願望，並幫小綿羊包好一個花圈。"
+        }
+      ],
+      "wordNotes": {
+        "knight": { "zh": "騎士", "markup": "{silent:k}{hl:n}ight" },
+        "knocks": { "zh": "敲門", "markup": "{silent:k}{hl:n}ocks" },
+        "phone": { "zh": "手機／電話", "markup": "{hl:ph}one" },
+        "photo": { "zh": "照片", "markup": "{hl:ph}oto" },
+        "white": { "zh": "白色的", "markup": "{hl:wh}ite" },
+        "whale": { "zh": "鯨魚", "markup": "{hl:wh}ale" },
+        "dolphin": { "zh": "海豚", "markup": "dol{hl:ph}in" },
+        "writes": { "zh": "寫", "markup": "{silent:w}{hl:r}ites" },
+        "wraps": { "zh": "包裝", "markup": "{silent:w}{hl:r}aps" },
+        "wreath": { "zh": "花圈", "markup": "{silent:w}{hl:r}eath" },
+        "lamb": { "zh": "小綿羊", "markup": "la{hl:m}{silent:b}" }
+      },
+      "questions": [
+        {
+          "q": "What animals are in the knight's photo?",
+          "qZh": "騎士的照片裡有什麼動物？",
+          "options": ["A cat and a dog", "A white whale and a dolphin", "A shark and a chick"],
+          "answerIndex": 1
+        },
+        {
+          "q": "Who gets the wrapped wreath?",
+          "qZh": "誰收到包好的花圈？",
+          "options": ["A little lamb", "A big dolphin", "A red bird"],
+          "answerIndex": 0
+        }
+      ]
+    },
+    {
+      "id": "st-lv6-1",
+      "stageId": "stage-6-bossy-r",
+      "icon": "🐴",
+      "title": "A Morning on the Farm",
+      "titleZh": "農場的早晨",
+      "focusLabel": "ar / or · er / ir / ur",
+      "sentences": [
+        {
+          "en": "Mark walks to the green farm with a warm scarf.",
+          "zh": "馬克圍著溫暖的圍巾走到綠油油的農場。"
+        },
+        {
+          "en": "A brown horse eats sweet corn near the barn.",
+          "zh": "一匹棕色馬在穀倉旁吃著甜玉米。"
+        },
+        {
+          "en": "A girl in a purple skirt feeds a tiny bird and a slow turtle.",
+          "zh": "一位穿紫色裙子的女孩餵著一隻小鳥和一隻慢吞吞的烏龜。"
+        }
+      ],
+      "wordNotes": {
+        "mark": { "zh": "馬克（人名）", "markup": "M{hl:ar}k" },
+        "farm": { "zh": "農場", "markup": "f{hl:ar}m" },
+        "scarf": { "zh": "圍巾", "markup": "sc{hl:ar}f" },
+        "horse": { "zh": "馬", "markup": "h{hl:or}se" },
+        "corn": { "zh": "玉米", "markup": "c{hl:or}n" },
+        "barn": { "zh": "穀倉", "markup": "b{hl:ar}n" },
+        "girl": { "zh": "女孩", "markup": "g{hl:ir}l" },
+        "purple": { "zh": "紫色的", "markup": "p{hl:ur}ple" },
+        "skirt": { "zh": "裙子", "markup": "sk{hl:ir}t" },
+        "bird": { "zh": "小鳥", "markup": "b{hl:ir}d" },
+        "turtle": { "zh": "烏龜", "markup": "t{hl:ur}tle" }
+      },
+      "questions": [
+        {
+          "q": "What does the brown horse eat?",
+          "qZh": "棕色馬在吃什麼？",
+          "options": ["Sweet corn", "Green fern", "Red cake"],
+          "answerIndex": 0
+        },
+        {
+          "q": "What is the girl wearing?",
+          "qZh": "女孩身上穿著什麼？",
+          "options": ["A blue coat", "A purple skirt", "A white hat"],
+          "answerIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "st-lv6-2",
+      "stageId": "stage-6-bossy-r",
+      "icon": "🪑",
+      "title": "Share the Chair!",
+      "titleZh": "一起分享椅子！",
+      "focusLabel": "are / air · er / ir / ur",
+      "sentences": [
+        {
+          "en": "Claire sits on a big square chair by the stairs.",
+          "zh": "克萊兒坐在樓梯旁一張大大的方椅子上。"
+        },
+        {
+          "en": "Her sister brushes her hair and wears a pink shirt.",
+          "zh": "她的姊姊梳著頭髮，穿著一件粉紅色襯衫。"
+        },
+        {
+          "en": "It is fair to care and share the chair with her sister!",
+          "zh": "關心姊姊並和她一起分享椅子才公平喔！"
+        }
+      ],
+      "wordNotes": {
+        "claire": { "zh": "克萊兒（人名）", "markup": "Cl{hl:air}e" },
+        "square": { "zh": "正方形的", "markup": "squ{hl:are}" },
+        "chair": { "zh": "椅子", "markup": "ch{hl:air}" },
+        "stairs": { "zh": "樓梯", "markup": "st{hl:air}s" },
+        "her": { "zh": "她的", "markup": "h{hl:er}" },
+        "sister": { "zh": "姊妹", "markup": "sist{hl:er}" },
+        "hair": { "zh": "頭髮", "markup": "h{hl:air}" },
+        "shirt": { "zh": "襯衫", "markup": "sh{hl:ir}t" },
+        "fair": { "zh": "公平的", "markup": "f{hl:air}" },
+        "care": { "zh": "關心", "markup": "c{hl:are}" },
+        "share": { "zh": "分享", "markup": "sh{hl:are}" }
+      },
+      "questions": [
+        {
+          "q": "Where is the big square chair?",
+          "qZh": "大大的方椅子在哪裡？",
+          "options": ["In the park", "By the stairs", "On the farm"],
+          "answerIndex": 1
+        },
+        {
+          "q": "Who does Claire share the chair with?",
+          "qZh": "克萊兒跟誰分享椅子？",
+          "options": ["Her sister", "A nurse", "A tiger"],
+          "answerIndex": 0
+        }
+      ]
+    },
+    {
+      "id": "st-lv7-1",
+      "stageId": "stage-7-diphthongs",
+      "icon": "🦉",
+      "title": "The Joyful Boy and the Owl",
+      "titleZh": "快樂男孩與貓頭鷹",
+      "focusLabel": "oi / oy · ou / ow",
+      "sentences": [
+        {
+          "en": "Roy is a boy who enjoys his shiny gold coin and toy.",
+          "zh": "羅伊是個喜歡閃亮金幣和玩具的男孩。"
+        },
+        {
+          "en": "Outside his house, a brown owl sits under a white cloud.",
+          "zh": "在他房子外面，一隻棕色貓頭鷹停在白雲下方。"
+        },
+        {
+          "en": "A funny clown and a loud cow wear a crown in the yard!",
+          "zh": "一個有趣的小丑和一隻大聲叫的乳牛在院子裡戴著皇冠！"
+        }
+      ],
+      "wordNotes": {
+        "roy": { "zh": "羅伊（人名）", "markup": "R{hl:oy}" },
+        "boy": { "zh": "男孩", "markup": "b{hl:oy}" },
+        "enjoys": { "zh": "享受／喜歡", "markup": "enj{hl:oy}s" },
+        "coin": { "zh": "硬幣", "markup": "c{hl:oi}n" },
+        "toy": { "zh": "玩具", "markup": "t{hl:oy}" },
+        "house": { "zh": "房子", "markup": "h{hl:ou}se" },
+        "brown": { "zh": "棕色的", "markup": "br{hl:ow}n" },
+        "owl": { "zh": "貓頭鷹", "markup": "{hl:ow}l" },
+        "cloud": { "zh": "雲朵", "markup": "cl{hl:ou}d" },
+        "clown": { "zh": "小丑", "markup": "cl{hl:ow}n" },
+        "loud": { "zh": "大聲的", "markup": "l{hl:ou}d" },
+        "cow": { "zh": "乳牛", "markup": "c{hl:ow}" },
+        "crown": { "zh": "皇冠", "markup": "cr{hl:ow}n" }
+      },
+      "questions": [
+        {
+          "q": "What sits outside Roy's house?",
+          "qZh": "什麼動物停在羅伊家外面？",
+          "options": ["A brown owl", "A gray mouse", "A green frog"],
+          "answerIndex": 0
+        },
+        {
+          "q": "What do the clown and the cow wear?",
+          "qZh": "小丑和乳牛戴著什麼？",
+          "options": ["A scarf", "A crown", "A boot"],
+          "answerIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "st-lv7-2",
+      "stageId": "stage-7-diphthongs",
+      "icon": "🌕",
+      "title": "A Good Book by the Moon",
+      "titleZh": "月光下的好書",
+      "focusLabel": "長 oo / 短 oo · au / aw",
+      "sentences": [
+        {
+          "en": "In autumn, Paul reads a good book under the bright moon.",
+          "zh": "秋天時，保羅在明亮的月光下讀一本好書。"
+        },
+        {
+          "en": "He sits by the cool pool and draws a hawk with sharp claws.",
+          "zh": "他坐在涼爽的泳池旁，畫了一隻有尖爪的老鷹。"
+        },
+        {
+          "en": "His mom cooks warm soup with sauce and gives him a spoon and a straw.",
+          "zh": "他媽媽煮了加醬汁的熱湯，還給他一支湯匙和一根吸管。"
+        }
+      ],
+      "wordNotes": {
+        "autumn": { "zh": "秋天", "markup": "{hl:au}tumn" },
+        "paul": { "zh": "保羅（人名）", "markup": "P{hl:au}l" },
+        "good": { "zh": "好的（短 oo）", "markup": "g{hl:oo}d" },
+        "book": { "zh": "書本（短 oo）", "markup": "b{hl:oo}k" },
+        "moon": { "zh": "月亮（長 oo）", "markup": "m{hl:oo}n" },
+        "cool": { "zh": "涼爽的（長 oo）", "markup": "c{hl:oo}l" },
+        "pool": { "zh": "泳池（長 oo）", "markup": "p{hl:oo}l" },
+        "draws": { "zh": "畫畫", "markup": "dr{hl:aw}s" },
+        "hawk": { "zh": "老鷹", "markup": "h{hl:aw}k" },
+        "claws": { "zh": "爪子", "markup": "cl{hl:aw}s" },
+        "cooks": { "zh": "煮飯（短 oo）", "markup": "c{hl:oo}ks" },
+        "sauce": { "zh": "醬汁", "markup": "s{hl:au}ce" },
+        "spoon": { "zh": "湯匙（長 oo）", "markup": "sp{hl:oo}n" },
+        "straw": { "zh": "吸管", "markup": "str{hl:aw}" }
+      },
+      "questions": [
+        {
+          "q": "What does Paul draw by the pool?",
+          "qZh": "保羅在泳池旁畫了什麼？",
+          "options": ["A hawk", "A cow", "A whale"],
+          "answerIndex": 0
+        },
+        {
+          "q": "When does Paul read his good book?",
+          "qZh": "保羅在什麼季節讀好書？",
+          "options": ["In spring", "In autumn", "In winter"],
+          "answerIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "st-lv8-1",
+      "stageId": "stage-8-decoder",
+      "icon": "🏡",
+      "title": "Where We Live and Share",
+      "titleZh": "我們居住與分享的家",
+      "focusLabel": "魔法 e 例外（live/have/give/love/come）＋綜合解碼",
+      "sentences": [
+        {
+          "en": "I live in a bright white house and love to share my toys.",
+          "zh": "我住在一棟明亮的白房子裡，而且很喜歡分享我的玩具。"
+        },
+        {
+          "en": "My friends come over after school, and I give them warm cake.",
+          "zh": "我的朋友放學後會來家裡玩，我會給他們熱呼呼的蛋糕。"
+        },
+        {
+          "en": "We have a safe butter knife to cut the cake and shine with big smiles!",
+          "zh": "我們用安全的奶油刀切蛋糕，每個人都露出燦爛的大微笑！"
+        }
+      ],
+      "wordNotes": {
+        "live": { "zh": "居住（例外唸短 i！）", "markup": "l{hl:i}v{silent:e}" },
+        "bright": { "zh": "明亮的", "markup": "{hl:br}{hl:i}{silent:gh}t" },
+        "white": { "zh": "白色的", "markup": "{hl:wh}{hl:i}t{magic:e}" },
+        "house": { "zh": "房子", "markup": "h{hl:ou}se" },
+        "love": { "zh": "愛／喜歡（例外唸短 u 音！）", "markup": "l{hl:o}v{silent:e}" },
+        "share": { "zh": "分享", "markup": "{hl:sh}{hl:are}" },
+        "come": { "zh": "來（例外唸短 u 音！）", "markup": "c{hl:o}m{silent:e}" },
+        "give": { "zh": "給予（例外唸短 i！）", "markup": "g{hl:i}v{silent:e}" },
+        "have": { "zh": "擁有（例外唸短 a！）", "markup": "h{hl:a}v{silent:e}" },
+        "knife": { "zh": "刀子（k 不發音）", "markup": "{silent:k}{hl:n}{hl:i}f{magic:e}" },
+        "shine": { "zh": "閃耀", "markup": "{hl:sh}{hl:i}n{magic:e}" }
+      },
+      "questions": [
+        {
+          "q": "What does the writer give to friends?",
+          "qZh": "作者給朋友們吃什麼？",
+          "options": ["Warm cake", "Cold corn", "Green soup"],
+          "answerIndex": 0
+        },
+        {
+          "q": "What color is the house where the writer lives?",
+          "qZh": "作者住的房子是什麼顏色的？",
+          "options": ["Purple", "White", "Brown"],
+          "answerIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "st-lv8-2",
+      "stageId": "stage-8-decoder",
+      "icon": "⛈️",
+      "title": "After the Storm",
+      "titleZh": "暴風雨過後",
+      "focusLabel": "全階段陌生字綜合解碼實戰",
+      "sentences": [
+        {
+          "en": "A loud storm blows past the whale shape on the bright roof.",
+          "zh": "一場大聲的暴風雨吹過明亮屋頂上的鯨魚造型。"
+        },
+        {
+          "en": "When the clouds clear, the sun shines and birds shout with joy.",
+          "zh": "當雲散開時，太陽閃耀，小鳥們開心鳴叫。"
+        },
+        {
+          "en": "Grace writes a quick note on her phone and chases a rainbow outside!",
+          "zh": "葛蕾絲在手機上寫了段小筆記，然後跑到外面追彩虹！"
+        }
+      ],
+      "wordNotes": {
+        "loud": { "zh": "大聲的", "markup": "l{hl:ou}d" },
+        "storm": { "zh": "暴風雨", "markup": "{hl:st}{hl:or}m" },
+        "blows": { "zh": "吹拂", "markup": "{hl:bl}{hl:ow}s" },
+        "whale": { "zh": "鯨魚", "markup": "{hl:wh}{hl:a}l{magic:e}" },
+        "shape": { "zh": "形狀", "markup": "{hl:sh}{hl:a}p{magic:e}" },
+        "bright": { "zh": "明亮的", "markup": "{hl:br}{hl:i}{silent:gh}t" },
+        "clouds": { "zh": "雲朵", "markup": "{hl:cl}{hl:ou}ds" },
+        "shines": { "zh": "閃耀", "markup": "{hl:sh}{hl:i}n{magic:e}s" },
+        "shout": { "zh": "大喊", "markup": "{hl:sh}{hl:ou}t" },
+        "writes": { "zh": "寫", "markup": "{silent:w}{hl:r}{hl:i}t{magic:e}s" },
+        "phone": { "zh": "手機", "markup": "{hl:ph}{hl:o}n{magic:e}" },
+        "chases": { "zh": "追逐", "markup": "{hl:ch}{hl:a}s{magic:e}s" }
+      },
+      "questions": [
+        {
+          "q": "What happens when the clouds clear?",
+          "qZh": "雲散開之後發生了什麼事？",
+          "options": ["The sun shines and birds shout with joy", "It starts to snow", "Everyone goes to bed"],
+          "answerIndex": 0
+        },
+        {
+          "q": "What does Grace chase outside?",
+          "qZh": "葛蕾絲跑到外面追什麼？",
+          "options": ["A brown cow", "A rainbow", "A green truck"],
+          "answerIndex": 1
+        }
+      ]
+    }
+  ]
+}

@@ -708,7 +708,7 @@ function renderRoomBackdrop(roomId) {
     if (roomId === "xmas-cabin") {
         // Warm wooden cabin with string lights, glowing Christmas tree, snow window + wreath
         return {
-            stageClass: "relative rounded-3xl border-2 border-amber-700/40 pt-5 pb-5 px-4 flex flex-col items-center overflow-hidden select-none xmas-cabin-bg",
+            stageClass: "relative rounded-3xl border-2 border-amber-700/40 pt-3 pb-3.5 px-4 flex flex-col items-center overflow-hidden select-none xmas-cabin-bg",
             tipClass: "text-amber-100/90",
             rugHtml: `<div class="absolute bottom-3 w-64 h-12 rounded-full bg-red-600/80 border-2 border-amber-300/80 shadow-inner pointer-events-none"></div>`,
             decorHtml: `
@@ -753,7 +753,7 @@ function renderRoomBackdrop(roomId) {
     if (roomId === "snow-night") {
         // Dreamy starry snowy night with moon, snowman, and falling snowflakes
         return {
-            stageClass: "relative rounded-3xl bg-gradient-to-b from-slate-900 via-indigo-950 to-sky-900 border-2 border-indigo-400/40 pt-5 pb-5 px-4 flex flex-col items-center overflow-hidden select-none",
+            stageClass: "relative rounded-3xl bg-gradient-to-b from-slate-900 via-indigo-950 to-sky-900 border-2 border-indigo-400/40 pt-3 pb-3.5 px-4 flex flex-col items-center overflow-hidden select-none",
             tipClass: "text-sky-100/85",
             rugHtml: `<div class="absolute -bottom-6 inset-x-0 h-20 rounded-[50%] bg-gradient-to-t from-sky-100 to-white pointer-events-none"></div>`,
             decorHtml: `
@@ -795,7 +795,7 @@ function renderRoomBackdrop(roomId) {
 
     // Default cozy room
     return {
-        stageClass: "relative rounded-3xl bg-gradient-to-b from-sky-50 via-amber-50/40 to-amber-100/70 border border-amber-200/70 pt-4 pb-5 px-4 flex flex-col items-center overflow-hidden select-none",
+        stageClass: "relative rounded-3xl bg-gradient-to-b from-sky-50 via-amber-50/40 to-amber-100/70 border border-amber-200/70 pt-3 pb-3.5 px-4 flex flex-col items-center overflow-hidden select-none",
         tipClass: "text-amber-800/70",
         rugHtml: `<div class="absolute bottom-3 w-64 h-12 rounded-full bg-rose-200/45 border border-rose-200/60 pointer-events-none"></div>`,
         decorHtml: `
@@ -931,7 +931,7 @@ window.renderPetRoom = function() {
 
     const activeMood = petMoodOverride || (pet.hunger < 45 ? "hungry" : "idle");
     const stagePetEl = document.getElementById("pet-stage-character");
-    stagePetEl.innerHTML = window.renderPetSvg(pet.species, activeMood, "w-44 h-44 sm:w-48 sm:h-48", pet);
+    stagePetEl.innerHTML = window.renderPetSvg(pet.species, activeMood, "w-36 h-36 sm:w-40 sm:h-40", pet);
     stagePetEl.classList.toggle("pet-wiggle", activeMood === "happy" || activeMood === "eat" || activeMood === "bath");
 
     // Render floor crumbs / dirt spots
@@ -971,33 +971,32 @@ window.renderPetRoom = function() {
         ? "py-2.5 px-3 rounded-xl text-xs sm:text-sm font-black bg-gradient-to-r from-red-500 to-emerald-600 text-white shadow-xs transition"
         : "py-2.5 px-3 rounded-xl text-xs sm:text-sm font-extrabold text-red-700 hover:text-red-800 transition";
 
-    // Render snack buttons (4 snacks in 2x2 grid)
+    // Render compact 2-line/single-row snack buttons (no 3rd description line)
     const snacksEl = document.getElementById("pet-snacks-grid");
     snacksEl.innerHTML = window.PET_SNACKS.map(s => {
         const canAfford = (profile.coins || 0) >= s.cost;
         const isXmasSnack = s.id === "gingerbread";
         return `
             <button type="button" onclick="feedPetSnack('${s.id}')"
-                class="p-2.5 rounded-2xl border-2 text-left transition flex flex-col justify-between gap-1 ${
+                class="px-3 py-2 rounded-2xl border-2 text-left transition flex items-center justify-between gap-2 ${
                     canAfford
                         ? (isXmasSnack
                             ? "border-red-200 bg-red-50/70 hover:bg-red-100/80 active:scale-95"
                             : "border-amber-200 bg-amber-50/70 hover:bg-amber-100/80 active:scale-95")
                         : "border-slate-200 bg-slate-50 opacity-60"
                 }">
-                <div class="flex items-center justify-between w-full">
-                    <span class="text-xl">${s.emoji}</span>
-                    <span class="px-2 py-0.5 rounded-full text-[11px] font-black ${canAfford ? "bg-amber-400 text-slate-900" : "bg-slate-200 text-slate-500"}">
-                        🪙 ${s.cost}
-                    </span>
+                <div class="flex items-center gap-2 min-w-0">
+                    <span class="text-xl shrink-0">${s.emoji}</span>
+                    <span class="font-black text-xs sm:text-sm text-slate-800 truncate">${s.name}</span>
                 </div>
-                <div class="font-black text-xs text-slate-800">${s.name}</div>
-                <div class="text-[10px] font-bold text-slate-500">飽足 +${s.hunger} · 經驗 +${s.xp}</div>
+                <span class="px-2 py-0.5 rounded-full text-[11px] font-black shrink-0 ${canAfford ? "bg-amber-400 text-slate-900" : "bg-slate-200 text-slate-500"}">
+                    🪙 ${s.cost}
+                </span>
             </button>
         `;
     }).join("");
 
-    // Render Christmas Outfits Shop
+    // Render compact Christmas Outfits Shop (no 3rd description line)
     const outfitsEl = document.getElementById("pet-xmas-outfits-grid");
     if (outfitsEl) {
         outfitsEl.innerHTML = window.PET_OUTFITS.map(item => {
@@ -1005,14 +1004,14 @@ window.renderPetRoom = function() {
             const equipped = pet.equippedHat === item.id || pet.equippedNeck === item.id;
             const canAfford = (profile.coins || 0) >= item.cost;
             const badgeHtml = equipped
-                ? `<span class="px-2 py-0.5 rounded-full text-[10px] font-black bg-emerald-500 text-white">✅ 穿戴中</span>`
+                ? `<span class="px-2 py-0.5 rounded-full text-[10px] font-black bg-emerald-500 text-white shrink-0">✅ 穿戴中</span>`
                 : owned
-                    ? `<span class="px-2 py-0.5 rounded-full text-[10px] font-black bg-indigo-100 text-indigo-700">點我穿戴</span>`
-                    : `<span class="px-2 py-0.5 rounded-full text-[11px] font-black ${canAfford ? "bg-amber-400 text-slate-900" : "bg-slate-200 text-slate-500"}">🪙 ${item.cost}</span>`;
+                    ? `<span class="px-2 py-0.5 rounded-full text-[10px] font-black bg-indigo-100 text-indigo-700 shrink-0">穿戴</span>`
+                    : `<span class="px-2 py-0.5 rounded-full text-[11px] font-black shrink-0 ${canAfford ? "bg-amber-400 text-slate-900" : "bg-slate-200 text-slate-500"}">🪙 ${item.cost}</span>`;
 
             return `
                 <button type="button" onclick="buyOrTogglePetOutfit('${item.id}')"
-                    class="p-2.5 rounded-2xl border-2 text-left transition flex flex-col justify-between gap-1 ${
+                    class="px-3 py-2 rounded-2xl border-2 text-left transition flex items-center justify-between gap-1.5 ${
                         equipped
                             ? "border-emerald-400 bg-emerald-50/80 shadow-xs"
                             : owned
@@ -1021,18 +1020,17 @@ window.renderPetRoom = function() {
                                     ? "border-red-200 bg-red-50/50 hover:bg-red-100/70 active:scale-95"
                                     : "border-slate-200 bg-slate-50 opacity-60"
                     }">
-                    <div class="flex items-center justify-between w-full gap-1">
-                        <span class="text-xl">${item.emoji}</span>
-                        ${badgeHtml}
+                    <div class="flex items-center gap-1.5 min-w-0">
+                        <span class="text-xl shrink-0">${item.emoji}</span>
+                        <span class="font-black text-xs text-slate-800 truncate">${item.name}</span>
                     </div>
-                    <div class="font-black text-xs text-slate-800">${item.name}</div>
-                    <div class="text-[10px] font-bold text-slate-500 leading-tight">${item.desc}</div>
+                    ${badgeHtml}
                 </button>
             `;
         }).join("");
     }
 
-    // Render Christmas Rooms Shop
+    // Render compact Christmas Rooms Shop (no 3rd description line)
     const roomsEl = document.getElementById("pet-xmas-rooms-grid");
     if (roomsEl) {
         roomsEl.innerHTML = window.PET_ROOMS.map(room => {
@@ -1042,12 +1040,12 @@ window.renderPetRoom = function() {
             const badgeHtml = equipped
                 ? `<span class="px-2 py-0.5 rounded-full text-[10px] font-black bg-emerald-500 text-white">✅ 使用中</span>`
                 : owned
-                    ? `<span class="px-2 py-0.5 rounded-full text-[10px] font-black bg-sky-100 text-sky-700">點我切換</span>`
+                    ? `<span class="px-2 py-0.5 rounded-full text-[10px] font-black bg-sky-100 text-sky-700">切換</span>`
                     : `<span class="px-2 py-0.5 rounded-full text-[11px] font-black ${canAfford ? "bg-amber-400 text-slate-900" : "bg-slate-200 text-slate-500"}">🪙 ${room.cost}</span>`;
 
             return `
                 <button type="button" onclick="buyOrSelectPetRoom('${room.id}')"
-                    class="p-2.5 rounded-2xl border-2 text-left transition flex flex-col justify-between gap-1 ${
+                    class="px-2.5 py-2 rounded-2xl border-2 text-left transition flex flex-col justify-between gap-1 ${
                         equipped
                             ? "border-emerald-400 bg-emerald-50/80 shadow-xs"
                             : owned
@@ -1057,11 +1055,10 @@ window.renderPetRoom = function() {
                                     : "border-slate-200 bg-slate-50 opacity-60"
                     }">
                     <div class="flex items-center justify-between w-full gap-1">
-                        <span class="text-xl">${room.emoji}</span>
+                        <span class="text-lg">${room.emoji}</span>
                         ${badgeHtml}
                     </div>
-                    <div class="font-black text-xs text-slate-800">${room.name}</div>
-                    <div class="text-[10px] font-bold text-slate-500 leading-tight">${room.desc}</div>
+                    <div class="font-black text-xs text-slate-800 truncate">${room.name}</div>
                 </button>
             `;
         }).join("");
@@ -1069,13 +1066,13 @@ window.renderPetRoom = function() {
 
     // Update clean & bath buttons
     const sweepBtn = document.getElementById("btn-pet-sweep");
-    sweepBtn.textContent = spots > 0 ? `🧹 拿掃把打掃（${spots} 處餅乾屑 · 免費）` : "🧹 拿掃把打掃（目前很乾淨 ✨）";
+    sweepBtn.textContent = spots > 0 ? `🧹 打掃 (${spots} 處)` : "🧹 打掃 (乾淨 ✨)";
 
     const bathBtn = document.getElementById("btn-pet-bath");
     const canBath = (profile.coins || 0) >= window.BUBBLE_BATH_COST;
     bathBtn.className = canBath
-        ? "flex-1 px-4 py-3 rounded-2xl bg-sky-500 hover:bg-sky-600 active:scale-95 text-white font-extrabold text-xs sm:text-sm shadow-sm transition flex items-center justify-center gap-1.5"
-        : "flex-1 px-4 py-3 rounded-2xl bg-slate-200 text-slate-500 font-extrabold text-xs sm:text-sm transition flex items-center justify-center gap-1.5";
+        ? "px-3 py-2.5 rounded-2xl bg-sky-500 hover:bg-sky-600 active:scale-95 text-white font-extrabold text-xs shadow-sm transition flex items-center justify-center gap-1"
+        : "px-3 py-2.5 rounded-2xl bg-slate-200 text-slate-500 font-extrabold text-xs transition flex items-center justify-center gap-1";
 };
 
 function setTempPetMood(mood, speech, durationMs = 1500) {
