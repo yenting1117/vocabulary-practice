@@ -65,6 +65,16 @@ window.PET_SNACKS = [
         msg: "卡滋卡滋～小餅乾好好吃！"
     },
     {
+        id: "gingerbread",
+        emoji: "🎄",
+        name: "聖誕薑餅人",
+        cost: 15,
+        hunger: 25,
+        happiness: 15,
+        xp: 15,
+        msg: "聖誕薑餅人香香甜甜的～聖誕節快樂！🎄"
+    },
+    {
         id: "pancake",
         emoji: "🍓",
         name: "草莓鬆餅",
@@ -87,12 +97,73 @@ window.PET_SNACKS = [
 ];
 
 window.BUBBLE_BATH_COST = 20;
+window.CHRISTMAS_GIFT_COINS = 500;
+
+window.PET_OUTFITS = [
+    {
+        id: "santa-hat",
+        slot: "hat",
+        emoji: "🎅",
+        name: "聖誕老公公帽",
+        cost: 30,
+        desc: "經典紅白絨毛聖誕帽"
+    },
+    {
+        id: "reindeer",
+        slot: "hat",
+        emoji: "🦌",
+        name: "麋鹿鹿角髮箍",
+        cost: 35,
+        desc: "可愛小鹿角＋紅果果"
+    },
+    {
+        id: "gift-bow",
+        slot: "hat",
+        emoji: "🎀",
+        name: "聖誕金鈴蝴蝶結",
+        cost: 20,
+        desc: "大紅蝴蝶結＋小金鈴"
+    },
+    {
+        id: "scarf",
+        slot: "neck",
+        emoji: "🧣",
+        name: "紅綠聖誕圍巾",
+        cost: 25,
+        desc: "可與帽子同時穿戴！"
+    }
+];
+
+window.PET_ROOMS = [
+    {
+        id: "cozy",
+        emoji: "🏠",
+        name: "溫馨小房間",
+        cost: 0,
+        desc: "原本的陽光小屋"
+    },
+    {
+        id: "xmas-cabin",
+        emoji: "🎄",
+        name: "聖誕小木屋",
+        cost: 50,
+        desc: "暖木牆＋發光聖誕樹＋花圈"
+    },
+    {
+        id: "snow-night",
+        emoji: "❄️",
+        name: "夢幻雪夜星空",
+        cost: 50,
+        desc: "星空飄雪＋可愛小雪人"
+    }
+];
 
 let petMoodOverride = null; // null | 'happy' | 'eat' | 'bath'
 let petMoodTimer = null;
 let petSpeechOverride = null;
 let petRubLastTs = 0;
 let adoptSelectedSpecies = "hamster";
+let petRoomActiveTab = "care"; // 'care' | 'xmas'
 
 window.createDefaultPet = function(species, customName) {
     const info = window.PET_CATALOG[species] || window.PET_CATALOG.hamster;
@@ -105,12 +176,25 @@ window.createDefaultPet = function(species, customName) {
         dirtSpots: 0,
         xp: 0,
         level: 1,
+        ownedItems: ["cozy"],
+        equippedHat: null,
+        equippedNeck: null,
+        equippedRoom: "cozy",
         lastUpdateTs: Date.now(),
         dailyPetXpCount: 0,
         dailyPetXpDate: getTodayStr(),
         dailyCleanXpCount: 0,
         dailyCleanXpDate: getTodayStr()
     };
+};
+
+window.ensurePetChristmasFields = function(pet) {
+    if (!pet) return;
+    if (!Array.isArray(pet.ownedItems)) pet.ownedItems = ["cozy"];
+    if (!pet.ownedItems.includes("cozy")) pet.ownedItems.push("cozy");
+    if (pet.equippedHat === undefined) pet.equippedHat = null;
+    if (pet.equippedNeck === undefined) pet.equippedNeck = null;
+    if (!pet.equippedRoom) pet.equippedRoom = "cozy";
 };
 
 window.getPetXpNeeded = function(level) {
@@ -144,7 +228,8 @@ window.refreshPetStatus = function(pet) {
     }
 };
 
-window.petNeedsAttention = function(pet) {
+window.petNeedsAttention = function(pet, profile) {
+    if (profile && !profile.claimedChristmas2026) return true;
     if (!pet) return true;
     return pet.hunger < 55 || pet.happiness < 55 || pet.cleanliness < 60 || (pet.dirtSpots || 0) > 0;
 };
@@ -161,10 +246,99 @@ window.addPetXp = function(pet, amount) {
     return leveledUp;
 };
 
+// ==================== CHRISTMAS OUTFIT SVG OVERLAYS ====================
+function renderPetOutfitOverlay(species, equip) {
+    if (!equip) return "";
+    const hat = equip.equippedHat || null;
+    const neck = equip.equippedNeck || null;
+    if (!hat && !neck) return "";
+
+    const hatOffsetY = {
+        hamster: -4,
+        cat: 5,
+        dog: 2,
+        pig: 0,
+        panda: 0,
+        rabbit: 9
+    }[species] ?? 0;
+
+    let overlay = "";
+
+    // Cozy red-and-green knit Christmas scarf
+    if (neck === "scarf") {
+        overlay += `
+        <g>
+            <!-- Hanging scarf tail on right -->
+            <path d="M122 142 L138 142 L144 171 L126 171 Z" fill="#dc2626" stroke="#991b1b" stroke-width="2" stroke-linejoin="round"/>
+            <line x1="125" y1="152" x2="140" y2="152" stroke="#16a34a" stroke-width="4.5"/>
+            <line x1="126" y1="162" x2="142" y2="162" stroke="#fef08a" stroke-width="3"/>
+            <!-- Fringe -->
+            <g stroke="#fef08a" stroke-width="2.2" stroke-linecap="round">
+                <line x1="128" y1="171" x2="128" y2="177"/>
+                <line x1="135" y1="171" x2="135" y2="177"/>
+                <line x1="142" y1="171" x2="142" y2="177"/>
+            </g>
+            <!-- Main scarf wrap around neck -->
+            <path d="M54 134 Q100 154 146 134 Q148 148 140 151 Q100 168 60 151 Q52 148 54 134 Z" fill="#dc2626" stroke="#991b1b" stroke-width="2.2" stroke-linejoin="round"/>
+            <!-- Green stripes on scarf -->
+            <path d="M72 142 Q76 148 74 155" stroke="#16a34a" stroke-width="5.5" stroke-linecap="round" fill="none"/>
+            <path d="M100 146 Q100 153 100 160" stroke="#16a34a" stroke-width="5.5" stroke-linecap="round" fill="none"/>
+            <path d="M126 142 Q124 148 126 155" stroke="#16a34a" stroke-width="5.5" stroke-linecap="round" fill="none"/>
+            <!-- Little gold knot -->
+            <ellipse cx="128" cy="144" rx="9" ry="7" fill="#ef4444" stroke="#991b1b" stroke-width="2"/>
+        </g>`;
+    }
+
+    // Christmas Headgear
+    if (hat === "santa-hat") {
+        overlay += `
+        <g transform="translate(0, ${hatOffsetY})">
+            <!-- Red velvet hat body tilted playfully to the right -->
+            <path d="M62 64 Q82 14 138 26 Q152 32 152 48 Q138 42 126 45 Q134 54 138 64 Z" fill="#dc2626" stroke="#991b1b" stroke-width="2.5" stroke-linejoin="round"/>
+            <!-- Subtle bright red highlight -->
+            <path d="M76 54 Q92 26 124 31" fill="none" stroke="#f87171" stroke-width="4" stroke-linecap="round" opacity="0.65"/>
+            <!-- Fluffy white trim band -->
+            <rect x="56" y="55" width="88" height="17" rx="8.5" fill="#ffffff" stroke="#e2e8f0" stroke-width="2.5"/>
+            <!-- Fluffy white pom-pom -->
+            <circle cx="152" cy="48" r="11" fill="#ffffff" stroke="#e2e8f0" stroke-width="2.5"/>
+        </g>`;
+    } else if (hat === "reindeer") {
+        overlay += `
+        <g transform="translate(0, ${hatOffsetY})">
+            <!-- Red headband arc -->
+            <path d="M64 68 Q100 48 136 68" fill="none" stroke="#dc2626" stroke-width="6.5" stroke-linecap="round"/>
+            <!-- Left Antler -->
+            <path d="M76 58 L64 26 M69 40 L52 34 M72 34 L80 22" fill="none" stroke="#92400e" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <!-- Right Antler -->
+            <path d="M124 58 L136 26 M131 40 L148 34 M128 34 L120 22" fill="none" stroke="#92400e" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <!-- Holly leaves & red berries at center -->
+            <ellipse cx="92" cy="57" rx="9" ry="4.5" transform="rotate(-22 92 57)" fill="#16a34a"/>
+            <ellipse cx="108" cy="57" rx="9" ry="4.5" transform="rotate(22 108 57)" fill="#16a34a"/>
+            <circle cx="97" cy="58" r="4" fill="#ef4444"/>
+            <circle cx="103" cy="58" r="4" fill="#ef4444"/>
+            <circle cx="100" cy="53" r="4" fill="#dc2626"/>
+        </g>`;
+    } else if (hat === "gift-bow") {
+        overlay += `
+        <g transform="translate(0, ${hatOffsetY})">
+            <!-- Festive big red bow + golden jingle bell -->
+            <path d="M100 58 C78 38 62 48 66 64 C70 76 86 72 100 62 Z" fill="#ef4444" stroke="#b91c1c" stroke-width="2.2"/>
+            <path d="M100 58 C122 38 138 48 134 64 C130 76 114 72 100 62 Z" fill="#ef4444" stroke="#b91c1c" stroke-width="2.2"/>
+            <path d="M95 62 L84 78 L94 74 Z" fill="#dc2626"/>
+            <path d="M105 62 L116 78 L106 74 Z" fill="#dc2626"/>
+            <circle cx="100" cy="61" r="8" fill="#facc15" stroke="#d97706" stroke-width="2.2"/>
+            <circle cx="97.5" cy="58.5" r="2.2" fill="#fef9c3"/>
+        </g>`;
+    }
+
+    return overlay;
+}
+
 // ==================== ADORABLE INTERACTIVE SVG PETS ====================
-window.renderPetSvg = function(species, mood = "idle", sizeClass = "w-44 h-44") {
+window.renderPetSvg = function(species, mood = "idle", sizeClass = "w-44 h-44", equip = null) {
     const isHappy = mood === "happy" || mood === "eat" || mood === "bath";
     const isHungry = mood === "hungry";
+    const outfitSvg = renderPetOutfitOverlay(species, equip);
 
     // Shared cute eyes & mouth helpers
     const eyesHtml = isHappy
@@ -231,6 +405,7 @@ window.renderPetSvg = function(species, mood = "idle", sizeClass = "w-44 h-44") 
             <!-- Little feet -->
             <ellipse cx="70" cy="172" rx="14" ry="8" fill="#fda4af"/>
             <ellipse cx="130" cy="172" rx="14" ry="8" fill="#fda4af"/>
+            ${outfitSvg}
         </svg>`;
     }
 
@@ -272,6 +447,7 @@ window.renderPetSvg = function(species, mood = "idle", sizeClass = "w-44 h-44") 
             <!-- Paws -->
             <ellipse cx="74" cy="169" rx="15" ry="10" fill="#fff7ed" stroke="#fb923c" stroke-width="3"/>
             <ellipse cx="126" cy="169" rx="15" ry="10" fill="#fff7ed" stroke="#fb923c" stroke-width="3"/>
+            ${outfitSvg}
         </svg>`;
     }
 
@@ -307,6 +483,7 @@ window.renderPetSvg = function(species, mood = "idle", sizeClass = "w-44 h-44") 
             <!-- Paws -->
             <ellipse cx="72" cy="171" rx="14" ry="9" fill="#fffbeb" stroke="#eab308" stroke-width="3"/>
             <ellipse cx="128" cy="171" rx="14" ry="9" fill="#fffbeb" stroke="#eab308" stroke-width="3"/>
+            ${outfitSvg}
         </svg>`;
     }
 
@@ -344,6 +521,7 @@ window.renderPetSvg = function(species, mood = "idle", sizeClass = "w-44 h-44") 
             <!-- Cute little piggy trotters -->
             <ellipse cx="72" cy="171" rx="14" ry="9" fill="#f472b6"/>
             <ellipse cx="128" cy="171" rx="14" ry="9" fill="#f472b6"/>
+            ${outfitSvg}
         </svg>`;
     }
 
@@ -397,6 +575,7 @@ window.renderPetSvg = function(species, mood = "idle", sizeClass = "w-44 h-44") 
             <ellipse cx="72" cy="172" rx="7" ry="4.5" fill="#fbcfe8" opacity="0.7"/>
             <ellipse cx="128" cy="171" rx="16" ry="10" fill="#1e293b"/>
             <ellipse cx="128" cy="172" rx="7" ry="4.5" fill="#fbcfe8" opacity="0.7"/>
+            ${outfitSvg}
         </svg>`;
     }
 
@@ -425,6 +604,7 @@ window.renderPetSvg = function(species, mood = "idle", sizeClass = "w-44 h-44") 
         <!-- Paws -->
         <ellipse cx="74" cy="171" rx="15" ry="9.5" fill="#ffffff" stroke="#e2e8f0" stroke-width="3"/>
         <ellipse cx="126" cy="171" rx="15" ry="9.5" fill="#ffffff" stroke="#e2e8f0" stroke-width="3"/>
+        ${outfitSvg}
     </svg>`;
 };
 
@@ -518,15 +698,211 @@ function getPetAutoSpeech(pet) {
     if (pet.hunger < 45) return "肚子有點咕嚕叫了～想吃小零食 🍪";
     if (pet.happiness < 50) return "摸摸我的頭、幫我抓抓下巴吧 💕";
     if (pet.cleanliness < 55) return "洗個香香泡泡澡一定很舒服 🫧";
+    if (pet.equippedRoom === "xmas-cabin" || pet.equippedRoom === "snow-night" || pet.equippedHat || pet.equippedNeck) {
+        return "聖誕節快樂！好喜歡我的聖誕打扮喔！🎄✨";
+    }
     return "今天一起努力背單字，賺更多金幣吧！🌟";
 }
+
+function renderRoomBackdrop(roomId) {
+    if (roomId === "xmas-cabin") {
+        // Warm wooden cabin with string lights, glowing Christmas tree, snow window + wreath
+        return {
+            stageClass: "relative rounded-3xl border-2 border-amber-700/40 pt-5 pb-5 px-4 flex flex-col items-center overflow-hidden select-none xmas-cabin-bg",
+            tipClass: "text-amber-100/90",
+            rugHtml: `<div class="absolute bottom-3 w-64 h-12 rounded-full bg-red-600/80 border-2 border-amber-300/80 shadow-inner pointer-events-none"></div>`,
+            decorHtml: `
+                <!-- Festive String Lights along cabin roof -->
+                <svg viewBox="0 0 400 42" class="absolute top-0 inset-x-0 w-full h-10 pointer-events-none">
+                    <path d="M0 10 Q100 32 200 12 Q300 32 400 10" fill="none" stroke="#451a03" stroke-width="2.5"/>
+                    <circle cx="42" cy="18" r="5" fill="#ef4444"/><circle cx="88" cy="23" r="5" fill="#facc15"/>
+                    <circle cx="138" cy="20" r="5" fill="#22c55e"/><circle cx="186" cy="14" r="5" fill="#38bdf8"/>
+                    <circle cx="236" cy="18" r="5" fill="#ef4444"/><circle cx="286" cy="23" r="5" fill="#facc15"/>
+                    <circle cx="336" cy="20" r="5" fill="#22c55e"/><circle cx="378" cy="14" r="5" fill="#f472b6"/>
+                </svg>
+                <!-- Glowing Christmas Tree on Left -->
+                <svg viewBox="0 0 110 155" class="absolute left-2 sm:left-4 bottom-4 w-24 sm:w-28 h-36 pointer-events-none drop-shadow">
+                    <rect x="46" y="126" width="18" height="22" rx="3" fill="#78350f"/>
+                    <polygon points="55,20 20,70 90,70" fill="#15803d"/>
+                    <polygon points="55,46 14,100 96,100" fill="#166534"/>
+                    <polygon points="55,74 8,130 102,130" fill="#14532d"/>
+                    <!-- Gold Star Topper -->
+                    <polygon points="55,5 59,15 70,15 61,21 64,31 55,25 46,31 49,21 40,15 51,15" fill="#facc15"/>
+                    <!-- Ornaments -->
+                    <circle cx="44" cy="56" r="4.5" fill="#ef4444"/><circle cx="67" cy="62" r="4.5" fill="#facc15"/>
+                    <circle cx="36" cy="86" r="5" fill="#38bdf8"/><circle cx="58" cy="84" r="4.5" fill="#f472b6"/>
+                    <circle cx="74" cy="92" r="4.5" fill="#ef4444"/><circle cx="30" cy="116" r="5" fill="#facc15"/>
+                    <circle cx="54" cy="114" r="5" fill="#ef4444"/><circle cx="78" cy="118" r="4.5" fill="#38bdf8"/>
+                    <!-- Tiny Gift Boxes under tree -->
+                    <rect x="16" y="130" width="20" height="18" rx="3" fill="#ef4444"/><rect x="24" y="130" width="4" height="18" fill="#facc15"/>
+                    <rect x="74" y="133" width="18" height="15" rx="3" fill="#38bdf8"/><rect x="81" y="133" width="4" height="15" fill="#ffffff"/>
+                </svg>
+                <!-- Snowy Cabin Window + Christmas Wreath on Right -->
+                <div class="absolute top-8 right-4 sm:right-5 w-16 h-16 rounded-2xl bg-sky-900/90 border-4 border-amber-200 shadow-inner pointer-events-none overflow-hidden">
+                    <div class="absolute top-2 left-2 w-1.5 h-1.5 rounded-full bg-white"></div>
+                    <div class="absolute top-5 right-3 w-1.5 h-1.5 rounded-full bg-white"></div>
+                    <div class="absolute bottom-0 inset-x-0 h-3 bg-white/90 rounded-t-full"></div>
+                    <div class="absolute inset-x-0 top-1/2 h-1 bg-amber-200"></div>
+                    <div class="absolute inset-y-0 left-1/2 w-1 bg-amber-200"></div>
+                </div>
+                <div class="absolute top-[98px] right-7 sm:right-8 text-2xl pointer-events-none drop-shadow">🎀</div>
+            `
+        };
+    }
+
+    if (roomId === "snow-night") {
+        // Dreamy starry snowy night with moon, snowman, and falling snowflakes
+        return {
+            stageClass: "relative rounded-3xl bg-gradient-to-b from-slate-900 via-indigo-950 to-sky-900 border-2 border-indigo-400/40 pt-5 pb-5 px-4 flex flex-col items-center overflow-hidden select-none",
+            tipClass: "text-sky-100/85",
+            rugHtml: `<div class="absolute -bottom-6 inset-x-0 h-20 rounded-[50%] bg-gradient-to-t from-sky-100 to-white pointer-events-none"></div>`,
+            decorHtml: `
+                <!-- Twinkling Stars & Crescent Moon -->
+                <div class="absolute top-3 left-5 text-yellow-200 text-2xl pointer-events-none">🌙</div>
+                <div class="absolute top-4 left-24 text-yellow-100 text-xs pointer-events-none animate-pulse">✦</div>
+                <div class="absolute top-6 right-20 text-yellow-100 text-sm pointer-events-none animate-pulse">✦</div>
+                <div class="absolute top-3 right-8 text-yellow-200 text-xs pointer-events-none">✨</div>
+                <!-- Animated Falling Snowflakes -->
+                <div class="absolute inset-0 pointer-events-none overflow-hidden">
+                    <span class="pet-snow text-white/80 text-sm" style="left:12%; animation-duration:5.5s;">❄</span>
+                    <span class="pet-snow text-white/70 text-xs" style="left:28%; animation-duration:7s; animation-delay:-2s;">❄</span>
+                    <span class="pet-snow text-white/85 text-base" style="left:48%; animation-duration:6s; animation-delay:-1s;">❄</span>
+                    <span class="pet-snow text-white/70 text-xs" style="left:68%; animation-duration:6.5s; animation-delay:-3s;">❄</span>
+                    <span class="pet-snow text-white/80 text-sm" style="left:86%; animation-duration:5.8s; animation-delay:-1.5s;">❄</span>
+                </div>
+                <!-- Cute Snowman on Right -->
+                <svg viewBox="0 0 80 110" class="absolute right-3 sm:right-5 bottom-3 w-16 sm:w-20 h-24 pointer-events-none drop-shadow">
+                    <circle cx="40" cy="82" r="24" fill="#ffffff" stroke="#bae6fd" stroke-width="2"/>
+                    <circle cx="40" cy="48" r="17" fill="#ffffff" stroke="#bae6fd" stroke-width="2"/>
+                    <rect x="27" y="20" width="26" height="14" rx="2" fill="#1e293b"/>
+                    <rect x="21" y="32" width="38" height="4.5" rx="2" fill="#dc2626"/>
+                    <circle cx="34" cy="45" r="2.2" fill="#1e293b"/><circle cx="46" cy="45" r="2.2" fill="#1e293b"/>
+                    <polygon points="40,48 53,51 40,53" fill="#f97316"/>
+                    <path d="M26 62 Q40 68 54 62" stroke="#dc2626" stroke-width="5" stroke-linecap="round" fill="none"/>
+                    <circle cx="40" cy="76" r="2.5" fill="#1e293b"/><circle cx="40" cy="86" r="2.5" fill="#1e293b"/>
+                </svg>
+                <!-- Snowy Pine Tree on Left -->
+                <svg viewBox="0 0 80 120" class="absolute left-2 sm:left-4 bottom-4 w-16 sm:w-20 h-28 pointer-events-none">
+                    <rect x="34" y="96" width="12" height="18" fill="#78350f"/>
+                    <polygon points="40,16 14,56 66,56" fill="#0f766e"/>
+                    <polygon points="40,42 10,82 70,82" fill="#115e59"/>
+                    <polygon points="40,66 6,102 74,102" fill="#134e4a"/>
+                    <polygon points="40,16 28,35 40,30 52,35" fill="#ffffff" opacity="0.9"/>
+                </svg>
+            `
+        };
+    }
+
+    // Default cozy room
+    return {
+        stageClass: "relative rounded-3xl bg-gradient-to-b from-sky-50 via-amber-50/40 to-amber-100/70 border border-amber-200/70 pt-4 pb-5 px-4 flex flex-col items-center overflow-hidden select-none",
+        tipClass: "text-amber-800/70",
+        rugHtml: `<div class="absolute bottom-3 w-64 h-12 rounded-full bg-rose-200/45 border border-rose-200/60 pointer-events-none"></div>`,
+        decorHtml: `
+            <div class="absolute top-3 right-5 w-14 h-14 rounded-2xl bg-sky-200/60 border-4 border-white/90 shadow-inner pointer-events-none">
+                <div class="absolute inset-x-0 top-1/2 h-1 bg-white/80"></div>
+                <div class="absolute inset-y-0 left-1/2 w-1 bg-white/80"></div>
+            </div>
+        `
+    };
+}
+
+window.switchPetRoomTab = function(tab) {
+    petRoomActiveTab = tab;
+    renderPetRoom();
+};
+
+window.claimChristmasGift = function() {
+    const profile = getActiveProfileState();
+    if (!profile || profile.claimedChristmas2026) return;
+    profile.claimedChristmas2026 = true;
+    profile.coins = (profile.coins || 0) + window.CHRISTMAS_GIFT_COINS;
+    saveAppStorage();
+    playChime("perfect");
+    launchConfetti(120);
+    spawnPetEffect("🎄", 4);
+    spawnPetEffect("🪙", 4);
+    petRoomActiveTab = "xmas";
+    setTempPetMood("happy", `🎄 聖誕節快樂！收到 +${window.CHRISTMAS_GIFT_COINS} 金幣大禮囉，快逛聖誕小商店！🎅`, 2800);
+    renderProfileHeaderUI();
+};
+
+window.buyOrTogglePetOutfit = function(itemId) {
+    const profile = getActiveProfileState();
+    const pet = profile.pet;
+    const item = window.PET_OUTFITS.find(o => o.id === itemId);
+    if (!pet || !item) return;
+    window.ensurePetChristmasFields(pet);
+
+    const owned = pet.ownedItems.includes(item.id);
+    if (!owned) {
+        if ((profile.coins || 0) < item.cost) {
+            setTempPetMood("idle", `還差 ${item.cost - (profile.coins || 0)} 🪙，再去練幾題單字就能買囉！`, 1800);
+            return;
+        }
+        profile.coins -= item.cost;
+        pet.ownedItems.push(item.id);
+        if (item.slot === "hat") pet.equippedHat = item.id;
+        if (item.slot === "neck") pet.equippedNeck = item.id;
+        saveAppStorage();
+        playChime("perfect");
+        spawnPetEffect(item.emoji, 4);
+        spawnPetEffect("✨", 3);
+        setTempPetMood("happy", `哇！換上「${item.name}」好有聖誕氣氛喔！🎄`, 2000);
+        renderProfileHeaderUI();
+        return;
+    }
+
+    // Already owned -> toggle equip / unequip
+    if (item.slot === "hat") {
+        pet.equippedHat = pet.equippedHat === item.id ? null : item.id;
+    } else if (item.slot === "neck") {
+        pet.equippedNeck = pet.equippedNeck === item.id ? null : item.id;
+    }
+    saveAppStorage();
+    playChime("pop");
+    const isNowOn = pet.equippedHat === item.id || pet.equippedNeck === item.id;
+    setTempPetMood("happy", isNowOn ? `戴上「${item.name}」囉！好不好看？✨` : `先把「${item.name}」收起來囉！`, 1500);
+    renderProfileHeaderUI();
+};
+
+window.buyOrSelectPetRoom = function(roomId) {
+    const profile = getActiveProfileState();
+    const pet = profile.pet;
+    const room = window.PET_ROOMS.find(r => r.id === roomId);
+    if (!pet || !room) return;
+    window.ensurePetChristmasFields(pet);
+
+    const owned = room.cost === 0 || pet.ownedItems.includes(room.id);
+    if (!owned) {
+        if ((profile.coins || 0) < room.cost) {
+            setTempPetMood("idle", `「${room.name}」需要 ${room.cost} 🪙，再去背單字賺金幣喔！`, 1800);
+            return;
+        }
+        profile.coins -= room.cost;
+        pet.ownedItems.push(room.id);
+        pet.equippedRoom = room.id;
+        saveAppStorage();
+        playChime("perfect");
+        launchConfetti(75);
+        spawnPetEffect(room.emoji, 5);
+        setTempPetMood("happy", `搬進「${room.name}」啦！聖誕氣氛滿分！🎄✨`, 2200);
+        renderProfileHeaderUI();
+        return;
+    }
+
+    pet.equippedRoom = room.id;
+    saveAppStorage();
+    playChime("pop");
+    setTempPetMood("happy", `切換到「${room.name}」囉！✨`, 1500);
+};
 
 window.renderPetRoom = function() {
     const profile = getActiveProfileState();
     const pet = profile.pet;
     if (!pet) return;
+    window.ensurePetChristmasFields(pet);
 
-    const info = window.PET_CATALOG[pet.species] || window.PET_CATALOG.hamster;
     const xpNeeded = window.getPetXpNeeded(pet.level || 1);
     const xpPct = Math.min(100, Math.round(((pet.xp || 0) / xpNeeded) * 100));
 
@@ -538,9 +914,24 @@ window.renderPetRoom = function() {
     document.getElementById("pet-room-coins").textContent = profile.coins || 0;
     document.getElementById("pet-speech-bubble").textContent = getPetAutoSpeech(pet);
 
+    // Christmas 500-coin gift banner (once per kid!)
+    const giftBanner = document.getElementById("pet-xmas-gift-banner");
+    if (giftBanner) {
+        giftBanner.classList.toggle("hidden", Boolean(profile.claimedChristmas2026));
+    }
+
+    // Apply room backdrop theme
+    const roomStyle = renderRoomBackdrop(pet.equippedRoom || "cozy");
+    const stageEl = document.getElementById("pet-room-stage");
+    if (stageEl) stageEl.className = roomStyle.stageClass;
+    const decorEl = document.getElementById("pet-room-decor");
+    if (decorEl) decorEl.innerHTML = roomStyle.decorHtml + roomStyle.rugHtml;
+    const tipEl = document.getElementById("pet-room-tip");
+    if (tipEl) tipEl.className = `relative z-10 mt-1 text-[11px] font-bold ${roomStyle.tipClass}`;
+
     const activeMood = petMoodOverride || (pet.hunger < 45 ? "hungry" : "idle");
     const stagePetEl = document.getElementById("pet-stage-character");
-    stagePetEl.innerHTML = window.renderPetSvg(pet.species, activeMood, "w-44 h-44 sm:w-48 sm:h-48");
+    stagePetEl.innerHTML = window.renderPetSvg(pet.species, activeMood, "w-44 h-44 sm:w-48 sm:h-48", pet);
     stagePetEl.classList.toggle("pet-wiggle", activeMood === "happy" || activeMood === "eat" || activeMood === "bath");
 
     // Render floor crumbs / dirt spots
@@ -551,7 +942,6 @@ window.renderPetRoom = function() {
         "right-8 bottom-6",
         "left-16 bottom-10"
     ];
-    const spotIcons = ["🍪", "💨", "✨"];
     dirtContainer.innerHTML = Array.from({ length: spots }, (_, i) => `
         <button type="button" onclick="sweepSingleDirt(${i})" title="點一下掃乾淨！"
             class="absolute ${spotPositions[i % spotPositions.length]} w-11 h-11 rounded-full bg-amber-100/90 hover:bg-amber-200 border-2 border-amber-300 shadow-sm flex items-center justify-center text-lg active:scale-90 transition animate-bounce"
@@ -570,28 +960,112 @@ window.renderPetRoom = function() {
     setBar("happy", pet.happiness);
     setBar("clean", pet.cleanliness);
 
-    // Render snack buttons
+    // Tab switcher styling
+    const isCare = petRoomActiveTab === "care";
+    document.getElementById("pet-panel-care").classList.toggle("hidden", !isCare);
+    document.getElementById("pet-panel-xmas").classList.toggle("hidden", isCare);
+    document.getElementById("btn-pet-tab-care").className = isCare
+        ? "py-2.5 px-3 rounded-xl text-xs sm:text-sm font-black bg-white text-brand-700 shadow-xs transition"
+        : "py-2.5 px-3 rounded-xl text-xs sm:text-sm font-extrabold text-slate-600 hover:text-slate-900 transition";
+    document.getElementById("btn-pet-tab-xmas").className = !isCare
+        ? "py-2.5 px-3 rounded-xl text-xs sm:text-sm font-black bg-gradient-to-r from-red-500 to-emerald-600 text-white shadow-xs transition"
+        : "py-2.5 px-3 rounded-xl text-xs sm:text-sm font-extrabold text-red-700 hover:text-red-800 transition";
+
+    // Render snack buttons (4 snacks in 2x2 grid)
     const snacksEl = document.getElementById("pet-snacks-grid");
     snacksEl.innerHTML = window.PET_SNACKS.map(s => {
         const canAfford = (profile.coins || 0) >= s.cost;
+        const isXmasSnack = s.id === "gingerbread";
         return `
             <button type="button" onclick="feedPetSnack('${s.id}')"
-                class="p-3 rounded-2xl border-2 text-left transition flex flex-col justify-between gap-1.5 ${
+                class="p-2.5 rounded-2xl border-2 text-left transition flex flex-col justify-between gap-1 ${
                     canAfford
-                        ? "border-amber-200 bg-amber-50/70 hover:bg-amber-100/80 active:scale-95"
+                        ? (isXmasSnack
+                            ? "border-red-200 bg-red-50/70 hover:bg-red-100/80 active:scale-95"
+                            : "border-amber-200 bg-amber-50/70 hover:bg-amber-100/80 active:scale-95")
                         : "border-slate-200 bg-slate-50 opacity-60"
                 }">
                 <div class="flex items-center justify-between w-full">
-                    <span class="text-2xl">${s.emoji}</span>
-                    <span class="px-2 py-0.5 rounded-full text-xs font-black ${canAfford ? "bg-amber-400 text-slate-900" : "bg-slate-200 text-slate-500"}">
+                    <span class="text-xl">${s.emoji}</span>
+                    <span class="px-2 py-0.5 rounded-full text-[11px] font-black ${canAfford ? "bg-amber-400 text-slate-900" : "bg-slate-200 text-slate-500"}">
                         🪙 ${s.cost}
                     </span>
                 </div>
-                <div class="font-black text-xs sm:text-sm text-slate-800">${s.name}</div>
-                <div class="text-[11px] font-bold text-slate-500">飽足 +${s.hunger} · 經驗 +${s.xp}</div>
+                <div class="font-black text-xs text-slate-800">${s.name}</div>
+                <div class="text-[10px] font-bold text-slate-500">飽足 +${s.hunger} · 經驗 +${s.xp}</div>
             </button>
         `;
     }).join("");
+
+    // Render Christmas Outfits Shop
+    const outfitsEl = document.getElementById("pet-xmas-outfits-grid");
+    if (outfitsEl) {
+        outfitsEl.innerHTML = window.PET_OUTFITS.map(item => {
+            const owned = pet.ownedItems.includes(item.id);
+            const equipped = pet.equippedHat === item.id || pet.equippedNeck === item.id;
+            const canAfford = (profile.coins || 0) >= item.cost;
+            const badgeHtml = equipped
+                ? `<span class="px-2 py-0.5 rounded-full text-[10px] font-black bg-emerald-500 text-white">✅ 穿戴中</span>`
+                : owned
+                    ? `<span class="px-2 py-0.5 rounded-full text-[10px] font-black bg-indigo-100 text-indigo-700">點我穿戴</span>`
+                    : `<span class="px-2 py-0.5 rounded-full text-[11px] font-black ${canAfford ? "bg-amber-400 text-slate-900" : "bg-slate-200 text-slate-500"}">🪙 ${item.cost}</span>`;
+
+            return `
+                <button type="button" onclick="buyOrTogglePetOutfit('${item.id}')"
+                    class="p-2.5 rounded-2xl border-2 text-left transition flex flex-col justify-between gap-1 ${
+                        equipped
+                            ? "border-emerald-400 bg-emerald-50/80 shadow-xs"
+                            : owned
+                                ? "border-indigo-200 bg-white hover:bg-indigo-50/50 active:scale-95"
+                                : canAfford
+                                    ? "border-red-200 bg-red-50/50 hover:bg-red-100/70 active:scale-95"
+                                    : "border-slate-200 bg-slate-50 opacity-60"
+                    }">
+                    <div class="flex items-center justify-between w-full gap-1">
+                        <span class="text-xl">${item.emoji}</span>
+                        ${badgeHtml}
+                    </div>
+                    <div class="font-black text-xs text-slate-800">${item.name}</div>
+                    <div class="text-[10px] font-bold text-slate-500 leading-tight">${item.desc}</div>
+                </button>
+            `;
+        }).join("");
+    }
+
+    // Render Christmas Rooms Shop
+    const roomsEl = document.getElementById("pet-xmas-rooms-grid");
+    if (roomsEl) {
+        roomsEl.innerHTML = window.PET_ROOMS.map(room => {
+            const owned = room.cost === 0 || pet.ownedItems.includes(room.id);
+            const equipped = (pet.equippedRoom || "cozy") === room.id;
+            const canAfford = (profile.coins || 0) >= room.cost;
+            const badgeHtml = equipped
+                ? `<span class="px-2 py-0.5 rounded-full text-[10px] font-black bg-emerald-500 text-white">✅ 使用中</span>`
+                : owned
+                    ? `<span class="px-2 py-0.5 rounded-full text-[10px] font-black bg-sky-100 text-sky-700">點我切換</span>`
+                    : `<span class="px-2 py-0.5 rounded-full text-[11px] font-black ${canAfford ? "bg-amber-400 text-slate-900" : "bg-slate-200 text-slate-500"}">🪙 ${room.cost}</span>`;
+
+            return `
+                <button type="button" onclick="buyOrSelectPetRoom('${room.id}')"
+                    class="p-2.5 rounded-2xl border-2 text-left transition flex flex-col justify-between gap-1 ${
+                        equipped
+                            ? "border-emerald-400 bg-emerald-50/80 shadow-xs"
+                            : owned
+                                ? "border-sky-200 bg-white hover:bg-sky-50/60 active:scale-95"
+                                : canAfford
+                                    ? "border-amber-200 bg-amber-50/60 hover:bg-amber-100/80 active:scale-95"
+                                    : "border-slate-200 bg-slate-50 opacity-60"
+                    }">
+                    <div class="flex items-center justify-between w-full gap-1">
+                        <span class="text-xl">${room.emoji}</span>
+                        ${badgeHtml}
+                    </div>
+                    <div class="font-black text-xs text-slate-800">${room.name}</div>
+                    <div class="text-[10px] font-bold text-slate-500 leading-tight">${room.desc}</div>
+                </button>
+            `;
+        }).join("");
+    }
 
     // Update clean & bath buttons
     const sweepBtn = document.getElementById("btn-pet-sweep");

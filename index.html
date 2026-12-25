@@ -167,6 +167,28 @@
             position: absolute;
             animation: float-up-fade 1s ease-out forwards;
         }
+        .xmas-cabin-bg {
+            background:
+                repeating-linear-gradient(
+                    180deg,
+                    rgba(120, 53, 15, 0.14) 0px,
+                    rgba(120, 53, 15, 0.14) 2px,
+                    transparent 2px,
+                    transparent 26px
+                ),
+                linear-gradient(180deg, #9a5b2c 0%, #b46b34 55%, #7c3f1d 100%);
+        }
+        @keyframes pet-snow-fall {
+            0% { transform: translateY(-18px) translateX(0); opacity: 0; }
+            15% { opacity: 0.9; }
+            85% { opacity: 0.85; }
+            100% { transform: translateY(250px) translateX(14px); opacity: 0; }
+        }
+        .pet-snow {
+            position: absolute;
+            top: -12px;
+            animation: pet-snow-fall 6s linear infinite;
+        }
     </style>
 </head>
 <body class="min-h-screen flex flex-col">
@@ -781,6 +803,19 @@
             </div>
 
             <div class="p-4 sm:p-5 space-y-4">
+                <!-- Christmas Special 500-Coin Gift Banner (Once per kid!) -->
+                <div id="pet-xmas-gift-banner"
+                    class="hidden rounded-2xl p-3.5 bg-gradient-to-r from-red-500 via-rose-500 to-emerald-600 text-white shadow-md flex items-center justify-between gap-3">
+                    <div class="min-w-0">
+                        <div class="text-xs sm:text-sm font-black">🎄 聖誕節快樂！聖誕老公公送禮物來囉！</div>
+                        <div class="text-[11px] text-amber-100 font-bold">點右邊打開禮物盒，立刻領取 500 🪙 金幣逛聖誕小商店！</div>
+                    </div>
+                    <button type="button" onclick="claimChristmasGift()"
+                        class="shrink-0 px-3.5 py-2 rounded-xl bg-amber-300 hover:bg-amber-200 active:scale-95 text-slate-900 font-black text-xs sm:text-sm shadow transition">
+                        🎁 領 +500 🪙
+                    </button>
+                </div>
+
                 <!-- XP Progress Strip -->
                 <div class="flex items-center gap-3">
                     <span id="pet-room-xp-text" class="text-xs font-extrabold text-slate-500 whitespace-nowrap">親密度 0/40</span>
@@ -789,22 +824,16 @@
                     </div>
                 </div>
 
-                <!-- Interactive Cozy Room Stage -->
-                <div class="relative rounded-3xl bg-gradient-to-b from-sky-50 via-amber-50/40 to-amber-100/70 border border-amber-200/70 pt-4 pb-5 px-4 flex flex-col items-center overflow-hidden select-none">
-                    <!-- Cozy Window Decoration -->
-                    <div class="absolute top-3 right-5 w-14 h-14 rounded-2xl bg-sky-200/60 border-4 border-white/90 shadow-inner pointer-events-none">
-                        <div class="absolute inset-x-0 top-1/2 h-1 bg-white/80"></div>
-                        <div class="absolute inset-y-0 left-1/2 w-1 bg-white/80"></div>
-                    </div>
+                <!-- Interactive Room Stage (Supports Cozy / Christmas Cabin / Snowy Night!) -->
+                <div id="pet-room-stage" class="relative rounded-3xl bg-gradient-to-b from-sky-50 via-amber-50/40 to-amber-100/70 border border-amber-200/70 pt-4 pb-5 px-4 flex flex-col items-center overflow-hidden select-none">
+                    <!-- Dynamic Room Decorations & Rug -->
+                    <div id="pet-room-decor" class="absolute inset-0 pointer-events-none"></div>
 
                     <!-- Pet Speech Bubble -->
                     <div id="pet-speech-bubble"
                         class="relative z-10 mb-2 px-4 py-2 rounded-2xl bg-white/95 border border-slate-200/80 shadow-xs text-xs sm:text-sm font-extrabold text-slate-700 text-center max-w-[92%]">
                         今天一起努力背單字吧！🌟
                     </div>
-
-                    <!-- Floor Rug -->
-                    <div class="absolute bottom-3 w-64 h-12 rounded-full bg-rose-200/45 border border-rose-200/60 pointer-events-none"></div>
 
                     <!-- Interactive Pet Character (Tap or Rub with Apple Pencil / Finger!) -->
                     <div id="pet-stage-character"
@@ -821,7 +850,7 @@
                     <!-- Floating Particle FX Layer (Hearts / Snacks / Bubbles / Sparkles) -->
                     <div id="pet-fx-layer" class="absolute inset-0 z-30 pointer-events-none overflow-hidden"></div>
 
-                    <div class="relative z-10 mt-1 text-[11px] font-bold text-amber-800/70">
+                    <div id="pet-room-tip" class="relative z-10 mt-1 text-[11px] font-bold text-amber-800/70">
                         💡 用手指或 Apple Pencil 點點寵物就可以幫牠抓抓喔！
                     </div>
                 </div>
@@ -857,31 +886,61 @@
                     </div>
                 </div>
 
-                <!-- Care Section 1: Snacks (Spend Coins) -->
-                <div class="space-y-2">
-                    <div class="text-xs font-black text-slate-600">🍪 餵牠吃零食（使用練習賺到的金幣）</div>
-                    <div id="pet-snacks-grid" class="grid grid-cols-3 gap-2">
-                        <!-- Rendered by js/pet.js -->
+                <!-- Pet Room Sub-Tabs: Care vs Christmas Mini Shop -->
+                <div class="grid grid-cols-2 gap-1.5 bg-slate-100 p-1 rounded-2xl">
+                    <button type="button" id="btn-pet-tab-care" onclick="switchPetRoomTab('care')"
+                        class="py-2.5 px-3 rounded-xl text-xs sm:text-sm font-black bg-white text-brand-700 shadow-xs transition">
+                        🍪 零食與照顧
+                    </button>
+                    <button type="button" id="btn-pet-tab-xmas" onclick="switchPetRoomTab('xmas')"
+                        class="py-2.5 px-3 rounded-xl text-xs sm:text-sm font-extrabold text-red-700 hover:text-red-800 transition">
+                        🎄 聖誕打扮＆小木屋
+                    </button>
+                </div>
+
+                <!-- Panel A: Care & Snacks -->
+                <div id="pet-panel-care" class="space-y-3.5">
+                    <div class="space-y-2">
+                        <div class="text-xs font-black text-slate-600">🍪 餵牠吃零食（含聖誕限定薑餅人！）</div>
+                        <div id="pet-snacks-grid" class="grid grid-cols-2 gap-2">
+                            <!-- Rendered by js/pet.js -->
+                        </div>
+                    </div>
+
+                    <div class="space-y-2">
+                        <div class="text-xs font-black text-slate-600">✋ 抓抓與打掃照顧</div>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                            <button type="button" onclick="petScratchAction(false)"
+                                class="px-4 py-3 rounded-2xl bg-pink-100 hover:bg-pink-200 active:scale-95 text-pink-900 font-extrabold text-xs sm:text-sm transition flex items-center justify-center gap-1.5">
+                                <span>✋</span><span>幫牠抓抓下巴（免費）</span>
+                            </button>
+                            <button type="button" id="btn-pet-bath" onclick="givePetBubbleBath()"
+                                class="px-4 py-3 rounded-2xl bg-sky-500 hover:bg-sky-600 active:scale-95 text-white font-extrabold text-xs sm:text-sm shadow-sm transition flex items-center justify-center gap-1.5">
+                                <span>🫧</span><span>香香泡泡澡 · 🪙 20</span>
+                            </button>
+                        </div>
+                        <button type="button" id="btn-pet-sweep" onclick="cleanPetFloor(3)"
+                            class="w-full px-4 py-2.5 rounded-2xl bg-emerald-50 hover:bg-emerald-100 border border-emerald-200 text-emerald-800 font-extrabold text-xs sm:text-sm transition">
+                            🧹 拿掃把打掃（免費）
+                        </button>
                     </div>
                 </div>
 
-                <!-- Care Section 2: Scratch & Clean -->
-                <div class="space-y-2">
-                    <div class="text-xs font-black text-slate-600">✋ 抓抓與打掃照顧</div>
-                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
-                        <button type="button" onclick="petScratchAction(false)"
-                            class="px-4 py-3 rounded-2xl bg-pink-100 hover:bg-pink-200 active:scale-95 text-pink-900 font-extrabold text-xs sm:text-sm transition flex items-center justify-center gap-1.5">
-                            <span>✋</span><span>幫牠抓抓下巴（免費）</span>
-                        </button>
-                        <button type="button" id="btn-pet-bath" onclick="givePetBubbleBath()"
-                            class="px-4 py-3 rounded-2xl bg-sky-500 hover:bg-sky-600 active:scale-95 text-white font-extrabold text-xs sm:text-sm shadow-sm transition flex items-center justify-center gap-1.5">
-                            <span>🫧</span><span>香香泡泡澡 · 🪙 20</span>
-                        </button>
+                <!-- Panel B: Christmas Outfits & Cabin Rooms Mini Shop -->
+                <div id="pet-panel-xmas" class="hidden space-y-3.5">
+                    <div class="space-y-2">
+                        <div class="text-xs font-black text-red-700">🎅 聖誕打扮（買過就能隨時換戴，帽子與圍巾可一起戴！）</div>
+                        <div id="pet-xmas-outfits-grid" class="grid grid-cols-2 gap-2">
+                            <!-- Rendered by js/pet.js -->
+                        </div>
                     </div>
-                    <button type="button" id="btn-pet-sweep" onclick="cleanPetFloor(3)"
-                        class="w-full px-4 py-2.5 rounded-2xl bg-emerald-50 hover:bg-emerald-100 border border-emerald-200 text-emerald-800 font-extrabold text-xs sm:text-sm transition">
-                        🧹 拿掃把打掃（免費）
-                    </button>
+
+                    <div class="space-y-2">
+                        <div class="text-xs font-black text-emerald-700">🏡 聖誕房間主題（佈置超有節日氣氛！）</div>
+                        <div id="pet-xmas-rooms-grid" class="grid grid-cols-3 gap-2">
+                            <!-- Rendered by js/pet.js -->
+                        </div>
+                    </div>
                 </div>
             </div>
         </div>
@@ -1181,7 +1240,7 @@
             container.innerHTML = PROFILES.map(meta => {
                 const info = computeProfileSummary(meta.id);
                 const petHtml = info.pet
-                    ? `<div class="w-24 h-24 mx-auto">${window.renderPetSvg(info.pet.species, "happy", "w-24 h-24")}</div>
+                    ? `<div class="w-24 h-24 mx-auto">${window.renderPetSvg(info.pet.species, "happy", "w-24 h-24", info.pet)}</div>
                        <div class="text-xs font-extrabold text-amber-700 bg-amber-50 border border-amber-200 px-2.5 py-0.5 rounded-full inline-block">
                            ${window.PET_CATALOG[info.pet.species]?.emoji || "🐾"} ${escapeHtml(info.pet.name)} · Lv.${info.pet.level || 1}
                        </div>`
@@ -1247,7 +1306,7 @@
                 ? (window.PET_CATALOG[st.pet.species]?.emoji || "🐾")
                 : "🎁";
             document.getElementById("header-pet-label").textContent = st.pet ? st.pet.name : "領養寵物";
-            document.getElementById("header-pet-dot").classList.toggle("hidden", !window.petNeedsAttention(st.pet));
+            document.getElementById("header-pet-dot").classList.toggle("hidden", !window.petNeedsAttention(st.pet, st));
 
             const achTitle = document.getElementById("ach-modal-title");
             if (achTitle) achTitle.textContent = `🏆 ${meta.name} 的單字探險成就`;
