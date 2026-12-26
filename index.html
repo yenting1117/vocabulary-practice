@@ -531,7 +531,8 @@
             </div>
 
             <!-- Bottom Submit Bar -->
-            <div class="flex flex-col items-center gap-2 pt-3 pb-10">
+            <div class="flex flex-col items-center gap-2.5 pt-3 pb-10">
+                <div id="def-submit-hint" class="hidden max-w-md text-xs sm:text-sm font-bold text-center px-4 py-2 rounded-2xl border"></div>
                 <button onclick="requestGradeQuiz('def')"
                     class="w-full sm:w-auto min-w-[260px] px-8 py-4 rounded-2xl bg-brand-600 hover:bg-brand-700 active:scale-98 text-white font-black text-base sm:text-lg shadow-lg transition">
                     全部寫完了，送出批改
@@ -611,7 +612,8 @@
             </div>
 
             <!-- Bottom Submit Bar -->
-            <div class="flex flex-col items-center gap-2 pt-3 pb-10">
+            <div class="flex flex-col items-center gap-2.5 pt-3 pb-10">
+                <div id="sentence-submit-hint" class="hidden max-w-md text-xs sm:text-sm font-bold text-center px-4 py-2 rounded-2xl border"></div>
                 <button onclick="requestGradeQuiz('sentence')"
                     class="w-full sm:w-auto min-w-[260px] px-8 py-4 rounded-2xl bg-emerald-600 hover:bg-emerald-700 active:scale-98 text-white font-black text-base sm:text-lg shadow-lg transition">
                     全部寫完了，送出批改
@@ -691,7 +693,8 @@
             </div>
 
             <!-- Bottom Submit Bar -->
-            <div class="flex flex-col items-center gap-2 pt-3 pb-10">
+            <div class="flex flex-col items-center gap-2.5 pt-3 pb-10">
+                <div id="listen-submit-hint" class="hidden max-w-md text-xs sm:text-sm font-bold text-center px-4 py-2 rounded-2xl border"></div>
                 <button onclick="requestGradeQuiz('listen')"
                     class="w-full sm:w-auto min-w-[260px] px-8 py-4 rounded-2xl bg-sky-600 hover:bg-sky-700 active:scale-98 text-white font-black text-base sm:text-lg shadow-lg transition">
                     全部寫完了，送出批改
@@ -973,7 +976,7 @@
     <!-- Achievements Modal -->
     <div id="achievements-modal" onclick="if(event.target===this) closeAchievementsModal()"
         class="hidden fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-[2px] flex items-center justify-center p-4">
-        <div class="bg-white rounded-3xl max-w-md w-full p-6 shadow-2xl space-y-5 border border-slate-100">
+        <div class="bg-white rounded-3xl max-w-md w-full max-h-[90vh] overflow-y-auto p-6 shadow-2xl space-y-5 border border-slate-100">
             <div class="flex items-center justify-between">
                 <h3 id="ach-modal-title" class="text-lg font-black text-slate-800">🏆 我的單字探險成就</h3>
                 <button onclick="closeAchievementsModal()" class="w-8 h-8 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-600 font-extrabold">✕</button>
@@ -1006,9 +1009,20 @@
                 </div>
             </div>
 
-            <div class="text-xs text-slate-500 bg-slate-50 rounded-2xl p-3.5 leading-relaxed">
-                <strong>怎麼收集星星？</strong><br>
-                每個單元有 <strong>4 顆星</strong>：預習單字卡（1⭐）、聽寫測驗達標（1⭐）、英譯寫字達標（1⭐）、句子填空達標（1⭐）！測驗滿分還會升級閃亮金星 🌟！
+            <div class="text-xs text-slate-600 bg-slate-50 rounded-2xl p-3.5 leading-relaxed space-y-2.5">
+                <div>
+                    <strong class="text-slate-800">怎麼收集星星？</strong><br>
+                    每個單元有 <strong>4 顆星</strong>：預習單字卡（1⭐）、聽寫測驗達標（1⭐）、英譯寫字達標（1⭐）、句子填空達標（1⭐）；測驗首戰滿分會升級閃亮金星 🌟！
+                </div>
+                <div class="border-t border-slate-200/80 pt-2.5">
+                    <strong class="text-slate-800">怎麼賺取寵物金幣（🪙）？</strong>
+                    <ul class="mt-1 space-y-1 list-disc pl-4">
+                        <li><strong>一次全對雙倍大獎勵</strong>：每關每天第一次送出批改若 100 分全對，直接獲得 <strong>200 🪙</strong>（100 基礎分 + 100 一次全對大獎勵）。</li>
+                        <li><strong>首戰 60 分門檻制</strong>：首戰 60～99 分依分數獲得對應金幣（60～99 🪙）；未滿 60 分不發首戰金幣。</li>
+                        <li><strong>訂正全對補發</strong>：首戰未滿分者，後續「只重練錯題」全部訂正對（或當日重練達全對）可再補領 <strong>+10 🪙</strong>（每關每日限領一次）。</li>
+                        <li><strong>預習與發音特訓</strong>：預習單字卡（+10 🪙）與發音特訓各關卡每日首次完成也可獲得金幣。</li>
+                    </ul>
+                </div>
             </div>
 
             <button onclick="closeAchievementsModal()"
@@ -1888,6 +1902,10 @@
                 }
             });
 
+            if (mode.endsWith("-quiz")) {
+                updateQuizSubmitHint(mode.replace("-quiz", ""));
+            }
+
             if (scrollTop) {
                 window.scrollTo({ top: 0, behavior: "smooth" });
             }
@@ -2211,47 +2229,118 @@
             return 10;
         }
 
+        function getDailyStageRecord(stage) {
+            if (!currentBookId || !currentUnitId) return null;
+            const key = dailyClaimKey(stage);
+            const claims = userState.dailyCoinClaims || (userState.dailyCoinClaims = {});
+            return claims[key] || null;
+        }
+
+        function isQuizFirstAttemptAvailable(stage) {
+            const rec = getDailyStageRecord(stage);
+            return !(rec && (rec.firstAttemptDone || rec.claimed));
+        }
+
+        function updateQuizSubmitHint(type) {
+            const hintEl = document.getElementById(`${type}-submit-hint`);
+            if (!hintEl || !currentBookId || !currentUnitId) return;
+
+            const rec = getDailyStageRecord(type);
+            const hasFirstAttempt = Boolean(rec && (rec.firstAttemptDone || rec.claimed));
+            const firstPerfect = Boolean(rec && rec.firstPerfect);
+            const retryClaimed = Boolean(rec && rec.retryClaimed);
+            const isRetry = getQuizIsRetry(type);
+
+            hintEl.classList.remove("hidden");
+            if (!hasFirstAttempt) {
+                hintEl.className = "max-w-md text-xs sm:text-sm font-bold text-center px-4 py-2 rounded-2xl border bg-amber-50 border-amber-200 text-amber-900";
+                hintEl.textContent = "今日首戰：一次全對直接領 200 🪙，送出前再檢查一下喔！";
+            } else if (!firstPerfect && !retryClaimed) {
+                hintEl.className = "max-w-md text-xs sm:text-sm font-bold text-center px-4 py-2 rounded-2xl border bg-sky-50 border-sky-200 text-sky-800";
+                hintEl.textContent = isRetry
+                    ? "錯題訂正中：把這些錯題全部寫對，可再補領 +10 🪙 喔！"
+                    : "今日首戰已結算；這次若全部寫對，仍可補領一次訂正全對 +10 🪙 喔！";
+            } else {
+                hintEl.className = "max-w-md text-xs sm:text-sm font-bold text-center px-4 py-2 rounded-2xl border bg-slate-50 border-slate-200 text-slate-500";
+                hintEl.textContent = "今天這關的金幣已經領滿囉，現在是自由練習模式（挑戰其他關卡或舊單元可再賺 🪙）。";
+            }
+        }
+
         function awardQuizCoins(stage, correctCount, total, scorePct, isRetry) {
             if (!currentBookId || !currentUnitId) return { coins: 0, message: "" };
             const key = dailyClaimKey(stage);
             const claims = userState.dailyCoinClaims || (userState.dailyCoinClaims = {});
-            const rec = claims[key] || { claimed: false, retryClaimed: false };
+            const rec = claims[key] || { claimed: false, firstAttemptDone: false, firstPerfect: false, retryClaimed: false };
+            const hasFirstAttempt = Boolean(rec.firstAttemptDone || rec.claimed);
 
-            if (isRetry) {
-                if (correctCount === total && !rec.retryClaimed) {
+            // First graded submission today for this unit + stage
+            if (!hasFirstAttempt && !isRetry) {
+                rec.firstAttemptDone = true;
+                rec.claimed = true;
+
+                if (correctCount === total) {
+                    rec.firstPerfect = true;
+                    rec.retryClaimed = true; // Already won full first-attempt jackpot
+                    claims[key] = rec;
+                    const earned = 200;
+                    userState.coins = (userState.coins || 0) + earned;
+                    saveAppStorage();
+                    renderProfileHeaderUI();
+                    return {
+                        coins: earned,
+                        message: "🪙 一次全對雙倍大獎勵！獲得 +200 金幣（100 基礎分 + 100 全對獎勵）！"
+                    };
+                }
+
+                rec.firstPerfect = false;
+                if (scorePct >= 60) {
+                    claims[key] = rec;
+                    const earned = scorePct;
+                    userState.coins = (userState.coins || 0) + earned;
+                    saveAppStorage();
+                    renderProfileHeaderUI();
+                    return {
+                        coins: earned,
+                        message: `🪙 首戰獲得 +${earned} 金幣！點「只重練錯題」全部訂正對可再補領 +10 金幣喔！`
+                    };
+                }
+
+                // < 60%: still mark firstAttemptDone so resetting cannot re-farm first-attempt coins
+                claims[key] = rec;
+                saveAppStorage();
+                return {
+                    coins: 0,
+                    message: "首戰未滿 60 分不發首戰金幣；點「只重練錯題」把錯題全部訂正對，可補領 +10 🪙 鼓勵金幣喔！"
+                };
+            }
+
+            // Subsequent attempt today (either "只重練錯題" or full redo)
+            if (rec.firstPerfect) {
+                return {
+                    coins: 0,
+                    message: "🪙 今天這關已拿過一次全對 200 金幣大獎勵囉！挑戰其他關卡或複習舊單元可以再賺金幣！"
+                };
+            }
+
+            if (!rec.retryClaimed) {
+                if (correctCount === total) {
                     rec.retryClaimed = true;
                     claims[key] = rec;
                     userState.coins = (userState.coins || 0) + 10;
                     saveAppStorage();
                     renderProfileHeaderUI();
-                    return { coins: 10, message: "🪙 訂正全對獎勵 +10 金幣！" };
+                    return { coins: 10, message: "🪙 訂正全對補發 +10 金幣！（今日此關金幣已全部領完）" };
                 }
-                return { coins: 0, message: "" };
-            }
-
-            if (rec.claimed) {
                 return {
                     coins: 0,
-                    message: "🪙 今天這關的金幣已經領滿囉！挑戰其他關卡或回去複習舊單元可以再賺金幣！"
+                    message: "再把剩下的錯題全部訂正對，就能補領 +10 🪙 訂正獎勵喔！"
                 };
             }
 
-            let earned = correctCount * 2;
-            if (correctCount === total) {
-                earned += 30;
-            } else if (scorePct >= 80) {
-                earned += 15;
-            }
-
-            if (earned > 0) {
-                rec.claimed = true;
-                claims[key] = rec;
-                userState.coins = (userState.coins || 0) + earned;
-                saveAppStorage();
-                renderProfileHeaderUI();
-                return { coins: earned, message: `🪙 太棒了！獲得 +${earned} 金幣！` };
-            }
-            return { coins: 0, message: "再試一次把單字寫對，就能賺金幣買零食給寵物喔！" };
+            return {
+                coins: 0,
+                message: "🪙 今天這關的金幣已經領滿囉！挑戰其他關卡或回去複習舊單元可以再賺金幣！"
+            };
         }
 
         function completeStudyAndProceed() {
@@ -2395,6 +2484,7 @@
 
             updateQuizProgress("def");
             renderWordBank("def");
+            updateQuizSubmitHint("def");
         }
 
         // ==================== VIEW 3: PRACTICE 2 (SENTENCE FILL-IN-THE-BLANK) ====================
@@ -2493,6 +2583,7 @@
 
             updateQuizProgress("sentence");
             renderWordBank("sentence");
+            updateQuizSubmitHint("sentence");
         }
 
         // ==================== VIEW 4: PRACTICE 3 (DICTATION / LISTEN & SPELL) ====================
@@ -2587,6 +2678,7 @@
 
             updateQuizProgress("listen");
             renderWordBank("listen");
+            updateQuizSubmitHint("listen");
         }
 
         // ==================== AMELIA WORD BANK (Disabled & hidden for Victoria) ====================
@@ -2783,10 +2875,23 @@
                 }
             });
 
+            if (emptyCount === order.length && order.length > 0) {
+                showToast("還沒開始作答喔！先寫完題目再送出批改吧！");
+                const firstEl = document.getElementById(`${type}-input-0`);
+                if (firstEl) {
+                    firstEl.scrollIntoView({ behavior: "smooth", block: "center" });
+                    firstEl.focus();
+                }
+                return;
+            }
+
             if (emptyCount > 0 && emptyCount < order.length) {
+                const firstTryReminder = isQuizFirstAttemptAvailable(type)
+                    ? "今天首戰一次全對可直接領 200 🪙！要回去把空白的題目補完，還是直接送出批改呢？"
+                    : "要回去把空白的題目補完，還是直接送出批改呢？";
                 openModal(
                     `還有 ${emptyCount} 題還沒寫喔！`,
-                    "要回去把空白的題目補完，還是直接送出批改呢？",
+                    firstTryReminder,
                     "直接批改",
                     "回去補寫",
                     () => {
@@ -2887,6 +2992,7 @@
             }
 
             const coinResult = awardQuizCoins(type, correctCount, total, scorePct, isRetry);
+            updateQuizSubmitHint(type);
             const coinEl = document.getElementById(`${type}-coin-reward`);
             if (coinEl) {
                 if (coinResult.message) {
