@@ -189,6 +189,24 @@
             top: -12px;
             animation: pet-snow-fall 6s linear infinite;
         }
+        @keyframes pet-firework-burst {
+            0% { transform: scale(0.25) rotate(0deg); opacity: 0; }
+            18% { opacity: 1; }
+            65% { transform: scale(1.08) rotate(12deg); opacity: 0.95; }
+            100% { transform: scale(1.28) rotate(22deg); opacity: 0; }
+        }
+        .pet-firework {
+            position: absolute;
+            transform-origin: center;
+            animation: pet-firework-burst 2.8s ease-out infinite;
+        }
+        @keyframes pet-tower-glow {
+            0%, 100% { opacity: 0.72; }
+            50% { opacity: 1; }
+        }
+        .pet-tower-beacon {
+            animation: pet-tower-glow 1.8s ease-in-out infinite;
+        }
     </style>
 </head>
 <body class="min-h-screen flex flex-col">
@@ -811,15 +829,15 @@
             </div>
 
             <div class="p-3.5 sm:p-4 space-y-2.5">
-                <!-- Christmas Special 500-Coin Gift Banner (Once per kid!) -->
-                <div id="pet-xmas-gift-banner"
-                    class="hidden rounded-2xl px-3.5 py-2.5 bg-gradient-to-r from-red-500 via-rose-500 to-emerald-600 text-white shadow-sm flex items-center justify-between gap-2">
+                <!-- New Year's Wish 200-Coin Gift Banner (Once per kid!) -->
+                <div id="pet-newyear-gift-banner"
+                    class="hidden rounded-2xl px-3.5 py-2.5 bg-gradient-to-r from-indigo-700 via-violet-600 to-amber-500 text-white shadow-sm flex items-center justify-between gap-2">
                     <div class="min-w-0 text-xs sm:text-sm font-black truncate">
-                        🎄 聖誕禮物盒：免費領 500 金幣逛聖誕商店！
+                        🎆 新年新希望：免費領 200 金幣，迎接跨年煙火！
                     </div>
-                    <button type="button" onclick="claimChristmasGift()"
+                    <button type="button" onclick="claimNewYearGift()"
                         class="shrink-0 px-3 py-1.5 rounded-xl bg-amber-300 hover:bg-amber-200 active:scale-95 text-slate-900 font-black text-xs shadow transition">
-                        🎁 領 +500 🪙
+                        ✨ 領 +200 🪙
                     </button>
                 </div>
 
@@ -893,15 +911,15 @@
                     </div>
                 </div>
 
-                <!-- Pet Room Sub-Tabs: Care vs Christmas Mini Shop -->
+                <!-- Pet Room Sub-Tabs: Care vs New Year & Holiday Shop -->
                 <div class="grid grid-cols-2 gap-1.5 bg-slate-100 p-1 rounded-2xl">
                     <button type="button" id="btn-pet-tab-care" onclick="switchPetRoomTab('care')"
                         class="py-2 px-3 rounded-xl text-xs sm:text-sm font-black bg-white text-brand-700 shadow-xs transition">
                         🍪 零食與照顧
                     </button>
                     <button type="button" id="btn-pet-tab-xmas" onclick="switchPetRoomTab('xmas')"
-                        class="py-2 px-3 rounded-xl text-xs sm:text-sm font-extrabold text-red-700 hover:text-red-800 transition">
-                        🎄 聖誕打扮＆小木屋
+                        class="py-2 px-3 rounded-xl text-xs sm:text-sm font-extrabold text-indigo-700 hover:text-indigo-900 transition">
+                        🎆 新年＆節慶商店
                     </button>
                 </div>
 
@@ -927,18 +945,18 @@
                     </div>
                 </div>
 
-                <!-- Panel B: Christmas Outfits & Cabin Rooms Mini Shop -->
+                <!-- Panel B: New Year & Holiday Rooms + Outfits Mini Shop -->
                 <div id="pet-panel-xmas" class="hidden space-y-2.5">
                     <div class="space-y-1.5">
-                        <div class="text-[11px] font-black text-red-700">🎅 聖誕打扮（帽子與圍巾可一起戴）</div>
-                        <div id="pet-xmas-outfits-grid" class="grid grid-cols-2 gap-2">
+                        <div class="text-[11px] font-black text-indigo-700">🎆 節慶房間主題（全新台北 101 煙火！）</div>
+                        <div id="pet-xmas-rooms-grid" class="grid grid-cols-2 gap-2">
                             <!-- Rendered by js/pet.js -->
                         </div>
                     </div>
 
                     <div class="space-y-1.5">
-                        <div class="text-[11px] font-black text-emerald-700">🏡 聖誕房間主題</div>
-                        <div id="pet-xmas-rooms-grid" class="grid grid-cols-3 gap-2">
+                        <div class="text-[11px] font-black text-rose-700">🎀 節慶裝扮（帽子與圍巾可一起戴）</div>
+                        <div id="pet-xmas-outfits-grid" class="grid grid-cols-2 gap-2">
                             <!-- Rendered by js/pet.js -->
                         </div>
                     </div>

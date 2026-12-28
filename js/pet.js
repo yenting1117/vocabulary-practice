@@ -97,7 +97,7 @@ window.PET_SNACKS = [
 ];
 
 window.BUBBLE_BATH_COST = 20;
-window.CHRISTMAS_GIFT_COINS = 500;
+window.NEW_YEAR_GIFT_COINS = 200;
 
 window.PET_OUTFITS = [
     {
@@ -135,6 +135,13 @@ window.PET_OUTFITS = [
 ];
 
 window.PET_ROOMS = [
+    {
+        id: "taipei-101",
+        emoji: "🎆",
+        name: "台北 101 煙火",
+        cost: 50,
+        desc: "跨年夜空＋台北 101 動態煙火"
+    },
     {
         id: "cozy",
         emoji: "🏠",
@@ -229,7 +236,7 @@ window.refreshPetStatus = function(pet) {
 };
 
 window.petNeedsAttention = function(pet, profile) {
-    if (profile && !profile.claimedChristmas2026) return true;
+    if (profile && !profile.claimedNewYearWish2026) return true;
     if (!pet) return true;
     return pet.hunger < 55 || pet.happiness < 55 || pet.cleanliness < 60 || (pet.dirtSpots || 0) > 0;
 };
@@ -698,13 +705,157 @@ function getPetAutoSpeech(pet) {
     if (pet.hunger < 45) return "肚子有點咕嚕叫了～想吃小零食 🍪";
     if (pet.happiness < 50) return "摸摸我的頭、幫我抓抓下巴吧 💕";
     if (pet.cleanliness < 55) return "洗個香香泡泡澡一定很舒服 🫧";
+    if (pet.equippedRoom === "taipei-101") {
+        return "新年新希望！台北 101 的跨年煙火好漂亮喔！🎆✨";
+    }
     if (pet.equippedRoom === "xmas-cabin" || pet.equippedRoom === "snow-night" || pet.equippedHat || pet.equippedNeck) {
-        return "聖誕節快樂！好喜歡我的聖誕打扮喔！🎄✨";
+        return "好喜歡我的節慶小屋與打扮喔！✨";
     }
     return "今天一起努力背單字，賺更多金幣吧！🌟";
 }
 
+function renderFireworkBurstSvg(colorMain, colorAccent) {
+    return `
+        <svg viewBox="0 0 80 80" class="w-full h-full">
+            <g stroke="${colorMain}" stroke-width="2.6" stroke-linecap="round">
+                <line x1="40" y1="40" x2="40" y2="8"/>
+                <line x1="40" y1="40" x2="40" y2="72"/>
+                <line x1="40" y1="40" x2="8" y2="40"/>
+                <line x1="40" y1="40" x2="72" y2="40"/>
+                <line x1="40" y1="40" x2="17" y2="17"/>
+                <line x1="40" y1="40" x2="63" y2="63"/>
+                <line x1="40" y1="40" x2="63" y2="17"/>
+                <line x1="40" y1="40" x2="17" y2="63"/>
+            </g>
+            <g stroke="${colorAccent}" stroke-width="2" stroke-linecap="round" opacity="0.9">
+                <line x1="40" y1="40" x2="28" y2="12"/>
+                <line x1="40" y1="40" x2="52" y2="12"/>
+                <line x1="40" y1="40" x2="68" y2="28"/>
+                <line x1="40" y1="40" x2="68" y2="52"/>
+                <line x1="40" y1="40" x2="52" y2="68"/>
+                <line x1="40" y1="40" x2="28" y2="68"/>
+                <line x1="40" y1="40" x2="12" y2="52"/>
+                <line x1="40" y1="40" x2="12" y2="28"/>
+            </g>
+            <g fill="${colorAccent}">
+                <circle cx="40" cy="6" r="2.8"/><circle cx="40" cy="74" r="2.8"/>
+                <circle cx="6" cy="40" r="2.8"/><circle cx="74" cy="40" r="2.8"/>
+                <circle cx="15" cy="15" r="2.6"/><circle cx="65" cy="65" r="2.6"/>
+                <circle cx="65" cy="15" r="2.6"/><circle cx="15" cy="65" r="2.6"/>
+            </g>
+            <circle cx="40" cy="40" r="5" fill="#ffffff" opacity="0.95"/>
+        </svg>
+    `;
+}
+
 function renderRoomBackdrop(roomId) {
+    if (roomId === "taipei-101") {
+        // Taipei 101 New Year's Eve Night Skyline + Animated Fireworks
+        return {
+            stageClass: "relative rounded-3xl bg-gradient-to-b from-slate-950 via-indigo-950 to-violet-950 border-2 border-amber-400/50 pt-3 pb-3.5 px-4 flex flex-col items-center overflow-hidden select-none",
+            tipClass: "text-amber-200/90",
+            rugHtml: `<div class="absolute bottom-2.5 w-64 h-12 rounded-full bg-indigo-900/80 border-2 border-amber-300/65 shadow-inner pointer-events-none"></div>`,
+            decorHtml: `
+                <!-- Twinkling Night Stars -->
+                <div class="absolute top-3 left-6 text-amber-200 text-xs pointer-events-none animate-pulse">✦</div>
+                <div class="absolute top-5 left-28 text-sky-200 text-[10px] pointer-events-none animate-pulse">✦</div>
+                <div class="absolute top-3 right-28 text-amber-100 text-xs pointer-events-none animate-pulse">✦</div>
+                <div class="absolute top-7 right-6 text-pink-200 text-xs pointer-events-none animate-pulse">✦</div>
+
+                <!-- Animated Fireworks Bursts in Night Sky & Around Taipei 101 -->
+                <div class="pet-firework w-20 h-20 top-2 left-3 pointer-events-none" style="animation-delay: 0s;">
+                    ${renderFireworkBurstSvg("#facc15", "#fef08a")}
+                </div>
+                <div class="pet-firework w-16 h-16 top-12 left-14 pointer-events-none" style="animation-delay: -1.1s; animation-duration: 3.1s;">
+                    ${renderFireworkBurstSvg("#f472b6", "#fbcfe8")}
+                </div>
+                <div class="pet-firework w-20 h-20 top-1 right-16 pointer-events-none" style="animation-delay: -0.6s; animation-duration: 2.6s;">
+                    ${renderFireworkBurstSvg("#38bdf8", "#bae6fd")}
+                </div>
+                <div class="pet-firework w-14 h-14 top-14 right-3 pointer-events-none" style="animation-delay: -1.8s; animation-duration: 2.9s;">
+                    ${renderFireworkBurstSvg("#34d399", "#fde047")}
+                </div>
+                <div class="pet-firework w-14 h-14 top-20 right-24 pointer-events-none" style="animation-delay: -2.2s; animation-duration: 3.3s;">
+                    ${renderFireworkBurstSvg("#fb7185", "#fef08a")}
+                </div>
+
+                <!-- Left City Skyline Silhouette with Warm Lit Windows -->
+                <svg viewBox="0 0 150 90" class="absolute left-0 bottom-0 w-36 sm:w-44 h-24 pointer-events-none opacity-90">
+                    <rect x="6" y="34" width="24" height="56" rx="2" fill="#1e1b4b"/>
+                    <rect x="34" y="48" width="22" height="42" rx="2" fill="#312e81"/>
+                    <rect x="60" y="26" width="26" height="64" rx="2" fill="#1e1b4b"/>
+                    <rect x="90" y="54" width="24" height="36" rx="2" fill="#312e81"/>
+                    <g fill="#fde047" opacity="0.85">
+                        <rect x="11" y="42" width="4" height="4"/><rect x="20" y="42" width="4" height="4"/>
+                        <rect x="11" y="52" width="4" height="4"/><rect x="20" y="60" width="4" height="4"/>
+                        <rect x="39" y="56" width="4" height="4"/><rect x="47" y="64" width="4" height="4"/>
+                        <rect x="65" y="34" width="5" height="4"/><rect x="75" y="34" width="5" height="4"/>
+                        <rect x="65" y="44" width="5" height="4"/><rect x="75" y="52" width="5" height="4"/>
+                        <rect x="65" y="62" width="5" height="4"/><rect x="95" y="62" width="4" height="4"/>
+                        <rect x="104" y="62" width="4" height="4"/>
+                    </g>
+                </svg>
+
+                <!-- Iconic Taipei 101 Tower on Right -->
+                <svg viewBox="0 0 120 220" class="absolute right-2 sm:right-5 bottom-0 w-24 sm:w-28 h-52 pointer-events-none drop-shadow-[0_0_12px_rgba(250,204,21,0.35)]">
+                    <!-- Spire & Blinking Beacon -->
+                    <line x1="60" y1="8" x2="60" y2="34" stroke="#cbd5e1" stroke-width="2.6" stroke-linecap="round"/>
+                    <circle cx="60" cy="8" r="3.5" fill="#facc15" class="pet-tower-beacon"/>
+                    <rect x="52" y="30" width="16" height="10" rx="1.5" fill="#475569" stroke="#38bdf8" stroke-width="1"/>
+                    <rect x="46" y="40" width="28" height="9" rx="1.5" fill="#334155" stroke="#38bdf8" stroke-width="1"/>
+
+                    <!-- 8 Iconic Pagoda / Bamboo Tiers -->
+                    <polygon points="40,49 80,49 75,65 45,65" fill="#0f766e" stroke="#5eead4" stroke-width="1.2"/>
+                    <polygon points="39,65 81,65 76,81 44,81" fill="#115e59" stroke="#5eead4" stroke-width="1.2"/>
+                    <polygon points="38,81 82,81 77,97 43,97" fill="#0f766e" stroke="#5eead4" stroke-width="1.2"/>
+                    <polygon points="37,97 83,97 78,113 42,113" fill="#115e59" stroke="#5eead4" stroke-width="1.2"/>
+                    <polygon points="36,113 84,113 79,129 41,129" fill="#0f766e" stroke="#5eead4" stroke-width="1.2"/>
+                    <polygon points="35,129 85,129 80,145 40,145" fill="#115e59" stroke="#5eead4" stroke-width="1.2"/>
+                    <polygon points="34,145 86,145 81,161 39,161" fill="#0f766e" stroke="#5eead4" stroke-width="1.2"/>
+                    <polygon points="33,161 87,161 82,177 38,177" fill="#115e59" stroke="#5eead4" stroke-width="1.2"/>
+
+                    <!-- Decorative Golden Medallions & Glowing Floor Lights -->
+                    <g fill="#facc15" opacity="0.92">
+                        <rect x="48" y="55" width="24" height="2.2" rx="1"/>
+                        <rect x="47" y="71" width="26" height="2.2" rx="1"/>
+                        <rect x="46" y="87" width="28" height="2.2" rx="1"/>
+                        <rect x="45" y="103" width="30" height="2.2" rx="1"/>
+                        <rect x="44" y="119" width="32" height="2.2" rx="1"/>
+                        <rect x="43" y="135" width="34" height="2.2" rx="1"/>
+                        <rect x="42" y="151" width="36" height="2.2" rx="1"/>
+                        <rect x="41" y="167" width="38" height="2.2" rx="1"/>
+                    </g>
+
+                    <!-- Ruyi / Coin Ornament on Lower Tower -->
+                    <circle cx="60" cy="177" r="6" fill="#f59e0b" stroke="#fef08a" stroke-width="1.4"/>
+                    <rect x="57.5" y="174.5" width="5" height="5" fill="#115e59"/>
+
+                    <!-- Wide Tapered Base -->
+                    <polygon points="34,177 86,177 95,220 25,220" fill="#134e4a" stroke="#5eead4" stroke-width="1.2"/>
+                    <g fill="#fde047" opacity="0.75">
+                        <rect x="42" y="188" width="6" height="5" rx="1"/><rect x="57" y="188" width="6" height="5" rx="1"/><rect x="72" y="188" width="6" height="5" rx="1"/>
+                        <rect x="38" y="199" width="6" height="5" rx="1"/><rect x="57" y="199" width="6" height="5" rx="1"/><rect x="76" y="199" width="6" height="5" rx="1"/>
+                    </g>
+
+                    <!-- Side Fireworks Sparks Shooting Out of Taipei 101 -->
+                    <g stroke="#facc15" stroke-width="2" stroke-linecap="round" opacity="0.85">
+                        <line x1="36" y1="88" x2="18" y2="78"/>
+                        <line x1="84" y1="88" x2="102" y2="78"/>
+                        <line x1="34" y1="120" x2="14" y2="112"/>
+                        <line x1="86" y1="120" x2="106" y2="112"/>
+                        <line x1="32" y1="152" x2="15" y2="146"/>
+                        <line x1="88" y1="152" x2="105" y2="146"/>
+                    </g>
+                    <g fill="#f472b6">
+                        <circle cx="16" cy="77" r="2.2"/><circle cx="104" cy="77" r="2.2"/>
+                        <circle cx="12" cy="111" r="2.4"/><circle cx="108" cy="111" r="2.4"/>
+                        <circle cx="13" cy="145" r="2.2"/><circle cx="107" cy="145" r="2.2"/>
+                    </g>
+                </svg>
+            `
+        };
+    }
+
     if (roomId === "xmas-cabin") {
         // Warm wooden cabin with string lights, glowing Christmas tree, snow window + wreath
         return {
@@ -812,18 +963,19 @@ window.switchPetRoomTab = function(tab) {
     renderPetRoom();
 };
 
-window.claimChristmasGift = function() {
+window.claimNewYearGift = function() {
     const profile = getActiveProfileState();
-    if (!profile || profile.claimedChristmas2026) return;
-    profile.claimedChristmas2026 = true;
-    profile.coins = (profile.coins || 0) + window.CHRISTMAS_GIFT_COINS;
+    if (!profile || profile.claimedNewYearWish2026) return;
+    profile.claimedNewYearWish2026 = true;
+    profile.coins = (profile.coins || 0) + window.NEW_YEAR_GIFT_COINS;
     saveAppStorage();
     playChime("perfect");
     launchConfetti(120);
-    spawnPetEffect("🎄", 4);
-    spawnPetEffect("🪙", 4);
+    spawnPetEffect("🎆", 4);
+    spawnPetEffect("✨", 3);
+    spawnPetEffect("🪙", 3);
     petRoomActiveTab = "xmas";
-    setTempPetMood("happy", `🎄 聖誕節快樂！收到 +${window.CHRISTMAS_GIFT_COINS} 金幣大禮囉，快逛聖誕小商店！🎅`, 2800);
+    setTempPetMood("happy", `🎆 新年新希望！收到 +${window.NEW_YEAR_GIFT_COINS} 金幣，快去看看台北 101 煙火背景！✨`, 2800);
     renderProfileHeaderUI();
 };
 
@@ -886,7 +1038,10 @@ window.buyOrSelectPetRoom = function(roomId) {
         playChime("perfect");
         launchConfetti(75);
         spawnPetEffect(room.emoji, 5);
-        setTempPetMood("happy", `搬進「${room.name}」啦！聖誕氣氛滿分！🎄✨`, 2200);
+        const roomMsg = room.id === "taipei-101"
+            ? "搬進「台北 101 煙火」夜景啦！新年新希望，跨年快樂！🎆✨"
+            : `搬進「${room.name}」啦！好有節慶氣氛喔！✨`;
+        setTempPetMood("happy", roomMsg, 2200);
         renderProfileHeaderUI();
         return;
     }
@@ -914,10 +1069,10 @@ window.renderPetRoom = function() {
     document.getElementById("pet-room-coins").textContent = profile.coins || 0;
     document.getElementById("pet-speech-bubble").textContent = getPetAutoSpeech(pet);
 
-    // Christmas 500-coin gift banner (once per kid!)
-    const giftBanner = document.getElementById("pet-xmas-gift-banner");
+    // New Year's Wish 200-coin gift banner (once per kid!)
+    const giftBanner = document.getElementById("pet-newyear-gift-banner");
     if (giftBanner) {
-        giftBanner.classList.toggle("hidden", Boolean(profile.claimedChristmas2026));
+        giftBanner.classList.toggle("hidden", Boolean(profile.claimedNewYearWish2026));
     }
 
     // Apply room backdrop theme
@@ -968,8 +1123,8 @@ window.renderPetRoom = function() {
         ? "py-2.5 px-3 rounded-xl text-xs sm:text-sm font-black bg-white text-brand-700 shadow-xs transition"
         : "py-2.5 px-3 rounded-xl text-xs sm:text-sm font-extrabold text-slate-600 hover:text-slate-900 transition";
     document.getElementById("btn-pet-tab-xmas").className = !isCare
-        ? "py-2.5 px-3 rounded-xl text-xs sm:text-sm font-black bg-gradient-to-r from-red-500 to-emerald-600 text-white shadow-xs transition"
-        : "py-2.5 px-3 rounded-xl text-xs sm:text-sm font-extrabold text-red-700 hover:text-red-800 transition";
+        ? "py-2.5 px-3 rounded-xl text-xs sm:text-sm font-black bg-gradient-to-r from-indigo-600 via-violet-600 to-amber-500 text-white shadow-xs transition"
+        : "py-2.5 px-3 rounded-xl text-xs sm:text-sm font-extrabold text-indigo-700 hover:text-indigo-900 transition";
 
     // Render compact 2-line/single-row snack buttons (no 3rd description line)
     const snacksEl = document.getElementById("pet-snacks-grid");
@@ -1030,35 +1185,38 @@ window.renderPetRoom = function() {
         }).join("");
     }
 
-    // Render compact Christmas Rooms Shop (no 3rd description line)
+    // Render compact Holiday Rooms Shop (2x2 single-row cards, Taipei 101 featured first!)
     const roomsEl = document.getElementById("pet-xmas-rooms-grid");
     if (roomsEl) {
         roomsEl.innerHTML = window.PET_ROOMS.map(room => {
             const owned = room.cost === 0 || pet.ownedItems.includes(room.id);
             const equipped = (pet.equippedRoom || "cozy") === room.id;
             const canAfford = (profile.coins || 0) >= room.cost;
+            const isFeaturedNewYear = room.id === "taipei-101";
             const badgeHtml = equipped
-                ? `<span class="px-2 py-0.5 rounded-full text-[10px] font-black bg-emerald-500 text-white">✅ 使用中</span>`
+                ? `<span class="px-2 py-0.5 rounded-full text-[10px] font-black bg-emerald-500 text-white shrink-0">✅ 使用中</span>`
                 : owned
-                    ? `<span class="px-2 py-0.5 rounded-full text-[10px] font-black bg-sky-100 text-sky-700">切換</span>`
-                    : `<span class="px-2 py-0.5 rounded-full text-[11px] font-black ${canAfford ? "bg-amber-400 text-slate-900" : "bg-slate-200 text-slate-500"}">🪙 ${room.cost}</span>`;
+                    ? `<span class="px-2 py-0.5 rounded-full text-[10px] font-black bg-sky-100 text-sky-700 shrink-0">切換</span>`
+                    : `<span class="px-2 py-0.5 rounded-full text-[11px] font-black shrink-0 ${canAfford ? "bg-amber-400 text-slate-900" : "bg-slate-200 text-slate-500"}">🪙 ${room.cost}</span>`;
 
             return `
                 <button type="button" onclick="buyOrSelectPetRoom('${room.id}')"
-                    class="px-2.5 py-2 rounded-2xl border-2 text-left transition flex flex-col justify-between gap-1 ${
+                    class="px-3 py-2 rounded-2xl border-2 text-left transition flex items-center justify-between gap-1.5 ${
                         equipped
                             ? "border-emerald-400 bg-emerald-50/80 shadow-xs"
                             : owned
                                 ? "border-sky-200 bg-white hover:bg-sky-50/60 active:scale-95"
                                 : canAfford
-                                    ? "border-amber-200 bg-amber-50/60 hover:bg-amber-100/80 active:scale-95"
+                                    ? (isFeaturedNewYear
+                                        ? "border-indigo-300 bg-indigo-50/75 hover:bg-indigo-100/80 active:scale-95"
+                                        : "border-amber-200 bg-amber-50/60 hover:bg-amber-100/80 active:scale-95")
                                     : "border-slate-200 bg-slate-50 opacity-60"
                     }">
-                    <div class="flex items-center justify-between w-full gap-1">
-                        <span class="text-lg">${room.emoji}</span>
-                        ${badgeHtml}
+                    <div class="flex items-center gap-1.5 min-w-0">
+                        <span class="text-xl shrink-0">${room.emoji}</span>
+                        <span class="font-black text-xs text-slate-800 truncate">${room.name}</span>
                     </div>
-                    <div class="font-black text-xs text-slate-800 truncate">${room.name}</div>
+                    ${badgeHtml}
                 </button>
             `;
         }).join("");
