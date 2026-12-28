@@ -4,7 +4,7 @@
 
 let phonicsData = null;
 let phonicsStoriesData = null;
-let phonicsView = "map"; // 'map' | 'stage' | 'blitz' | 'stories'
+let phonicsView = "map"; // 'map' | 'stage' | 'blitz' | 'stories' | 'mistakes' | 'mistakes-drill'
 let phonicsActiveStageId = null;
 let phonicsStageTab = "learn"; // 'learn' | 'listen' | 'decode' | 'story'
 let phonicsMagicFlipped = new Set();
@@ -26,7 +26,11 @@ let phonicsStoryState = {
 let phonicsQuiz = {
     mode: null, // 'listen' | 'decode' | 'blitz'
     stageId: null,
+    source: "stage", // 'stage' | 'blitz' | 'mistakes'
+    isRetry: false,
     questions: [],
+    missed: [],
+    graduatedWords: [],
     index: 0,
     correct: 0,
     combo: 0,
@@ -149,6 +153,91 @@ function awardPhonicsStarAndCoins(stageId, kind, level = 1, coinAmount = 15) {
     return earnedCoins;
 }
 
+// ==================== PHONICS MISTAKE NOTEBOOK HELPERS ====================
+const PHONICS_MISTAKE_GRADUATE_STREAK = 5;
+
+function phonicsMistakeKey(ruleId, word) {
+    return `${ruleId}::${String(word || "").toLowerCase()}`;
+}
+
+function getPhonicsMistakesMap() {
+    return userState.phonicsMistakes || (userState.phonicsMistakes = {});
+}
+
+function getResolvedPhonicsMistakes() {
+    if (!phonicsData) return [];
+    const map = getPhonicsMistakesMap();
+    const itemByKey = new Map();
+    for (const item of getAllRuleItems()) {
+        itemByKey.set(phonicsMistakeKey(item.ruleId, item.word), item);
+    }
+    const list = [];
+    for (const [key, entry] of Object.entries(map)) {
+        const item = itemByKey.get(key);
+        if (!item) continue;
+        list.push({
+            key,
+            item,
+            wrongCount: Number(entry?.wrongCount || 1),
+            streakRight: Number(entry?.streakRight || 0),
+            lastMissedAt: Number(entry?.lastMissedAt || 0)
+        });
+    }
+    list.sort((a, b) => (b.wrongCount - a.wrongCount) || (b.lastMissedAt - a.lastMissedAt));
+    return list;
+}
+
+function recordPhonicsMistake(item) {
+    if (!item) return;
+    const key = phonicsMistakeKey(item.ruleId, item.word);
+    const map = getPhonicsMistakesMap();
+    const prev = map[key];
+    map[key] = {
+        key,
+        stageId: item.stageId,
+        ruleId: item.ruleId,
+        word: item.word,
+        wrongCount: Number(prev?.wrongCount || 0) + 1,
+        streakRight: 0,
+        lastMissedAt: Date.now()
+    };
+    saveAppStorage();
+}
+
+function recordPhonicsCorrectForMistakes(item) {
+    if (!item) return null;
+    const key = phonicsMistakeKey(item.ruleId, item.word);
+    const map = getPhonicsMistakesMap();
+    const entry = map[key];
+    if (!entry) return null;
+
+    const nextStreak = Number(entry.streakRight || 0) + 1;
+    if (nextStreak >= PHONICS_MISTAKE_GRADUATE_STREAK) {
+        delete map[key];
+        saveAppStorage();
+        return { status: "graduated", streak: nextStreak };
+    }
+    entry.streakRight = nextStreak;
+    saveAppStorage();
+    return { status: "progress", streak: nextStreak };
+}
+
+function awardPhonicsBonusCoins(claimSuffix, coinAmount = 10) {
+    const claimKey = `${getTodayStr()}::phonics::${claimSuffix}`;
+    const claims = userState.dailyCoinClaims || (userState.dailyCoinClaims = {});
+    let earnedCoins = 0;
+    if (coinAmount > 0 && !claims[claimKey]?.claimed) {
+        claims[claimKey] = { claimed: true };
+        userState.coins = (userState.coins || 0) + coinAmount;
+        earnedCoins = coinAmount;
+    }
+    recordPracticeToday();
+    saveAppStorage();
+    renderProfileHeaderUI();
+    renderRewardsUI();
+    return earnedCoins;
+}
+
 // Clear, unhurried pronunciation tailored for Phonics Lab (short words won't get clipped!)
 window.phonicsSpeak = function(text, extraSlow = false) {
     if (!("speechSynthesis" in window)) {
@@ -257,6 +346,10 @@ function renderPhonicsLab() {
         renderPhonicsBlitzView(contentEl);
     } else if (phonicsView === "stories") {
         renderPhonicsStoryLibrary(contentEl);
+    } else if (phonicsView === "mistakes") {
+        renderPhonicsMistakesView(contentEl);
+    } else if (phonicsView === "mistakes-drill") {
+        renderActiveDrillUI(contentEl, null);
     }
 }
 
@@ -264,6 +357,7 @@ function renderPhonicsLab() {
 function renderPhonicsMap(container) {
     const { earned, max } = countAllPhonicsStars();
     const { done: storiesDone, total: storiesTotal } = countCompletedStoriesTotal();
+    const mistakeCount = getResolvedPhonicsMistakes().length;
     const kidName = getActiveProfileMeta().name;
 
     const colorMap = {
@@ -305,12 +399,12 @@ function renderPhonicsMap(container) {
             </button>
         </div>
 
-        <!-- Quick Feature Banners: Full-Range Blitz + Story Library -->
-        <div class="grid grid-cols-1 lg:grid-cols-2 gap-3.5">
+        <!-- Quick Feature Banners: Full-Range Blitz + Story Library + Mistake Notebook -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-3.5">
             <div class="rounded-3xl p-5 bg-gradient-to-r from-indigo-600 via-brand-600 to-sky-500 text-white shadow-md flex flex-col justify-between gap-4">
                 <div class="space-y-1">
                     <div class="inline-block px-2.5 py-0.5 rounded-full bg-white/20 text-amber-200 font-black text-xs">每日快刷 2 分鐘</div>
-                    <h2 class="text-lg sm:text-xl font-black">全範圍「陌生字快閃大亂鬥」</h2>
+                    <h2 class="text-lg sm:text-xl font-black">陌生字快閃大亂鬥</h2>
                     <p class="text-xs sm:text-sm text-indigo-100">從全部 8 階隨機抽 10 個字，練到看到沒背過的字也能快速抓出發音密碼。</p>
                 </div>
                 <button type="button" onclick="startPhonicsBlitz()"
@@ -323,11 +417,29 @@ function renderPhonicsMap(container) {
                 <div class="space-y-1">
                     <div class="inline-block px-2.5 py-0.5 rounded-full bg-white/20 text-emerald-100 font-black text-xs">已讀完 ${storiesDone} / ${storiesTotal} 篇</div>
                     <h2 class="text-lg sm:text-xl font-black">分級解碼短文閱讀書架</h2>
-                    <p class="text-xs sm:text-sm text-emerald-50">直接挑選 16 篇自然發音短文，每個字都能點讀，還有發音上色與 2 題小理解。</p>
+                    <p class="text-xs sm:text-sm text-emerald-50">挑選 16 篇自然發音短文，每個字都能點讀，還有發音上色與 2 題小理解。</p>
                 </div>
                 <button type="button" onclick="openPhonicsStoryLibrary()"
                     class="w-full sm:w-auto self-start px-5 py-3 rounded-2xl bg-white hover:bg-emerald-50 active:scale-95 text-emerald-900 font-black text-sm shadow-sm transition">
                     打開短文書架 →
+                </button>
+            </div>
+
+            <div class="rounded-3xl p-5 ${mistakeCount > 0 ? "bg-gradient-to-r from-rose-500 via-pink-600 to-amber-500 text-white shadow-md" : "bg-white border-2 border-slate-200/90 text-slate-800 shadow-xs"} flex flex-col justify-between gap-4">
+                <div class="space-y-1">
+                    <div class="inline-block px-2.5 py-0.5 rounded-full ${mistakeCount > 0 ? "bg-white/20 text-amber-100" : "bg-emerald-50 text-emerald-700"} font-black text-xs">
+                        ${mistakeCount > 0 ? `目前待加強 ${mistakeCount} 題` : "目前 0 題錯題"}
+                    </div>
+                    <h2 class="text-lg sm:text-xl font-black">我的發音錯題本</h2>
+                    <p class="text-xs sm:text-sm ${mistakeCount > 0 ? "text-rose-50" : "text-slate-500"}">
+                        ${mistakeCount > 0
+                            ? `自動收集常錯的發音字，專攻聽音與看字特訓，連對 ${PHONICS_MISTAKE_GRADUATE_STREAK} 次自動畢業！`
+                            : "做特訓時答錯的字會自動收進這裡，方便隨時回來反覆複習。"}
+                    </p>
+                </div>
+                <button type="button" onclick="openPhonicsMistakes()"
+                    class="w-full sm:w-auto self-start px-5 py-3 rounded-2xl ${mistakeCount > 0 ? "bg-white hover:bg-rose-50 text-rose-700 shadow-sm" : "bg-slate-100 hover:bg-slate-200 text-slate-700"} active:scale-95 font-black text-sm transition">
+                    ${mistakeCount > 0 ? `特訓這 ${mistakeCount} 題 →` : "查看錯題本 →"}
                 </button>
             </div>
         </div>
@@ -650,32 +762,14 @@ function getAllRuleItems() {
     return items;
 }
 
-function buildListenQuestions(stage) {
-    const stageItems = [];
-    for (const rule of stage.rules) {
-        for (const ex of rule.examples) {
-            stageItems.push({
-                stageId: stage.id,
-                ruleId: rule.id,
-                pattern: rule.pattern,
-                soundHint: rule.soundHint,
-                tip: rule.tip,
-                word: ex.word,
-                zh: ex.zh,
-                markup: ex.markup,
-                blank: ex.blank || ex.word,
-                chunkAnswer: ex.answer || rule.pattern
-            });
-        }
-    }
+function buildListenQuestionsFromItems(pickedItems) {
+    const allItems = getAllRuleItems();
+    const globalChunkPool = [...new Set(allItems.map(x => x.chunkAnswer))];
 
-    const stageChunkPool = [...new Set(stageItems.map(x => x.chunkAnswer))];
-    const globalChunkPool = [...new Set(getAllRuleItems().map(x => x.chunkAnswer))];
-    const picked = shuffleArray(stageItems).slice(0, 10);
-
-    return picked.map(item => {
+    return pickedItems.map(item => {
+        const sameStageChunks = [...new Set(allItems.filter(x => x.stageId === item.stageId).map(x => x.chunkAnswer))];
         const distractors = [];
-        for (const c of shuffleArray(stageChunkPool)) {
+        for (const c of shuffleArray(sameStageChunks)) {
             if (distractors.length >= 4) break;
             if (c !== item.chunkAnswer && !distractors.includes(c)) distractors.push(c);
         }
@@ -691,19 +785,21 @@ function buildListenQuestions(stage) {
     });
 }
 
-function buildDecodeQuestions(stageOrNull) {
-    const allItems = getAllRuleItems();
-    const pool = stageOrNull ? allItems.filter(x => x.stageId === stageOrNull.id) : allItems;
+function buildListenQuestions(stage) {
+    const stageItems = getAllRuleItems().filter(x => x.stageId === stage.id);
+    const picked = shuffleArray(stageItems).slice(0, 10);
+    return buildListenQuestionsFromItems(picked);
+}
 
-    // Collect distinct rule choices (exact 4 choices in a clean 2x2 grid)
-    const stageRules = stageOrNull ? stageOrNull.rules : phonicsData.stages.flatMap(s => s.rules);
+function buildDecodeQuestionsFromItems(pickedItems, preferSameStage = true) {
     const allRules = phonicsData.stages.flatMap(s => s.rules);
-    const picked = shuffleArray(pool).slice(0, 10);
 
-    return picked.map(item => {
+    return pickedItems.map(item => {
         const correctRule = allRules.find(r => r.id === item.ruleId);
+        const stageObj = preferSameStage ? getStageById(item.stageId) : null;
+        const primaryRules = stageObj ? stageObj.rules : allRules;
         const distractors = [];
-        for (const r of shuffleArray(stageRules)) {
+        for (const r of shuffleArray(primaryRules)) {
             if (distractors.length >= 3) break;
             if (r.id !== item.ruleId && r.pattern !== correctRule.pattern && !distractors.some(d => d.id === r.id)) {
                 distractors.push(r);
@@ -728,6 +824,13 @@ function buildDecodeQuestions(stageOrNull) {
     });
 }
 
+function buildDecodeQuestions(stageOrNull) {
+    const allItems = getAllRuleItems();
+    const pool = stageOrNull ? allItems.filter(x => x.stageId === stageOrNull.id) : allItems;
+    const picked = shuffleArray(pool).slice(0, 10);
+    return buildDecodeQuestionsFromItems(picked, Boolean(stageOrNull));
+}
+
 function startStageDrill(stageId, mode) {
     clearPhonicsTimer();
     const stage = getStageById(stageId);
@@ -737,7 +840,11 @@ function startStageDrill(stageId, mode) {
     phonicsQuiz = {
         mode,
         stageId,
+        source: "stage",
+        isRetry: false,
         questions,
+        missed: [],
+        graduatedWords: [],
         index: 0,
         correct: 0,
         combo: 0,
@@ -761,7 +868,11 @@ window.startPhonicsBlitz = function() {
     phonicsQuiz = {
         mode: "blitz",
         stageId: "blitz",
+        source: "blitz",
+        isRetry: false,
         questions,
+        missed: [],
+        graduatedWords: [],
         index: 0,
         correct: 0,
         combo: 0,
@@ -774,6 +885,190 @@ window.startPhonicsBlitz = function() {
     window.scrollTo({ top: 0, behavior: "smooth" });
 };
 
+window.retryPhonicsMissed = function() {
+    const missedItems = phonicsQuiz.missed || [];
+    if (missedItems.length === 0) return;
+    clearPhonicsTimer();
+
+    const mode = phonicsQuiz.mode;
+    const source = phonicsQuiz.source;
+    const stageId = phonicsQuiz.stageId;
+    const rebuilt = mode === "listen"
+        ? buildListenQuestionsFromItems(shuffleArray(missedItems))
+        : buildDecodeQuestionsFromItems(shuffleArray(missedItems), source !== "blitz");
+
+    phonicsQuiz = {
+        mode,
+        stageId,
+        source,
+        isRetry: true,
+        questions: rebuilt,
+        missed: [],
+        graduatedWords: [],
+        index: 0,
+        correct: 0,
+        combo: 0,
+        maxCombo: 0,
+        answered: false,
+        autoTimer: null
+    };
+    renderPhonicsLab();
+    window.scrollTo({ top: 0, behavior: "smooth" });
+    if (mode === "listen" && rebuilt[0]) {
+        setTimeout(() => phonicsSpeak(rebuilt[0].word, false), 220);
+    }
+};
+
+window.openPhonicsMistakes = function() {
+    clearPhonicsTimer();
+    phonicsView = "mistakes";
+    renderPhonicsLab();
+    window.scrollTo({ top: 0, behavior: "smooth" });
+};
+
+window.removePhonicsMistake = function(key) {
+    const map = getPhonicsMistakesMap();
+    if (map[key]) {
+        delete map[key];
+        saveAppStorage();
+        showToast("已將這個字從發音錯題本移出！");
+        renderPhonicsLab();
+    }
+};
+
+window.startPhonicsMistakesDrill = function(mode = "decode") {
+    const entries = getResolvedPhonicsMistakes();
+    if (entries.length === 0) {
+        showToast("目前發音錯題本已經清空囉！");
+        return;
+    }
+    clearPhonicsTimer();
+    const pickedItems = shuffleArray(entries.slice(0, 10).map(e => e.item));
+    const questions = mode === "listen"
+        ? buildListenQuestionsFromItems(pickedItems)
+        : buildDecodeQuestionsFromItems(pickedItems, true);
+
+    phonicsQuiz = {
+        mode,
+        stageId: "mistakes",
+        source: "mistakes",
+        isRetry: false,
+        questions,
+        missed: [],
+        graduatedWords: [],
+        index: 0,
+        correct: 0,
+        combo: 0,
+        maxCombo: 0,
+        answered: false,
+        autoTimer: null
+    };
+    phonicsView = "mistakes-drill";
+    renderPhonicsLab();
+    window.scrollTo({ top: 0, behavior: "smooth" });
+    if (mode === "listen" && questions[0]) {
+        setTimeout(() => phonicsSpeak(questions[0].word, false), 220);
+    }
+};
+
+function renderPhonicsMistakesView(container) {
+    const list = getResolvedPhonicsMistakes();
+    const kidName = getActiveProfileMeta().name;
+
+    container.innerHTML = `
+        <div class="bg-white rounded-3xl p-4 sm:p-5 border border-slate-200/80 shadow-xs flex flex-wrap items-center justify-between gap-3">
+            <div class="flex items-center gap-2.5">
+                <button type="button" onclick="backToPhonicsMap()"
+                    class="px-3 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-extrabold text-xs sm:text-sm transition">
+                    ← 關卡地圖
+                </button>
+                <div>
+                    <h2 class="text-lg sm:text-xl font-black text-slate-800">${escapeHtml(kidName)} 的發音錯題本</h2>
+                    <p class="text-xs font-bold text-slate-500">待加強 ${list.length} 題 · 在特訓中連續答對 ${PHONICS_MISTAKE_GRADUATE_STREAK} 次就會自動畢業移出</p>
+                </div>
+            </div>
+        </div>
+
+        ${list.length === 0
+            ? `
+                <div class="bg-white rounded-3xl p-8 sm:p-10 border border-slate-200/80 shadow-xs text-center space-y-4 max-w-xl mx-auto">
+                    <div class="inline-block px-3 py-1 rounded-full bg-emerald-50 text-emerald-700 font-black text-xs">錯題已全部清空</div>
+                    <h3 class="text-xl font-black text-slate-800">目前沒有需要加強的發音錯題！</h3>
+                    <p class="text-sm text-slate-500 leading-relaxed">之後做「聽音抓積木」、「看字抓規則」或「大亂鬥」時，答錯的字都會自動收進這裡，方便隨時回來反覆練習。</p>
+                    <button type="button" onclick="backToPhonicsMap()"
+                        class="px-6 py-3 rounded-2xl bg-brand-600 hover:bg-brand-700 text-white font-black text-sm shadow-sm transition">
+                        回到發音關卡地圖 →
+                    </button>
+                </div>
+              `
+            : `
+                <!-- Drill Launcher Card -->
+                <div class="rounded-3xl p-5 bg-gradient-to-r from-rose-500 via-pink-600 to-amber-500 text-white shadow-md flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+                    <div class="space-y-1">
+                        <div class="inline-block px-2.5 py-0.5 rounded-full bg-white/20 text-amber-100 font-black text-xs">專攻弱點 · 每日完成一輪領 +10 🪙</div>
+                        <h3 class="text-lg sm:text-xl font-black">開始錯題特訓（最多抽 ${Math.min(10, list.length)} 題）</h3>
+                        <p class="text-xs sm:text-sm text-rose-50">先點下方卡片聽發音複習，再選一種模式把這些字連對 ${PHONICS_MISTAKE_GRADUATE_STREAK} 次收服畢業！</p>
+                    </div>
+                    <div class="flex flex-wrap gap-2 w-full sm:w-auto">
+                        <button type="button" onclick="startPhonicsMistakesDrill('listen')"
+                            class="flex-1 sm:flex-none px-4 py-3 rounded-2xl bg-white hover:bg-sky-50 active:scale-95 text-sky-800 font-black text-sm shadow transition">
+                            🔊 錯題聽音特訓
+                        </button>
+                        <button type="button" onclick="startPhonicsMistakesDrill('decode')"
+                            class="flex-1 sm:flex-none px-4 py-3 rounded-2xl bg-amber-300 hover:bg-amber-200 active:scale-95 text-slate-900 font-black text-sm shadow transition">
+                            錯題看字抓規則 →
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Missed Words Review Grid -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3.5">
+                    ${list.map(entry => {
+                        const { item, wrongCount, streakRight, key } = entry;
+                        const stageObj = getStageById(item.stageId);
+                        const lvLabel = stageObj ? `Lv.${stageObj.level}` : "";
+                        return `
+                            <div class="bg-white rounded-3xl p-4 border-2 border-slate-200/80 hover:border-rose-200 shadow-2xs flex flex-col justify-between gap-3 transition">
+                                <div class="space-y-2">
+                                    <div class="flex items-center justify-between gap-2">
+                                        <div class="flex items-center gap-1.5 min-w-0">
+                                            ${lvLabel ? `<span class="px-2 py-0.5 rounded-lg bg-slate-800 text-white font-black text-[11px] shrink-0">${lvLabel}</span>` : ""}
+                                            <span class="px-2 py-0.5 rounded-lg bg-indigo-50 text-brand-700 font-black text-xs truncate">${escapeHtml(item.pattern)}</span>
+                                        </div>
+                                        <div class="flex items-center gap-1 shrink-0">
+                                            <span class="px-2 py-0.5 rounded-full bg-rose-50 text-rose-600 font-black text-[11px]">錯 ${wrongCount} 次</span>
+                                            <span class="px-2 py-0.5 rounded-full ${streakRight >= 1 ? "bg-emerald-50 text-emerald-700" : "bg-slate-100 text-slate-500"} font-black text-[11px]">
+                                                畢業 ${streakRight}/${PHONICS_MISTAKE_GRADUATE_STREAK}
+                                            </span>
+                                        </div>
+                                    </div>
+
+                                    <button type="button" onclick="phonicsSpeak('${escapeJs(item.word)}', false)"
+                                        class="w-full py-2.5 px-3 rounded-2xl bg-slate-50 hover:bg-indigo-50/70 border border-slate-200/80 text-center transition space-y-1">
+                                        <div class="leading-tight">${window.renderPhonicsMarkup(item.markup, false)}</div>
+                                        <div class="text-xs font-bold text-slate-500">🔊 ${escapeHtml(item.zh)} · ${escapeHtml(item.soundHint)}</div>
+                                    </button>
+                                </div>
+
+                                <div class="flex items-center justify-between gap-2 pt-1 border-t border-slate-100">
+                                    <button type="button" onclick="phonicsSpeak('${escapeJs(item.word)}', true)"
+                                        class="px-2.5 py-1 rounded-xl bg-sky-50 hover:bg-sky-100 text-sky-700 font-extrabold text-xs transition">
+                                        更慢聽一次
+                                    </button>
+                                    <button type="button" onclick="removePhonicsMistake('${escapeJs(key)}')"
+                                        class="px-2.5 py-1 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-500 hover:text-slate-700 font-bold text-xs transition">
+                                        已會移出
+                                    </button>
+                                </div>
+                            </div>
+                        `;
+                    }).join("")}
+                </div>
+              `
+        }
+    `;
+}
+
 function renderPhonicsBlitzView(container) {
     renderActiveDrillUI(container, null);
 }
@@ -781,73 +1076,162 @@ function renderPhonicsBlitzView(container) {
 // ==================== ACTIVE QUICK-TAP DRILL UI ====================
 function renderActiveDrillUI(container, stageOrNull) {
     const q = phonicsQuiz;
-    const isBlitz = q.mode === "blitz";
+    const isBlitz = q.source === "blitz" || q.mode === "blitz";
+    const isMistakesDrill = q.source === "mistakes";
     const isListen = q.mode === "listen";
     const total = q.questions.length;
 
-    const topBar = isBlitz
+    const topBar = isMistakesDrill
         ? `
             <div class="bg-white rounded-3xl p-4 sm:p-5 border border-slate-200/80 shadow-xs flex flex-wrap items-center justify-between gap-2">
                 <div class="flex items-center gap-2.5">
-                    <button type="button" onclick="backToPhonicsMap()"
+                    <button type="button" onclick="openPhonicsMistakes()"
                         class="px-3 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-extrabold text-xs sm:text-sm transition">
-                        ← 關卡地圖
+                        ← 回到錯題本
                     </button>
-                    <h2 class="text-lg sm:text-xl font-black text-slate-800">全範圍「陌生字快閃大亂鬥」</h2>
+                    <h2 class="text-lg sm:text-xl font-black text-slate-800">
+                        發音錯題特訓（${isListen ? "聽音抓積木" : "看字抓規則"}）
+                    </h2>
                 </div>
-                <button type="button" onclick="startPhonicsBlitz()"
-                    class="px-3.5 py-2 rounded-xl bg-indigo-50 hover:bg-indigo-100 text-brand-700 font-extrabold text-xs transition">
-                    重新抽 10 題
-                </button>
+                <span class="px-3 py-1 rounded-full bg-rose-50 text-rose-700 font-black text-xs">
+                    ${q.isRetry ? "本輪錯題再挑戰" : `連對 ${PHONICS_MISTAKE_GRADUATE_STREAK} 次自動畢業`}
+                </span>
             </div>
           `
-        : renderStageHeaderBar(stageOrNull);
+        : isBlitz
+            ? `
+                <div class="bg-white rounded-3xl p-4 sm:p-5 border border-slate-200/80 shadow-xs flex flex-wrap items-center justify-between gap-2">
+                    <div class="flex items-center gap-2.5">
+                        <button type="button" onclick="backToPhonicsMap()"
+                            class="px-3 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-extrabold text-xs sm:text-sm transition">
+                            ← 關卡地圖
+                        </button>
+                        <h2 class="text-lg sm:text-xl font-black text-slate-800">
+                            ${q.isRetry ? "大亂鬥・錯題重練" : "全範圍「陌生字快閃大亂鬥」"}
+                        </h2>
+                    </div>
+                    <button type="button" onclick="startPhonicsBlitz()"
+                        class="px-3.5 py-2 rounded-xl bg-indigo-50 hover:bg-indigo-100 text-brand-700 font-extrabold text-xs transition">
+                        重新抽 10 題
+                    </button>
+                </div>
+              `
+            : renderStageHeaderBar(stageOrNull);
 
     // Completed summary screen!
     if (q.index >= total) {
         const pct = Math.round((q.correct / Math.max(1, total)) * 100);
         const passed = pct >= 80;
         const perfect = q.correct === total;
-        const coinBase = isBlitz ? (perfect ? 30 : passed ? 25 : 10) : (perfect ? 25 : passed ? 15 : 5);
         const earnedCoins = q.coinsAwarded ?? 0;
+        const missedList = q.missed || [];
+        const graduatedList = q.graduatedWords || [];
+        const remainingMistakes = getResolvedPhonicsMistakes().length;
+
+        const badgeTitle = q.isRetry
+            ? (perfect ? "⭐ 錯題全部收服成功" : "再練一次就全部記熟囉")
+            : isMistakesDrill
+                ? (perfect ? "⭐ 錯題特訓滿分過關" : "弱點越來越熟練囉")
+                : (perfect ? "🌟 滿分金星達成" : passed ? "⭐ 特訓達標過關" : "反應越來越快囉");
 
         container.innerHTML = `
             ${topBar}
-            <div class="bg-white rounded-[2rem] p-6 sm:p-8 border-2 ${passed ? "border-emerald-300" : "border-amber-300"} shadow-md text-center space-y-5 max-w-xl mx-auto">
+            <div class="bg-white rounded-[2rem] p-6 sm:p-8 border-2 ${passed ? "border-emerald-300" : "border-amber-300"} shadow-md text-center space-y-5 max-w-2xl mx-auto">
                 <div class="space-y-1">
                     <div class="text-xs font-black uppercase tracking-wider ${passed ? "text-emerald-600" : "text-amber-600"}">
-                        ${perfect ? "🌟 滿分金星達成" : passed ? "⭐ 特訓達標過關" : "反應越來越快囉"}
+                        ${badgeTitle}
                     </div>
                     <h3 class="text-2xl sm:text-3xl font-black text-slate-800">答對 ${q.correct} / ${total} 題（${pct} 分）</h3>
                     <p class="text-sm font-bold text-slate-500">最高連擊：${q.maxCombo} Combo</p>
                 </div>
 
+                ${graduatedList.length > 0
+                    ? `<div class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-800 font-black text-xs sm:text-sm">
+                           本次有 ${graduatedList.length} 個字連續答對 ${PHONICS_MISTAKE_GRADUATE_STREAK} 次，從錯題本畢業（${escapeHtml(graduatedList.join("、"))}）！
+                       </div>`
+                    : ""
+                }
+
                 ${earnedCoins > 0
                     ? `<div class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-amber-100 border border-amber-300 text-amber-900 font-black text-sm">
                            🪙 獲得 +${earnedCoins} 金幣
                        </div>`
-                    : `<div class="text-xs font-bold text-slate-400">今天這一關的金幣已經領過囉，挑戰其他關卡可再賺金幣。</div>`
+                    : `<div class="text-xs font-bold text-slate-400">
+                           ${q.isRetry && !perfect
+                               ? "把剩下答錯的字全部重練寫對，可補領一次 +10 🪙 鼓勵金幣喔！"
+                               : "今天這一關的金幣已經領過囉，挑戰其他關卡可再賺金幣。"}
+                       </div>`
+                }
+
+                ${missedList.length > 0
+                    ? `
+                        <div class="text-left rounded-2xl bg-rose-50/70 border border-rose-200 p-4 space-y-3">
+                            <div class="flex flex-wrap items-center justify-between gap-2">
+                                <span class="text-xs sm:text-sm font-black text-rose-800">本輪錯題回顧（共 ${missedList.length} 題，已自動收進錯題本）</span>
+                                <span class="text-[11px] font-bold text-rose-600">點單字可慢速再聽一次</span>
+                            </div>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                                ${missedList.map(item => `
+                                    <button type="button" onclick="phonicsSpeak('${escapeJs(item.word)}', false)"
+                                        class="px-3.5 py-2.5 rounded-2xl bg-white hover:bg-rose-50 border border-rose-200/80 text-left flex items-center justify-between gap-2 transition">
+                                        <div class="min-w-0">
+                                            <div class="leading-tight">${window.renderPhonicsMarkup(item.markup, false)}</div>
+                                            <div class="text-xs font-bold text-slate-500 mt-0.5 truncate">
+                                                ${escapeHtml(item.pattern)}（${escapeHtml(item.soundHint)}）· ${escapeHtml(item.zh)}
+                                            </div>
+                                        </div>
+                                        <span class="px-2.5 py-1.5 rounded-xl bg-sky-50 text-sky-700 font-extrabold text-xs shrink-0">🔊</span>
+                                    </button>
+                                `).join("")}
+                            </div>
+                        </div>
+                      `
+                    : ""
                 }
 
                 <div class="flex flex-wrap justify-center gap-2.5 pt-1">
-                    <button type="button" onclick="${isBlitz ? "startPhonicsBlitz()" : `switchPhonicsStageTab('${q.mode}')`}"
-                        class="px-5 py-3 rounded-2xl bg-slate-100 hover:bg-slate-200 text-slate-800 font-extrabold text-sm transition">
-                        再玩一輪
-                    </button>
-                    ${isListen && stageOrNull
-                        ? `<button type="button" onclick="switchPhonicsStageTab('decode')"
-                               class="px-5 py-3 rounded-2xl bg-brand-600 hover:bg-brand-700 text-white font-extrabold text-sm shadow transition">
-                               挑戰「看字抓規則」 →
+                    ${missedList.length > 0
+                        ? `<button type="button" onclick="retryPhonicsMissed()"
+                               class="px-5 py-3 rounded-2xl bg-rose-600 hover:bg-rose-700 active:scale-95 text-white font-black text-sm shadow transition">
+                               只重練這 ${missedList.length} 題錯題 →
                            </button>`
-                        : (!isBlitz && stageOrNull
-                            ? `<button type="button" onclick="switchPhonicsStageTab('story')"
-                                   class="px-5 py-3 rounded-2xl bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold text-sm shadow transition">
-                                   挑戰「短文朗讀」 →
-                               </button>`
-                            : `<button type="button" onclick="backToPhonicsMap()"
-                                   class="px-5 py-3 rounded-2xl bg-brand-600 hover:bg-brand-700 text-white font-extrabold text-sm shadow transition">
-                                   回到關卡地圖 →
-                               </button>`)
+                        : ""
+                    }
+                    ${isMistakesDrill
+                        ? `
+                            <button type="button" onclick="openPhonicsMistakes()"
+                                class="px-5 py-3 rounded-2xl bg-brand-600 hover:bg-brand-700 text-white font-extrabold text-sm shadow transition">
+                                回到錯題本（剩 ${remainingMistakes} 題）
+                            </button>
+                            ${remainingMistakes > 0
+                                ? `<button type="button" onclick="startPhonicsMistakesDrill('${q.mode}')"
+                                       class="px-5 py-3 rounded-2xl bg-slate-100 hover:bg-slate-200 text-slate-800 font-extrabold text-sm transition">
+                                       再練一輪錯題
+                                   </button>`
+                                : ""
+                            }
+                          `
+                        : `
+                            <button type="button" onclick="${isBlitz ? "startPhonicsBlitz()" : `switchPhonicsStageTab('${q.mode}')`}"
+                                class="px-5 py-3 rounded-2xl bg-slate-100 hover:bg-slate-200 text-slate-800 font-extrabold text-sm transition">
+                                再玩一輪
+                            </button>
+                            ${isListen && stageOrNull
+                                ? `<button type="button" onclick="switchPhonicsStageTab('decode')"
+                                       class="px-5 py-3 rounded-2xl bg-brand-600 hover:bg-brand-700 text-white font-extrabold text-sm shadow transition">
+                                       挑戰「看字抓規則」 →
+                                   </button>`
+                                : (!isBlitz && stageOrNull
+                                    ? `<button type="button" onclick="switchPhonicsStageTab('story')"
+                                           class="px-5 py-3 rounded-2xl bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold text-sm shadow transition">
+                                           挑戰「短文朗讀」 →
+                                       </button>`
+                                    : `<button type="button" onclick="backToPhonicsMap()"
+                                           class="px-5 py-3 rounded-2xl bg-brand-600 hover:bg-brand-700 text-white font-extrabold text-sm shadow transition">
+                                           回到關卡地圖 →
+                                       </button>`)
+                            }
+                          `
                     }
                     <button type="button" onclick="openPetRoom()"
                         class="px-5 py-3 rounded-2xl bg-amber-400 hover:bg-amber-300 text-slate-900 font-extrabold text-sm shadow transition">
@@ -870,7 +1254,8 @@ function renderActiveDrillUI(container, stageOrNull) {
             <div class="flex items-center justify-between gap-3">
                 <div class="flex items-center gap-2">
                     <span class="px-3 py-1 rounded-full bg-slate-100 text-slate-700 font-black text-xs">第 ${q.index + 1} / ${total} 題</span>
-                    ${isBlitz ? `<span class="px-2.5 py-1 rounded-full bg-indigo-50 text-indigo-700 font-extrabold text-xs">${escapeHtml(curr.stageTitle)}</span>` : ""}
+                    ${q.isRetry ? `<span class="px-2.5 py-1 rounded-full bg-rose-50 text-rose-700 font-extrabold text-xs">錯題重練</span>` : ""}
+                    ${(isBlitz || isMistakesDrill) ? `<span class="px-2.5 py-1 rounded-full bg-indigo-50 text-indigo-700 font-extrabold text-xs">${escapeHtml(curr.stageTitle)}</span>` : ""}
                 </div>
                 <div class="flex items-center gap-2">
                     ${q.combo >= 2
@@ -993,18 +1378,32 @@ window.answerPhonicsQuestion = function(selectedKey, btnIdx) {
         phonicsQuiz.correct++;
         phonicsQuiz.combo++;
         if (phonicsQuiz.combo > phonicsQuiz.maxCombo) phonicsQuiz.maxCombo = phonicsQuiz.combo;
+        const mistakeStatus = recordPhonicsCorrectForMistakes(curr);
+        if (mistakeStatus?.status === "graduated" && !phonicsQuiz.graduatedWords.includes(curr.word)) {
+            phonicsQuiz.graduatedWords.push(curr.word);
+        }
         playChime("pop");
         fbBox.className = "rounded-2xl p-4 bg-emerald-50 border border-emerald-200 flex flex-col sm:flex-row items-center justify-between gap-3";
         fbText.className = "text-sm font-extrabold text-emerald-800";
-        fbText.textContent = `答對了！${curr.word}（${curr.zh}）`;
+        const extraNote = mistakeStatus?.status === "graduated"
+            ? ` · 連續答對 ${PHONICS_MISTAKE_GRADUATE_STREAK} 次，從錯題本畢業！`
+            : mistakeStatus?.status === "progress"
+                ? ` · 錯題本進度 ${mistakeStatus.streak}/${PHONICS_MISTAKE_GRADUATE_STREAK}（再連對 ${PHONICS_MISTAKE_GRADUATE_STREAK - mistakeStatus.streak} 次畢業）`
+                : "";
+        fbText.textContent = `答對了！${curr.word}（${curr.zh}）${extraNote}`;
         // Smooth auto-advance so reflex training feels snappy!
         const delayMs = phonicsQuiz.mode === "listen" ? 950 : 1550;
         phonicsQuiz.autoTimer = setTimeout(() => nextPhonicsQuestion(), delayMs);
     } else {
         phonicsQuiz.combo = 0;
+        recordPhonicsMistake(curr);
+        const key = phonicsMistakeKey(curr.ruleId, curr.word);
+        if (!phonicsQuiz.missed.some(m => phonicsMistakeKey(m.ruleId, m.word) === key)) {
+            phonicsQuiz.missed.push(curr);
+        }
         fbBox.className = "rounded-2xl p-4 bg-rose-50 border border-rose-200 flex flex-col sm:flex-row items-center justify-between gap-3";
         fbText.className = "text-sm font-extrabold text-rose-700";
-        fbText.textContent = `記住這個密碼：${curr.pattern}（${curr.soundHint}）· ${curr.word}（${curr.zh}）`;
+        fbText.textContent = `記住這個密碼：${curr.pattern}（${curr.soundHint}）· ${curr.word}（${curr.zh}）— 已加入發音錯題本`;
     }
 };
 
@@ -1019,14 +1418,24 @@ window.nextPhonicsQuestion = function() {
         const pct = Math.round((phonicsQuiz.correct / total) * 100);
         const perfect = phonicsQuiz.correct === total;
         const passed = pct >= 80;
-        const isBlitz = phonicsQuiz.mode === "blitz";
-        const kind = isBlitz ? "blitz" : phonicsQuiz.mode;
-        const coinReward = isBlitz
-            ? (perfect ? 30 : passed ? 25 : 10)
-            : (perfect ? 25 : passed ? 15 : 5);
-        const level = perfect ? 2 : passed ? 1 : 0;
+        const isBlitz = phonicsQuiz.source === "blitz" || phonicsQuiz.mode === "blitz";
+        const isMistakesDrill = phonicsQuiz.source === "mistakes";
 
-        phonicsQuiz.coinsAwarded = awardPhonicsStarAndCoins(phonicsQuiz.stageId, kind, level, coinReward);
+        if (isMistakesDrill) {
+            phonicsQuiz.coinsAwarded = passed ? awardPhonicsBonusCoins("mistakes::drill", 10) : 0;
+        } else if (phonicsQuiz.isRetry) {
+            phonicsQuiz.coinsAwarded = perfect
+                ? awardPhonicsBonusCoins(`${phonicsQuiz.stageId}::${phonicsQuiz.mode}::retry`, 10)
+                : 0;
+        } else {
+            const kind = isBlitz ? "blitz" : phonicsQuiz.mode;
+            const coinReward = isBlitz
+                ? (perfect ? 30 : passed ? 25 : 10)
+                : (perfect ? 25 : passed ? 15 : 5);
+            const level = perfect ? 2 : passed ? 1 : 0;
+            phonicsQuiz.coinsAwarded = awardPhonicsStarAndCoins(phonicsQuiz.stageId, kind, level, coinReward);
+        }
+
         if (perfect) {
             playChime("perfect");
             launchConfetti(100);

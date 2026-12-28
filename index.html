@@ -1130,6 +1130,7 @@
                 dailyCoinClaims: {}, // `${YYYY-MM-DD}::${bookId}::${unitId}::${stage}` -> { claimed: bool, retryClaimed: bool }
                 progress: {},
                 phonicsProgress: {},
+                phonicsMistakes: {},
                 pet: null
             };
         }
@@ -1197,6 +1198,7 @@
                             ...(parsed.profiles?.[p.id] || {}),
                             progress: parsed.profiles?.[p.id]?.progress || {},
                             phonicsProgress: parsed.profiles?.[p.id]?.phonicsProgress || {},
+                            phonicsMistakes: parsed.profiles?.[p.id]?.phonicsMistakes || {},
                             dailyCoinClaims: parsed.profiles?.[p.id]?.dailyCoinClaims || {}
                         };
                     });
@@ -1463,6 +1465,7 @@
                         ...(parsed.profiles[p.id] || {}),
                         progress: parsed.profiles[p.id]?.progress || {},
                         phonicsProgress: parsed.profiles[p.id]?.phonicsProgress || {},
+                        phonicsMistakes: parsed.profiles[p.id]?.phonicsMistakes || {},
                         dailyCoinClaims: parsed.profiles[p.id]?.dailyCoinClaims || {}
                     };
                 });
