@@ -1,0 +1,93 @@
+{
+  "id": "s1-17",
+  "badge": "1-17",
+  "title": "課程、學科與等級 1",
+  "bookId": "ket-a2",
+  "sectionId": "s1-school",
+  "words": [
+    {
+      "word": "advanced",
+      "pos": "adj.",
+      "enDef": "At a high, challenging level for learners who already know a lot.",
+      "zh": "進階的；高級的",
+      "sentence": "After two years of practice, she joined the advanced swimming class."
+    },
+    {
+      "word": "art",
+      "pos": "n.",
+      "enDef": "A creative school subject where you draw, paint, and make crafts.",
+      "zh": "美術；藝術",
+      "sentence": "We painted watercolor mountains in art class today."
+    },
+    {
+      "word": "beginner",
+      "pos": "n.",
+      "enDef": "A person who has just started learning a new skill or hobby.",
+      "zh": "初學者；新手",
+      "sentence": "This easy piano book is perfect for a beginner."
+    },
+    {
+      "word": "biology",
+      "pos": "n.",
+      "enDef": "The school science subject that studies plants, animals, and living things.",
+      "zh": "生物學",
+      "sentence": "We looked at green plant cells in biology class."
+    },
+    {
+      "word": "blackboard",
+      "pos": "n.",
+      "enDef": "A large dark board at the front of a classroom for writing with chalk.",
+      "zh": "黑板",
+      "sentence": "The teacher wrote five new words on the blackboard."
+    },
+    {
+      "word": "board",
+      "pos": "n.",
+      "enDef": "A large flat wall panel in class that teachers write notes on.",
+      "zh": "白板／黑板；板子",
+      "sentence": "Please copy the homework dates from the board."
+    },
+    {
+      "word": "chemistry",
+      "pos": "n.",
+      "enDef": "The science subject that studies what substances are made of and how they mix.",
+      "zh": "化學",
+      "sentence": "Mixing baking soda and vinegar is a fun chemistry experiment."
+    },
+    {
+      "word": "class",
+      "pos": "n.",
+      "enDef": "A group of students who learn together during one school lesson.",
+      "zh": "班級；一堂課",
+      "sentence": "Our whole class cheered when we won the relay race."
+    },
+    {
+      "word": "classmate",
+      "pos": "n.",
+      "enDef": "Another student who studies in the same school group as you.",
+      "zh": "同班同學",
+      "sentence": "My classmate lent me a sharpener during the quiz."
+    },
+    {
+      "word": "college",
+      "pos": "n.",
+      "enDef": "A place where older students continue studying after high school.",
+      "zh": "學院；大學",
+      "sentence": "My older cousin studies music at a famous college."
+    },
+    {
+      "word": "course",
+      "pos": "n.",
+      "enDef": "A series of organized lessons on one topic, such as English or coding.",
+      "zh": "課程",
+      "sentence": "I signed up for a fun summer drawing course."
+    },
+    {
+      "word": "dictionary",
+      "pos": "n.",
+      "enDef": "A reference book or app that explains the meanings and spellings of words.",
+      "zh": "字典",
+      "sentence": "Look up any new word in your English dictionary."
+    }
+  ]
+}

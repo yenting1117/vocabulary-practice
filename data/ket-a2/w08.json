@@ -1,0 +1,97 @@
+{
+  "id": "w08",
+  "badge": "W08",
+  "title": "基礎家人與稱謂",
+  "bookId": "ket-a2",
+  "sectionId": "warmup",
+  "words": [
+    {
+      "word": "baby",
+      "pos": "n.",
+      "enDef": "A very young child who cannot walk or talk yet.",
+      "zh": "嬰兒；寶寶",
+      "sentence": "The baby smiled when she saw the colorful toy."
+    },
+    {
+      "word": "boy",
+      "pos": "n.",
+      "enDef": "A young male child or teenager.",
+      "zh": "男孩",
+      "sentence": "The boy kicked the soccer ball into the goal."
+    },
+    {
+      "word": "brother",
+      "pos": "n.",
+      "enDef": "A boy or man who has the same parents as you.",
+      "zh": "兄弟；哥哥／弟弟",
+      "sentence": "My older brother helps me with math."
+    },
+    {
+      "word": "child",
+      "pos": "n.",
+      "enDef": "A young boy or girl who is not an adult yet.",
+      "zh": "小孩；兒童",
+      "sentence": "Every child in the class got a gold star."
+    },
+    {
+      "word": "dad",
+      "pos": "n.",
+      "enDef": "An informal affectionate word for a male parent.",
+      "zh": "爸爸",
+      "sentence": "My dad cooks delicious noodles on weekends."
+    },
+    {
+      "word": "family",
+      "pos": "n.",
+      "enDef": "Parents, children, and close relatives living or belonging together.",
+      "zh": "家庭；家人",
+      "sentence": "Our whole family went on a trip to the beach."
+    },
+    {
+      "word": "father",
+      "pos": "n.",
+      "enDef": "A formal word for a male parent.",
+      "zh": "父親",
+      "sentence": "Her father works as a doctor at the hospital."
+    },
+    {
+      "word": "friend",
+      "pos": "n.",
+      "enDef": "Someone you like very much and enjoy spending time with.",
+      "zh": "朋友",
+      "sentence": "Lily is my best friend at school."
+    },
+    {
+      "word": "girl",
+      "pos": "n.",
+      "enDef": "A young female child or teenager.",
+      "zh": "女孩",
+      "sentence": "The girl drew a lovely picture of her pet."
+    },
+    {
+      "word": "mom",
+      "pos": "n.",
+      "enDef": "An informal affectionate word for a female parent.",
+      "zh": "媽媽",
+      "sentence": "My mom reads stories with us before bed.",
+      "ukNote": "英式常用：mum",
+      "acceptedAnswers": [
+        "mum"
+      ]
+    },
+    {
+      "word": "mother",
+      "pos": "n.",
+      "enDef": "A formal word for a female parent.",
+      "zh": "母親",
+      "sentence": "His mother teaches piano to young kids."
+    },
+    {
+      "word": "sister",
+      "pos": "n.",
+      "enDef": "A girl or woman who has the same parents as you.",
+      "zh": "姊妹；姊姊／妹妹",
+      "sentence": "My little sister likes coloring pictures."
+    }
+  ]
+}

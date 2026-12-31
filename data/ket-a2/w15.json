@@ -1,0 +1,93 @@
+{
+  "id": "w15",
+  "badge": "W15",
+  "title": "基礎校園與日用品",
+  "bookId": "ket-a2",
+  "sectionId": "warmup",
+  "words": [
+    {
+      "word": "teacher",
+      "pos": "n.",
+      "enDef": "A person whose job is to help students learn at school.",
+      "zh": "老師",
+      "sentence": "Our English teacher tells very funny stories."
+    },
+    {
+      "word": "test",
+      "pos": "n.",
+      "enDef": "A set of questions to check how much you have learned.",
+      "zh": "測驗；考試",
+      "sentence": "I studied hard for Friday's spelling test."
+    },
+    {
+      "word": "box",
+      "pos": "n.",
+      "enDef": "A square container with flat sides used for holding or packing things.",
+      "zh": "盒子；箱子",
+      "sentence": "She kept all her crayons in a colorful box."
+    },
+    {
+      "word": "cup",
+      "pos": "n.",
+      "enDef": "A small round container with a handle for hot drinks like tea.",
+      "zh": "杯子",
+      "sentence": "Mom made a warm cup of cocoa for me."
+    },
+    {
+      "word": "fork",
+      "pos": "n.",
+      "enDef": "A small metal tool with pointed tips used for picking up food.",
+      "zh": "叉子",
+      "sentence": "You can eat pasta easily with a fork."
+    },
+    {
+      "word": "glass",
+      "pos": "n.",
+      "enDef": "A clear cup for cold drinks, or the see-through material in windows.",
+      "zh": "玻璃杯；玻璃",
+      "sentence": "Please bring me a glass of cold water."
+    },
+    {
+      "word": "key",
+      "pos": "n.",
+      "enDef": "A small shaped piece of metal used to open a lock.",
+      "zh": "鑰匙；關鍵",
+      "sentence": "Dad used his key to unlock the front door."
+    },
+    {
+      "word": "knife",
+      "pos": "n.",
+      "enDef": "A sharp metal tool with a handle used for cutting food.",
+      "zh": "刀子",
+      "sentence": "Be careful when using a sharp knife in the kitchen."
+    },
+    {
+      "word": "map",
+      "pos": "n.",
+      "enDef": "A drawing of roads, cities, or countries that helps you find your way.",
+      "zh": "地圖",
+      "sentence": "We looked at the zoo map to find the pandas."
+    },
+    {
+      "word": "spoon",
+      "pos": "n.",
+      "enDef": "A small round-ended tool used for eating soup or ice cream.",
+      "zh": "湯匙",
+      "sentence": "Use a big spoon to eat your warm soup."
+    },
+    {
+      "word": "toy",
+      "pos": "n.",
+      "enDef": "An object made for children to play with for fun.",
+      "zh": "玩具",
+      "sentence": "My little cousin got a wooden train toy."
+    },
+    {
+      "word": "umbrella",
+      "pos": "n.",
+      "enDef": "A folding round cover you hold over your head in the rain.",
+      "zh": "雨傘",
+      "sentence": "Take an umbrella because it looks cloudy outside."
+    }
+  ]
+}

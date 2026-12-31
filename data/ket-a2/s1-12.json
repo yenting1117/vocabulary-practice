@@ -1,0 +1,102 @@
+{
+  "id": "s1-12",
+  "badge": "1-12",
+  "title": "家電與居家物品",
+  "bookId": "ket-a2",
+  "sectionId": "s1-home",
+  "words": [
+    {
+      "word": "heating",
+      "pos": "n.",
+      "enDef": "A system inside a building that warms the rooms in cold weather.",
+      "zh": "暖氣設備",
+      "sentence": "Can you turn the heating on? It is freezing tonight."
+    },
+    {
+      "word": "mirror",
+      "pos": "n.",
+      "enDef": "A smooth shiny piece of glass that shows your reflection.",
+      "zh": "鏡子",
+      "sentence": "She looked in the mirror to comb her hair."
+    },
+    {
+      "word": "oven",
+      "pos": "n.",
+      "enDef": "An enclosed kitchen machine that gets very hot for baking and roasting.",
+      "zh": "烤箱",
+      "sentence": "Take the hot cookies out of the oven with mitts."
+    },
+    {
+      "word": "pillow",
+      "pos": "n.",
+      "enDef": "A soft stuffed cushion that you rest your head on in bed.",
+      "zh": "枕頭",
+      "sentence": "This fluffy white pillow helps me sleep well."
+    },
+    {
+      "word": "refrigerator",
+      "pos": "n.",
+      "enDef": "A tall kitchen machine that keeps milk, fruit, and leftovers cold.",
+      "zh": "電冰箱（全稱）",
+      "sentence": "Put the fresh milk back in the refrigerator right away.",
+      "ukNote": "口語簡稱：fridge",
+      "acceptedAnswers": [
+        "fridge"
+      ]
+    },
+    {
+      "word": "fridge",
+      "pos": "n.",
+      "enDef": "A short everyday word for the cold kitchen machine that stores food.",
+      "zh": "冰箱（簡稱）",
+      "sentence": "There is cold watermelon waiting inside the fridge."
+    },
+    {
+      "word": "roof",
+      "pos": "n.",
+      "enDef": "The outer top cover of a house that keeps rain out.",
+      "zh": "屋頂",
+      "sentence": "We could hear raindrops tapping softly on the roof."
+    },
+    {
+      "word": "rubbish",
+      "pos": "n.",
+      "enDef": "Unwanted waste and wrappers that you throw away.",
+      "zh": "垃圾（英式）",
+      "sentence": "Please throw all your paper rubbish into the bin.",
+      "ukNote": "美式常用：trash / garbage",
+      "acceptedAnswers": [
+        "trash",
+        "garbage"
+      ]
+    },
+    {
+      "word": "shelf",
+      "pos": "n.",
+      "enDef": "A flat horizontal board mounted on a wall or inside a cabinet.",
+      "zh": "架子；層板",
+      "sentence": "My trophy sits proudly on the top shelf."
+    },
+    {
+      "word": "shower",
+      "pos": "n.",
+      "enDef": "A bathroom spray of warm water you stand under to wash yourself.",
+      "zh": "淋浴；沖澡",
+      "sentence": "I always take a warm shower after soccer practice."
+    },
+    {
+      "word": "sink",
+      "pos": "n.",
+      "enDef": "A fixed basin with a water tap for washing hands or dirty dishes.",
+      "zh": "洗手台；水槽",
+      "sentence": "Wash the strawberries well in the kitchen sink."
+    },
+    {
+      "word": "sofa",
+      "pos": "n.",
+      "enDef": "A long soft comfortable seat for two or more people in a living room.",
+      "zh": "沙發",
+      "sentence": "Our puppy loves napping on the living room sofa."
+    }
+  ]
+}

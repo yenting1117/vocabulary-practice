@@ -1,0 +1,102 @@
+{
+  "id": "s1-15",
+  "badge": "1-15",
+  "title": "衣著、包包與飾品 2",
+  "bookId": "ket-a2",
+  "sectionId": "s1-clothes",
+  "words": [
+    {
+      "word": "glove",
+      "pos": "n.",
+      "enDef": "A warm covering for a hand with separate spaces for each finger.",
+      "zh": "手套",
+      "sentence": "Put on your wool gloves before building a snowman.",
+      "answerOverride": "gloves"
+    },
+    {
+      "word": "handbag",
+      "pos": "n.",
+      "enDef": "A small purse or bag carried by hand or over the shoulder for keys and money.",
+      "zh": "手提包",
+      "sentence": "Mom kept her wallet and tissues inside her handbag."
+    },
+    {
+      "word": "hoodie",
+      "pos": "n.",
+      "enDef": "A cozy warm sweatshirt with an attached cloth cover for your head.",
+      "zh": "連帽衫；帽T",
+      "sentence": "He loves wearing his soft gray hoodie on cool mornings."
+    },
+    {
+      "word": "jacket",
+      "pos": "n.",
+      "enDef": "A short light or warm outer coat reaching down to the waist.",
+      "zh": "夾克；短外套",
+      "sentence": "Bring a light jacket because the classroom air is cool."
+    },
+    {
+      "word": "jewelry",
+      "pos": "n.",
+      "enDef": "Decorative rings, bracelets, and necklaces made of gold, silver, or stones.",
+      "zh": "珠寶；飾品",
+      "sentence": "Grandma keeps her old jewelry in a musical box.",
+      "ukNote": "英式拼法：jewellery",
+      "acceptedAnswers": [
+        "jewellery"
+      ]
+    },
+    {
+      "word": "jumper",
+      "pos": "n.",
+      "enDef": "A British English word for a warm knitted long-sleeved pullover top.",
+      "zh": "毛衣；套頭衫（英式）",
+      "sentence": "Wear a thick red jumper when the weather turns cold.",
+      "ukNote": "美式常用：sweater",
+      "acceptedAnswers": [
+        "sweater"
+      ]
+    },
+    {
+      "word": "kit",
+      "pos": "n.",
+      "enDef": "A set of special clothes or tools needed for a sport or hobby.",
+      "zh": "全套裝備；運動服",
+      "sentence": "Remember to bring your football kit for Saturday's match."
+    },
+    {
+      "word": "make-up",
+      "pos": "n.",
+      "enDef": "Colored powders or creams put on the face for stage shows or dressing up.",
+      "zh": "化妝品；彩妝",
+      "sentence": "The actors wore bright stage make-up for the school play."
+    },
+    {
+      "word": "necklace",
+      "pos": "n.",
+      "enDef": "A string of beads, pearls, or metal worn around the neck.",
+      "zh": "項鍊",
+      "sentence": "She gave her mother a pretty shell necklace from the beach."
+    },
+    {
+      "word": "pocket",
+      "pos": "n.",
+      "enDef": "A small cloth pouch sewn into pants or a coat to hold coins or tissues.",
+      "zh": "口袋",
+      "sentence": "Keep your bus card safely inside your jacket pocket."
+    },
+    {
+      "word": "purse",
+      "pos": "n.",
+      "enDef": "A small pouch for holding coins and banknotes.",
+      "zh": "零錢包；小錢包",
+      "sentence": "She put her lucky coins inside her pink purse."
+    },
+    {
+      "word": "wallet",
+      "pos": "n.",
+      "enDef": "A small flat folding case for carrying paper money and cards.",
+      "zh": "皮夾；錢包",
+      "sentence": "Dad checked his wallet to make sure he had his ID card."
+    }
+  ]
+}

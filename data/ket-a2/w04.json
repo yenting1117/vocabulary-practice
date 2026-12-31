@@ -1,0 +1,93 @@
+{
+  "id": "w04",
+  "badge": "W04",
+  "title": "十二個月分",
+  "bookId": "ket-a2",
+  "sectionId": "warmup",
+  "words": [
+    {
+      "word": "January",
+      "pos": "n.",
+      "enDef": "The first month of the calendar year.",
+      "zh": "一月",
+      "sentence": "New Year's Day is on the first of January."
+    },
+    {
+      "word": "February",
+      "pos": "n.",
+      "enDef": "The second and shortest month of the year.",
+      "zh": "二月",
+      "sentence": "February only has 28 or 29 days."
+    },
+    {
+      "word": "March",
+      "pos": "n.",
+      "enDef": "The third month of the year, when spring begins.",
+      "zh": "三月",
+      "sentence": "The weather gets warmer in March."
+    },
+    {
+      "word": "April",
+      "pos": "n.",
+      "enDef": "The fourth month of the year, between March and May.",
+      "zh": "四月",
+      "sentence": "It often rains lightly in April."
+    },
+    {
+      "word": "May",
+      "pos": "n.",
+      "enDef": "The fifth month of the year, right before June.",
+      "zh": "五月",
+      "sentence": "Mother's Day is celebrated in May."
+    },
+    {
+      "word": "June",
+      "pos": "n.",
+      "enDef": "The sixth month of the year, when summer starts.",
+      "zh": "六月",
+      "sentence": "Our school term ends in late June."
+    },
+    {
+      "word": "July",
+      "pos": "n.",
+      "enDef": "The seventh month of the year, usually very hot.",
+      "zh": "七月",
+      "sentence": "We are going to summer camp in July."
+    },
+    {
+      "word": "August",
+      "pos": "n.",
+      "enDef": "The eighth month of the year, right before September.",
+      "zh": "八月",
+      "sentence": "August is usually the hottest month here."
+    },
+    {
+      "word": "September",
+      "pos": "n.",
+      "enDef": "The ninth month of the year, when a new school year starts.",
+      "zh": "九月",
+      "sentence": "My new school semester begins in September."
+    },
+    {
+      "word": "October",
+      "pos": "n.",
+      "enDef": "The tenth month of the year, when Halloween happens.",
+      "zh": "十月",
+      "sentence": "The evenings feel cool and nice in October."
+    },
+    {
+      "word": "November",
+      "pos": "n.",
+      "enDef": "The eleventh month of the year, before December.",
+      "zh": "十一月",
+      "sentence": "My birthday party is in November."
+    },
+    {
+      "word": "December",
+      "pos": "n.",
+      "enDef": "The twelfth and final month of the year.",
+      "zh": "十二月",
+      "sentence": "Christmas comes at the end of December."
+    }
+  ]
+}

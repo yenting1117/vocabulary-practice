@@ -824,6 +824,342 @@
           ]
         }
       ]
+    },
+    {
+      "id": "ket-a2",
+      "title": "Cambridge A2 Key (KET)",
+      "subtitle": "2025 官方新版字庫 · 暖身區與階段一",
+      "semester": "KET 備考字庫",
+      "for": [
+        "victoria",
+        "amelia"
+      ],
+      "archived": false,
+      "defaultUnitId": "w01",
+      "sections": [
+        {
+          "id": "warmup",
+          "title": "暖身區｜A1 基礎暖身（顏色、時間、動物、生活基礎字）",
+          "units": [
+            {
+              "id": "w01",
+              "badge": "W01",
+              "title": "顏色與明暗",
+              "wordCount": 12,
+              "file": "data/ket-a2/w01.json"
+            },
+            {
+              "id": "w02",
+              "badge": "W02",
+              "title": "顏色、形狀與數字",
+              "wordCount": 12,
+              "file": "data/ket-a2/w02.json"
+            },
+            {
+              "id": "w03",
+              "badge": "W03",
+              "title": "星期與四季",
+              "wordCount": 11,
+              "file": "data/ket-a2/w03.json"
+            },
+            {
+              "id": "w04",
+              "badge": "W04",
+              "title": "十二個月分",
+              "wordCount": 12,
+              "file": "data/ket-a2/w04.json"
+            },
+            {
+              "id": "w05",
+              "badge": "W05",
+              "title": "基礎時間詞",
+              "wordCount": 12,
+              "file": "data/ket-a2/w05.json"
+            },
+            {
+              "id": "w06",
+              "badge": "W06",
+              "title": "常見動物 1",
+              "wordCount": 12,
+              "file": "data/ket-a2/w06.json"
+            },
+            {
+              "id": "w07",
+              "badge": "W07",
+              "title": "常見動物 2",
+              "wordCount": 12,
+              "file": "data/ket-a2/w07.json"
+            },
+            {
+              "id": "w08",
+              "badge": "W08",
+              "title": "基礎家人與稱謂",
+              "wordCount": 12,
+              "file": "data/ket-a2/w08.json"
+            },
+            {
+              "id": "w09",
+              "badge": "W09",
+              "title": "基礎身體部位",
+              "wordCount": 12,
+              "file": "data/ket-a2/w09.json"
+            },
+            {
+              "id": "w10",
+              "badge": "W10",
+              "title": "五官與基本衣物",
+              "wordCount": 12,
+              "file": "data/ket-a2/w10.json"
+            },
+            {
+              "id": "w11",
+              "badge": "W11",
+              "title": "基礎食物與水果",
+              "wordCount": 12,
+              "file": "data/ket-a2/w11.json"
+            },
+            {
+              "id": "w12",
+              "badge": "W12",
+              "title": "基礎飲料與三餐",
+              "wordCount": 12,
+              "file": "data/ket-a2/w12.json"
+            },
+            {
+              "id": "w13",
+              "badge": "W13",
+              "title": "基礎居家與房間",
+              "wordCount": 12,
+              "file": "data/ket-a2/w13.json"
+            },
+            {
+              "id": "w14",
+              "badge": "W14",
+              "title": "居家與基礎教室",
+              "wordCount": 12,
+              "file": "data/ket-a2/w14.json"
+            },
+            {
+              "id": "w15",
+              "badge": "W15",
+              "title": "基礎校園與日用品",
+              "wordCount": 12,
+              "file": "data/ket-a2/w15.json"
+            },
+            {
+              "id": "w16",
+              "badge": "W16",
+              "title": "基礎交通、地點與天氣",
+              "wordCount": 12,
+              "file": "data/ket-a2/w16.json"
+            }
+          ]
+        },
+        {
+          "id": "s1-family",
+          "title": "階段一｜家庭、朋友與人物",
+          "units": [
+            {
+              "id": "s1-01",
+              "badge": "1-01",
+              "title": "親戚與長輩",
+              "wordCount": 12,
+              "file": "data/ket-a2/s1-01.json"
+            },
+            {
+              "id": "s1-02",
+              "badge": "1-02",
+              "title": "朋友、鄰居與人群",
+              "wordCount": 12,
+              "file": "data/ket-a2/s1-02.json"
+            },
+            {
+              "id": "s1-03",
+              "badge": "1-03",
+              "title": "人物稱謂與姓名",
+              "wordCount": 11,
+              "file": "data/ket-a2/s1-03.json"
+            }
+          ]
+        },
+        {
+          "id": "s1-food",
+          "title": "階段一｜食物、料理與餐廳",
+          "units": [
+            {
+              "id": "s1-04",
+              "badge": "1-04",
+              "title": "常見食材與點心",
+              "wordCount": 12,
+              "file": "data/ket-a2/s1-04.json"
+            },
+            {
+              "id": "s1-05",
+              "badge": "1-05",
+              "title": "特色餐點與水果",
+              "wordCount": 12,
+              "file": "data/ket-a2/s1-05.json"
+            },
+            {
+              "id": "s1-06",
+              "badge": "1-06",
+              "title": "蔬果、肉類與主食",
+              "wordCount": 12,
+              "file": "data/ket-a2/s1-06.json"
+            },
+            {
+              "id": "s1-07",
+              "badge": "1-07",
+              "title": "調味、點心與肉品",
+              "wordCount": 12,
+              "file": "data/ket-a2/s1-07.json"
+            },
+            {
+              "id": "s1-08",
+              "badge": "1-08",
+              "title": "餐廳點餐與餐點",
+              "wordCount": 12,
+              "file": "data/ket-a2/s1-08.json"
+            },
+            {
+              "id": "s1-09",
+              "badge": "1-09",
+              "title": "料理方式與餐具",
+              "wordCount": 12,
+              "file": "data/ket-a2/s1-09.json"
+            }
+          ]
+        },
+        {
+          "id": "s1-home",
+          "title": "階段一｜居家、房間與家電",
+          "units": [
+            {
+              "id": "s1-10",
+              "badge": "1-10",
+              "title": "住宅與家具 1",
+              "wordCount": 12,
+              "file": "data/ket-a2/s1-10.json"
+            },
+            {
+              "id": "s1-11",
+              "badge": "1-11",
+              "title": "住宅空間與設備",
+              "wordCount": 12,
+              "file": "data/ket-a2/s1-11.json"
+            },
+            {
+              "id": "s1-12",
+              "badge": "1-12",
+              "title": "家電與居家物品",
+              "wordCount": 12,
+              "file": "data/ket-a2/s1-12.json"
+            },
+            {
+              "id": "s1-13",
+              "badge": "1-13",
+              "title": "居家清潔與設施",
+              "wordCount": 12,
+              "file": "data/ket-a2/s1-13.json"
+            }
+          ]
+        },
+        {
+          "id": "s1-clothes",
+          "title": "階段一｜衣服、配件與穿搭",
+          "units": [
+            {
+              "id": "s1-14",
+              "badge": "1-14",
+              "title": "外套、配件與穿搭 1",
+              "wordCount": 12,
+              "file": "data/ket-a2/s1-14.json"
+            },
+            {
+              "id": "s1-15",
+              "badge": "1-15",
+              "title": "衣著、包包與飾品 2",
+              "wordCount": 12,
+              "file": "data/ket-a2/s1-15.json"
+            },
+            {
+              "id": "s1-16",
+              "badge": "1-16",
+              "title": "鞋襪、季節穿搭與配件 3",
+              "wordCount": 13,
+              "file": "data/ket-a2/s1-16.json"
+            }
+          ]
+        },
+        {
+          "id": "s1-school",
+          "title": "階段一｜學校、科目與學習",
+          "units": [
+            {
+              "id": "s1-17",
+              "badge": "1-17",
+              "title": "課程、學科與等級 1",
+              "wordCount": 12,
+              "file": "data/ket-a2/s1-17.json"
+            },
+            {
+              "id": "s1-18",
+              "badge": "1-18",
+              "title": "科目、考試與文具 2",
+              "wordCount": 12,
+              "file": "data/ket-a2/s1-18.json"
+            },
+            {
+              "id": "s1-19",
+              "badge": "1-19",
+              "title": "課堂學習與筆記 3",
+              "wordCount": 12,
+              "file": "data/ket-a2/s1-19.json"
+            },
+            {
+              "id": "s1-20",
+              "badge": "1-20",
+              "title": "作業、練習與校園 4",
+              "wordCount": 12,
+              "file": "data/ket-a2/s1-20.json"
+            }
+          ]
+        },
+        {
+          "id": "s1-time",
+          "title": "階段一｜學習進階、時間與度量",
+          "units": [
+            {
+              "id": "s1-21",
+              "badge": "1-21",
+              "title": "學習主題與課表",
+              "wordCount": 12,
+              "file": "data/ket-a2/s1-21.json"
+            },
+            {
+              "id": "s1-22",
+              "badge": "1-22",
+              "title": "日期、行事曆與時刻 1",
+              "wordCount": 12,
+              "file": "data/ket-a2/s1-22.json"
+            },
+            {
+              "id": "s1-23",
+              "badge": "1-23",
+              "title": "週期、鐘點與日常時間 2",
+              "wordCount": 12,
+              "file": "data/ket-a2/s1-23.json"
+            },
+            {
+              "id": "s1-24",
+              "badge": "1-24",
+              "title": "長度、重量與溫度度量",
+              "wordCount": 12,
+              "file": "data/ket-a2/s1-24.json"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

@@ -1,0 +1,113 @@
+{
+  "id": "s1-16",
+  "badge": "1-16",
+  "title": "鞋襪、季節穿搭與配件 3",
+  "bookId": "ket-a2",
+  "sectionId": "s1-clothes",
+  "words": [
+    {
+      "word": "raincoat",
+      "pos": "n.",
+      "enDef": "A waterproof outer jacket worn to keep dry in wet weather.",
+      "zh": "雨衣",
+      "sentence": "Put on your yellow raincoat before walking in the rain."
+    },
+    {
+      "word": "ring",
+      "pos": "n.",
+      "enDef": "A small circular band of metal worn around a finger.",
+      "zh": "戒指",
+      "sentence": "The queen wore a shiny gold ring on her finger."
+    },
+    {
+      "word": "scarf",
+      "pos": "n.",
+      "enDef": "A long strip of warm cloth wrapped around your neck in winter.",
+      "zh": "圍巾",
+      "sentence": "Wrap this soft striped scarf around your neck."
+    },
+    {
+      "word": "shorts",
+      "pos": "n. pl.",
+      "enDef": "Short pants that end at or above the knees, worn in warm weather.",
+      "zh": "短褲",
+      "sentence": "We wear sports shorts for PE class in summer."
+    },
+    {
+      "word": "sock",
+      "pos": "n.",
+      "enDef": "A soft knitted covering worn on your foot inside a shoe.",
+      "zh": "襪子",
+      "sentence": "One of my white socks is missing from the laundry.",
+      "answerOverride": "socks"
+    },
+    {
+      "word": "suit",
+      "pos": "n.",
+      "enDef": "A formal matching jacket and pants or skirt worn for special events.",
+      "zh": "西裝；套裝",
+      "sentence": "Uncle David wore a dark blue suit to the wedding."
+    },
+    {
+      "word": "sunglasses",
+      "pos": "n. pl.",
+      "enDef": "Dark tinted eyewear that protects your eyes from bright sunshine.",
+      "zh": "太陽眼鏡",
+      "sentence": "Wear sunglasses at the beach when the sun is very bright."
+    },
+    {
+      "word": "sweater",
+      "pos": "n.",
+      "enDef": "A warm knitted top with long sleeves worn in autumn or winter.",
+      "zh": "毛衣（美式）",
+      "sentence": "My grandmother knitted a cozy blue sweater for me.",
+      "ukNote": "英式常用：jumper",
+      "acceptedAnswers": [
+        "jumper"
+      ]
+    },
+    {
+      "word": "swimsuit",
+      "pos": "n.",
+      "enDef": "A one-piece or two-piece outfit worn for swimming.",
+      "zh": "泳衣",
+      "sentence": "Hang your wet swimsuit out to dry after swimming."
+    },
+    {
+      "word": "tie",
+      "pos": "n.",
+      "enDef": "A long narrow piece of cloth knotted around a shirt collar.",
+      "zh": "領帶",
+      "sentence": "Dad chose a striped blue tie for his office meeting."
+    },
+    {
+      "word": "trainers",
+      "pos": "n. pl.",
+      "enDef": "Soft rubber-soled sports shoes made for running and gym class.",
+      "zh": "運動鞋；球鞋（英式）",
+      "sentence": "Put on your new trainers before running on the track.",
+      "ukNote": "美式常用：sneakers",
+      "acceptedAnswers": [
+        "sneakers"
+      ]
+    },
+    {
+      "word": "trousers",
+      "pos": "n. pl.",
+      "enDef": "A British English word for long pants covering both legs.",
+      "zh": "長褲（英式）",
+      "sentence": "His school uniform includes neat gray trousers.",
+      "ukNote": "美式常用：pants",
+      "acceptedAnswers": [
+        "pants"
+      ]
+    },
+    {
+      "word": "uniform",
+      "pos": "n.",
+      "enDef": "The matching set of clothes all students at a school or workers wear.",
+      "zh": "制服",
+      "sentence": "We wear our clean school uniform on Monday mornings."
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "id": "w07",
+  "badge": "W07",
+  "title": "常見動物 2",
+  "bookId": "ket-a2",
+  "sectionId": "warmup",
+  "words": [
+    {
+      "word": "bear",
+      "pos": "n.",
+      "enDef": "A large heavy wild animal with thick fur and strong claws.",
+      "zh": "熊",
+      "sentence": "A big brown bear caught a fish in the river."
+    },
+    {
+      "word": "bee",
+      "pos": "n.",
+      "enDef": "A small yellow-and-black flying insect that makes honey.",
+      "zh": "蜜蜂",
+      "sentence": "A busy bee landed on the yellow flower."
+    },
+    {
+      "word": "elephant",
+      "pos": "n.",
+      "enDef": "A huge gray land animal with big ears and a long trunk.",
+      "zh": "大象",
+      "sentence": "The elephant sprayed cool water with its trunk."
+    },
+    {
+      "word": "frog",
+      "pos": "n.",
+      "enDef": "A small green jumping animal that lives near water.",
+      "zh": "青蛙",
+      "sentence": "A little frog jumped onto the green leaf."
+    },
+    {
+      "word": "goat",
+      "pos": "n.",
+      "enDef": "A farm animal with short horns that likes climbing hills.",
+      "zh": "山羊",
+      "sentence": "We fed the friendly white goat at the farm."
+    },
+    {
+      "word": "mouse",
+      "pos": "n.",
+      "enDef": "A tiny furry animal with a long thin tail, or a tool used with a computer.",
+      "zh": "老鼠；滑鼠",
+      "sentence": "The tiny mouse hid quickly behind the box."
+    },
+    {
+      "word": "puppy",
+      "pos": "n.",
+      "enDef": "A very young baby dog.",
+      "zh": "小狗；幼犬",
+      "sentence": "Our new puppy loves chasing tennis balls."
+    },
+    {
+      "word": "kitten",
+      "pos": "n.",
+      "enDef": "A very young baby cat.",
+      "zh": "小貓；幼貓",
+      "sentence": "The tiny kitten curled up in the basket."
+    },
+    {
+      "word": "rabbit",
+      "pos": "n.",
+      "enDef": "A small soft animal with long ears and a fluffy short tail.",
+      "zh": "兔子",
+      "sentence": "The white rabbit nibbled on a fresh carrot."
+    },
+    {
+      "word": "sheep",
+      "pos": "n.",
+      "enDef": "A gentle farm animal covered in thick white wool.",
+      "zh": "綿羊",
+      "sentence": "Many white sheep were eating on the green hill."
+    },
+    {
+      "word": "tiger",
+      "pos": "n.",
+      "enDef": "A large wild orange cat with dark black stripes.",
+      "zh": "老虎",
+      "sentence": "The tiger walked quietly through the tall grass."
+    },
+    {
+      "word": "zebra",
+      "pos": "n.",
+      "enDef": "A wild African animal like a horse with black and white stripes.",
+      "zh": "斑馬",
+      "sentence": "Each zebra has its own special stripe pattern."
+    }
+  ]
+}

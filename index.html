@@ -361,6 +361,11 @@
             <button onclick="hideToast()" class="text-emerald-600 hover:text-emerald-900 font-extrabold px-2">✕</button>
         </div>
 
+        <!-- Sequential Next-Unit & SRS Mistake Notebook Dual Guide Bar -->
+        <section id="book-guide-bar" class="hidden mb-4 grid grid-cols-1 md:grid-cols-2 gap-3">
+            <!-- Rendered by renderBookGuideBar() -->
+        </section>
+
         <!-- Current Unit Overview & 3-Stage Mode Switcher -->
         <section id="unit-header-card" class="bg-white rounded-3xl p-4 sm:p-6 shadow-xs border border-slate-200/80 mb-5 space-y-4">
             <div class="flex flex-col sm:flex-row sm:items-start justify-between gap-3">
@@ -727,6 +732,13 @@
             </div>
         </section>
 
+        <!-- ==================== VIEW 6: VOCAB SPACED REPETITION MISTAKE NOTEBOOK ==================== -->
+        <section id="view-vocab-srs" class="hidden space-y-5 pb-10">
+            <div id="vocab-srs-content" class="space-y-5">
+                <!-- Rendered by js/vocab-srs.js -->
+            </div>
+        </section>
+
     </main>
 
     <!-- ==================== PROFILE CHOOSER OVERLAY (Shown on every page open) ==================== -->
@@ -1038,6 +1050,7 @@
                         <li><strong>一次全對雙倍大獎勵</strong>：每關每天第一次送出批改若 100 分全對，直接獲得 <strong>200 🪙</strong>（100 基礎分 + 100 一次全對大獎勵）。</li>
                         <li><strong>首戰 60 分門檻制</strong>：首戰 60～99 分依分數獲得對應金幣（60～99 🪙）；未滿 60 分不發首戰金幣。</li>
                         <li><strong>訂正全對補發</strong>：首戰未滿分者，後續「只重練錯題」全部訂正對（或當日重練達全對）可再補領 <strong>+10 🪙</strong>（每關每日限領一次）。</li>
+                        <li><strong>間隔記憶錯題本</strong>：每日將「今日到期複習」的錯題全部答對清空，可領 <strong>+30 🪙</strong>（每日限領一次）。</li>
                         <li><strong>預習與發音特訓</strong>：預習單字卡（+10 🪙）與發音特訓各關卡每日首次完成也可獲得金幣。</li>
                     </ul>
                 </div>
@@ -1065,6 +1078,7 @@
 
     <script src="./js/pet.js"></script>
     <script src="./js/phonics-trainer.js"></script>
+    <script src="./js/vocab-srs.js"></script>
     <script>
         // ==================== STORAGE & CONFIG ====================
         const LEGACY_STATE_KEY_V1 = "vocab_adventure_state_v1";
@@ -1131,6 +1145,8 @@
                 progress: {},
                 phonicsProgress: {},
                 phonicsMistakes: {},
+                vocabMistakes: {},
+                vocabSrsGraduatedCount: 0,
                 pet: null
             };
         }
@@ -1199,6 +1215,8 @@
                             progress: parsed.profiles?.[p.id]?.progress || {},
                             phonicsProgress: parsed.profiles?.[p.id]?.phonicsProgress || {},
                             phonicsMistakes: parsed.profiles?.[p.id]?.phonicsMistakes || {},
+                            vocabMistakes: parsed.profiles?.[p.id]?.vocabMistakes || {},
+                            vocabSrsGraduatedCount: Number(parsed.profiles?.[p.id]?.vocabSrsGraduatedCount || 0),
                             dailyCoinClaims: parsed.profiles?.[p.id]?.dailyCoinClaims || {}
                         };
                     });
@@ -1316,6 +1334,7 @@
 
             document.getElementById("profile-chooser-overlay").classList.add("hidden");
             document.getElementById("view-phonics-lab")?.classList.add("hidden");
+            document.getElementById("view-vocab-srs")?.classList.add("hidden");
             renderProfileHeaderUI();
             renderRewardsUI();
 
@@ -1466,6 +1485,8 @@
                         progress: parsed.profiles[p.id]?.progress || {},
                         phonicsProgress: parsed.profiles[p.id]?.phonicsProgress || {},
                         phonicsMistakes: parsed.profiles[p.id]?.phonicsMistakes || {},
+                        vocabMistakes: parsed.profiles[p.id]?.vocabMistakes || {},
+                        vocabSrsGraduatedCount: Number(parsed.profiles[p.id]?.vocabSrsGraduatedCount || 0),
                         dailyCoinClaims: parsed.profiles[p.id]?.dailyCoinClaims || {}
                     };
                 });
@@ -1547,6 +1568,7 @@
 
             hideStatusBanner();
             document.getElementById("view-phonics-lab")?.classList.add("hidden");
+            document.getElementById("view-vocab-srs")?.classList.add("hidden");
             currentBookId = bookId;
             currentUnitId = unitId;
             drawerSelectedBookId = bookId;
@@ -1597,6 +1619,7 @@
             listenIsRetryRound = false;
 
             renderUnitStarsStrip();
+            renderBookGuideBar();
             renderStudyCards();
             renderDefQuiz();
             renderSentenceQuiz();
@@ -1626,6 +1649,114 @@
             currentMode = "study";
             selectUnit(currentBookId, next.id);
             window.scrollTo({ top: 0, behavior: "smooth" });
+        }
+
+        // ==================== BOOK SEQUENTIAL GUIDE & SRS TOP BAR ====================
+        function findNextRecommendedUnit(book) {
+            const units = getFlatUnits(book);
+            if (units.length === 0) return { nextUnit: null, completedUnits: 0, totalUnits: 0 };
+            let completedUnits = 0;
+            let firstIncomplete = null;
+            for (const u of units) {
+                const stars = countUnitStars(book.id, u.id);
+                if (stars >= 4) {
+                    completedUnits++;
+                } else if (!firstIncomplete) {
+                    firstIncomplete = u;
+                }
+            }
+            return { nextUnit: firstIncomplete, completedUnits, totalUnits: units.length };
+        }
+
+        function jumpToNextRecommendedUnit() {
+            const book = findBook(currentBookId);
+            if (!book) return;
+            const { nextUnit } = findNextRecommendedUnit(book);
+            if (!nextUnit) {
+                showToast("這本教材的所有關卡都已經全部完成囉！");
+                return;
+            }
+            currentMode = "study";
+            selectUnit(book.id, nextUnit.id);
+            window.scrollTo({ top: 0, behavior: "smooth" });
+        }
+
+        function renderBookGuideBar() {
+            const bar = document.getElementById("book-guide-bar");
+            if (!bar) return;
+
+            const isSubViewOpen = !document.getElementById("view-phonics-lab")?.classList.contains("hidden")
+                || !document.getElementById("view-vocab-srs")?.classList.contains("hidden")
+                || !document.getElementById("app-status-banner")?.classList.contains("hidden");
+
+            const book = findBook(currentBookId);
+            if (!book || isSubViewOpen) {
+                bar.classList.add("hidden");
+                return;
+            }
+
+            const { nextUnit, completedUnits, totalUnits } = findNextRecommendedUnit(book);
+            const pct = totalUnits > 0 ? Math.round((completedUnits / totalUnits) * 100) : 0;
+
+            let nextActionHtml = "";
+            if (!nextUnit) {
+                nextActionHtml = `<span class="shrink-0 px-3 py-1.5 rounded-xl bg-emerald-100 text-emerald-800 font-extrabold text-xs">全部完成</span>`;
+            } else if (nextUnit.id === currentUnitId) {
+                nextActionHtml = `<span class="shrink-0 px-3 py-1.5 rounded-xl bg-indigo-50 border border-indigo-200 text-brand-700 font-extrabold text-xs">目前即為最新進度</span>`;
+            } else {
+                nextActionHtml = `
+                    <button type="button" onclick="jumpToNextRecommendedUnit()"
+                        class="shrink-0 px-3.5 py-2 rounded-xl bg-brand-600 hover:bg-brand-700 active:scale-95 text-white font-extrabold text-xs shadow-2xs transition">
+                        繼續下一關：${escapeHtml(nextUnit.badge)} →
+                    </button>`;
+            }
+
+            const srs = typeof getVocabSrsSummary === "function"
+                ? getVocabSrsSummary("all")
+                : { dueCount: 0, total: 0, graduatedCount: 0 };
+            const hasDue = srs.dueCount > 0;
+
+            bar.classList.remove("hidden");
+            bar.innerHTML = `
+                <div class="bg-white rounded-2xl px-4 py-3 border border-slate-200/80 shadow-2xs flex items-center justify-between gap-3">
+                    <div class="min-w-0 flex-1 space-y-1">
+                        <div class="flex items-center justify-between gap-2 text-xs">
+                            <span class="font-black text-slate-700 truncate">${escapeHtml(book.title)} 依序進度</span>
+                            <span class="font-extrabold text-slate-500 shrink-0">${completedUnits} / ${totalUnits} 關（${pct}%）</span>
+                        </div>
+                        <div class="h-1.5 bg-slate-100 rounded-full overflow-hidden">
+                            <div class="h-full bg-brand-500 rounded-full transition-all duration-300" style="width: ${pct}%"></div>
+                        </div>
+                        <div class="text-[11px] text-slate-400 font-bold truncate">
+                            ${nextUnit ? `下一目標：${escapeHtml(nextUnit.sectionTitle)} · ${escapeHtml(formatUnitDisplayTitle(nextUnit))}` : "本書所有單元都已收集 4 顆星！"}
+                        </div>
+                    </div>
+                    ${nextActionHtml}
+                </div>
+
+                <div class="rounded-2xl px-4 py-3 border shadow-2xs flex items-center justify-between gap-3 ${
+                    hasDue ? "bg-amber-50/90 border-amber-300" : "bg-white border-slate-200/80"
+                }">
+                    <div class="min-w-0">
+                        <div class="text-xs font-black ${hasDue ? "text-amber-900" : "text-slate-700"}">
+                            間隔記憶錯題本（1天→3天→1週→2週→1個月）
+                        </div>
+                        <div class="text-xs font-bold mt-0.5 ${hasDue ? "text-rose-600" : "text-slate-500"}">
+                            ${hasDue
+                                ? `今日到期複習 ${srs.dueCount} 字（清空領 +30 🪙）`
+                                : (srs.total > 0 ? `今日到期已清空 · 追蹤中 ${srs.total} 字` : "目前無錯題 · 測驗寫錯會自動收錄")}
+                        </div>
+                    </div>
+                    <button type="button" onclick="openVocabSrsView()"
+                        class="shrink-0 px-3.5 py-2 rounded-xl font-extrabold text-xs transition active:scale-95 ${
+                            hasDue
+                                ? "bg-amber-500 hover:bg-amber-600 text-white shadow-2xs"
+                                : "bg-slate-100 hover:bg-slate-200 text-slate-700"
+                        }">
+                        ${hasDue ? "開始複習 →" : "打開錯題本 →"}
+                    </button>
+                </div>
+            `;
         }
 
         // ==================== PIN WEEKLY UNIT ====================
@@ -2092,6 +2223,7 @@
             recordPracticeToday();
             saveUserState();
             renderUnitStarsStrip();
+            renderBookGuideBar();
             renderRewardsUI();
             renderDrawer();
             return upgraded;
@@ -2408,9 +2540,10 @@
                             </button>
                         </div>
 
-                        <h4 class="text-2xl font-black text-slate-800 tracking-tight mb-2">${escapeHtml(item.word)}</h4>
+                        <h4 class="text-2xl font-black text-slate-800 tracking-tight mb-1">${escapeHtml(item.word)}</h4>
+                        ${item.ukNote ? `<div class="mb-2 inline-block px-2.5 py-0.5 rounded-lg bg-indigo-50 border border-indigo-100 text-indigo-700 text-xs font-bold">${escapeHtml(item.ukNote)}</div>` : `<div class="mb-1"></div>`}
 
-                        <div class="space-y-2.5 mt-3">
+                        <div class="space-y-2.5 mt-2">
                             <div onclick="peekSingleBox(this)" class="p-3 rounded-2xl bg-slate-50 border border-slate-100 ${hideEnDef ? 'masked-box' : ''}">
                                 <div class="text-[11px] font-bold text-slate-400 uppercase">英文釋義 English Meaning</div>
                                 <p class="text-sm font-medium text-slate-700 mt-0.5 leading-relaxed ${hideEnDef ? 'masked-text' : ''}">${escapeHtml(item.enDef)}</p>
@@ -2436,9 +2569,10 @@
                 <tr class="hover:bg-slate-50/80">
                     <td class="py-3.5 px-4 font-bold text-slate-400">${index + 1}</td>
                     <td class="py-3.5 px-4 font-extrabold text-slate-800">
-                        <div class="flex items-center gap-2">
+                        <div class="flex flex-wrap items-center gap-1.5">
                             <span>${escapeHtml(item.word)}</span>
                             <button onclick="speakText('${escapeJs(item.word)}')" class="text-brand-600 hover:text-brand-800 text-sm">🔊</button>
+                            ${item.ukNote ? `<span class="px-2 py-0.5 rounded bg-indigo-50 text-indigo-700 text-[11px] font-bold">${escapeHtml(item.ukNote)}</span>` : ""}
                         </div>
                     </td>
                     <td class="py-3.5 px-4"><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-600 text-xs font-bold">${escapeHtml(item.pos)}</span></td>
@@ -2867,6 +3001,57 @@
         }
 
         // ==================== GRADING & QUIZ LOGIC ====================
+        const US_UK_SPELLING_PAIRS = [
+            ["color", "colour"], ["colors", "colours"], ["favorite", "favourite"],
+            ["center", "centre"], ["centers", "centres"], ["theater", "theatre"],
+            ["theaters", "theatres"], ["gray", "grey"], ["jewelry", "jewellery"],
+            ["neighbor", "neighbour"], ["neighbors", "neighbours"], ["harbor", "harbour"],
+            ["meter", "metre"], ["meters", "metres"], ["kilometer", "kilometre"],
+            ["kilometers", "kilometres"], ["centimeter", "centimetre"], ["centimeters", "centimetres"],
+            ["liter", "litre"], ["liters", "litres"], ["kilogram", "kilogramme"],
+            ["gram", "gramme"], ["tire", "tyre"], ["tires", "tyres"],
+            ["license", "licence"], ["practice", "practise"], ["program", "programme"],
+            ["yogurt", "yoghurt"], ["check", "cheque"], ["mom", "mum"],
+            ["math", "maths"], ["chili", "chilli"], ["omelet", "omelette"],
+            ["barbecue", "barbeque"], ["airplane", "aeroplane"], ["catalog", "catalogue"],
+            ["dialog", "dialogue"], ["pajamas", "pyjamas"], ["donut", "doughnut"],
+            ["traveling", "travelling"], ["traveled", "travelled"], ["canceling", "cancelling"],
+            ["canceled", "cancelled"], ["blond", "blonde"], ["alright", "all right"],
+            ["okay", "ok"], ["cafe", "café"]
+        ];
+
+        const US_UK_VARIANT_MAP = (() => {
+            const m = new Map();
+            for (const [a, b] of US_UK_SPELLING_PAIRS) {
+                if (!m.has(a)) m.set(a, new Set());
+                if (!m.has(b)) m.set(b, new Set());
+                m.get(a).add(b);
+                m.get(b).add(a);
+            }
+            return m;
+        })();
+
+        function expandUsUkVariants(normStr) {
+            const results = new Set([normStr]);
+            if (US_UK_VARIANT_MAP.has(normStr)) {
+                US_UK_VARIANT_MAP.get(normStr).forEach(v => results.add(v));
+            }
+            // Also handle multi-word phrases containing a US/UK token (e.g. "city center" <-> "city centre")
+            const tokens = normStr.split(" ");
+            if (tokens.length > 1) {
+                tokens.forEach((tok, idx) => {
+                    if (US_UK_VARIANT_MAP.has(tok)) {
+                        US_UK_VARIANT_MAP.get(tok).forEach(alt => {
+                            const copy = [...tokens];
+                            copy[idx] = alt;
+                            results.add(copy.join(" "));
+                        });
+                    }
+                });
+            }
+            return results;
+        }
+
         function normalizeAnswer(str) {
             return String(str || "")
                 .replace(/[\u2018\u2019\u2032`]/g, "'")
@@ -2881,7 +3066,11 @@
             if (!userVal) return false;
             const expected = getExpectedAnswer(item, type);
             const candidates = [expected, item.word, item.answerOverride, ...(item.acceptedAnswers || [])].filter(Boolean);
-            return candidates.some(ans => normalizeAnswer(ans) === userVal);
+            for (const ans of candidates) {
+                const normAns = normalizeAnswer(ans);
+                if (expandUsUkVariants(normAns).has(userVal)) return true;
+            }
+            return false;
         }
 
         function requestGradeQuiz(type) {
@@ -2959,13 +3148,18 @@
                     fbEl.className = "text-sm font-extrabold text-emerald-700 px-1 flex flex-wrap items-center gap-2";
                     fbEl.innerHTML = `<span>答對了！（${escapeHtml(item.zh)}）</span>`;
                 } else {
+                    if (typeof recordVocabMistake === "function") {
+                        recordVocabMistake(currentBookId, currentUnitId, item);
+                    }
                     cardEl.classList.remove("border-slate-200/80", "border-emerald-300", "bg-emerald-50/25");
                     cardEl.classList.add("border-rose-300", "bg-rose-50/30");
                     inputEl.classList.remove("border-slate-300/90", "border-emerald-500", "bg-emerald-50/40");
                     inputEl.classList.add("border-rose-400", "bg-rose-50/40");
                     fbEl.className = "text-sm font-extrabold text-rose-600 px-1 flex flex-wrap items-center gap-2";
+                    const ukTag = item.ukNote ? `<span class="text-xs font-bold text-indigo-700 bg-indigo-50 px-2 py-0.5 rounded-lg">${escapeHtml(item.ukNote)}</span>` : "";
                     fbEl.innerHTML = `
                         <span>正確答案：<strong class="underline decoration-2">${escapeHtml(expected)}</strong>（${escapeHtml(item.zh)}）</span>
+                        ${ukTag}
                         <button type="button" onclick="speakText('${escapeJs(expected)}')"
                             class="px-2.5 py-1 rounded-lg bg-white border border-rose-200 text-rose-700 hover:bg-rose-50 text-xs font-extrabold">
                             🔊 聽發音
@@ -3014,6 +3208,7 @@
 
             const coinResult = awardQuizCoins(type, correctCount, total, scorePct, isRetry);
             updateQuizSubmitHint(type);
+            renderBookGuideBar();
             const coinEl = document.getElementById(`${type}-coin-reward`);
             if (coinEl) {
                 if (coinResult.message) {
@@ -3129,7 +3324,9 @@
                 actionsEl.classList.toggle("hidden", !actionsHtml);
             }
             document.getElementById("app-status-banner").classList.remove("hidden");
+            document.getElementById("book-guide-bar")?.classList.add("hidden");
             document.getElementById("unit-header-card").classList.add("hidden");
+            document.getElementById("view-vocab-srs")?.classList.add("hidden");
             ["study", "def-quiz", "sentence-quiz", "listen-quiz"].forEach(v => {
                 document.getElementById(`view-${v}`).classList.add("hidden");
             });
@@ -3138,6 +3335,7 @@
         function hideStatusBanner() {
             document.getElementById("app-status-banner").classList.add("hidden");
             document.getElementById("unit-header-card").classList.remove("hidden");
+            renderBookGuideBar();
         }
 
         let toastTimer = null;

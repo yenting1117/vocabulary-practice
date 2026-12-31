@@ -1,0 +1,97 @@
+{
+  "id": "w16",
+  "badge": "W16",
+  "title": "基礎交通、地點與天氣",
+  "bookId": "ket-a2",
+  "sectionId": "warmup",
+  "words": [
+    {
+      "word": "bike",
+      "pos": "n.",
+      "enDef": "A two-wheeled vehicle you move forward by pushing pedals with your feet.",
+      "zh": "腳踏車（口語）",
+      "sentence": "I ride my bike along the river path on Sundays."
+    },
+    {
+      "word": "boat",
+      "pos": "n.",
+      "enDef": "A small vehicle built to float and travel across water.",
+      "zh": "小船",
+      "sentence": "We rented a small boat on the quiet lake."
+    },
+    {
+      "word": "bus",
+      "pos": "n.",
+      "enDef": "A large road vehicle with many seats that carries passengers around town.",
+      "zh": "公車；巴士",
+      "sentence": "The city bus stops right outside the library."
+    },
+    {
+      "word": "car",
+      "pos": "n.",
+      "enDef": "A road vehicle with four wheels driven by a family.",
+      "zh": "汽車",
+      "sentence": "Dad parked our blue car in the garage."
+    },
+    {
+      "word": "plane",
+      "pos": "n.",
+      "enDef": "A flying machine with wings and engines that travels through the sky.",
+      "zh": "飛機",
+      "sentence": "The plane took off smoothly into the clouds."
+    },
+    {
+      "word": "train",
+      "pos": "n.",
+      "enDef": "Connected railway cars that carry many passengers along metal tracks.",
+      "zh": "火車",
+      "sentence": "We took a fast train to visit our grandparents."
+    },
+    {
+      "word": "park",
+      "pos": "n.",
+      "enDef": "A public green outdoor area with grass, trees, and paths for playing.",
+      "zh": "公園",
+      "sentence": "Children love running and flying kites in the park."
+    },
+    {
+      "word": "shop",
+      "pos": "n.",
+      "enDef": "A small building or place where people buy goods.",
+      "zh": "商店",
+      "sentence": "There is a nice bakery shop near our house.",
+      "ukNote": "美式亦常用：store",
+      "acceptedAnswers": [
+        "store"
+      ]
+    },
+    {
+      "word": "street",
+      "pos": "n.",
+      "enDef": "A road inside a town or city with buildings along the sides.",
+      "zh": "街道",
+      "sentence": "Look both ways before crossing the busy street."
+    },
+    {
+      "word": "zoo",
+      "pos": "n.",
+      "enDef": "A large park where visitors can safely see wild animals from around the world.",
+      "zh": "動物園",
+      "sentence": "Our class is going on a field trip to the zoo."
+    },
+    {
+      "word": "rain",
+      "pos": "n.",
+      "enDef": "Drops of water that fall down from dark clouds in the sky.",
+      "zh": "雨；下雨",
+      "sentence": "The soft rain made the garden look fresh and green."
+    },
+    {
+      "word": "sun",
+      "pos": "n.",
+      "enDef": "The bright hot star in the sky that gives Earth light and warmth.",
+      "zh": "太陽",
+      "sentence": "The bright sun shines warmly every summer morning."
+    }
+  ]
+}

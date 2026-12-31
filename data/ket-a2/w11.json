@@ -1,0 +1,104 @@
+{
+  "id": "w11",
+  "badge": "W11",
+  "title": "基礎食物與水果",
+  "bookId": "ket-a2",
+  "sectionId": "warmup",
+  "words": [
+    {
+      "word": "apple",
+      "pos": "n.",
+      "enDef": "A crisp round red or green fruit that grows on trees.",
+      "zh": "蘋果",
+      "sentence": "I ate a sweet red apple after lunch."
+    },
+    {
+      "word": "banana",
+      "pos": "n.",
+      "enDef": "A long curved sweet fruit with a soft yellow peel.",
+      "zh": "香蕉",
+      "sentence": "Monkeys love eating ripe yellow bananas.",
+      "answerOverride": "bananas"
+    },
+    {
+      "word": "bread",
+      "pos": "n.",
+      "enDef": "A basic baked food made from flour and water, often sliced for sandwiches.",
+      "zh": "麵包",
+      "sentence": "We bought a warm loaf of bread at the bakery."
+    },
+    {
+      "word": "cake",
+      "pos": "n.",
+      "enDef": "A sweet baked dessert often eaten with candles on birthdays.",
+      "zh": "蛋糕",
+      "sentence": "Mom baked a chocolate cake for my birthday."
+    },
+    {
+      "word": "candy",
+      "pos": "n.",
+      "enDef": "A small sweet treat made mostly of sugar.",
+      "zh": "糖果",
+      "sentence": "Do not eat too much candy before dinner.",
+      "ukNote": "英式常用：sweets",
+      "acceptedAnswers": [
+        "sweets",
+        "sweet"
+      ]
+    },
+    {
+      "word": "chicken",
+      "pos": "n.",
+      "enDef": "A farm bird or its popular white meat.",
+      "zh": "雞；雞肉",
+      "sentence": "We had hot chicken soup on a rainy day."
+    },
+    {
+      "word": "cookie",
+      "pos": "n.",
+      "enDef": "A small flat sweet baked snack, often with chocolate chips.",
+      "zh": "餅乾",
+      "sentence": "May I have one chocolate chip cookie, please?",
+      "ukNote": "英式常用：biscuit",
+      "acceptedAnswers": [
+        "biscuit"
+      ]
+    },
+    {
+      "word": "egg",
+      "pos": "n.",
+      "enDef": "An oval food laid by hens, often boiled or fried for breakfast.",
+      "zh": "蛋",
+      "sentence": "I like a boiled egg with toast in the morning."
+    },
+    {
+      "word": "food",
+      "pos": "n.",
+      "enDef": "Anything nutritious that people and animals eat to live.",
+      "zh": "食物",
+      "sentence": "Taiwan is famous for its delicious street food."
+    },
+    {
+      "word": "fruit",
+      "pos": "n.",
+      "enDef": "Sweet natural plant foods like apples, grapes, and oranges.",
+      "zh": "水果",
+      "sentence": "Eating fresh fruit every day keeps you healthy."
+    },
+    {
+      "word": "grape",
+      "pos": "n.",
+      "enDef": "A small round green or purple fruit that grows in bunches.",
+      "zh": "葡萄",
+      "sentence": "These sweet purple grapes are cold and juicy.",
+      "answerOverride": "grapes"
+    },
+    {
+      "word": "pear",
+      "pos": "n.",
+      "enDef": "A sweet juicy fruit that is narrow near the top and wider at the bottom.",
+      "zh": "梨子",
+      "sentence": "Grandpa peeled a crunchy yellow pear for me."
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "id": "s1-20",
+  "badge": "1-20",
+  "title": "作業、練習與校園 4",
+  "bookId": "ket-a2",
+  "sectionId": "s1-school",
+  "words": [
+    {
+      "word": "pencil case",
+      "pos": "n.",
+      "enDef": "A small zippered pouch for carrying pens, rulers, and erasers to school.",
+      "zh": "鉛筆盒；筆袋",
+      "sentence": "She keeps five colored highlighters in her pencil case."
+    },
+    {
+      "word": "physics",
+      "pos": "n.",
+      "enDef": "The science subject about energy, gravity, light, and how things move.",
+      "zh": "物理學",
+      "sentence": "In physics, students learn why magnets pull metal."
+    },
+    {
+      "word": "playground",
+      "pos": "n.",
+      "enDef": "An outdoor school or park area with swings, slides, and space to run.",
+      "zh": "操場；遊戲場",
+      "sentence": "Kids laughed and played tag on the sunny playground."
+    },
+    {
+      "word": "practice",
+      "pos": "n.",
+      "enDef": "Doing a skill again and again so that you get better at it.",
+      "zh": "練習",
+      "sentence": "Ten minutes of daily spelling practice makes a big difference.",
+      "ukNote": "英式動詞拼法：practise",
+      "acceptedAnswers": [
+        "practise"
+      ]
+    },
+    {
+      "word": "project",
+      "pos": "n.",
+      "enDef": "A big planned piece of schoolwork or research done over several days.",
+      "zh": "專題報告；計畫",
+      "sentence": "Our team built a solar system model for the science project."
+    },
+    {
+      "word": "pupil",
+      "pos": "n.",
+      "enDef": "A British English word for a young student in elementary school.",
+      "zh": "小學生；學生（英式）",
+      "sentence": "Every pupil in the classroom raised a hand to answer."
+    },
+    {
+      "word": "question",
+      "pos": "n.",
+      "enDef": "A sentence you ask when you want to find out an answer.",
+      "zh": "問題",
+      "sentence": "Please raise your hand if you have a question."
+    },
+    {
+      "word": "ruler",
+      "pos": "n.",
+      "enDef": "A flat straight strip marked with centimeters for measuring and drawing lines.",
+      "zh": "尺",
+      "sentence": "Use a plastic ruler to draw a neat triangle."
+    },
+    {
+      "word": "schoolchild",
+      "pos": "n.",
+      "enDef": "A boy or girl who attends primary or secondary school.",
+      "zh": "學童",
+      "sentence": "Every schoolchild wears a bright hat on field trips."
+    },
+    {
+      "word": "science",
+      "pos": "n.",
+      "enDef": "The school subject about nature, space, experiments, and how the world works.",
+      "zh": "自然科學",
+      "sentence": "Science is exciting because we do hands-on experiments."
+    },
+    {
+      "word": "sentence",
+      "pos": "n.",
+      "enDef": "A complete group of words starting with a capital letter and ending with a period.",
+      "zh": "句子",
+      "sentence": "Make a clear English sentence using this new word."
+    },
+    {
+      "word": "spelling",
+      "pos": "n.",
+      "enDef": "Writing the exact letters of a word in the right order.",
+      "zh": "拼字；拼法",
+      "sentence": "Check your spelling carefully before tapping submit."
+    }
+  ]
+}

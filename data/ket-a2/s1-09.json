@@ -1,0 +1,93 @@
+{
+  "id": "s1-09",
+  "badge": "1-09",
+  "title": "料理方式與餐具",
+  "bookId": "ket-a2",
+  "sectionId": "s1-food",
+  "words": [
+    {
+      "word": "bake",
+      "pos": "v.",
+      "enDef": "To cook bread, cookies, or cakes inside a hot oven.",
+      "zh": "烘焙；烤",
+      "sentence": "Victoria and Amelia love to bake cookies on weekends."
+    },
+    {
+      "word": "boil",
+      "pos": "v.",
+      "enDef": "To heat water or soup until it bubbles strongly.",
+      "zh": "煮沸；水煮",
+      "sentence": "Boil the water first before adding the noodles."
+    },
+    {
+      "word": "boiled",
+      "pos": "adj.",
+      "enDef": "Cooked inside bubbling hot water.",
+      "zh": "水煮的",
+      "sentence": "A soft boiled egg is quick and healthy."
+    },
+    {
+      "word": "bottle",
+      "pos": "n.",
+      "enDef": "A tall narrow glass or plastic container with a cap for holding liquids.",
+      "zh": "瓶子；水壺",
+      "sentence": "Fill your water bottle before gym class."
+    },
+    {
+      "word": "bowl",
+      "pos": "n.",
+      "enDef": "A deep round dish used for soup, rice, noodles, or cereal.",
+      "zh": "碗",
+      "sentence": "He finished a whole bowl of hot beef noodles."
+    },
+    {
+      "word": "can",
+      "pos": "n.",
+      "enDef": "A sealed metal cylinder that holds soda, soup, or tuna.",
+      "zh": "罐頭；易開罐",
+      "sentence": "Recycle the empty metal can in the blue bin."
+    },
+    {
+      "word": "cook",
+      "pos": "v.",
+      "enDef": "To prepare food for eating by heating it in a pot, pan, or oven.",
+      "zh": "烹飪；煮飯",
+      "sentence": "Dad taught me how to cook scrambled eggs."
+    },
+    {
+      "word": "fried",
+      "pos": "adj.",
+      "enDef": "Cooked in hot oil inside a pan until crispy or golden.",
+      "zh": "油炸的；炒的",
+      "sentence": "My brother loves egg fried rice with green onions."
+    },
+    {
+      "word": "grilled",
+      "pos": "adj.",
+      "enDef": "Cooked directly over open heat or on metal bars.",
+      "zh": "炙烤的；燒烤的",
+      "sentence": "We shared a plate of grilled chicken wings."
+    },
+    {
+      "word": "ingredient",
+      "pos": "n.",
+      "enDef": "One of the separate foods mixed together to make a dish.",
+      "zh": "食材；原料",
+      "sentence": "Fresh flour is the first ingredient in this cake."
+    },
+    {
+      "word": "piece",
+      "pos": "n.",
+      "enDef": "A separate part or portion cut or broken from a larger thing.",
+      "zh": "一塊；一片",
+      "sentence": "May I have a small piece of chocolate cake?"
+    },
+    {
+      "word": "plate",
+      "pos": "n.",
+      "enDef": "A flat round dish that you put your food on to eat.",
+      "zh": "盤子",
+      "sentence": "Please carry your empty plate to the kitchen sink."
+    }
+  ]
+}

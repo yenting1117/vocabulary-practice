@@ -1,0 +1,97 @@
+{
+  "id": "w09",
+  "badge": "W09",
+  "title": "基礎身體部位",
+  "bookId": "ket-a2",
+  "sectionId": "warmup",
+  "words": [
+    {
+      "word": "arm",
+      "pos": "n.",
+      "enDef": "The long part of the body between the shoulder and the hand.",
+      "zh": "手臂",
+      "sentence": "She raised her right arm to answer the question."
+    },
+    {
+      "word": "body",
+      "pos": "n.",
+      "enDef": "The whole physical form of a person or animal.",
+      "zh": "身體",
+      "sentence": "Exercise keeps your body strong and healthy."
+    },
+    {
+      "word": "ear",
+      "pos": "n.",
+      "enDef": "One of the two parts on the sides of your head used for hearing.",
+      "zh": "耳朵",
+      "sentence": "The rabbit has very long soft ears.",
+      "answerOverride": "ears"
+    },
+    {
+      "word": "eye",
+      "pos": "n.",
+      "enDef": "One of the two parts on your face that let you see.",
+      "zh": "眼睛",
+      "sentence": "Close your eyes and make a birthday wish.",
+      "answerOverride": "eyes"
+    },
+    {
+      "word": "face",
+      "pos": "n.",
+      "enDef": "The front part of your head where your eyes, nose, and mouth are.",
+      "zh": "臉",
+      "sentence": "Wash your face with cool water in the morning."
+    },
+    {
+      "word": "finger",
+      "pos": "n.",
+      "enDef": "One of the five thin movable parts at the end of a hand.",
+      "zh": "手指",
+      "sentence": "She pointed at the star with her finger."
+    },
+    {
+      "word": "foot",
+      "pos": "n.",
+      "enDef": "The lowest part of the leg that you stand and walk on.",
+      "zh": "腳",
+      "sentence": "I hurt my left foot while running."
+    },
+    {
+      "word": "hair",
+      "pos": "n.",
+      "enDef": "The thin strands growing on the top of your head.",
+      "zh": "頭髮",
+      "sentence": "She brushed her long brown hair before school."
+    },
+    {
+      "word": "hand",
+      "pos": "n.",
+      "enDef": "The part at the end of your arm used for holding and writing.",
+      "zh": "手",
+      "sentence": "Please wash your hands before eating dinner.",
+      "answerOverride": "hands"
+    },
+    {
+      "word": "head",
+      "pos": "n.",
+      "enDef": "The top part of the body that holds your brain and face.",
+      "zh": "頭",
+      "sentence": "Wear a helmet to protect your head when biking."
+    },
+    {
+      "word": "leg",
+      "pos": "n.",
+      "enDef": "One of the two long lower parts of the body used for walking.",
+      "zh": "腿",
+      "sentence": "Frogs have very strong back legs for jumping.",
+      "answerOverride": "legs"
+    },
+    {
+      "word": "mouth",
+      "pos": "n.",
+      "enDef": "The opening in your face used for eating and speaking.",
+      "zh": "嘴巴",
+      "sentence": "Open your mouth wide so the dentist can check."
+    }
+  ]
+}

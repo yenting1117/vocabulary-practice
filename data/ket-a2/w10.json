@@ -1,0 +1,93 @@
+{
+  "id": "w10",
+  "badge": "W10",
+  "title": "五官與基本衣物",
+  "bookId": "ket-a2",
+  "sectionId": "warmup",
+  "words": [
+    {
+      "word": "nose",
+      "pos": "n.",
+      "enDef": "The part in the middle of your face used for smelling and breathing.",
+      "zh": "鼻子",
+      "sentence": "The snowman has a bright orange carrot for a nose."
+    },
+    {
+      "word": "toe",
+      "pos": "n.",
+      "enDef": "One of the five small parts at the front end of a foot.",
+      "zh": "腳趾",
+      "sentence": "I bumped my big toe on the wooden chair."
+    },
+    {
+      "word": "tooth",
+      "pos": "n.",
+      "enDef": "One of the hard white parts inside your mouth used for biting food.",
+      "zh": "牙齒",
+      "sentence": "Amelia lost her front baby tooth yesterday."
+    },
+    {
+      "word": "bag",
+      "pos": "n.",
+      "enDef": "A soft container used for carrying books, food, or shopping.",
+      "zh": "袋子；包包",
+      "sentence": "Put your water bottle inside your school bag."
+    },
+    {
+      "word": "cap",
+      "pos": "n.",
+      "enDef": "A soft hat with a flat curved front to block the sun.",
+      "zh": "棒球帽；鴨舌帽",
+      "sentence": "He wore a blue baseball cap on the sunny trip."
+    },
+    {
+      "word": "clothes",
+      "pos": "n. pl.",
+      "enDef": "Things people wear to cover their body, like shirts and pants.",
+      "zh": "衣服",
+      "sentence": "Please fold your clean clothes neatly."
+    },
+    {
+      "word": "dress",
+      "pos": "n.",
+      "enDef": "A one-piece piece of clothing worn by girls and women.",
+      "zh": "洋裝；連身裙",
+      "sentence": "She wore a yellow floral dress to the party."
+    },
+    {
+      "word": "hat",
+      "pos": "n.",
+      "enDef": "Something you wear on your head to stay warm or block the sun.",
+      "zh": "帽子",
+      "sentence": "Put on a warm wool hat before going outside."
+    },
+    {
+      "word": "jeans",
+      "pos": "n. pl.",
+      "enDef": "Strong blue cotton pants worn every day.",
+      "zh": "牛仔褲",
+      "sentence": "He likes wearing blue jeans and a white T-shirt."
+    },
+    {
+      "word": "shirt",
+      "pos": "n.",
+      "enDef": "A piece of clothing for the upper body, often with buttons and a collar.",
+      "zh": "襯衫",
+      "sentence": "Dad ironed his clean white shirt for work."
+    },
+    {
+      "word": "shoe",
+      "pos": "n.",
+      "enDef": "A strong covering worn on a foot when walking outside.",
+      "zh": "鞋子",
+      "sentence": "I cannot find my left running shoe."
+    },
+    {
+      "word": "skirt",
+      "pos": "n.",
+      "enDef": "A piece of clothing that hangs from the waist down over the legs.",
+      "zh": "裙子",
+      "sentence": "Her school uniform has a dark blue skirt."
+    }
+  ]
+}

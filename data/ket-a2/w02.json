@@ -1,0 +1,93 @@
+{
+  "id": "w02",
+  "badge": "W02",
+  "title": "顏色、形狀與數字",
+  "bookId": "ket-a2",
+  "sectionId": "warmup",
+  "words": [
+    {
+      "word": "red",
+      "pos": "adj.",
+      "enDef": "Having the bright shade of strawberries or fire trucks.",
+      "zh": "紅色的",
+      "sentence": "Please stop when the traffic light turns red."
+    },
+    {
+      "word": "silver",
+      "pos": "adj.",
+      "enDef": "Shiny and pale gray, like a metal coin or spoon.",
+      "zh": "銀色的",
+      "sentence": "Grandpa gave me a shiny silver watch."
+    },
+    {
+      "word": "white",
+      "pos": "adj.",
+      "enDef": "Having the clean bright shade of snow or milk.",
+      "zh": "白色的",
+      "sentence": "Thick white clouds floated across the sky."
+    },
+    {
+      "word": "yellow",
+      "pos": "adj.",
+      "enDef": "Having the bright shade of lemons or sunflowers.",
+      "zh": "黃色的",
+      "sentence": "The school bus is bright yellow."
+    },
+    {
+      "word": "circle",
+      "pos": "n.",
+      "enDef": "A completely round flat shape like a coin or wheel.",
+      "zh": "圓形",
+      "sentence": "The children sat in a big circle on the floor."
+    },
+    {
+      "word": "square",
+      "pos": "n.",
+      "enDef": "A shape with four equal straight sides and four corners.",
+      "zh": "正方形；廣場",
+      "sentence": "Fold the paper into a neat square first."
+    },
+    {
+      "word": "round",
+      "pos": "adj.",
+      "enDef": "Shaped like a ball or ring with no sharp corners.",
+      "zh": "圓形的",
+      "sentence": "We ate lunch at a big round table."
+    },
+    {
+      "word": "zero",
+      "pos": "n.",
+      "enDef": "The number 0, meaning nothing at all.",
+      "zh": "零",
+      "sentence": "The temperature fell below zero last night."
+    },
+    {
+      "word": "hundred",
+      "pos": "n.",
+      "enDef": "The number 100, equal to ten times ten.",
+      "zh": "一百",
+      "sentence": "This storybook has one hundred pages."
+    },
+    {
+      "word": "thousand",
+      "pos": "n.",
+      "enDef": "The number 1,000, equal to ten times one hundred.",
+      "zh": "一千",
+      "sentence": "More than a thousand people visited the zoo."
+    },
+    {
+      "word": "million",
+      "pos": "n.",
+      "enDef": "A very huge number written as 1,000,000.",
+      "zh": "一百萬",
+      "sentence": "Over two million people live in this city."
+    },
+    {
+      "word": "half",
+      "pos": "n.",
+      "enDef": "One of two completely equal parts of a whole thing.",
+      "zh": "一半",
+      "sentence": "I shared half of my sandwich with my sister."
+    }
+  ]
+}

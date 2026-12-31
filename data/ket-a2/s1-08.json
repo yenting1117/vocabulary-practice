@@ -1,0 +1,101 @@
+{
+  "id": "s1-08",
+  "badge": "1-08",
+  "title": "餐廳點餐與餐點",
+  "bookId": "ket-a2",
+  "sectionId": "s1-food",
+  "words": [
+    {
+      "word": "toast",
+      "pos": "n.",
+      "enDef": "Sliced bread browned and made crispy in a warm oven or toaster.",
+      "zh": "吐司；烤麵包",
+      "sentence": "I had warm buttered toast and milk for breakfast."
+    },
+    {
+      "word": "tomato",
+      "pos": "n.",
+      "enDef": "A soft round juicy red fruit eaten like a vegetable in salads and sauces.",
+      "zh": "番茄",
+      "sentence": "She sliced a fresh red tomato for her sandwich."
+    },
+    {
+      "word": "vegetable",
+      "pos": "n.",
+      "enDef": "A plant part such as broccoli, spinach, or carrot eaten as healthy food.",
+      "zh": "蔬菜",
+      "sentence": "Try to eat at least one green vegetable every meal."
+    },
+    {
+      "word": "yogurt",
+      "pos": "n.",
+      "enDef": "A smooth creamy slightly sour food made from milk, often eaten with berries.",
+      "zh": "優格",
+      "sentence": "She topped her bowl of yogurt with blueberries.",
+      "ukNote": "英式亦拼：yoghurt",
+      "acceptedAnswers": [
+        "yoghurt"
+      ]
+    },
+    {
+      "word": "cafe",
+      "pos": "n.",
+      "enDef": "A cozy small shop serving coffee, tea, cakes, and light snacks.",
+      "zh": "咖啡館；簡餐店",
+      "sentence": "We stopped at a quiet cafe for hot cocoa.",
+      "ukNote": "亦常見拼法：café",
+      "acceptedAnswers": [
+        "café"
+      ]
+    },
+    {
+      "word": "cafeteria",
+      "pos": "n.",
+      "enDef": "A self-service dining hall at a school or workplace where you carry your tray.",
+      "zh": "自助餐廳；學校餐廳",
+      "sentence": "Students line up neatly in the school cafeteria."
+    },
+    {
+      "word": "chef",
+      "pos": "n.",
+      "enDef": "A trained professional head cook in a restaurant or hotel.",
+      "zh": "主廚；廚師",
+      "sentence": "The friendly chef waved to us from the open kitchen."
+    },
+    {
+      "word": "main course",
+      "pos": "n.",
+      "enDef": "The biggest and most important dish of a restaurant meal.",
+      "zh": "主菜",
+      "sentence": "I chose grilled salmon as my main course."
+    },
+    {
+      "word": "menu",
+      "pos": "n.",
+      "enDef": "A printed list of all the dishes and drinks you can order at a restaurant.",
+      "zh": "菜單",
+      "sentence": "Let's look at the menu before calling the server."
+    },
+    {
+      "word": "restaurant",
+      "pos": "n.",
+      "enDef": "A place where people pay to sit down and eat cooked meals.",
+      "zh": "餐廳",
+      "sentence": "Our family celebrated Grandpa's birthday at a nice restaurant."
+    },
+    {
+      "word": "waiter",
+      "pos": "n.",
+      "enDef": "A man whose job is to take orders and bring food to restaurant tables.",
+      "zh": "男服務生",
+      "sentence": "The polite waiter brought us extra napkins and water."
+    },
+    {
+      "word": "waitress",
+      "pos": "n.",
+      "enDef": "A woman whose job is to take orders and serve food at a restaurant.",
+      "zh": "女服務生",
+      "sentence": "The smiling waitress asked if we wanted dessert."
+    }
+  ]
+}

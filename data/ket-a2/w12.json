@@ -1,0 +1,93 @@
+{
+  "id": "w12",
+  "badge": "W12",
+  "title": "基礎飲料與三餐",
+  "bookId": "ket-a2",
+  "sectionId": "warmup",
+  "words": [
+    {
+      "word": "breakfast",
+      "pos": "n.",
+      "enDef": "The first meal of the day that you eat in the morning.",
+      "zh": "早餐",
+      "sentence": "I eat toast and eggs for breakfast at seven."
+    },
+    {
+      "word": "lunch",
+      "pos": "n.",
+      "enDef": "The midday meal eaten around noon.",
+      "zh": "午餐",
+      "sentence": "We eat hot rice and vegetables for lunch at school."
+    },
+    {
+      "word": "dinner",
+      "pos": "n.",
+      "enDef": "The main evening meal eaten with family.",
+      "zh": "晚餐",
+      "sentence": "Our family talks about our day during dinner."
+    },
+    {
+      "word": "drink",
+      "pos": "n.",
+      "enDef": "A liquid such as water, milk, or juice that you swallow.",
+      "zh": "飲料；喝",
+      "sentence": "Would you like a cold drink after playing?"
+    },
+    {
+      "word": "ice",
+      "pos": "n.",
+      "enDef": "Frozen water that is hard and very cold.",
+      "zh": "冰塊；冰",
+      "sentence": "She put two cubes of ice into her lemonade."
+    },
+    {
+      "word": "ice cream",
+      "pos": "n.",
+      "enDef": "A sweet cold creamy frozen dessert made from milk.",
+      "zh": "冰淇淋",
+      "sentence": "Strawberry ice cream is my favorite summer treat."
+    },
+    {
+      "word": "juice",
+      "pos": "n.",
+      "enDef": "The sweet liquid squeezed out of fresh fruit.",
+      "zh": "果汁",
+      "sentence": "I drank a glass of fresh orange juice."
+    },
+    {
+      "word": "milk",
+      "pos": "n.",
+      "enDef": "A healthy white liquid from cows that helps build strong bones.",
+      "zh": "牛奶",
+      "sentence": "She pours cold milk over her morning cereal."
+    },
+    {
+      "word": "pizza",
+      "pos": "n.",
+      "enDef": "A round baked Italian dish topped with tomato sauce and melted cheese.",
+      "zh": "披薩",
+      "sentence": "We ordered a large cheese pizza for movie night."
+    },
+    {
+      "word": "rice",
+      "pos": "n.",
+      "enDef": "Small white or brown grains cooked in water and eaten daily in Asia.",
+      "zh": "米飯",
+      "sentence": "We eat steamed white rice with almost every meal."
+    },
+    {
+      "word": "tea",
+      "pos": "n.",
+      "enDef": "A warm or iced drink made by soaking dried leaves in hot water.",
+      "zh": "茶",
+      "sentence": "Grandma likes drinking hot green tea after lunch."
+    },
+    {
+      "word": "water",
+      "pos": "n.",
+      "enDef": "The clear liquid that everyone needs to drink every day.",
+      "zh": "水",
+      "sentence": "Remember to drink plenty of clean water."
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "id": "s1-24",
+  "badge": "1-24",
+  "title": "長度、重量與溫度度量",
+  "bookId": "ket-a2",
+  "sectionId": "s1-time",
+  "words": [
+    {
+      "word": "centimeter",
+      "pos": "n.",
+      "enDef": "A small metric unit of length; one hundred of these equal one meter.",
+      "zh": "公分",
+      "sentence": "This tiny eraser is only three centimeters long.",
+      "answerOverride": "centimeters",
+      "ukNote": "英式拼法：centimetre",
+      "acceptedAnswers": [
+        "centimetre",
+        "centimetres",
+        "cm"
+      ]
+    },
+    {
+      "word": "degree",
+      "pos": "n.",
+      "enDef": "A unit used for measuring how hot or cold the weather is.",
+      "zh": "度（溫度）",
+      "sentence": "Today's temperature reached thirty degrees in the afternoon.",
+      "answerOverride": "degrees"
+    },
+    {
+      "word": "gram",
+      "pos": "n.",
+      "enDef": "A very small metric unit used for weighing light food ingredients.",
+      "zh": "公克",
+      "sentence": "Add fifty grams of sugar to the cookie bowl.",
+      "answerOverride": "grams",
+      "ukNote": "英式亦拼：gramme",
+      "acceptedAnswers": [
+        "gramme",
+        "grammes"
+      ]
+    },
+    {
+      "word": "kilogram",
+      "pos": "n.",
+      "enDef": "A metric unit of weight equal to one thousand grams.",
+      "zh": "公斤",
+      "sentence": "We bought one kilogram of sweet red apples.",
+      "ukNote": "英式亦拼：kilogramme",
+      "acceptedAnswers": [
+        "kilogramme",
+        "kilo",
+        "kg"
+      ]
+    },
+    {
+      "word": "kilometer",
+      "pos": "n.",
+      "enDef": "A metric unit for long road distances, equal to one thousand meters.",
+      "zh": "公里",
+      "sentence": "Our school is about two kilometers from our apartment.",
+      "answerOverride": "kilometers",
+      "ukNote": "英式拼法：kilometre",
+      "acceptedAnswers": [
+        "kilometre",
+        "kilometres",
+        "km"
+      ]
+    },
+    {
+      "word": "length",
+      "pos": "n.",
+      "enDef": "How long something is from one end to the other.",
+      "zh": "長度；時長",
+      "sentence": "Measure the length of your desk with a ruler."
+    },
+    {
+      "word": "liter",
+      "pos": "n.",
+      "enDef": "A metric unit used to measure liquids like milk or juice.",
+      "zh": "公升",
+      "sentence": "Mom bought a one-liter bottle of fresh milk.",
+      "ukNote": "英式拼法：litre",
+      "acceptedAnswers": [
+        "litre"
+      ]
+    },
+    {
+      "word": "meter",
+      "pos": "n.",
+      "enDef": "A standard metric unit of length equal to 100 centimeters.",
+      "zh": "公尺",
+      "sentence": "The swimming pool is twenty-five meters long.",
+      "answerOverride": "meters",
+      "ukNote": "英式拼法：metre",
+      "acceptedAnswers": [
+        "metre",
+        "metres"
+      ]
+    },
+    {
+      "word": "mile",
+      "pos": "n.",
+      "enDef": "A unit of distance used in the UK and US, equal to about 1.6 kilometers.",
+      "zh": "英里",
+      "sentence": "The quiet sandy beach is just one mile away."
+    },
+    {
+      "word": "temperature",
+      "pos": "n.",
+      "enDef": "How hot or cold the air or a person's body is.",
+      "zh": "溫度；體溫",
+      "sentence": "The nurse checked my temperature when I felt warm."
+    },
+    {
+      "word": "plus",
+      "pos": "prep.",
+      "enDef": "Added to another number, shown by the + sign.",
+      "zh": "加；加上",
+      "sentence": "Seven plus eight equals fifteen."
+    },
+    {
+      "word": "minus",
+      "pos": "prep.",
+      "enDef": "Take away one number from another, or below zero degrees.",
+      "zh": "減；零下",
+      "sentence": "It was minus five degrees on the snowy mountain."
+    }
+  ]
+}

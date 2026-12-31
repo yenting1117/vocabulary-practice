@@ -297,8 +297,10 @@ window.openPhonicsLab = async function() {
 
     // Hide standard vocab sections cleanly
     document.getElementById("unit-header-card")?.classList.add("hidden");
+    document.getElementById("book-guide-bar")?.classList.add("hidden");
     document.getElementById("pinned-return-bar")?.classList.add("hidden");
     document.getElementById("app-status-banner")?.classList.add("hidden");
+    document.getElementById("view-vocab-srs")?.classList.add("hidden");
     ["study", "def-quiz", "sentence-quiz", "listen-quiz"].forEach(v => {
         document.getElementById(`view-${v}`)?.classList.add("hidden");
     });
@@ -326,6 +328,7 @@ window.closePhonicsLab = function() {
     if (currentBookId && currentUnitId) {
         hideStatusBanner();
         updatePinnedUI();
+        if (typeof renderBookGuideBar === "function") renderBookGuideBar();
         switchMode(currentMode, false);
     } else {
         loadInitialUnitForActiveProfile();

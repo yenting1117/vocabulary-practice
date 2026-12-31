@@ -1,0 +1,101 @@
+{
+  "id": "w01",
+  "badge": "W01",
+  "title": "顏色與明暗",
+  "bookId": "ket-a2",
+  "sectionId": "warmup",
+  "words": [
+    {
+      "word": "black",
+      "pos": "adj.",
+      "enDef": "Having the darkest shade, like the night sky.",
+      "zh": "黑色的",
+      "sentence": "My cat has soft black fur."
+    },
+    {
+      "word": "blue",
+      "pos": "adj.",
+      "enDef": "Having the shade of a clear daytime sky or the ocean.",
+      "zh": "藍色的",
+      "sentence": "She wore a pretty blue dress to school."
+    },
+    {
+      "word": "brown",
+      "pos": "adj.",
+      "enDef": "Having the shade of chocolate, wood, or soil.",
+      "zh": "棕色的；咖啡色的",
+      "sentence": "The puppy has big brown eyes."
+    },
+    {
+      "word": "color",
+      "pos": "n.",
+      "enDef": "What makes things look red, green, yellow, or bright.",
+      "zh": "顏色",
+      "sentence": "Green is my favorite color for notebooks.",
+      "ukNote": "英式拼法：colour",
+      "acceptedAnswers": [
+        "colour"
+      ]
+    },
+    {
+      "word": "dark",
+      "pos": "adj.",
+      "enDef": "With very little light, or close to black.",
+      "zh": "暗的；深色的",
+      "sentence": "It gets dark early in winter."
+    },
+    {
+      "word": "golden",
+      "pos": "adj.",
+      "enDef": "Bright yellow and shiny like precious metal.",
+      "zh": "金黃色的",
+      "sentence": "We watched the golden sunset at the beach."
+    },
+    {
+      "word": "gray",
+      "pos": "adj.",
+      "enDef": "A shade mixed between white and black, like rain clouds.",
+      "zh": "灰色的",
+      "sentence": "The sky turned gray before the storm.",
+      "ukNote": "英式拼法：grey",
+      "acceptedAnswers": [
+        "grey"
+      ]
+    },
+    {
+      "word": "green",
+      "pos": "adj.",
+      "enDef": "Having the shade of fresh grass and leaves.",
+      "zh": "綠色的",
+      "sentence": "The park is full of tall green trees."
+    },
+    {
+      "word": "light",
+      "pos": "adj.",
+      "enDef": "Pale in shade, or not heavy to carry.",
+      "zh": "淺色的；輕的",
+      "sentence": "He painted his bedroom light yellow."
+    },
+    {
+      "word": "orange",
+      "pos": "adj.",
+      "enDef": "A warm bright shade between red and yellow.",
+      "zh": "橘色的",
+      "sentence": "Pumpkins are bright orange in October."
+    },
+    {
+      "word": "pink",
+      "pos": "adj.",
+      "enDef": "A soft pale shade mixed from red and white.",
+      "zh": "粉紅色的",
+      "sentence": "Amelia picked a pink pencil case."
+    },
+    {
+      "word": "purple",
+      "pos": "adj.",
+      "enDef": "A rich shade mixed from red and blue, like grapes.",
+      "zh": "紫色的",
+      "sentence": "I drew a purple butterfly in art class."
+    }
+  ]
+}

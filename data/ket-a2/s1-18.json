@@ -1,0 +1,105 @@
+{
+  "id": "s1-18",
+  "badge": "1-18",
+  "title": "科目、考試與文具 2",
+  "bookId": "ket-a2",
+  "sectionId": "s1-school",
+  "words": [
+    {
+      "word": "diploma",
+      "pos": "n.",
+      "enDef": "An official certificate given when you finish a course or school level.",
+      "zh": "畢業證書；文憑",
+      "sentence": "She framed her music diploma and hung it in her room."
+    },
+    {
+      "word": "eraser",
+      "pos": "n.",
+      "enDef": "A small rubber block used to rub out pencil mistakes on paper.",
+      "zh": "橡皮擦（美式）",
+      "sentence": "May I borrow your clean white eraser?",
+      "ukNote": "英式常用：rubber",
+      "acceptedAnswers": [
+        "rubber"
+      ]
+    },
+    {
+      "word": "exam",
+      "pos": "n.",
+      "enDef": "An important formal test that checks your knowledge in a subject.",
+      "zh": "正式考試",
+      "sentence": "Victoria is preparing calmly for her Cambridge exam.",
+      "ukNote": "完整寫法：examination",
+      "acceptedAnswers": [
+        "examination"
+      ]
+    },
+    {
+      "word": "geography",
+      "pos": "n.",
+      "enDef": "The school subject about maps, countries, rivers, and mountains.",
+      "zh": "地理",
+      "sentence": "In geography class, we learned the names of seven continents."
+    },
+    {
+      "word": "grade",
+      "pos": "n.",
+      "enDef": "A year level in elementary school, or a letter or number score on work.",
+      "zh": "年級；成績等第",
+      "sentence": "She got a great grade on her English book report."
+    },
+    {
+      "word": "headteacher",
+      "pos": "n.",
+      "enDef": "The leader in charge of an entire school.",
+      "zh": "校長（英式）",
+      "sentence": "Our headteacher greeted every student at the gate.",
+      "ukNote": "美式常用：principal",
+      "acceptedAnswers": [
+        "principal"
+      ]
+    },
+    {
+      "word": "history",
+      "pos": "n.",
+      "enDef": "The school subject that studies important people and events from the past.",
+      "zh": "歷史",
+      "sentence": "We visited an old castle to learn about local history."
+    },
+    {
+      "word": "homework",
+      "pos": "n.",
+      "enDef": "School assignments that students finish at home after class.",
+      "zh": "家庭作業",
+      "sentence": "I always finish my homework before playing with my pet."
+    },
+    {
+      "word": "information",
+      "pos": "n.",
+      "enDef": "Useful facts and details about a person, place, or topic.",
+      "zh": "資訊；資料（不可數）",
+      "sentence": "We found helpful information about dolphins in the library."
+    },
+    {
+      "word": "instructions",
+      "pos": "n. pl.",
+      "enDef": "Step-by-step directions explaining how to build or do something.",
+      "zh": "說明；指示",
+      "sentence": "Read the Lego instructions carefully before starting."
+    },
+    {
+      "word": "IT",
+      "pos": "n.",
+      "enDef": "Information Technology; the school subject about computers and digital skills.",
+      "zh": "資訊科技課",
+      "sentence": "We practiced typing fast during IT class today."
+    },
+    {
+      "word": "language",
+      "pos": "n.",
+      "enDef": "A system of spoken and written words used by people in a country.",
+      "zh": "語言",
+      "sentence": "Learning a second language opens up a whole new world."
+    }
+  ]
+}

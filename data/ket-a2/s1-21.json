@@ -1,0 +1,97 @@
+{
+  "id": "s1-21",
+  "badge": "1-21",
+  "title": "學習主題與課表",
+  "bookId": "ket-a2",
+  "sectionId": "s1-time",
+  "words": [
+    {
+      "word": "studies",
+      "pos": "n. pl.",
+      "enDef": "All the subjects and learning work a student does at school.",
+      "zh": "學業；課業",
+      "sentence": "She always focuses carefully on her school studies."
+    },
+    {
+      "word": "subject",
+      "pos": "n.",
+      "enDef": "An area of knowledge taught at school, such as English, music, or history.",
+      "zh": "科目；主題",
+      "sentence": "English is my favorite school subject this term."
+    },
+    {
+      "word": "term",
+      "pos": "n.",
+      "enDef": "One of the main teaching periods in a school year, like fall or spring.",
+      "zh": "學期（英式常用）",
+      "sentence": "We will have a music concert at the end of the term."
+    },
+    {
+      "word": "textbook",
+      "pos": "n.",
+      "enDef": "An official study book used in class to learn a subject.",
+      "zh": "課本；教科書",
+      "sentence": "Remember to put your English textbook in your bag."
+    },
+    {
+      "word": "timetable",
+      "pos": "n.",
+      "enDef": "A chart showing the exact times of school classes or trains.",
+      "zh": "課表；時刻表（英式）",
+      "sentence": "Check the class timetable to see what we have tomorrow.",
+      "ukNote": "美式常用：schedule",
+      "acceptedAnswers": [
+        "schedule"
+      ]
+    },
+    {
+      "word": "topic",
+      "pos": "n.",
+      "enDef": "The main theme or idea that people are talking or writing about.",
+      "zh": "主題；話題",
+      "sentence": "Today's vocabulary topic is food and restaurants."
+    },
+    {
+      "word": "university",
+      "pos": "n.",
+      "enDef": "A large higher-education school where students earn degrees after high school.",
+      "zh": "大學",
+      "sentence": "My aunt teaches science at a big university in Taipei."
+    },
+    {
+      "word": "vocabulary",
+      "pos": "n.",
+      "enDef": "All the words that a person knows or is learning in a language.",
+      "zh": "字彙；詞彙量",
+      "sentence": "Reading fun short stories grows your English vocabulary quickly."
+    },
+    {
+      "word": "word",
+      "pos": "n.",
+      "enDef": "A single meaningful unit of spoken or written language.",
+      "zh": "單字；話語",
+      "sentence": "Listen carefully and write the exact word you hear."
+    },
+    {
+      "word": "writing",
+      "pos": "n.",
+      "enDef": "The skill or activity of putting words and stories down on paper.",
+      "zh": "寫作；書寫",
+      "sentence": "Her neat handwriting makes her writing easy to read."
+    },
+    {
+      "word": "reading",
+      "pos": "n.",
+      "enDef": "The activity of looking at books or stories and understanding the words.",
+      "zh": "閱讀",
+      "sentence": "I enjoy fifteen minutes of quiet reading before bed."
+    },
+    {
+      "word": "study",
+      "pos": "v.",
+      "enDef": "To spend focused time reading and practicing so you learn something well.",
+      "zh": "研讀；讀書",
+      "sentence": "We study English together for twenty minutes every evening."
+    }
+  ]
+}

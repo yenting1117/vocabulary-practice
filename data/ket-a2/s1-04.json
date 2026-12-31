@@ -1,0 +1,102 @@
+{
+  "id": "s1-04",
+  "badge": "1-04",
+  "title": "常見食材與點心",
+  "bookId": "ket-a2",
+  "sectionId": "s1-food",
+  "words": [
+    {
+      "word": "barbecue",
+      "pos": "n.",
+      "enDef": "An outdoor meal where meat and vegetables are cooked over hot coals.",
+      "zh": "烤肉；烤肉聚會",
+      "sentence": "Our family loves having a barbecue during Moon Festival.",
+      "ukNote": "亦常見拼法：barbeque",
+      "acceptedAnswers": [
+        "barbeque"
+      ]
+    },
+    {
+      "word": "bean",
+      "pos": "n.",
+      "enDef": "A small edible seed that grows inside a green pod.",
+      "zh": "豆子",
+      "sentence": "Green beans are tasty when cooked with a little garlic.",
+      "answerOverride": "beans"
+    },
+    {
+      "word": "burger",
+      "pos": "n.",
+      "enDef": "A cooked round meat patty served inside a soft bun.",
+      "zh": "漢堡",
+      "sentence": "He ordered a chicken burger with lettuce and cheese."
+    },
+    {
+      "word": "butter",
+      "pos": "n.",
+      "enDef": "A soft yellow dairy spread made from cream, used on toast or in baking.",
+      "zh": "奶油",
+      "sentence": "She spread warm butter and honey on her toast."
+    },
+    {
+      "word": "carrot",
+      "pos": "n.",
+      "enDef": "A long crunchy orange vegetable that grows underground.",
+      "zh": "紅蘿蔔",
+      "sentence": "Put some sliced carrot into the vegetable soup."
+    },
+    {
+      "word": "cereal",
+      "pos": "n.",
+      "enDef": "A crunchy breakfast food made from grain, usually eaten in a bowl with milk.",
+      "zh": "穀片；麥片",
+      "sentence": "I eat a bowl of cereal before leaving for school."
+    },
+    {
+      "word": "cheese",
+      "pos": "n.",
+      "enDef": "A solid yellow or white food made from milk, often melted on pizza.",
+      "zh": "起司；乳酪",
+      "sentence": "Melted cheese makes this warm sandwich taste amazing."
+    },
+    {
+      "word": "chili",
+      "pos": "n.",
+      "enDef": "A small red or green spicy pepper used to make dishes hot.",
+      "zh": "辣椒",
+      "sentence": "Do not add too much chili if you dislike spicy food.",
+      "ukNote": "英式拼法：chilli",
+      "acceptedAnswers": [
+        "chilli"
+      ]
+    },
+    {
+      "word": "chocolate",
+      "pos": "n.",
+      "enDef": "A rich sweet brown treat made from roasted cocoa beans.",
+      "zh": "巧克力",
+      "sentence": "We drank hot chocolate on a cold winter night."
+    },
+    {
+      "word": "coffee",
+      "pos": "n.",
+      "enDef": "A dark warm drink made from roasted beans, popular with adults.",
+      "zh": "咖啡",
+      "sentence": "Dad drinks a cup of black coffee every morning."
+    },
+    {
+      "word": "cola",
+      "pos": "n.",
+      "enDef": "A dark sweet fizzy soft drink with lots of bubbles.",
+      "zh": "可樂",
+      "sentence": "Water is much healthier than sweet cola."
+    },
+    {
+      "word": "cream",
+      "pos": "n.",
+      "enDef": "The thick rich white top layer of milk, often whipped on desserts.",
+      "zh": "鮮奶油；乳霜",
+      "sentence": "The strawberry cake was topped with fresh white cream."
+    }
+  ]
+}

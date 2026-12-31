@@ -1,0 +1,93 @@
+{
+  "id": "w06",
+  "badge": "W06",
+  "title": "常見動物 1",
+  "bookId": "ket-a2",
+  "sectionId": "warmup",
+  "words": [
+    {
+      "word": "animal",
+      "pos": "n.",
+      "enDef": "A living creature such as a dog, bird, or tiger, not a plant.",
+      "zh": "動物",
+      "sentence": "What is your favorite animal at the zoo?"
+    },
+    {
+      "word": "bird",
+      "pos": "n.",
+      "enDef": "A creature with feathers and wings that usually flies.",
+      "zh": "鳥",
+      "sentence": "A small blue bird is singing on the branch."
+    },
+    {
+      "word": "cat",
+      "pos": "n.",
+      "enDef": "A small furry pet with whiskers that says meow.",
+      "zh": "貓",
+      "sentence": "Our cat loves sleeping on the warm sofa."
+    },
+    {
+      "word": "cow",
+      "pos": "n.",
+      "enDef": "A large farm creature that gives us milk.",
+      "zh": "母牛；乳牛",
+      "sentence": "We saw a black and white cow eating grass."
+    },
+    {
+      "word": "dog",
+      "pos": "n.",
+      "enDef": "A friendly four-legged pet that barks and wags its tail.",
+      "zh": "狗",
+      "sentence": "Tom walks his dog in the park every morning."
+    },
+    {
+      "word": "duck",
+      "pos": "n.",
+      "enDef": "A water bird with a flat beak that swims on ponds.",
+      "zh": "鴨子",
+      "sentence": "A mother duck swam across the lake with her babies."
+    },
+    {
+      "word": "fish",
+      "pos": "n.",
+      "enDef": "A creature with fins and scales that lives underwater.",
+      "zh": "魚",
+      "sentence": "Colorful little fish are swimming in the tank."
+    },
+    {
+      "word": "horse",
+      "pos": "n.",
+      "enDef": "A large strong animal with four long legs that people can ride.",
+      "zh": "馬",
+      "sentence": "She learned how to ride a brown horse at the farm."
+    },
+    {
+      "word": "lion",
+      "pos": "n.",
+      "enDef": "A large wild cat from Africa known as the king of animals.",
+      "zh": "獅子",
+      "sentence": "The lion roared loudly inside the zoo."
+    },
+    {
+      "word": "monkey",
+      "pos": "n.",
+      "enDef": "A clever climbing animal with a long tail that loves fruit.",
+      "zh": "猴子",
+      "sentence": "A funny monkey jumped from tree to tree."
+    },
+    {
+      "word": "panda",
+      "pos": "n.",
+      "enDef": "A large black-and-white bear from China that eats bamboo.",
+      "zh": "貓熊；熊貓",
+      "sentence": "The giant panda chewed fresh green bamboo."
+    },
+    {
+      "word": "pet",
+      "pos": "n.",
+      "enDef": "A friendly animal kept at home for company and care.",
+      "zh": "寵物",
+      "sentence": "Taking care of a pet teaches you to be kind."
+    }
+  ]
+}

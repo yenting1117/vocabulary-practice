@@ -1,0 +1,98 @@
+{
+  "id": "s1-19",
+  "badge": "1-19",
+  "title": "課堂學習與筆記 3",
+  "bookId": "ket-a2",
+  "sectionId": "s1-school",
+  "words": [
+    {
+      "word": "lesson",
+      "pos": "n.",
+      "enDef": "A single period of teaching in a subject like piano, swimming, or English.",
+      "zh": "一堂課；課程",
+      "sentence": "My piano lesson starts at four o'clock every Thursday."
+    },
+    {
+      "word": "level",
+      "pos": "n.",
+      "enDef": "A stage of skill or difficulty, from easy to hard.",
+      "zh": "等級；程度",
+      "sentence": "A2 Key is a great English level for primary students."
+    },
+    {
+      "word": "library",
+      "pos": "n.",
+      "enDef": "A quiet public or school place full of books you can read and borrow.",
+      "zh": "圖書館",
+      "sentence": "We borrowed five picture books from the city library."
+    },
+    {
+      "word": "line",
+      "pos": "n.",
+      "enDef": "A long narrow mark drawn on paper, or a straight row of people waiting.",
+      "zh": "線條；排隊的隊伍",
+      "sentence": "Draw a straight line under the correct answer."
+    },
+    {
+      "word": "list",
+      "pos": "n.",
+      "enDef": "Names or items written down neatly one below another.",
+      "zh": "清單；列表",
+      "sentence": "Mom wrote a shopping list before going to the supermarket."
+    },
+    {
+      "word": "mark",
+      "pos": "n.",
+      "enDef": "A score or point given by a teacher for a quiz or assignment.",
+      "zh": "分數；記號",
+      "sentence": "She worked hard and got a top mark in English."
+    },
+    {
+      "word": "math",
+      "pos": "n.",
+      "enDef": "The school subject about numbers, adding, multiplying, and shapes.",
+      "zh": "數學（美式）",
+      "sentence": "Practicing every day makes math much easier.",
+      "ukNote": "英式常用：maths / mathematics",
+      "acceptedAnswers": [
+        "maths",
+        "mathematics"
+      ]
+    },
+    {
+      "word": "mistake",
+      "pos": "n.",
+      "enDef": "An accidental error when you spell, write, or calculate something wrong.",
+      "zh": "錯誤",
+      "sentence": "Reviewing each mistake helps you remember the word next time."
+    },
+    {
+      "word": "note",
+      "pos": "n.",
+      "enDef": "A short written message or reminder jotted down during class.",
+      "zh": "筆記；便條",
+      "sentence": "Mom left a sweet note inside my lunch box."
+    },
+    {
+      "word": "notebook",
+      "pos": "n.",
+      "enDef": "A book of lined blank pages for writing class notes.",
+      "zh": "筆記本",
+      "sentence": "Write down the three new phrases in your notebook."
+    },
+    {
+      "word": "page",
+      "pos": "n.",
+      "enDef": "One side of a sheet of paper inside a book or magazine.",
+      "zh": "頁",
+      "sentence": "Please open your textbook to page twelve."
+    },
+    {
+      "word": "paragraph",
+      "pos": "n.",
+      "enDef": "A short group of connected sentences about one idea in a story.",
+      "zh": "段落",
+      "sentence": "Write one short paragraph about your favorite weekend."
+    }
+  ]
+}

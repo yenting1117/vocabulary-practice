@@ -1,0 +1,90 @@
+{
+  "id": "w03",
+  "badge": "W03",
+  "title": "星期與四季",
+  "bookId": "ket-a2",
+  "sectionId": "warmup",
+  "words": [
+    {
+      "word": "Monday",
+      "pos": "n.",
+      "enDef": "The first school day of the week, right after Sunday.",
+      "zh": "星期一",
+      "sentence": "We have music class every Monday morning."
+    },
+    {
+      "word": "Tuesday",
+      "pos": "n.",
+      "enDef": "The second school day of the week, after Monday.",
+      "zh": "星期二",
+      "sentence": "Our basketball practice is on Tuesday afternoon."
+    },
+    {
+      "word": "Wednesday",
+      "pos": "n.",
+      "enDef": "The middle day of the school week, after Tuesday.",
+      "zh": "星期三",
+      "sentence": "We finish school early every Wednesday."
+    },
+    {
+      "word": "Thursday",
+      "pos": "n.",
+      "enDef": "The day of the week that comes before Friday.",
+      "zh": "星期四",
+      "sentence": "I visit the library on Thursday after class."
+    },
+    {
+      "word": "Friday",
+      "pos": "n.",
+      "enDef": "The last school day of the week before the weekend.",
+      "zh": "星期五",
+      "sentence": "Everyone feels excited on Friday afternoon."
+    },
+    {
+      "word": "Saturday",
+      "pos": "n.",
+      "enDef": "The first day of the weekend, after Friday.",
+      "zh": "星期六",
+      "sentence": "Our family likes to go hiking on Saturday."
+    },
+    {
+      "word": "Sunday",
+      "pos": "n.",
+      "enDef": "The second day of the weekend, before Monday.",
+      "zh": "星期日",
+      "sentence": "We have a big dinner at Grandma's house on Sunday."
+    },
+    {
+      "word": "spring",
+      "pos": "n.",
+      "enDef": "The warm season after winter when flowers start to grow.",
+      "zh": "春天",
+      "sentence": "Many pink flowers bloom in spring."
+    },
+    {
+      "word": "summer",
+      "pos": "n.",
+      "enDef": "The hottest season of the year when schools have a long break.",
+      "zh": "夏天",
+      "sentence": "We love swimming at the beach in summer."
+    },
+    {
+      "word": "fall",
+      "pos": "n.",
+      "enDef": "The cool season after summer when tree leaves turn yellow and drop.",
+      "zh": "秋天",
+      "sentence": "The leaves turn red and orange in the fall.",
+      "ukNote": "英式常用：autumn",
+      "acceptedAnswers": [
+        "autumn"
+      ]
+    },
+    {
+      "word": "winter",
+      "pos": "n.",
+      "enDef": "The coldest season of the year, between autumn and spring.",
+      "zh": "冬天",
+      "sentence": "People wear thick coats and scarves in winter."
+    }
+  ]
+}

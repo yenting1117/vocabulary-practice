@@ -1,0 +1,101 @@
+{
+  "id": "s1-10",
+  "badge": "1-10",
+  "title": "住宅與家具 1",
+  "bookId": "ket-a2",
+  "sectionId": "s1-home",
+  "words": [
+    {
+      "word": "address",
+      "pos": "n.",
+      "enDef": "The exact street number, road name, and city where someone lives.",
+      "zh": "地址；住址",
+      "sentence": "Write your home address clearly on the postcard."
+    },
+    {
+      "word": "apartment",
+      "pos": "n.",
+      "enDef": "A set of living rooms on one floor inside a larger building.",
+      "zh": "公寓",
+      "sentence": "Our family lives in a bright fifth-floor apartment.",
+      "ukNote": "英式常用：flat",
+      "acceptedAnswers": [
+        "flat"
+      ]
+    },
+    {
+      "word": "armchair",
+      "pos": "n.",
+      "enDef": "A big soft comfortable seat with padded sides for resting your arms.",
+      "zh": "扶手椅；單人沙發",
+      "sentence": "Grandpa likes reading the newspaper in his armchair."
+    },
+    {
+      "word": "bath",
+      "pos": "n.",
+      "enDef": "A warm relaxing wash sitting in a tub full of water.",
+      "zh": "泡澡；浴缸",
+      "sentence": "A warm bath feels wonderful on a chilly evening."
+    },
+    {
+      "word": "bathtub",
+      "pos": "n.",
+      "enDef": "The large deep container in a bathroom that you fill with water to wash in.",
+      "zh": "浴缸",
+      "sentence": "The hotel bathroom has a big white bathtub."
+    },
+    {
+      "word": "blanket",
+      "pos": "n.",
+      "enDef": "A large thick soft cloth cover that keeps you warm in bed.",
+      "zh": "毛毯；被子",
+      "sentence": "Pull the soft wool blanket up so you don't catch a cold."
+    },
+    {
+      "word": "bookcase",
+      "pos": "n.",
+      "enDef": "A tall piece of furniture with several rows for holding books.",
+      "zh": "書櫃",
+      "sentence": "Our wooden bookcase is packed with adventure stories."
+    },
+    {
+      "word": "bookshelf",
+      "pos": "n.",
+      "enDef": "A flat board fixed on a wall or cabinet where you line up books.",
+      "zh": "書架",
+      "sentence": "Put the dictionary back on the top bookshelf."
+    },
+    {
+      "word": "cabinet",
+      "pos": "n.",
+      "enDef": "A piece of furniture with doors and shelves for storing dishes or supplies.",
+      "zh": "櫥櫃；收納櫃",
+      "sentence": "The clean teacups are kept inside the glass cabinet."
+    },
+    {
+      "word": "carpet",
+      "pos": "n.",
+      "enDef": "A thick soft woven floor covering that feels warm under your feet.",
+      "zh": "地毯",
+      "sentence": "Take off your muddy shoes before stepping on the carpet."
+    },
+    {
+      "word": "ceiling",
+      "pos": "n.",
+      "enDef": "The flat indoor surface directly above your head in a room.",
+      "zh": "天花板",
+      "sentence": "We stuck glow-in-the-dark stars on the bedroom ceiling."
+    },
+    {
+      "word": "closet",
+      "pos": "n.",
+      "enDef": "A built-in storage space behind a door for hanging coats and clothes.",
+      "zh": "衣櫥；壁櫥",
+      "sentence": "Hang your winter jacket neatly in the closet.",
+      "ukNote": "英式常用：wardrobe",
+      "acceptedAnswers": [
+        "wardrobe"
+      ]
+    }
+  ]
+}

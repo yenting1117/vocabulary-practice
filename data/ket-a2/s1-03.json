@@ -1,0 +1,86 @@
+{
+  "id": "s1-03",
+  "badge": "1-03",
+  "title": "人物稱謂與姓名",
+  "bookId": "ket-a2",
+  "sectionId": "s1-family",
+  "words": [
+    {
+      "word": "people",
+      "pos": "n. pl.",
+      "enDef": "More than one human being; men, women, and children in general.",
+      "zh": "人們",
+      "sentence": "Many people enjoy watching fireworks on New Year's Eve."
+    },
+    {
+      "word": "person",
+      "pos": "n.",
+      "enDef": "One individual human being.",
+      "zh": "一個人",
+      "sentence": "Who is the most helpful person in your class?"
+    },
+    {
+      "word": "son",
+      "pos": "n.",
+      "enDef": "Someone's male child.",
+      "zh": "兒子",
+      "sentence": "Mr. Chen taught his son how to swim."
+    },
+    {
+      "word": "surname",
+      "pos": "n.",
+      "enDef": "Your family name shared with your parents.",
+      "zh": "姓氏",
+      "sentence": "Please write your first name and surname on the form."
+    },
+    {
+      "word": "teenager",
+      "pos": "n.",
+      "enDef": "A young person between 13 and 19 years old.",
+      "zh": "青少年",
+      "sentence": "My cousin became a teenager on his thirteenth birthday."
+    },
+    {
+      "word": "uncle",
+      "pos": "n.",
+      "enDef": "The brother of your mother or father, or your aunt's husband.",
+      "zh": "叔叔；舅舅；伯伯",
+      "sentence": "My uncle is a pilot who flies to Japan."
+    },
+    {
+      "word": "wife",
+      "pos": "n.",
+      "enDef": "The woman that a man is married to.",
+      "zh": "妻子；太太",
+      "sentence": "The baker and his wife open their shop at six."
+    },
+    {
+      "word": "woman",
+      "pos": "n.",
+      "enDef": "An adult female human being.",
+      "zh": "女人；女士",
+      "sentence": "The woman at the library desk helped me find the book."
+    },
+    {
+      "word": "birthday",
+      "pos": "n.",
+      "enDef": "The special annual date celebrating when someone was born.",
+      "zh": "生日",
+      "sentence": "We sang a happy song for Emma's tenth birthday."
+    },
+    {
+      "word": "birth",
+      "pos": "n.",
+      "enDef": "The moment when a baby comes into the world.",
+      "zh": "出生",
+      "sentence": "Write your date of birth clearly at the top."
+    },
+    {
+      "word": "first name",
+      "pos": "n.",
+      "enDef": "The personal name your family and friends call you, before your family name.",
+      "zh": "名字（名）",
+      "sentence": "Victoria is my English first name."
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "id": "s1-22",
+  "badge": "1-22",
+  "title": "日期、行事曆與時刻 1",
+  "bookId": "ket-a2",
+  "sectionId": "s1-time",
+  "words": [
+    {
+      "word": "appointment",
+      "pos": "n.",
+      "enDef": "A planned set time to meet someone, such as a doctor or dentist.",
+      "zh": "預約；約診",
+      "sentence": "I have a dentist appointment at four o'clock on Friday."
+    },
+    {
+      "word": "calendar",
+      "pos": "n.",
+      "enDef": "A wall chart or phone app showing all the months, weeks, and dates of a year.",
+      "zh": "日曆；月曆",
+      "sentence": "Circle the exam date on the kitchen calendar."
+    },
+    {
+      "word": "century",
+      "pos": "n.",
+      "enDef": "A very long period of one hundred years.",
+      "zh": "一世紀；百年",
+      "sentence": "This old wooden train station is over a century old."
+    },
+    {
+      "word": "daily",
+      "pos": "adj.",
+      "enDef": "Happening every single day without missing.",
+      "zh": "每日的；每天地",
+      "sentence": "Walking the dog is part of our daily routine."
+    },
+    {
+      "word": "date",
+      "pos": "n.",
+      "enDef": "A specific numbered day of a month, such as May 12th.",
+      "zh": "日期",
+      "sentence": "What is today's date? Let's write it on the board."
+    },
+    {
+      "word": "diary",
+      "pos": "n.",
+      "enDef": "A personal notebook where you write about your day or upcoming plans.",
+      "zh": "日記；記事本",
+      "sentence": "She writes a few sentences in her diary every night."
+    },
+    {
+      "word": "holiday",
+      "pos": "n.",
+      "enDef": "A special festival day off school, or a relaxing family trip away from home.",
+      "zh": "假日；假期（英式常用）",
+      "sentence": "We went to Kenting during our summer holiday.",
+      "ukNote": "美式度假常用：vacation",
+      "acceptedAnswers": [
+        "vacation"
+      ]
+    },
+    {
+      "word": "lunchtime",
+      "pos": "n.",
+      "enDef": "The time around noon when students stop class to eat.",
+      "zh": "午餐時間",
+      "sentence": "Everyone washes their hands quickly at lunchtime."
+    },
+    {
+      "word": "midday",
+      "pos": "n.",
+      "enDef": "Twelve o'clock right in the middle of the day.",
+      "zh": "正午；中午十二點",
+      "sentence": "The sunshine is brightest around midday."
+    },
+    {
+      "word": "midnight",
+      "pos": "n.",
+      "enDef": "Twelve o'clock in the middle of the dark night.",
+      "zh": "午夜；半夜十二點",
+      "sentence": "Colorful fireworks lit up Taipei 101 at midnight."
+    },
+    {
+      "word": "minute",
+      "pos": "n.",
+      "enDef": "A short unit of time made up of 60 seconds.",
+      "zh": "分鐘",
+      "sentence": "Please wait just one minute while I tie my shoes."
+    },
+    {
+      "word": "moment",
+      "pos": "n.",
+      "enDef": "A very brief tiny period of time.",
+      "zh": "片刻；瞬間",
+      "sentence": "Just a moment, please! I am almost ready."
+    }
+  ]
+}

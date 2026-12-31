@@ -1,0 +1,93 @@
+{
+  "id": "w14",
+  "badge": "W14",
+  "title": "居家與基礎教室",
+  "bookId": "ket-a2",
+  "sectionId": "warmup",
+  "words": [
+    {
+      "word": "living room",
+      "pos": "n.",
+      "enDef": "The main cozy space in a home where the family relaxes and watches TV.",
+      "zh": "客廳",
+      "sentence": "We played a board game together in the living room."
+    },
+    {
+      "word": "room",
+      "pos": "n.",
+      "enDef": "A separate indoor space inside a building with walls and a door.",
+      "zh": "房間；空間",
+      "sentence": "Please tidy your room before playing games."
+    },
+    {
+      "word": "table",
+      "pos": "n.",
+      "enDef": "A flat surface on legs where people eat meals or put things.",
+      "zh": "桌子；餐桌",
+      "sentence": "Put the plates and bowls on the dining table."
+    },
+    {
+      "word": "window",
+      "pos": "n.",
+      "enDef": "A glass opening in a wall that lets light and fresh air inside.",
+      "zh": "窗戶",
+      "sentence": "I looked out the window to check the weather."
+    },
+    {
+      "word": "book",
+      "pos": "n.",
+      "enDef": "Printed pages bound together for reading stories or studying.",
+      "zh": "書本",
+      "sentence": "I borrowed an adventure book from the library."
+    },
+    {
+      "word": "classroom",
+      "pos": "n.",
+      "enDef": "The space at school where a teacher gives lessons to students.",
+      "zh": "教室",
+      "sentence": "Our classroom is on the second floor."
+    },
+    {
+      "word": "desk",
+      "pos": "n.",
+      "enDef": "A study table with drawers where you read and write.",
+      "zh": "書桌；課桌",
+      "sentence": "Keep your pencils neat on top of your desk."
+    },
+    {
+      "word": "paper",
+      "pos": "n.",
+      "enDef": "Thin flat sheets made from wood used for writing and drawing.",
+      "zh": "紙張",
+      "sentence": "Write your name at the top of the paper."
+    },
+    {
+      "word": "pen",
+      "pos": "n.",
+      "enDef": "A writing tool filled with ink.",
+      "zh": "原子筆；鋼筆",
+      "sentence": "May I borrow your blue pen for a minute?"
+    },
+    {
+      "word": "pencil",
+      "pos": "n.",
+      "enDef": "A wooden writing tool with dark graphite that you can erase.",
+      "zh": "鉛筆",
+      "sentence": "Draw the map lightly with a sharp pencil."
+    },
+    {
+      "word": "school",
+      "pos": "n.",
+      "enDef": "The place where children go every weekday to learn.",
+      "zh": "學校",
+      "sentence": "We walk to school together every morning."
+    },
+    {
+      "word": "student",
+      "pos": "n.",
+      "enDef": "A child or young person who studies at a school or college.",
+      "zh": "學生",
+      "sentence": "Every student in Grade 4 brought a notebook."
+    }
+  ]
+}

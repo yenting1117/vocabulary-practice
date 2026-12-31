@@ -1,0 +1,110 @@
+{
+  "id": "s1-13",
+  "badge": "1-13",
+  "title": "居家清潔與設施",
+  "bookId": "ket-a2",
+  "sectionId": "s1-home",
+  "words": [
+    {
+      "word": "sitting room",
+      "pos": "n.",
+      "enDef": "A British English name for the cozy living room where people relax.",
+      "zh": "起居室；客廳（英式）",
+      "sentence": "Grandma invited the guests into the warm sitting room.",
+      "ukNote": "美式常用：living room",
+      "acceptedAnswers": [
+        "living room"
+      ]
+    },
+    {
+      "word": "stairs",
+      "pos": "n. pl.",
+      "enDef": "A row of steps connecting one floor of a building to another.",
+      "zh": "樓梯",
+      "sentence": "Walk slowly and hold the rail on the stairs."
+    },
+    {
+      "word": "toilet",
+      "pos": "n.",
+      "enDef": "A bathroom seat with flushing water, or the restroom itself.",
+      "zh": "馬桶；廁所",
+      "sentence": "Excuse me, where is the nearest public toilet?",
+      "ukNote": "美式口語亦稱：restroom",
+      "acceptedAnswers": [
+        "restroom"
+      ]
+    },
+    {
+      "word": "towel",
+      "pos": "n.",
+      "enDef": "A thick soft cloth used for drying your hands, face, or body.",
+      "zh": "毛巾；浴巾",
+      "sentence": "Dry your wet hair with a clean towel."
+    },
+    {
+      "word": "upstairs",
+      "pos": "adv.",
+      "enDef": "On or toward a higher floor of a house or building.",
+      "zh": "在樓上；往樓上",
+      "sentence": "My bedroom is upstairs at the end of the hall."
+    },
+    {
+      "word": "wall",
+      "pos": "n.",
+      "enDef": "One of the tall upright sides of a room or building.",
+      "zh": "牆壁",
+      "sentence": "We hung a colorful world map on the wall."
+    },
+    {
+      "word": "wardrobe",
+      "pos": "n.",
+      "enDef": "A tall standing cupboard with a rod for hanging clothes.",
+      "zh": "衣櫃（英式常用）",
+      "sentence": "Hang your clean uniform inside the bedroom wardrobe.",
+      "ukNote": "美式常用：closet",
+      "acceptedAnswers": [
+        "closet"
+      ]
+    },
+    {
+      "word": "washing machine",
+      "pos": "n.",
+      "enDef": "An electric home appliance that washes dirty clothes automatically.",
+      "zh": "洗衣機",
+      "sentence": "Put your muddy sports socks into the washing machine."
+    },
+    {
+      "word": "bin",
+      "pos": "n.",
+      "enDef": "A container where you drop paper waste and empty wrappers.",
+      "zh": "垃圾桶（英式）",
+      "sentence": "Please drop the empty juice box in the recycling bin.",
+      "ukNote": "美式常用：trash can",
+      "acceptedAnswers": [
+        "trash can"
+      ]
+    },
+    {
+      "word": "sheet",
+      "pos": "n.",
+      "enDef": "A large thin flat cloth covering a mattress, or a single flat piece of paper.",
+      "zh": "床單；一張（紙）",
+      "sentence": "Mom put a fresh clean sheet on my bed."
+    },
+    {
+      "word": "washing-up",
+      "pos": "n.",
+      "enDef": "The chore of cleaning dirty plates, bowls, and cups after a meal.",
+      "zh": "洗碗（英式）",
+      "sentence": "I help my parents do the washing-up after dinner.",
+      "ukNote": "美式常用：the dishes"
+    },
+    {
+      "word": "soap",
+      "pos": "n.",
+      "enDef": "A smooth bar or liquid that makes bubbles to clean dirt from your hands.",
+      "zh": "肥皂；洗手乳",
+      "sentence": "Always wash your hands with warm water and soap."
+    }
+  ]
+}

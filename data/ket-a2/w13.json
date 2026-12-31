@@ -1,0 +1,93 @@
+{
+  "id": "w13",
+  "badge": "W13",
+  "title": "基礎居家與房間",
+  "bookId": "ket-a2",
+  "sectionId": "warmup",
+  "words": [
+    {
+      "word": "bathroom",
+      "pos": "n.",
+      "enDef": "The room in a home with a sink, toilet, and shower or tub.",
+      "zh": "浴室；洗手間",
+      "sentence": "Please turn off the light when you leave the bathroom."
+    },
+    {
+      "word": "bed",
+      "pos": "n.",
+      "enDef": "The soft piece of furniture you lie on to sleep at night.",
+      "zh": "床",
+      "sentence": "I make my bed every morning after waking up."
+    },
+    {
+      "word": "bedroom",
+      "pos": "n.",
+      "enDef": "The room in a house where you sleep and keep your clothes.",
+      "zh": "臥室",
+      "sentence": "My bedroom has a desk near the bright window."
+    },
+    {
+      "word": "chair",
+      "pos": "n.",
+      "enDef": "A seat for one person with four legs and a back.",
+      "zh": "椅子",
+      "sentence": "Please push your chair under the table neatly."
+    },
+    {
+      "word": "clock",
+      "pos": "n.",
+      "enDef": "A device on a wall or desk that tells you the time.",
+      "zh": "時鐘",
+      "sentence": "The classroom clock shows it is ten o'clock."
+    },
+    {
+      "word": "door",
+      "pos": "n.",
+      "enDef": "The flat wooden or metal panel you open to enter a room.",
+      "zh": "門",
+      "sentence": "Please close the front door gently."
+    },
+    {
+      "word": "floor",
+      "pos": "n.",
+      "enDef": "The flat surface inside a building that you walk on.",
+      "zh": "地板；樓層",
+      "sentence": "Do not leave your toys all over the floor."
+    },
+    {
+      "word": "garden",
+      "pos": "n.",
+      "enDef": "An outdoor area beside a house where flowers or vegetables grow.",
+      "zh": "花園；院子",
+      "sentence": "Grandma grows roses and tomatoes in her garden."
+    },
+    {
+      "word": "home",
+      "pos": "n.",
+      "enDef": "The warm place where you and your family live.",
+      "zh": "家",
+      "sentence": "It feels wonderful to come home after a long trip."
+    },
+    {
+      "word": "house",
+      "pos": "n.",
+      "enDef": "A building built for a family to live in.",
+      "zh": "房子",
+      "sentence": "Their house has a small red roof."
+    },
+    {
+      "word": "kitchen",
+      "pos": "n.",
+      "enDef": "The room in a home where meals are cooked and prepared.",
+      "zh": "廚房",
+      "sentence": "Something delicious is baking in the kitchen."
+    },
+    {
+      "word": "lamp",
+      "pos": "n.",
+      "enDef": "An electric light you put on a desk or next to your bed.",
+      "zh": "檯燈；燈",
+      "sentence": "Turn on your desk lamp when reading at night."
+    }
+  ]
+}

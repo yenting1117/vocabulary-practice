@@ -1,0 +1,104 @@
+{
+  "id": "s1-14",
+  "badge": "1-14",
+  "title": "外套、配件與穿搭 1",
+  "bookId": "ket-a2",
+  "sectionId": "s1-clothes",
+  "words": [
+    {
+      "word": "backpack",
+      "pos": "n.",
+      "enDef": "A school or travel bag with two straps that you carry on your shoulders.",
+      "zh": "後背包；雙肩書包",
+      "sentence": "Pack your textbook and water bottle into your backpack.",
+      "ukNote": "英式亦常用：rucksack",
+      "acceptedAnswers": [
+        "rucksack"
+      ]
+    },
+    {
+      "word": "bathing suit",
+      "pos": "n.",
+      "enDef": "Tight water-friendly clothing worn at the beach or swimming pool.",
+      "zh": "泳衣（美式）",
+      "sentence": "Do not forget your bathing suit and goggles for pool class.",
+      "ukNote": "英式常用：swimming costume",
+      "acceptedAnswers": [
+        "swimming costume",
+        "swimsuit"
+      ]
+    },
+    {
+      "word": "belt",
+      "pos": "n.",
+      "enDef": "A long narrow strip of leather or cloth worn around the waist.",
+      "zh": "皮帶；腰帶",
+      "sentence": "He wore a brown leather belt with his trousers."
+    },
+    {
+      "word": "blouse",
+      "pos": "n.",
+      "enDef": "A light dressy button-up top worn by girls or women.",
+      "zh": "女式襯衫",
+      "sentence": "She wore a neat white blouse for the school concert."
+    },
+    {
+      "word": "boot",
+      "pos": "n.",
+      "enDef": "A strong tall shoe that covers your foot and ankle.",
+      "zh": "靴子",
+      "sentence": "Wear waterproof rain boots when jumping in puddles.",
+      "answerOverride": "boots"
+    },
+    {
+      "word": "bracelet",
+      "pos": "n.",
+      "enDef": "A pretty band or chain worn as jewelry around the wrist.",
+      "zh": "手鍊；手環",
+      "sentence": "My best friend made me a colorful bead bracelet."
+    },
+    {
+      "word": "chain",
+      "pos": "n.",
+      "enDef": "Connected metal rings used as a necklace or to turn a bicycle wheel.",
+      "zh": "鍊條；項鍊",
+      "sentence": "She wore a tiny silver chain around her neck."
+    },
+    {
+      "word": "coat",
+      "pos": "n.",
+      "enDef": "A warm outer piece of clothing with long sleeves worn over other clothes.",
+      "zh": "大衣；外套",
+      "sentence": "Button up your warm coat before stepping into the wind."
+    },
+    {
+      "word": "costume",
+      "pos": "n.",
+      "enDef": "Special fun clothes worn for a school play, festival, or Halloween.",
+      "zh": "戲服；裝扮服裝",
+      "sentence": "He dressed up in a clever dinosaur costume for the play."
+    },
+    {
+      "word": "earring",
+      "pos": "n.",
+      "enDef": "A small piece of jewelry clipped or worn on the ear.",
+      "zh": "耳環",
+      "sentence": "Mom wore a pair of small pearl earrings to the wedding.",
+      "answerOverride": "earrings"
+    },
+    {
+      "word": "fashion",
+      "pos": "n.",
+      "enDef": "Popular current styles of clothing, shoes, and hairstyles.",
+      "zh": "時尚；流行",
+      "sentence": "She loves sketching bright dresses in her fashion notebook."
+    },
+    {
+      "word": "glasses",
+      "pos": "n. pl.",
+      "enDef": "Two clear lenses held in a frame worn over the eyes to help you see clearly.",
+      "zh": "眼鏡",
+      "sentence": "I put on my glasses so I can read the whiteboard clearly."
+    }
+  ]
+}

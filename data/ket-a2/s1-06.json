@@ -1,0 +1,97 @@
+{
+  "id": "s1-06",
+  "badge": "1-06",
+  "title": "蔬果、肉類與主食",
+  "bookId": "ket-a2",
+  "sectionId": "s1-food",
+  "words": [
+    {
+      "word": "meat",
+      "pos": "n.",
+      "enDef": "Food that comes from animals, such as beef, pork, or chicken.",
+      "zh": "肉類",
+      "sentence": "Balance your dinner with both vegetables and meat."
+    },
+    {
+      "word": "melon",
+      "pos": "n.",
+      "enDef": "A large round sweet juicy fruit with thick skin and many seeds inside.",
+      "zh": "瓜類；哈密瓜",
+      "sentence": "Chilled sweet melon is refreshing on a hot afternoon."
+    },
+    {
+      "word": "mineral water",
+      "pos": "n.",
+      "enDef": "Natural clean spring drinking water sold in bottles.",
+      "zh": "礦泉水",
+      "sentence": "Please bring a bottle of mineral water for the hike."
+    },
+    {
+      "word": "mushroom",
+      "pos": "n.",
+      "enDef": "A soft umbrella-shaped fungus eaten in soups, pizzas, and stir-fries.",
+      "zh": "蘑菇；香菇",
+      "sentence": "I like creamy mushroom soup with warm bread."
+    },
+    {
+      "word": "oil",
+      "pos": "n.",
+      "enDef": "A smooth liquid from plants used in a pan for frying food.",
+      "zh": "油；食用油",
+      "sentence": "Heat a spoon of olive oil in the frying pan."
+    },
+    {
+      "word": "omelet",
+      "pos": "n.",
+      "enDef": "Beaten eggs cooked flat in a pan and folded around cheese or vegetables.",
+      "zh": "歐姆蛋；蛋捲",
+      "sentence": "Dad cooked a fluffy cheese omelet for breakfast.",
+      "ukNote": "英式拼法：omelette",
+      "acceptedAnswers": [
+        "omelette"
+      ]
+    },
+    {
+      "word": "onion",
+      "pos": "n.",
+      "enDef": "A round vegetable with thin dry skin and layers that can make your eyes water.",
+      "zh": "洋蔥",
+      "sentence": "Cutting a fresh onion sometimes makes people cry."
+    },
+    {
+      "word": "pasta",
+      "pos": "n.",
+      "enDef": "Italian noodles in shapes like spaghetti or macaroni, served with sauce.",
+      "zh": "義大利麵",
+      "sentence": "Tomato meatball pasta is my sister's favorite dish."
+    },
+    {
+      "word": "pepper",
+      "pos": "n.",
+      "enDef": "A spicy black or white powder sprinkled on food, or a crunchy bell vegetable.",
+      "zh": "胡椒；甜椒",
+      "sentence": "Add just a pinch of salt and black pepper."
+    },
+    {
+      "word": "picnic",
+      "pos": "n.",
+      "enDef": "A fun meal packed in a basket and eaten outdoors on the grass.",
+      "zh": "野餐",
+      "sentence": "We packed sandwiches and fruit for a sunny picnic."
+    },
+    {
+      "word": "potato",
+      "pos": "n.",
+      "enDef": "A round starchy brown-skinned vegetable that grows underground.",
+      "zh": "馬鈴薯",
+      "sentence": "You can bake, boil, or mash a potato for dinner."
+    },
+    {
+      "word": "salad",
+      "pos": "n.",
+      "enDef": "A cold healthy bowl of raw vegetables like lettuce, tomatoes, and cucumbers.",
+      "zh": "沙拉",
+      "sentence": "She made a colorful green salad for lunch."
+    }
+  ]
+}

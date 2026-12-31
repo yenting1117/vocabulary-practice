@@ -1,0 +1,97 @@
+{
+  "id": "s1-05",
+  "badge": "1-05",
+  "title": "特色餐點與水果",
+  "bookId": "ket-a2",
+  "sectionId": "s1-food",
+  "words": [
+    {
+      "word": "curry",
+      "pos": "n.",
+      "enDef": "A warm flavorful dish of meat or vegetables cooked in a spiced sauce with rice.",
+      "zh": "咖哩",
+      "sentence": "Japanese chicken curry with potatoes is our favorite dinner."
+    },
+    {
+      "word": "dessert",
+      "pos": "n.",
+      "enDef": "A sweet dish such as cake, fruit, or pudding eaten at the end of a meal.",
+      "zh": "甜點",
+      "sentence": "We had mango pudding for dessert after dinner."
+    },
+    {
+      "word": "dish",
+      "pos": "n.",
+      "enDef": "A specific prepared recipe of food, or a shallow plate for serving it.",
+      "zh": "一道菜；盤子",
+      "sentence": "Fried rice is a very popular dish in Taiwan."
+    },
+    {
+      "word": "fast food",
+      "pos": "n.",
+      "enDef": "Quickly prepared meals like burgers and fries sold at counter restaurants.",
+      "zh": "速食",
+      "sentence": "We only eat fast food once in a while."
+    },
+    {
+      "word": "French fries",
+      "pos": "n. pl.",
+      "enDef": "Long thin strips of potato fried until golden and crispy.",
+      "zh": "薯條",
+      "sentence": "She shared her hot French fries with her brother.",
+      "ukNote": "英式常用：chips",
+      "acceptedAnswers": [
+        "chips"
+      ]
+    },
+    {
+      "word": "garlic",
+      "pos": "n.",
+      "enDef": "A small white plant bulb with a strong smell used to flavor cooking.",
+      "zh": "大蒜",
+      "sentence": "Mom added chopped garlic to the green vegetables."
+    },
+    {
+      "word": "honey",
+      "pos": "n.",
+      "enDef": "A thick sweet golden liquid made by bees.",
+      "zh": "蜂蜜",
+      "sentence": "Warm lemon tea with honey helps a sore throat."
+    },
+    {
+      "word": "jam",
+      "pos": "n.",
+      "enDef": "A thick sweet spread made by boiling fruit and sugar together.",
+      "zh": "果醬",
+      "sentence": "I love strawberry jam on warm breakfast bread."
+    },
+    {
+      "word": "lemon",
+      "pos": "n.",
+      "enDef": "A bright yellow oval fruit with very sour juice.",
+      "zh": "檸檬",
+      "sentence": "Squeeze a little fresh lemon onto the grilled fish."
+    },
+    {
+      "word": "lemonade",
+      "pos": "n.",
+      "enDef": "A refreshing sweet-and-sour cold drink made from yellow citrus juice and water.",
+      "zh": "檸檬汽水；檸檬汁",
+      "sentence": "A cold glass of lemonade tastes great in summer."
+    },
+    {
+      "word": "mango",
+      "pos": "n.",
+      "enDef": "A sweet juicy tropical fruit with bright orange flesh and a big flat seed.",
+      "zh": "芒果",
+      "sentence": "Taiwanese summer mango shaved ice is super sweet."
+    },
+    {
+      "word": "meal",
+      "pos": "n.",
+      "enDef": "An occasion when people sit down to eat food, such as lunch or dinner.",
+      "zh": "一餐；餐點",
+      "sentence": "Thank you for cooking such a wonderful meal."
+    }
+  ]
+}

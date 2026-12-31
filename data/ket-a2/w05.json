@@ -1,0 +1,93 @@
+{
+  "id": "w05",
+  "badge": "W05",
+  "title": "基礎時間詞",
+  "bookId": "ket-a2",
+  "sectionId": "warmup",
+  "words": [
+    {
+      "word": "day",
+      "pos": "n.",
+      "enDef": "A period of 24 hours from one midnight to the next.",
+      "zh": "一天；白天",
+      "sentence": "I practice English for twenty minutes every day."
+    },
+    {
+      "word": "week",
+      "pos": "n.",
+      "enDef": "A period of seven days from Monday to Sunday.",
+      "zh": "一週；星期",
+      "sentence": "We have a spelling quiz once a week."
+    },
+    {
+      "word": "month",
+      "pos": "n.",
+      "enDef": "One of the twelve parts of a year, about 30 days long.",
+      "zh": "一個月",
+      "sentence": "Next month our class will visit the science museum."
+    },
+    {
+      "word": "year",
+      "pos": "n.",
+      "enDef": "A period of twelve months or 365 days.",
+      "zh": "一年",
+      "sentence": "She grows a little taller every year."
+    },
+    {
+      "word": "today",
+      "pos": "adv.",
+      "enDef": "On this very present date right now.",
+      "zh": "今天",
+      "sentence": "The weather is sunny and warm today."
+    },
+    {
+      "word": "tomorrow",
+      "pos": "adv.",
+      "enDef": "On the next calendar date after this one.",
+      "zh": "明天",
+      "sentence": "Don't forget to bring your gym shoes tomorrow."
+    },
+    {
+      "word": "yesterday",
+      "pos": "adv.",
+      "enDef": "On the date right before this one.",
+      "zh": "昨天",
+      "sentence": "I finished my math homework yesterday evening."
+    },
+    {
+      "word": "morning",
+      "pos": "n.",
+      "enDef": "The early part of the day from sunrise until noon.",
+      "zh": "早上；上午",
+      "sentence": "I always brush my teeth in the morning."
+    },
+    {
+      "word": "afternoon",
+      "pos": "n.",
+      "enDef": "The part of the day from 12 o'clock noon until about 6 p.m.",
+      "zh": "下午",
+      "sentence": "Let's ride our bikes in the park this afternoon."
+    },
+    {
+      "word": "evening",
+      "pos": "n.",
+      "enDef": "The part of the day between late afternoon and bedtime.",
+      "zh": "傍晚；晚上",
+      "sentence": "We eat dinner together every evening."
+    },
+    {
+      "word": "night",
+      "pos": "n.",
+      "enDef": "The dark hours when most people are asleep.",
+      "zh": "夜晚",
+      "sentence": "You can see many bright stars at night."
+    },
+    {
+      "word": "hour",
+      "pos": "n.",
+      "enDef": "A unit of time made up of 60 minutes.",
+      "zh": "小時",
+      "sentence": "The train ride to Taipei takes one hour."
+    }
+  ]
+}

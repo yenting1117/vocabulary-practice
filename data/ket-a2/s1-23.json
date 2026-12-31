@@ -1,0 +1,93 @@
+{
+  "id": "s1-23",
+  "badge": "1-23",
+  "title": "週期、鐘點與日常時間 2",
+  "bookId": "ket-a2",
+  "sectionId": "s1-time",
+  "words": [
+    {
+      "word": "monthly",
+      "pos": "adj.",
+      "enDef": "Happening or paid once every month.",
+      "zh": "每月的",
+      "sentence": "Our family receives a fun monthly science magazine."
+    },
+    {
+      "word": "noon",
+      "pos": "n.",
+      "enDef": "Exactly 12:00 in the daytime.",
+      "zh": "中午",
+      "sentence": "Our school lunch bell rings right at noon."
+    },
+    {
+      "word": "o'clock",
+      "pos": "adv.",
+      "enDef": "Used right after a number from 1 to 12 to tell the exact hour.",
+      "zh": "……點鐘",
+      "sentence": "Our English class starts at nine o'clock sharp."
+    },
+    {
+      "word": "quarter",
+      "pos": "n.",
+      "enDef": "One of four equal parts, or fifteen minutes on a clock.",
+      "zh": "四分之一；一刻鐘（15分）",
+      "sentence": "It is a quarter past seven, time to leave for school."
+    },
+    {
+      "word": "second",
+      "pos": "n.",
+      "enDef": "A very tiny unit of time; sixty of these make one minute.",
+      "zh": "秒；第二",
+      "sentence": "The runner finished the race just one second faster."
+    },
+    {
+      "word": "season",
+      "pos": "n.",
+      "enDef": "One of the four main weather periods of the year.",
+      "zh": "季節",
+      "sentence": "Autumn is my favorite season because the breeze is cool."
+    },
+    {
+      "word": "tonight",
+      "pos": "adv.",
+      "enDef": "During the evening or night of this very day.",
+      "zh": "今晚",
+      "sentence": "Let's watch a funny cartoon movie together tonight."
+    },
+    {
+      "word": "weekday",
+      "pos": "n.",
+      "enDef": "Any working or school day from Monday through Friday.",
+      "zh": "平日；工作日",
+      "sentence": "I wake up at seven on every weekday."
+    },
+    {
+      "word": "weekend",
+      "pos": "n.",
+      "enDef": "Saturday and Sunday, when most people do not go to school or work.",
+      "zh": "週末",
+      "sentence": "We plan to ride bikes by the river this weekend."
+    },
+    {
+      "word": "weekly",
+      "pos": "adj.",
+      "enDef": "Happening once every seven days.",
+      "zh": "每週的",
+      "sentence": "We have a friendly weekly spelling review on Fridays."
+    },
+    {
+      "word": "working hours",
+      "pos": "n. pl.",
+      "enDef": "The daily open times when people do their job at an office or shop.",
+      "zh": "營業時間；工作時間",
+      "sentence": "The museum's working hours are nine to five."
+    },
+    {
+      "word": "time",
+      "pos": "n.",
+      "enDef": "What clocks measure in hours and minutes.",
+      "zh": "時間；次數",
+      "sentence": "What time does the train to Taichung leave?"
+    }
+  ]
+}

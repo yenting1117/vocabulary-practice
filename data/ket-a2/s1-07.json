@@ -1,0 +1,93 @@
+{
+  "id": "s1-07",
+  "badge": "1-07",
+  "title": "調味、點心與肉品",
+  "bookId": "ket-a2",
+  "sectionId": "s1-food",
+  "words": [
+    {
+      "word": "salt",
+      "pos": "n.",
+      "enDef": "Tiny white crystals added to dishes to make them taste savory.",
+      "zh": "鹽",
+      "sentence": "Too much salt is not good for your health."
+    },
+    {
+      "word": "sandwich",
+      "pos": "n.",
+      "enDef": "Two slices of bread with fillings like egg, ham, or lettuce between them.",
+      "zh": "三明治",
+      "sentence": "I packed a tuna sandwich for our school trip."
+    },
+    {
+      "word": "sauce",
+      "pos": "n.",
+      "enDef": "A thick liquid poured over food to add extra flavor.",
+      "zh": "醬汁；沾醬",
+      "sentence": "This spaghetti has a rich red tomato sauce."
+    },
+    {
+      "word": "sausage",
+      "pos": "n.",
+      "enDef": "Seasoned chopped meat packed inside a long thin tube and cooked.",
+      "zh": "香腸",
+      "sentence": "We grilled a juicy sausage at the night market."
+    },
+    {
+      "word": "slice",
+      "pos": "n.",
+      "enDef": "A thin flat piece cut off from bread, pizza, or cake.",
+      "zh": "一片；薄片",
+      "sentence": "Would you like another slice of watermelon?"
+    },
+    {
+      "word": "snack",
+      "pos": "n.",
+      "enDef": "A small light bite of food eaten between regular meals.",
+      "zh": "點心；零食",
+      "sentence": "Fresh fruit and nuts make a healthy afternoon snack."
+    },
+    {
+      "word": "soup",
+      "pos": "n.",
+      "enDef": "A hot liquid dish made by boiling vegetables, meat, or corn in water.",
+      "zh": "湯",
+      "sentence": "Hot corn soup warmed us up after the rain."
+    },
+    {
+      "word": "steak",
+      "pos": "n.",
+      "enDef": "A thick flat cut of beef or fish grilled or pan-fried.",
+      "zh": "牛排；厚肉排",
+      "sentence": "Dad grilled a tender steak for Sunday dinner."
+    },
+    {
+      "word": "strawberry",
+      "pos": "n.",
+      "enDef": "A small sweet heart-shaped red berry with tiny seeds on the outside.",
+      "zh": "草莓",
+      "sentence": "Each cake had a bright red strawberry on top."
+    },
+    {
+      "word": "sugar",
+      "pos": "n.",
+      "enDef": "Sweet white grains used to flavor cakes, tea, and desserts.",
+      "zh": "糖",
+      "sentence": "Please make my iced green tea with less sugar."
+    },
+    {
+      "word": "supper",
+      "pos": "n.",
+      "enDef": "A light evening meal eaten later in the evening at home.",
+      "zh": "晚餐；宵夜",
+      "sentence": "We ate a simple bowl of noodles for supper."
+    },
+    {
+      "word": "sweet",
+      "pos": "adj.",
+      "enDef": "Tasting pleasantly sugary like ripe fruit, honey, or cake.",
+      "zh": "甜的；（英式複數）糖果",
+      "sentence": "These red summer grapes are super sweet."
+    }
+  ]
+}

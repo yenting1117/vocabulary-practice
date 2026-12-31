@@ -1,0 +1,97 @@
+{
+  "id": "s1-02",
+  "badge": "1-02",
+  "title": "朋友、鄰居與人群",
+  "bookId": "ket-a2",
+  "sectionId": "s1-family",
+  "words": [
+    {
+      "word": "grandparent",
+      "pos": "n.",
+      "enDef": "The mother or father of one of your parents.",
+      "zh": "祖父母之一",
+      "sentence": "Each grandparent received a handmade card on New Year's Day."
+    },
+    {
+      "word": "grandson",
+      "pos": "n.",
+      "enDef": "The son of someone's son or daughter.",
+      "zh": "孫子；外孫",
+      "sentence": "He took his young grandson fishing by the lake."
+    },
+    {
+      "word": "group",
+      "pos": "n.",
+      "enDef": "Several people or things gathered together in one place.",
+      "zh": "團體；一群",
+      "sentence": "Our group finished the science poster early."
+    },
+    {
+      "word": "guest",
+      "pos": "n.",
+      "enDef": "A person invited to visit your home, party, or stay at a hotel.",
+      "zh": "客人；訪客",
+      "sentence": "Every guest at the party received a small gift bag."
+    },
+    {
+      "word": "guy",
+      "pos": "n.",
+      "enDef": "An informal everyday word for a boy or man.",
+      "zh": "傢伙；男生（口語）",
+      "sentence": "Our new soccer coach is a really friendly guy."
+    },
+    {
+      "word": "husband",
+      "pos": "n.",
+      "enDef": "The man that a woman is married to.",
+      "zh": "丈夫",
+      "sentence": "Aunt May and her husband live in Kaohsiung."
+    },
+    {
+      "word": "kid",
+      "pos": "n.",
+      "enDef": "An informal everyday word for a child or young person.",
+      "zh": "小孩（口語）",
+      "sentence": "Every kid in the neighborhood loves riding scooters."
+    },
+    {
+      "word": "man",
+      "pos": "n.",
+      "enDef": "An adult male human being.",
+      "zh": "男人；男士",
+      "sentence": "A polite man held the elevator door open for us."
+    },
+    {
+      "word": "neighbor",
+      "pos": "n.",
+      "enDef": "Someone who lives right next door or very close to your home.",
+      "zh": "鄰居",
+      "sentence": "Our kind neighbor gave us fresh mangoes from her tree.",
+      "ukNote": "英式拼法：neighbour",
+      "acceptedAnswers": [
+        "neighbour"
+      ]
+    },
+    {
+      "word": "parent",
+      "pos": "n.",
+      "enDef": "A mother or father of a child.",
+      "zh": "父親或母親；家長",
+      "sentence": "Please ask a parent to sign your field trip form."
+    },
+    {
+      "word": "partner",
+      "pos": "n.",
+      "enDef": "A person who works, dances, or plays on the same side with you.",
+      "zh": "夥伴；搭檔",
+      "sentence": "Choose a partner to practice the English dialogue."
+    },
+    {
+      "word": "penfriend",
+      "pos": "n.",
+      "enDef": "A friend in another city or country whom you write letters or emails to.",
+      "zh": "筆友",
+      "sentence": "I have a penfriend from London who loves drawing."
+    }
+  ]
+}
