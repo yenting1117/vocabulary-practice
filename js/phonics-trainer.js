@@ -6,6 +6,7 @@ let phonicsData = null;
 let phonicsStoriesData = null;
 let phonicsView = "map"; // 'map' | 'stage' | 'blitz' | 'stories' | 'mistakes' | 'mistakes-drill'
 let phonicsActiveStageId = null;
+let phonicsActiveGroup = null; // null = full stage mix, or group name string
 let phonicsStageTab = "learn"; // 'learn' | 'listen' | 'decode' | 'story'
 let phonicsMagicFlipped = new Set();
 
@@ -26,6 +27,7 @@ let phonicsStoryState = {
 let phonicsQuiz = {
     mode: null, // 'listen' | 'decode' | 'blitz'
     stageId: null,
+    groupName: null, // null = full stage mix, or specific family group name
     source: "stage", // 'stage' | 'blitz' | 'mistakes'
     isRetry: false,
     questions: [],
@@ -67,8 +69,49 @@ function getPhonicsProgress(stageId) {
         learn: Boolean(p?.learn),
         listen: Number(p?.listen || 0),
         decode: Number(p?.decode || 0),
-        stories: Array.isArray(p?.stories) ? [...p.stories] : []
+        stories: Array.isArray(p?.stories) ? [...p.stories] : [],
+        groups: (p?.groups && typeof p.groups === "object") ? p.groups : {}
     };
+}
+
+function getPhonicsGroupStatus(stageId, groupName) {
+    const p = getPhonicsProgress(stageId);
+    const g = p.groups?.[groupName] || {};
+    const listen = Number(g.listen || 0);
+    const decode = Number(g.decode || 0);
+    return {
+        listen,
+        decode,
+        mastered: listen > 0 || decode > 0,
+        bothMastered: listen > 0 && decode > 0
+    };
+}
+
+function awardPhonicsGroupPass(stageId, groupName, mode, level = 1, coinAmount = 10) {
+    const map = userState.phonicsProgress || (userState.phonicsProgress = {});
+    const existing = getPhonicsProgress(stageId);
+    const groups = { ...(existing.groups || {}) };
+    const prev = groups[groupName] || { listen: 0, decode: 0 };
+    if (mode === "listen" && level > Number(prev.listen || 0)) prev.listen = level;
+    if (mode === "decode" && level > Number(prev.decode || 0)) prev.decode = level;
+    groups[groupName] = prev;
+    existing.groups = groups;
+    map[stageId] = existing;
+
+    const claimKey = `${getTodayStr()}::phonics::group::${stageId}::${groupName}::${mode}`;
+    const claims = userState.dailyCoinClaims || (userState.dailyCoinClaims = {});
+    let earnedCoins = 0;
+    if (coinAmount > 0 && level > 0 && !claims[claimKey]?.claimed) {
+        claims[claimKey] = { claimed: true };
+        userState.coins = (userState.coins || 0) + coinAmount;
+        earnedCoins = coinAmount;
+    }
+
+    recordPracticeToday();
+    saveAppStorage();
+    renderProfileHeaderUI();
+    renderRewardsUI();
+    return earnedCoins;
 }
 
 function getStageStoryStarLevel(stageId) {
@@ -307,7 +350,7 @@ window.openPhonicsLab = async function() {
 
     labEl.classList.remove("hidden");
     const contentEl = document.getElementById("phonics-lab-content");
-    contentEl.innerHTML = `<div class="bg-white rounded-3xl p-10 text-center text-slate-500 font-bold shadow-xs border border-slate-200">正在打開自然發音特訓室...</div>`;
+    contentEl.innerHTML = `<div class="bg-white rounded-3xl p-10 text-center text-slate-500 font-bold shadow-xs border border-slate-200">正在打開 Phonics 特訓室...</div>`;
 
     try {
         await ensurePhonicsDataLoaded();
@@ -393,7 +436,7 @@ function renderPhonicsMap(container) {
                     <span class="px-2.5 py-0.5 rounded-full bg-indigo-100 text-indigo-700 font-black text-xs">Phonics Lab</span>
                     <span class="text-xs font-extrabold text-slate-400">${escapeHtml(kidName)} 的自然發音進度：⭐ ${earned} / ${max}</span>
                 </div>
-                <h1 class="text-xl sm:text-2xl font-black text-slate-800">自然發音特訓室（完整 8 階＋短文閱讀）</h1>
+                <h1 class="text-xl sm:text-2xl font-black text-slate-800">Phonics 特訓室（完整 8 階＋短文閱讀）</h1>
                 <p class="text-xs sm:text-sm text-slate-500 font-medium">用快速點選訓練「看字抓發音」，再用分級短文練出流暢閱讀力。</p>
             </div>
             <button type="button" onclick="closePhonicsLab()"
@@ -493,10 +536,11 @@ window.openPhonicsStage = function(stageId, tab = "learn") {
     clearPhonicsTimer();
     phonicsView = "stage";
     phonicsActiveStageId = stageId;
+    phonicsActiveGroup = null;
     phonicsStageTab = tab;
     phonicsMagicFlipped.clear();
     if (tab === "listen" || tab === "decode") {
-        startStageDrill(stageId, tab);
+        startStageDrill(stageId, tab, null);
         return;
     }
     renderPhonicsLab();
@@ -507,10 +551,27 @@ window.switchPhonicsStageTab = function(tab) {
     clearPhonicsTimer();
     phonicsStageTab = tab;
     if (tab === "listen" || tab === "decode") {
-        startStageDrill(phonicsActiveStageId, tab);
+        startStageDrill(phonicsActiveStageId, tab, phonicsActiveGroup);
     } else {
         renderPhonicsLab();
     }
+};
+
+window.startStageGroupDrill = function(stageId, groupName, mode = "listen") {
+    clearPhonicsTimer();
+    phonicsActiveStageId = stageId;
+    phonicsActiveGroup = groupName || null;
+    startStageDrill(stageId, mode, phonicsActiveGroup);
+    window.scrollTo({ top: 0, behavior: "smooth" });
+};
+
+window.openPhonicsGroupCard = function(stageId, groupIdx) {
+    clearPhonicsTimer();
+    phonicsView = "stage";
+    phonicsActiveStageId = stageId;
+    phonicsStageTab = "learn";
+    renderPhonicsLab();
+    setTimeout(() => scrollToPhonicsGroup(groupIdx), 60);
 };
 
 window.backToPhonicsMap = function() {
@@ -654,36 +715,86 @@ function renderStageLearnTab(container, stage) {
         : "";
 
     const groups = [...new Set(stage.rules.map(r => r.group).filter(Boolean))];
-    const groupNavHtml = groups.length > 1
+    const hasMultiGroups = groups.length > 1;
+    const groupNavHtml = hasMultiGroups
         ? `
             <div class="bg-white rounded-2xl p-3 border border-slate-200/80 shadow-2xs flex flex-wrap items-center gap-2">
-                <span class="text-xs font-black text-slate-400 px-1">快速跳轉：</span>
-                ${groups.map((g, gi) => `
-                    <button type="button" onclick="scrollToPhonicsGroup(${gi})"
-                        class="px-3 py-1.5 rounded-xl bg-amber-50 hover:bg-amber-100 border border-amber-200/80 text-amber-900 font-extrabold text-xs transition">
-                        ${escapeHtml(g)}
-                    </button>
-                `).join("")}
+                <span class="text-xs font-black text-slate-400 px-1">分組快速跳轉：</span>
+                ${groups.map((g, gi) => {
+                    const gst = getPhonicsGroupStatus(stage.id, g);
+                    return `
+                        <button type="button" onclick="scrollToPhonicsGroup(${gi})"
+                            class="px-3 py-1.5 rounded-xl border font-extrabold text-xs transition ${
+                                gst.mastered
+                                    ? "bg-emerald-50 hover:bg-emerald-100 border-emerald-200 text-emerald-800"
+                                    : "bg-amber-50 hover:bg-amber-100 border-amber-200/80 text-amber-900"
+                            }">
+                            ${escapeHtml(g)}${gst.bothMastered ? " ★" : (gst.mastered ? " ✓" : "")}
+                        </button>
+                    `;
+                }).join("")}
             </div>
         `
         : "";
 
     let lastGroup = null;
-    const rulesHtml = stage.rules.map(rule => {
+    const rulesHtml = stage.rules.map((rule, rIdx) => {
         let groupHeaderHtml = "";
         if (rule.group && rule.group !== lastGroup) {
             lastGroup = rule.group;
             const gIdx = groups.indexOf(rule.group);
+            const gst = getPhonicsGroupStatus(stage.id, rule.group);
+            const statusPill = gst.bothMastered
+                ? `<span class="px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800 font-black text-[11px] shrink-0">雙項熟練 ★</span>`
+                : (gst.mastered
+                    ? `<span class="px-2.5 py-0.5 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-700 font-black text-[11px] shrink-0">已熟練 ✓</span>`
+                    : "");
             groupHeaderHtml = `
                 <div id="phonics-group-${gIdx}" class="pt-3 pb-0.5 space-y-2 scroll-mt-24">
                     <div class="flex items-center gap-2">
                         <span class="px-3.5 py-1 rounded-full bg-slate-800 text-white font-black text-xs sm:text-sm shrink-0">${escapeHtml(rule.group)}</span>
+                        ${statusPill}
                         <div class="flex-1 h-px bg-slate-200"></div>
                     </div>
                     ${rule.groupNote ? `<p class="text-xs sm:text-sm font-extrabold text-indigo-900 bg-indigo-50/70 border-l-4 border-indigo-400 rounded-r-2xl px-4 py-2">${escapeHtml(rule.groupNote)}</p>` : ""}
                 </div>
             `;
         }
+
+        const nextRule = stage.rules[rIdx + 1];
+        const isEndOfGroup = hasMultiGroups && rule.group && (!nextRule || nextRule.group !== rule.group);
+        let groupPracticeFooterHtml = "";
+        if (isEndOfGroup) {
+            const gName = rule.group;
+            const gWordCount = stage.rules
+                .filter(r => r.group === gName)
+                .reduce((acc, r) => acc + (r.examples?.length || 0), 0);
+            const qCount = Math.min(10, gWordCount);
+            const gst = getPhonicsGroupStatus(stage.id, gName);
+            groupPracticeFooterHtml = `
+                <div class="rounded-2xl p-3.5 sm:p-4 bg-gradient-to-r from-indigo-50/90 to-sky-50/90 border border-indigo-200/80 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                    <div class="space-y-0.5">
+                        <div class="text-xs sm:text-sm font-black text-slate-800">
+                            看完「${escapeHtml(gName)}」了嗎？趁記得馬上小測這組！
+                        </div>
+                        <div class="text-[11px] font-bold text-slate-500">
+                            本組小測達標領 +10 🪙 · 聽音${gst.listen > 0 ? " ✓" : "（未測）"} · 看字${gst.decode > 0 ? " ✓" : "（未測）"}
+                        </div>
+                    </div>
+                    <div class="flex flex-wrap gap-2 shrink-0">
+                        <button type="button" onclick="startStageGroupDrill('${escapeJs(stage.id)}', '${escapeJs(gName)}', 'listen')"
+                            class="px-3.5 py-2 rounded-xl bg-sky-600 hover:bg-sky-700 active:scale-95 text-white font-extrabold text-xs shadow-2xs transition">
+                            小測這組：聽音抓積木（${qCount} 題）
+                        </button>
+                        <button type="button" onclick="startStageGroupDrill('${escapeJs(stage.id)}', '${escapeJs(gName)}', 'decode')"
+                            class="px-3.5 py-2 rounded-xl bg-amber-500 hover:bg-amber-600 active:scale-95 text-white font-extrabold text-xs shadow-2xs transition">
+                            小測這組：看字抓規則（${qCount} 題）
+                        </button>
+                    </div>
+                </div>
+            `;
+        }
+
         return `
             ${groupHeaderHtml}
             <div class="bg-white rounded-3xl p-5 border border-slate-200/90 shadow-2xs space-y-3.5">
@@ -706,6 +817,7 @@ function renderStageLearnTab(container, stage) {
                     `).join("")}
                 </div>
             </div>
+            ${groupPracticeFooterHtml}
         `;
     }).join("");
 
@@ -749,6 +861,7 @@ function getAllRuleItems() {
                 items.push({
                     stageId: stage.id,
                     stageTitle: stage.shortTitle,
+                    group: rule.group || null,
                     ruleId: rule.id,
                     pattern: rule.pattern,
                     soundHint: rule.soundHint,
@@ -765,19 +878,33 @@ function getAllRuleItems() {
     return items;
 }
 
-function buildListenQuestionsFromItems(pickedItems) {
+function buildListenQuestionsFromItems(pickedItems, groupName = null) {
     const allItems = getAllRuleItems();
     const globalChunkPool = [...new Set(allItems.map(x => x.chunkAnswer))];
 
     return pickedItems.map(item => {
         const sameStageChunks = [...new Set(allItems.filter(x => x.stageId === item.stageId).map(x => x.chunkAnswer))];
+        const sameGroupChunks = groupName
+            ? [...new Set(allItems.filter(x => x.stageId === item.stageId && x.group === groupName).map(x => x.chunkAnswer))]
+            : [];
+
+        // Option B: If practicing a small 2-3 rule group (e.g. ai/ay), include all rules in the group + distractors from same stage to make 4 options.
+        // If group has >= 5 rules (e.g. L-Blends, Digraphs) or full-stage mix, use 5 options!
+        const targetDistractors = (groupName && sameGroupChunks.length < 5) ? 3 : 4;
         const distractors = [];
+
+        if (groupName) {
+            for (const c of shuffleArray(sameGroupChunks)) {
+                if (distractors.length >= targetDistractors) break;
+                if (c !== item.chunkAnswer && !distractors.includes(c)) distractors.push(c);
+            }
+        }
         for (const c of shuffleArray(sameStageChunks)) {
-            if (distractors.length >= 4) break;
+            if (distractors.length >= targetDistractors) break;
             if (c !== item.chunkAnswer && !distractors.includes(c)) distractors.push(c);
         }
         for (const c of shuffleArray(globalChunkPool)) {
-            if (distractors.length >= 4) break;
+            if (distractors.length >= targetDistractors) break;
             if (c !== item.chunkAnswer && !distractors.includes(c)) distractors.push(c);
         }
         return {
@@ -788,20 +915,34 @@ function buildListenQuestionsFromItems(pickedItems) {
     });
 }
 
-function buildListenQuestions(stage) {
-    const stageItems = getAllRuleItems().filter(x => x.stageId === stage.id);
-    const picked = shuffleArray(stageItems).slice(0, 10);
-    return buildListenQuestionsFromItems(picked);
+function buildListenQuestions(stage, groupName = null) {
+    const allStageItems = getAllRuleItems().filter(x => x.stageId === stage.id);
+    const pool = groupName ? allStageItems.filter(x => x.group === groupName) : allStageItems;
+    const picked = shuffleArray(pool).slice(0, 10);
+    return buildListenQuestionsFromItems(picked, groupName);
 }
 
-function buildDecodeQuestionsFromItems(pickedItems, preferSameStage = true) {
+function buildDecodeQuestionsFromItems(pickedItems, preferSameStage = true, groupName = null) {
     const allRules = phonicsData.stages.flatMap(s => s.rules);
 
     return pickedItems.map(item => {
         const correctRule = allRules.find(r => r.id === item.ruleId);
         const stageObj = preferSameStage ? getStageById(item.stageId) : null;
         const primaryRules = stageObj ? stageObj.rules : allRules;
+        const sameGroupRules = (stageObj && groupName)
+            ? stageObj.rules.filter(r => r.group === groupName)
+            : [];
         const distractors = [];
+
+        // Option B: Prioritize rules within this group first, then pad up to 4 total options using same-stage rules!
+        if (sameGroupRules.length > 0) {
+            for (const r of shuffleArray(sameGroupRules)) {
+                if (distractors.length >= 3) break;
+                if (r.id !== item.ruleId && r.pattern !== correctRule.pattern && !distractors.some(d => d.id === r.id)) {
+                    distractors.push(r);
+                }
+            }
+        }
         for (const r of shuffleArray(primaryRules)) {
             if (distractors.length >= 3) break;
             if (r.id !== item.ruleId && r.pattern !== correctRule.pattern && !distractors.some(d => d.id === r.id)) {
@@ -827,22 +968,32 @@ function buildDecodeQuestionsFromItems(pickedItems, preferSameStage = true) {
     });
 }
 
-function buildDecodeQuestions(stageOrNull) {
+function buildDecodeQuestions(stageOrNull, groupName = null) {
     const allItems = getAllRuleItems();
-    const pool = stageOrNull ? allItems.filter(x => x.stageId === stageOrNull.id) : allItems;
+    let pool = stageOrNull ? allItems.filter(x => x.stageId === stageOrNull.id) : allItems;
+    if (stageOrNull && groupName) {
+        pool = pool.filter(x => x.group === groupName);
+    }
     const picked = shuffleArray(pool).slice(0, 10);
-    return buildDecodeQuestionsFromItems(picked, Boolean(stageOrNull));
+    return buildDecodeQuestionsFromItems(picked, Boolean(stageOrNull), groupName);
 }
 
-function startStageDrill(stageId, mode) {
+function startStageDrill(stageId, mode, groupName = null) {
     clearPhonicsTimer();
     const stage = getStageById(stageId);
     if (!stage) return;
 
-    const questions = mode === "listen" ? buildListenQuestions(stage) : buildDecodeQuestions(stage);
+    const validGroups = [...new Set(stage.rules.map(r => r.group).filter(Boolean))];
+    const activeGroup = (groupName && validGroups.includes(groupName)) ? groupName : null;
+    phonicsActiveGroup = activeGroup;
+
+    const questions = mode === "listen"
+        ? buildListenQuestions(stage, activeGroup)
+        : buildDecodeQuestions(stage, activeGroup);
     phonicsQuiz = {
         mode,
         stageId,
+        groupName: activeGroup,
         source: "stage",
         isRetry: false,
         questions,
@@ -867,10 +1018,11 @@ function startStageDrill(stageId, mode) {
 
 window.startPhonicsBlitz = function() {
     clearPhonicsTimer();
-    const questions = buildDecodeQuestions(null);
+    const questions = buildDecodeQuestions(null, null);
     phonicsQuiz = {
         mode: "blitz",
         stageId: "blitz",
+        groupName: null,
         source: "blitz",
         isRetry: false,
         questions,
@@ -896,13 +1048,15 @@ window.retryPhonicsMissed = function() {
     const mode = phonicsQuiz.mode;
     const source = phonicsQuiz.source;
     const stageId = phonicsQuiz.stageId;
+    const groupName = phonicsQuiz.groupName || null;
     const rebuilt = mode === "listen"
-        ? buildListenQuestionsFromItems(shuffleArray(missedItems))
-        : buildDecodeQuestionsFromItems(shuffleArray(missedItems), source !== "blitz");
+        ? buildListenQuestionsFromItems(shuffleArray(missedItems), groupName)
+        : buildDecodeQuestionsFromItems(shuffleArray(missedItems), source !== "blitz", groupName);
 
     phonicsQuiz = {
         mode,
         stageId,
+        groupName,
         source,
         isRetry: true,
         questions: rebuilt,
@@ -954,6 +1108,7 @@ window.startPhonicsMistakesDrill = function(mode = "decode") {
     phonicsQuiz = {
         mode,
         stageId: "mistakes",
+        groupName: null,
         source: "mistakes",
         isRetry: false,
         questions,
@@ -1084,6 +1239,40 @@ function renderActiveDrillUI(container, stageOrNull) {
     const isListen = q.mode === "listen";
     const total = q.questions.length;
 
+    const stageGroups = stageOrNull ? [...new Set(stageOrNull.rules.map(r => r.group).filter(Boolean))] : [];
+    const groupScopeBarHtml = (stageOrNull && stageGroups.length > 1)
+        ? `
+            <div class="bg-white rounded-2xl p-3 border border-slate-200/80 shadow-2xs flex flex-wrap items-center gap-1.5">
+                <span class="text-xs font-black text-slate-400 px-1">練習範圍：</span>
+                <button type="button" onclick="startStageGroupDrill('${escapeJs(stageOrNull.id)}', null, '${q.mode}')"
+                    class="px-3 py-1.5 rounded-xl border text-xs font-extrabold transition ${
+                        !q.groupName
+                            ? "bg-brand-600 text-white border-brand-600 shadow-2xs"
+                            : "bg-slate-50 hover:bg-slate-100 text-slate-700 border-slate-200"
+                    }">
+                    全部混考（拿關卡 ⭐）
+                </button>
+                ${stageGroups.map(g => {
+                    const active = q.groupName === g;
+                    const gst = getPhonicsGroupStatus(stageOrNull.id, g);
+                    const doneMark = (q.mode === "listen" ? gst.listen > 0 : gst.decode > 0) ? " ✓" : "";
+                    return `
+                        <button type="button" onclick="startStageGroupDrill('${escapeJs(stageOrNull.id)}', '${escapeJs(g)}', '${q.mode}')"
+                            class="px-3 py-1.5 rounded-xl border text-xs font-extrabold transition ${
+                                active
+                                    ? "bg-indigo-600 text-white border-indigo-600 shadow-2xs"
+                                    : (doneMark
+                                        ? "bg-emerald-50 hover:bg-emerald-100 text-emerald-800 border-emerald-200"
+                                        : "bg-white hover:bg-indigo-50 text-slate-700 border-slate-200")
+                            }">
+                            ${escapeHtml(g)}${doneMark}
+                        </button>
+                    `;
+                }).join("")}
+            </div>
+          `
+        : "";
+
     const topBar = isMistakesDrill
         ? `
             <div class="bg-white rounded-3xl p-4 sm:p-5 border border-slate-200/80 shadow-xs flex flex-wrap items-center justify-between gap-2">
@@ -1135,10 +1324,18 @@ function renderActiveDrillUI(container, stageOrNull) {
             ? (perfect ? "⭐ 錯題全部收服成功" : "再練一次就全部記熟囉")
             : isMistakesDrill
                 ? (perfect ? "⭐ 錯題特訓滿分過關" : "弱點越來越熟練囉")
-                : (perfect ? "🌟 滿分金星達成" : passed ? "⭐ 特訓達標過關" : "反應越來越快囉");
+                : q.groupName
+                    ? (perfect ? `★ 分組小測滿分：${q.groupName}` : passed ? `✓ 分組小測熟練：${q.groupName}` : `分組練習中：${q.groupName}`)
+                    : (perfect ? "🌟 滿分金星達成" : passed ? "⭐ 特訓達標過關" : "反應越來越快囉");
+
+        const currentGroupIdx = (stageOrNull && q.groupName) ? stageGroups.indexOf(q.groupName) : -1;
+        const nextGroupName = (currentGroupIdx >= 0 && currentGroupIdx < stageGroups.length - 1)
+            ? stageGroups[currentGroupIdx + 1]
+            : null;
 
         container.innerHTML = `
             ${topBar}
+            ${groupScopeBarHtml}
             <div class="bg-white rounded-[2rem] p-6 sm:p-8 border-2 ${passed ? "border-emerald-300" : "border-amber-300"} shadow-md text-center space-y-5 max-w-2xl mx-auto">
                 <div class="space-y-1">
                     <div class="text-xs font-black uppercase tracking-wider ${passed ? "text-emerald-600" : "text-amber-600"}">
@@ -1215,24 +1412,39 @@ function renderActiveDrillUI(container, stageOrNull) {
                             }
                           `
                         : `
-                            <button type="button" onclick="${isBlitz ? "startPhonicsBlitz()" : `switchPhonicsStageTab('${q.mode}')`}"
+                            <button type="button" onclick="${isBlitz ? "startPhonicsBlitz()" : `startStageGroupDrill('${escapeJs(stageOrNull.id)}', ${q.groupName ? `'${escapeJs(q.groupName)}'` : "null"}, '${q.mode}')`}"
                                 class="px-5 py-3 rounded-2xl bg-slate-100 hover:bg-slate-200 text-slate-800 font-extrabold text-sm transition">
-                                再玩一輪
+                                ${q.groupName ? "再練一次這組" : "再玩一輪"}
                             </button>
-                            ${isListen && stageOrNull
-                                ? `<button type="button" onclick="switchPhonicsStageTab('decode')"
-                                       class="px-5 py-3 rounded-2xl bg-brand-600 hover:bg-brand-700 text-white font-extrabold text-sm shadow transition">
-                                       挑戰「看字抓規則」 →
-                                   </button>`
-                                : (!isBlitz && stageOrNull
-                                    ? `<button type="button" onclick="switchPhonicsStageTab('story')"
-                                           class="px-5 py-3 rounded-2xl bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold text-sm shadow transition">
-                                           挑戰「短文朗讀」 →
-                                       </button>`
-                                    : `<button type="button" onclick="backToPhonicsMap()"
+                            ${q.groupName && stageOrNull
+                                ? (isListen
+                                    ? `<button type="button" onclick="startStageGroupDrill('${escapeJs(stageOrNull.id)}', '${escapeJs(q.groupName)}', 'decode')"
                                            class="px-5 py-3 rounded-2xl bg-brand-600 hover:bg-brand-700 text-white font-extrabold text-sm shadow transition">
-                                           回到關卡地圖 →
-                                       </button>`)
+                                           繼續這組「看字抓規則」 →
+                                       </button>`
+                                    : (nextGroupName
+                                        ? `<button type="button" onclick="openPhonicsGroupCard('${escapeJs(stageOrNull.id)}', ${currentGroupIdx + 1})"
+                                               class="px-5 py-3 rounded-2xl bg-brand-600 hover:bg-brand-700 text-white font-extrabold text-sm shadow transition">
+                                               去規則卡看下一組：${escapeHtml(nextGroupName)} →
+                                           </button>`
+                                        : `<button type="button" onclick="startStageGroupDrill('${escapeJs(stageOrNull.id)}', null, 'listen')"
+                                               class="px-5 py-3 rounded-2xl bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold text-sm shadow transition">
+                                               全部熟了！挑戰全關混考拿 ⭐ →
+                                           </button>`))
+                                : (isListen && stageOrNull
+                                    ? `<button type="button" onclick="switchPhonicsStageTab('decode')"
+                                           class="px-5 py-3 rounded-2xl bg-brand-600 hover:bg-brand-700 text-white font-extrabold text-sm shadow transition">
+                                           挑戰「看字抓規則」 →
+                                       </button>`
+                                    : (!isBlitz && stageOrNull
+                                        ? `<button type="button" onclick="switchPhonicsStageTab('story')"
+                                               class="px-5 py-3 rounded-2xl bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold text-sm shadow transition">
+                                               挑戰「短文朗讀」 →
+                                           </button>`
+                                        : `<button type="button" onclick="backToPhonicsMap()"
+                                               class="px-5 py-3 rounded-2xl bg-brand-600 hover:bg-brand-700 text-white font-extrabold text-sm shadow transition">
+                                               回到關卡地圖 →
+                                           </button>`))
                             }
                           `
                     }
@@ -1251,12 +1463,14 @@ function renderActiveDrillUI(container, stageOrNull) {
 
     container.innerHTML = `
         ${topBar}
+        ${groupScopeBarHtml}
 
         <div class="bg-white rounded-[2rem] p-5 sm:p-7 border border-slate-200/90 shadow-sm space-y-5 max-w-2xl mx-auto">
             <!-- Top Progress & Combo Row -->
             <div class="flex items-center justify-between gap-3">
-                <div class="flex items-center gap-2">
+                <div class="flex flex-wrap items-center gap-2">
                     <span class="px-3 py-1 rounded-full bg-slate-100 text-slate-700 font-black text-xs">第 ${q.index + 1} / ${total} 題</span>
+                    ${q.groupName ? `<span class="px-2.5 py-1 rounded-full bg-indigo-50 text-indigo-700 font-extrabold text-xs">${escapeHtml(q.groupName)}</span>` : ""}
                     ${q.isRetry ? `<span class="px-2.5 py-1 rounded-full bg-rose-50 text-rose-700 font-extrabold text-xs">錯題重練</span>` : ""}
                     ${(isBlitz || isMistakesDrill) ? `<span class="px-2.5 py-1 rounded-full bg-indigo-50 text-indigo-700 font-extrabold text-xs">${escapeHtml(curr.stageTitle)}</span>` : ""}
                 </div>
@@ -1307,8 +1521,8 @@ function renderActiveDrillUI(container, stageOrNull) {
                   `
             }
 
-            <!-- Compact Tap Choices (5-in-a-row for Listen, clean 2x2 for Decode) -->
-            <div id="phonics-options-grid" class="${isListen ? "grid grid-cols-5 gap-2 sm:gap-2.5" : "grid grid-cols-2 gap-2.5"}">
+            <!-- Compact Tap Choices (4 or 5-in-a-row for Listen, clean 2x2 for Decode) -->
+            <div id="phonics-options-grid" class="${isListen ? (curr.options.length === 4 ? "grid grid-cols-4 gap-2 sm:gap-2.5" : "grid grid-cols-5 gap-2 sm:gap-2.5") : "grid grid-cols-2 gap-2.5"}">
                 ${curr.options.map((opt, idx) => `
                     <button type="button" id="phonics-opt-${idx}" onclick="answerPhonicsQuestion('${escapeJs(opt.key)}', ${idx})"
                         class="${isListen ? "py-3.5 px-1.5" : "p-3.5 sm:p-4"} rounded-2xl border-2 border-slate-200 bg-white hover:border-brand-400 hover:bg-indigo-50/50 active:scale-95 transition text-center flex flex-col items-center justify-center gap-1 shadow-2xs">
@@ -1427,8 +1641,16 @@ window.nextPhonicsQuestion = function() {
         if (isMistakesDrill) {
             phonicsQuiz.coinsAwarded = passed ? awardPhonicsBonusCoins("mistakes::drill", 10) : 0;
         } else if (phonicsQuiz.isRetry) {
+            const retrySuffix = phonicsQuiz.groupName
+                ? `${phonicsQuiz.stageId}::${phonicsQuiz.groupName}::${phonicsQuiz.mode}::retry`
+                : `${phonicsQuiz.stageId}::${phonicsQuiz.mode}::retry`;
             phonicsQuiz.coinsAwarded = perfect
-                ? awardPhonicsBonusCoins(`${phonicsQuiz.stageId}::${phonicsQuiz.mode}::retry`, 10)
+                ? awardPhonicsBonusCoins(retrySuffix, 10)
+                : 0;
+        } else if (phonicsQuiz.groupName) {
+            const level = perfect ? 2 : passed ? 1 : 0;
+            phonicsQuiz.coinsAwarded = passed
+                ? awardPhonicsGroupPass(phonicsQuiz.stageId, phonicsQuiz.groupName, phonicsQuiz.mode, level, 10)
                 : 0;
         } else {
             const kind = isBlitz ? "blitz" : phonicsQuiz.mode;
