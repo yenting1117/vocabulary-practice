@@ -1003,63 +1003,93 @@
         </div>
     </div>
 
-    <!-- Achievements Modal -->
+    <!-- Achievements & Practice History Modal -->
     <div id="achievements-modal" onclick="if(event.target===this) closeAchievementsModal()"
         class="hidden fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-[2px] flex items-center justify-center p-4">
-        <div class="bg-white rounded-3xl max-w-md w-full max-h-[90vh] overflow-y-auto p-6 shadow-2xl space-y-5 border border-slate-100">
-            <div class="flex items-center justify-between">
-                <h3 id="ach-modal-title" class="text-lg font-black text-slate-800">🏆 我的單字探險成就</h3>
-                <button onclick="closeAchievementsModal()" class="w-8 h-8 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-600 font-extrabold">✕</button>
+        <div class="bg-white rounded-3xl max-w-lg w-full max-h-[86vh] flex flex-col shadow-2xl border border-slate-100 overflow-hidden">
+            <!-- Fixed Modal Header + Dual Tabs -->
+            <div class="px-6 pt-5 pb-3.5 border-b border-slate-100 space-y-3.5 shrink-0 bg-white">
+                <div class="flex items-center justify-between gap-2">
+                    <h3 id="ach-modal-title" class="text-lg font-black text-slate-800">🏆 我的單字探險成就</h3>
+                    <button onclick="closeAchievementsModal()" class="w-8 h-8 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-600 font-extrabold shrink-0">✕</button>
+                </div>
+
+                <div class="grid grid-cols-2 gap-1.5 bg-slate-100 p-1 rounded-2xl">
+                    <button type="button" id="btn-ach-tab-overview" onclick="switchAchievementsTab('overview')"
+                        class="py-2 px-3 rounded-xl text-xs sm:text-sm font-black bg-white text-brand-700 shadow-xs transition">
+                        🏆 我的成就
+                    </button>
+                    <button type="button" id="btn-ach-tab-history" onclick="switchAchievementsTab('history')"
+                        class="py-2 px-3 rounded-xl text-xs sm:text-sm font-extrabold text-slate-600 hover:text-slate-900 transition">
+                        📅 練習紀錄
+                    </button>
+                </div>
             </div>
 
-            <div class="bg-gradient-to-br from-amber-50 to-orange-50 border border-amber-200/80 rounded-2xl p-4 flex items-center gap-4">
-                <div id="ach-rank-icon" class="w-16 h-16 rounded-2xl bg-white shadow-sm flex items-center justify-center text-4xl shrink-0">🌱</div>
-                <div class="flex-1 min-w-0">
-                    <div class="text-xs font-extrabold text-amber-700 uppercase">目前稱號</div>
-                    <div id="ach-rank-title" class="text-xl font-black text-slate-800">單字新手</div>
-                    <div id="ach-rank-next" class="text-xs font-semibold text-slate-600 mt-1">再收集 6 顆 ⭐ 升級！</div>
-                    <div class="w-full h-2 bg-white/80 rounded-full overflow-hidden mt-2">
-                        <div id="ach-rank-bar" class="h-full bg-amber-500 rounded-full transition-all" style="width: 10%"></div>
+            <!-- Independently Scrollable Body -->
+            <div class="flex-1 overflow-y-auto px-6 py-4">
+                <!-- Tab 1: Overview / Achievements -->
+                <div id="ach-panel-overview" class="space-y-4">
+                    <div class="bg-gradient-to-br from-amber-50 to-orange-50 border border-amber-200/80 rounded-2xl p-4 flex items-center gap-4">
+                        <div id="ach-rank-icon" class="w-16 h-16 rounded-2xl bg-white shadow-sm flex items-center justify-center text-4xl shrink-0">🌱</div>
+                        <div class="flex-1 min-w-0">
+                            <div class="text-xs font-extrabold text-amber-700 uppercase">目前稱號</div>
+                            <div id="ach-rank-title" class="text-xl font-black text-slate-800">單字新手</div>
+                            <div id="ach-rank-next" class="text-xs font-semibold text-slate-600 mt-1">再收集 6 顆 ⭐ 升級！</div>
+                            <div class="w-full h-2 bg-white/80 rounded-full overflow-hidden mt-2">
+                                <div id="ach-rank-bar" class="h-full bg-amber-500 rounded-full transition-all" style="width: 10%"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-3 gap-2.5 text-center">
+                        <div class="bg-slate-50 rounded-2xl p-3 border border-slate-100">
+                            <div class="text-xl font-black text-amber-500" id="ach-total-stars">0</div>
+                            <div class="text-[11px] font-bold text-slate-500 mt-0.5">總收集 ⭐</div>
+                        </div>
+                        <div class="bg-slate-50 rounded-2xl p-3 border border-slate-100">
+                            <div class="text-xl font-black text-orange-500" id="ach-streak">0 天</div>
+                            <div class="text-[11px] font-bold text-slate-500 mt-0.5">連續練習 🔥</div>
+                        </div>
+                        <div class="bg-slate-50 rounded-2xl p-3 border border-slate-100">
+                            <div class="text-xl font-black text-emerald-600" id="ach-perfect-count">0</div>
+                            <div class="text-[11px] font-bold text-slate-500 mt-0.5">滿分金星 🌟</div>
+                        </div>
+                    </div>
+
+                    <div class="text-xs text-slate-600 bg-slate-50 rounded-2xl p-3.5 leading-relaxed space-y-2.5">
+                        <div>
+                            <strong class="text-slate-800">怎麼收集星星？</strong><br>
+                            每個單元有 <strong>4 顆星</strong>：預習單字卡（1⭐）、聽寫測驗達標（1⭐）、英譯寫字達標（1⭐）、句子填空達標（1⭐）；測驗首戰滿分會升級閃亮金星 🌟！
+                        </div>
+                        <div class="border-t border-slate-200/80 pt-2.5">
+                            <strong class="text-slate-800">怎麼賺取寵物金幣（🪙）？</strong>
+                            <ul class="mt-1 space-y-1 list-disc pl-4">
+                                <li><strong>一次全對雙倍大獎勵</strong>：每關每天第一次送出批改若 100 分全對，直接獲得 <strong>200 🪙</strong>（100 基礎分 + 100 全對大獎勵）。</li>
+                                <li><strong>首戰 60 分門檻制</strong>：首戰 60～99 分依分數獲得對應金幣（60～99 🪙）；未滿 60 分不發首戰金幣。</li>
+                                <li><strong>訂正全對補發</strong>：首戰未滿分者，後續「只重練錯題」全部訂正對（或當日重練達全對）可再補領 <strong>+10 🪙</strong>（每關每日限領一次）。</li>
+                                <li><strong>間隔記憶錯題本</strong>：每日將「今日到期複習」的錯題全部答對清空，可領 <strong>+30 🪙</strong>（每日限領一次）。</li>
+                                <li><strong>預習與發音特訓</strong>：預習單字卡（+10 🪙）與發音特訓各關卡每日首次完成也可獲得金幣。</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tab 2: Practice History -->
+                <div id="ach-panel-history" class="hidden space-y-4">
+                    <div id="ach-history-list" class="space-y-4">
+                        <!-- Rendered by renderPracticeHistory() -->
                     </div>
                 </div>
             </div>
 
-            <div class="grid grid-cols-3 gap-2.5 text-center">
-                <div class="bg-slate-50 rounded-2xl p-3 border border-slate-100">
-                    <div class="text-xl font-black text-amber-500" id="ach-total-stars">0</div>
-                    <div class="text-[11px] font-bold text-slate-500 mt-0.5">總收集 ⭐</div>
-                </div>
-                <div class="bg-slate-50 rounded-2xl p-3 border border-slate-100">
-                    <div class="text-xl font-black text-orange-500" id="ach-streak">0 天</div>
-                    <div class="text-[11px] font-bold text-slate-500 mt-0.5">連續練習 🔥</div>
-                </div>
-                <div class="bg-slate-50 rounded-2xl p-3 border border-slate-100">
-                    <div class="text-xl font-black text-emerald-600" id="ach-perfect-count">0</div>
-                    <div class="text-[11px] font-bold text-slate-500 mt-0.5">滿分金星 🌟</div>
-                </div>
+            <!-- Fixed Footer -->
+            <div class="px-6 py-4 border-t border-slate-100 shrink-0 bg-white">
+                <button onclick="closeAchievementsModal()"
+                    class="w-full py-3 rounded-2xl bg-brand-600 hover:bg-brand-700 text-white font-extrabold text-sm transition">
+                    繼續加油！
+                </button>
             </div>
-
-            <div class="text-xs text-slate-600 bg-slate-50 rounded-2xl p-3.5 leading-relaxed space-y-2.5">
-                <div>
-                    <strong class="text-slate-800">怎麼收集星星？</strong><br>
-                    每個單元有 <strong>4 顆星</strong>：預習單字卡（1⭐）、聽寫測驗達標（1⭐）、英譯寫字達標（1⭐）、句子填空達標（1⭐）；測驗首戰滿分會升級閃亮金星 🌟！
-                </div>
-                <div class="border-t border-slate-200/80 pt-2.5">
-                    <strong class="text-slate-800">怎麼賺取寵物金幣（🪙）？</strong>
-                    <ul class="mt-1 space-y-1 list-disc pl-4">
-                        <li><strong>一次全對雙倍大獎勵</strong>：每關每天第一次送出批改若 100 分全對，直接獲得 <strong>200 🪙</strong>（100 基礎分 + 100 一次全對大獎勵）。</li>
-                        <li><strong>首戰 60 分門檻制</strong>：首戰 60～99 分依分數獲得對應金幣（60～99 🪙）；未滿 60 分不發首戰金幣。</li>
-                        <li><strong>訂正全對補發</strong>：首戰未滿分者，後續「只重練錯題」全部訂正對（或當日重練達全對）可再補領 <strong>+10 🪙</strong>（每關每日限領一次）。</li>
-                        <li><strong>間隔記憶錯題本</strong>：每日將「今日到期複習」的錯題全部答對清空，可領 <strong>+30 🪙</strong>（每日限領一次）。</li>
-                        <li><strong>預習與發音特訓</strong>：預習單字卡（+10 🪙）與發音特訓各關卡每日首次完成也可獲得金幣。</li>
-                    </ul>
-                </div>
-            </div>
-
-            <button onclick="closeAchievementsModal()"
-                class="w-full py-3 rounded-2xl bg-brand-600 hover:bg-brand-700 text-white font-extrabold text-sm transition">
-                繼續加油！
-            </button>
         </div>
     </div>
 
@@ -1131,6 +1161,9 @@
         let defIsRetryRound = false;
         let sentenceIsRetryRound = false;
         let listenIsRetryRound = false;
+        let quizRoundLogged = { def: false, sentence: false, listen: false };
+        let achActiveTab = "overview"; // 'overview' | 'history'
+        const MAX_HISTORY_RECORDS = 200;
 
         function createEmptyProfileState() {
             return {
@@ -1147,6 +1180,7 @@
                 phonicsMistakes: {},
                 vocabMistakes: {},
                 vocabSrsGraduatedCount: 0,
+                history: [],
                 pet: null
             };
         }
@@ -1217,6 +1251,7 @@
                             phonicsMistakes: parsed.profiles?.[p.id]?.phonicsMistakes || {},
                             vocabMistakes: parsed.profiles?.[p.id]?.vocabMistakes || {},
                             vocabSrsGraduatedCount: Number(parsed.profiles?.[p.id]?.vocabSrsGraduatedCount || 0),
+                            history: Array.isArray(parsed.profiles?.[p.id]?.history) ? parsed.profiles[p.id].history : [],
                             dailyCoinClaims: parsed.profiles?.[p.id]?.dailyCoinClaims || {}
                         };
                     });
@@ -1487,6 +1522,7 @@
                         phonicsMistakes: parsed.profiles[p.id]?.phonicsMistakes || {},
                         vocabMistakes: parsed.profiles[p.id]?.vocabMistakes || {},
                         vocabSrsGraduatedCount: Number(parsed.profiles[p.id]?.vocabSrsGraduatedCount || 0),
+                        history: Array.isArray(parsed.profiles[p.id]?.history) ? parsed.profiles[p.id].history : [],
                         dailyCoinClaims: parsed.profiles[p.id]?.dailyCoinClaims || {}
                     };
                 });
@@ -2099,6 +2135,181 @@
             return `${y}-${m}-${day}`;
         }
 
+        function getCurrentTimeStr() {
+            const d = new Date();
+            const hh = String(d.getHours()).padStart(2, "0");
+            const mm = String(d.getMinutes()).padStart(2, "0");
+            return `${hh}:${mm}`;
+        }
+
+        const QUIZ_MODE_LABELS = {
+            listen: "聽寫",
+            def: "英譯寫字",
+            sentence: "句子填空"
+        };
+
+        function recordPracticeHistory(entry) {
+            if (!entry) return;
+            if (!Array.isArray(userState.history)) {
+                userState.history = [];
+            }
+            const record = {
+                date: entry.date || getTodayStr(),
+                time: entry.time || getCurrentTimeStr(),
+                bookId: entry.bookId || "",
+                bookTitle: entry.bookTitle || "",
+                unitId: entry.unitId || "",
+                unitBadge: entry.unitBadge || "",
+                unitTitle: entry.unitTitle || "",
+                mode: entry.mode || "def",
+                modeLabel: entry.modeLabel || QUIZ_MODE_LABELS[entry.mode] || "測驗",
+                isRetry: Boolean(entry.isRetry),
+                correct: Number(entry.correct || 0),
+                total: Math.max(1, Number(entry.total || 1)),
+                score: Math.max(0, Math.min(100, Math.round(Number(entry.score || 0))))
+            };
+            userState.history.unshift(record);
+            if (userState.history.length > MAX_HISTORY_RECORDS) {
+                userState.history.length = MAX_HISTORY_RECORDS;
+            }
+            saveAppStorage();
+        }
+
+        function formatHistoryDateHeading(dateStr) {
+            const todayStr = getTodayStr();
+            const [ty, tm, td] = todayStr.split("-").map(Number);
+            const yestDate = new Date(ty, (tm || 1) - 1, (td || 1) - 1);
+            const yesterdayStr = `${yestDate.getFullYear()}-${String(yestDate.getMonth() + 1).padStart(2, "0")}-${String(yestDate.getDate()).padStart(2, "0")}`;
+
+            const parts = String(dateStr || "").split("-").map(Number);
+            if (parts.length !== 3 || parts.some(n => !Number.isFinite(n))) {
+                return escapeHtml(dateStr || "");
+            }
+            const [y, m, d] = parts;
+            if (dateStr === todayStr) return `${m}/${d}（今天）`;
+            if (dateStr === yesterdayStr) return `${m}/${d}（昨天）`;
+
+            const weekdayZh = ["日", "一", "二", "三", "四", "五", "六"][new Date(y, m - 1, d).getDay()];
+            if (y === ty) return `${m}/${d}（週${weekdayZh}）`;
+            return `${y}/${m}/${d}（週${weekdayZh}）`;
+        }
+
+        function getHistoryScoreBadgeClass(score) {
+            if (score === 100) return "bg-emerald-100 text-emerald-700 border border-emerald-200";
+            if (score >= 80) return "bg-sky-100 text-sky-700 border border-sky-200";
+            return "bg-pink-100 text-pink-700 border border-pink-200";
+        }
+
+        function getHistoryModeBadgeClass(mode) {
+            if (mode === "listen") return "bg-sky-50 text-sky-700 border border-sky-200/80";
+            if (mode === "sentence") return "bg-emerald-50 text-emerald-700 border border-emerald-200/80";
+            return "bg-indigo-50 text-brand-700 border border-indigo-200/80";
+        }
+
+        function renderPracticeHistory() {
+            const listEl = document.getElementById("ach-history-list");
+            if (!listEl) return;
+
+            const history = Array.isArray(userState.history) ? userState.history : [];
+            if (history.length === 0) {
+                listEl.innerHTML = `
+                    <div class="rounded-2xl border border-dashed border-slate-200 bg-slate-50/70 px-5 py-10 text-center space-y-2">
+                        <div class="text-3xl">📅</div>
+                        <div class="text-sm font-black text-slate-700">還沒有練習紀錄喔！</div>
+                        <p class="text-xs text-slate-500 leading-relaxed max-w-xs mx-auto">
+                            完成任一次聽寫、英譯寫字、句子填空或錯題訂正並送出批改後，每次的分數與時間都會自動記錄在這裡。
+                        </p>
+                    </div>
+                `;
+                return;
+            }
+
+            // Group by date descending
+            const groupsMap = new Map();
+            for (const item of history) {
+                const dateKey = item.date || "未知日期";
+                if (!groupsMap.has(dateKey)) groupsMap.set(dateKey, []);
+                groupsMap.get(dateKey).push(item);
+            }
+            const sortedDates = [...groupsMap.keys()].sort((a, b) => String(b).localeCompare(String(a)));
+
+            listEl.innerHTML = sortedDates.map(dateKey => {
+                const items = groupsMap.get(dateKey);
+                const fullQuizzes = items.filter(it => !it.isRetry);
+                let summaryText = `共 ${items.length} 回・錯題訂正`;
+                if (fullQuizzes.length > 0) {
+                    const avg = Math.round(
+                        fullQuizzes.reduce((sum, it) => sum + Number(it.score || 0), 0) / fullQuizzes.length
+                    );
+                    summaryText = `共 ${items.length} 回・平均 ${avg} 分`;
+                }
+
+                const rowsHtml = items.map(it => {
+                    const unitPart = it.unitBadge && it.unitTitle && !it.unitTitle.toUpperCase().includes(it.unitBadge.toUpperCase())
+                        ? `${it.unitBadge} ${it.unitTitle}`
+                        : (it.unitTitle || it.unitBadge || "單字測驗");
+                    const titleText = it.bookTitle ? `${it.bookTitle} · ${unitPart}` : unitPart;
+                    const modeText = it.modeLabel || QUIZ_MODE_LABELS[it.mode] || "測驗";
+                    const retryTagHtml = it.isRetry
+                        ? `<span class="px-2 py-0.5 rounded-md bg-amber-100 text-amber-800 border border-amber-200/80 text-[11px] font-extrabold">錯題訂正</span>`
+                        : "";
+                    const score = Number(it.score || 0);
+
+                    return `
+                        <div class="px-3.5 py-2.5 flex items-center justify-between gap-3 bg-white">
+                            <div class="min-w-0 space-y-1">
+                                <div class="text-xs sm:text-sm font-extrabold text-slate-800 truncate">${escapeHtml(titleText)}</div>
+                                <div class="flex flex-wrap items-center gap-1.5">
+                                    <span class="px-2 py-0.5 rounded-md text-[11px] font-extrabold ${getHistoryModeBadgeClass(it.mode)}">${escapeHtml(modeText)}</span>
+                                    ${retryTagHtml}
+                                    <span class="text-[11px] font-bold text-slate-400">${escapeHtml(it.time || "")}</span>
+                                </div>
+                            </div>
+                            <div class="flex flex-col items-end shrink-0 gap-0.5">
+                                <span class="px-2.5 py-0.5 rounded-xl text-xs sm:text-sm font-black ${getHistoryScoreBadgeClass(score)}">${score} 分</span>
+                                <span class="text-[11px] font-bold text-slate-500">${Number(it.correct || 0)} / ${Number(it.total || 0)} 題</span>
+                            </div>
+                        </div>
+                    `;
+                }).join("");
+
+                return `
+                    <div class="rounded-2xl border border-slate-200/90 overflow-hidden shadow-2xs">
+                        <div class="px-3.5 py-2 bg-slate-50 border-b border-slate-200/80 flex items-center justify-between gap-2">
+                            <span class="text-xs font-black text-slate-700">${formatHistoryDateHeading(dateKey)}</span>
+                            <span class="text-[11px] font-extrabold text-slate-500">${summaryText}</span>
+                        </div>
+                        <div class="divide-y divide-slate-100">
+                            ${rowsHtml}
+                        </div>
+                    </div>
+                `;
+            }).join("");
+        }
+
+        function switchAchievementsTab(tab) {
+            achActiveTab = tab === "history" ? "history" : "overview";
+            const isOverview = achActiveTab === "overview";
+            document.getElementById("ach-panel-overview")?.classList.toggle("hidden", !isOverview);
+            document.getElementById("ach-panel-history")?.classList.toggle("hidden", isOverview);
+
+            const btnOverview = document.getElementById("btn-ach-tab-overview");
+            const btnHistory = document.getElementById("btn-ach-tab-history");
+            if (btnOverview) {
+                btnOverview.className = isOverview
+                    ? "py-2 px-3 rounded-xl text-xs sm:text-sm font-black bg-white text-brand-700 shadow-xs transition"
+                    : "py-2 px-3 rounded-xl text-xs sm:text-sm font-extrabold text-slate-600 hover:text-slate-900 transition";
+            }
+            if (btnHistory) {
+                btnHistory.className = !isOverview
+                    ? "py-2 px-3 rounded-xl text-xs sm:text-sm font-black bg-white text-brand-700 shadow-xs transition"
+                    : "py-2 px-3 rounded-xl text-xs sm:text-sm font-extrabold text-slate-600 hover:text-slate-900 transition";
+            }
+            if (!isOverview) {
+                renderPracticeHistory();
+            }
+        }
+
         function recordPracticeToday() {
             const today = getTodayStr();
             if (userState.lastPracticeDate === today) return;
@@ -2229,8 +2440,10 @@
             return upgraded;
         }
 
-        function openAchievementsModal() {
+        function openAchievementsModal(initialTab = "overview") {
             renderRewardsUI();
+            renderPracticeHistory();
+            switchAchievementsTab(initialTab);
             document.getElementById("achievements-modal").classList.remove("hidden");
         }
 
@@ -2585,6 +2798,7 @@
 
         // ==================== VIEW 2: PRACTICE 1 (ENGLISH DEF -> SPELL WORD) ====================
         function renderDefQuiz() {
+            quizRoundLogged.def = false;
             const words = currentUnitData?.words || [];
             const container = document.getElementById("def-questions-container");
             document.getElementById("def-score-banner").classList.add("hidden");
@@ -2648,12 +2862,14 @@
             document.getElementById("btn-toggle-fl-hint").textContent = showFirstLastHint
                 ? "首尾字母提示：開啟中"
                 : "首尾字母提示：已關閉";
-            // Preserve user inputs when toggling hint!
+            // Preserve user inputs and graded-log guard when toggling hint!
+            const prevLogged = quizRoundLogged.sentence;
             const savedValues = sentenceQuizOrder.map((_, idx) => {
                 const el = document.getElementById(`sentence-input-${idx}`);
                 return el ? el.value : "";
             });
             renderSentenceQuiz();
+            quizRoundLogged.sentence = prevLogged;
             savedValues.forEach((val, idx) => {
                 const el = document.getElementById(`sentence-input-${idx}`);
                 if (el && val) {
@@ -2688,6 +2904,7 @@
         }
 
         function renderSentenceQuiz() {
+            quizRoundLogged.sentence = false;
             const words = currentUnitData?.words || [];
             const container = document.getElementById("sentence-questions-container");
             document.getElementById("sentence-score-banner").classList.add("hidden");
@@ -2764,6 +2981,7 @@
         }
 
         function renderListenQuiz() {
+            quizRoundLogged.listen = false;
             const words = currentUnitData?.words || [];
             const container = document.getElementById("listen-questions-container");
             document.getElementById("listen-score-banner").classList.add("hidden");
@@ -3170,6 +3388,26 @@
 
             const total = Math.max(1, order.length);
             const scorePct = Math.round((correctCount / total) * 100);
+
+            if (!quizRoundLogged[type]) {
+                quizRoundLogged[type] = true;
+                const bookObj = findBook(currentBookId);
+                const unitMeta = findUnitMeta(currentBookId, currentUnitId);
+                recordPracticeHistory({
+                    bookId: currentBookId,
+                    bookTitle: bookObj?.title || "",
+                    unitId: currentUnitId,
+                    unitBadge: unitMeta?.badge || "",
+                    unitTitle: formatUnitDisplayTitle(unitMeta),
+                    mode: type,
+                    modeLabel: QUIZ_MODE_LABELS[type] || type,
+                    isRetry,
+                    correct: correctCount,
+                    total,
+                    score: scorePct
+                });
+            }
+
             const banner = document.getElementById(`${type}-score-banner`);
             const badgeEl = document.getElementById(`${type}-score-badge`);
             const scoreText = document.getElementById(`${type}-score-text`);

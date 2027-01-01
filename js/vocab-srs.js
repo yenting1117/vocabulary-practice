@@ -515,6 +515,22 @@ window.gradeVocabSrsDrill = function() {
     saveAppStorage();
 
     const total = Math.max(1, items.length);
+    const scorePctNow = Math.round((correctCount / total) * 100);
+    if (!vocabSrsState.graded && typeof recordPracticeHistory === "function") {
+        recordPracticeHistory({
+            bookId: vocabSrsState.filterBookId === "all" ? "" : vocabSrsState.filterBookId,
+            bookTitle: "間隔記憶錯題本",
+            unitId: "srs",
+            unitBadge: "",
+            unitTitle: vocabSrsState.isEarlyPractice ? "提前複習" : "到期驗收",
+            mode,
+            modeLabel: mode === "listen" ? "聽寫" : "英譯寫字",
+            isRetry: true,
+            correct: correctCount,
+            total,
+            score: scorePctNow
+        });
+    }
     const remainingDueAll = getVocabSrsSummary("all").dueCount;
     const remainingDueFiltered = getVocabSrsSummary(vocabSrsState.filterBookId).dueCount;
     let earnedCoins = 0;
