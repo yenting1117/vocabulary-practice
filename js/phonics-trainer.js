@@ -1004,6 +1004,7 @@ function startStageDrill(stageId, mode, groupName = null) {
         combo: 0,
         maxCombo: 0,
         answered: false,
+        historyLogged: false,
         autoTimer: null
     };
     phonicsView = "stage";
@@ -1033,6 +1034,7 @@ window.startPhonicsBlitz = function() {
         combo: 0,
         maxCombo: 0,
         answered: false,
+        historyLogged: false,
         autoTimer: null
     };
     phonicsView = "blitz";
@@ -1067,6 +1069,7 @@ window.retryPhonicsMissed = function() {
         combo: 0,
         maxCombo: 0,
         answered: false,
+        historyLogged: false,
         autoTimer: null
     };
     renderPhonicsLab();
@@ -1119,6 +1122,7 @@ window.startPhonicsMistakesDrill = function(mode = "decode") {
         combo: 0,
         maxCombo: 0,
         answered: false,
+        historyLogged: false,
         autoTimer: null
     };
     phonicsView = "mistakes-drill";
@@ -1668,6 +1672,46 @@ window.nextPhonicsQuestion = function() {
             playChime("pass");
             launchConfetti(60);
         }
+
+        if (!phonicsQuiz.historyLogged && typeof recordPracticeHistory === "function") {
+            phonicsQuiz.historyLogged = true;
+            const stageObj = getStageById(phonicsQuiz.stageId);
+            let bookTitle = "Phonics 特訓";
+            let unitTitle = "";
+            let histMode = phonicsQuiz.mode === "listen" ? "phonics-listen" : "phonics-decode";
+            let histModeLabel = phonicsQuiz.mode === "listen" ? "Phonics 聽音" : "Phonics 看字";
+            let histIsRetry = Boolean(phonicsQuiz.isRetry);
+
+            if (isMistakesDrill) {
+                unitTitle = "發音錯題本";
+                histIsRetry = true;
+            } else if (isBlitz) {
+                unitTitle = "陌生字快閃大亂鬥";
+                histMode = "phonics-blitz";
+                histModeLabel = "Phonics 大亂鬥";
+            } else if (phonicsQuiz.groupName) {
+                bookTitle = stageObj ? `Phonics Lv.${stageObj.level}` : "Phonics 特訓";
+                unitTitle = phonicsQuiz.groupName;
+            } else {
+                bookTitle = stageObj ? `Phonics Lv.${stageObj.level}` : "Phonics 特訓";
+                unitTitle = stageObj ? `${stageObj.shortTitle}（全部混考）` : "全部混考";
+            }
+
+            recordPracticeHistory({
+                bookId: "phonics-lab",
+                bookTitle,
+                unitId: phonicsQuiz.stageId || "",
+                unitBadge: "",
+                unitTitle,
+                mode: histMode,
+                modeLabel: histModeLabel,
+                isRetry: histIsRetry,
+                correct: phonicsQuiz.correct,
+                total,
+                score: pct
+            });
+        }
+
         renderPhonicsLab();
         return;
     }
@@ -1872,6 +1916,23 @@ window.answerPhonicsStoryQuestion = function(stageId, storyId, qIdx, optIdx) {
         const allSolved = story.questions.every((item, idx) => ansMap[idx] === item.answerIndex);
         if (allSolved) {
             const coins = awardPhonicsStoryComplete(stageId, storyId, 15);
+            if (typeof recordPracticeHistory === "function") {
+                const stageObj = getStageById(stageId);
+                const qTotal = Math.max(1, story.questions.length);
+                recordPracticeHistory({
+                    bookId: "phonics-lab",
+                    bookTitle: stageObj ? `Phonics Lv.${stageObj.level}` : "Phonics 特訓",
+                    unitId: storyId,
+                    unitBadge: "",
+                    unitTitle: story.title,
+                    mode: "phonics-story",
+                    modeLabel: "Phonics 短文",
+                    isRetry: false,
+                    correct: qTotal,
+                    total: qTotal,
+                    score: 100
+                });
+            }
             playChime("perfect");
             launchConfetti(80);
             if (coins > 0) {
