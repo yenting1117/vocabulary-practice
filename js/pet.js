@@ -754,7 +754,7 @@ function renderRoomBackdrop(roomId) {
         return {
             stageClass: "relative rounded-3xl bg-gradient-to-b from-slate-950 via-indigo-950 to-violet-950 border-2 border-amber-400/50 pt-3 pb-3.5 px-4 flex flex-col items-center overflow-hidden select-none",
             tipClass: "text-amber-200/90",
-            rugHtml: `<div class="absolute bottom-2.5 w-64 h-12 rounded-full bg-indigo-900/80 border-2 border-amber-300/65 shadow-inner pointer-events-none"></div>`,
+            rugHtml: "",
             decorHtml: `
                 <!-- Twinkling Night Stars -->
                 <div class="absolute top-3 left-6 text-amber-200 text-xs pointer-events-none animate-pulse">✦</div>
@@ -861,7 +861,7 @@ function renderRoomBackdrop(roomId) {
         return {
             stageClass: "relative rounded-3xl border-2 border-amber-700/40 pt-3 pb-3.5 px-4 flex flex-col items-center overflow-hidden select-none xmas-cabin-bg",
             tipClass: "text-amber-100/90",
-            rugHtml: `<div class="absolute bottom-3 w-64 h-12 rounded-full bg-red-600/80 border-2 border-amber-300/80 shadow-inner pointer-events-none"></div>`,
+            rugHtml: "",
             decorHtml: `
                 <!-- Festive String Lights along cabin roof -->
                 <svg viewBox="0 0 400 42" class="absolute top-0 inset-x-0 w-full h-10 pointer-events-none">
@@ -948,7 +948,7 @@ function renderRoomBackdrop(roomId) {
     return {
         stageClass: "relative rounded-3xl bg-gradient-to-b from-sky-50 via-amber-50/40 to-amber-100/70 border border-amber-200/70 pt-3 pb-3.5 px-4 flex flex-col items-center overflow-hidden select-none",
         tipClass: "text-amber-800/70",
-        rugHtml: `<div class="absolute bottom-3 w-64 h-12 rounded-full bg-rose-200/45 border border-rose-200/60 pointer-events-none"></div>`,
+        rugHtml: "",
         decorHtml: `
             <div class="absolute top-3 right-5 w-14 h-14 rounded-2xl bg-sky-200/60 border-4 border-white/90 shadow-inner pointer-events-none">
                 <div class="absolute inset-x-0 top-1/2 h-1 bg-white/80"></div>
