@@ -10,70 +10,120 @@
       "pos": "v. phr.",
       "enDef": "To take food outside and eat it on the grass.",
       "zh": "去野餐",
-      "sentence": "Let's go on a picnic in the park this Sunday!"
+      "sentence": "Let's go on a picnic in the park this Sunday!",
+      "sentences": [
+        "Let's go on a picnic in the park this Sunday!",
+        "Mom packed sandwiches, grapes, and juice so we can go on a picnic.",
+        "When the weather is sunny and warm, our class loves to go on a picnic on the grass."
+      ]
     },
     {
       "word": "go on a trip",
       "pos": "v. phr.",
       "enDef": "To travel somewhere for a short visit or vacation.",
       "zh": "去旅行",
-      "sentence": "Our class will go on a trip to the science museum."
+      "sentence": "Our class will go on a trip to the science museum.",
+      "sentences": [
+        "Our class will go on a trip to the science museum.",
+        "Don't forget your hat and sunglasses when you go on a trip to the beach.",
+        "Every spring, my cousins and I go on a trip to visit our grandparents."
+      ]
     },
     {
       "word": "stay at a hotel",
       "pos": "v. phr.",
       "enDef": "To sleep in a paid room when traveling away from home.",
       "zh": "住飯店",
-      "sentence": "We will stay at a hotel near the beach tonight."
+      "sentence": "We will stay at a hotel near the beach tonight.",
+      "sentences": [
+        "We will stay at a hotel near the beach tonight.",
+        "I love it when we stay at a hotel with a big swimming pool!",
+        "Do we need to stay at a hotel, or can we sleep at Uncle Ben's house?"
+      ]
     },
     {
       "word": "goat",
       "pos": "n.",
       "enDef": "A farm animal with horns and a short tail that climbs well.",
       "zh": "山羊",
-      "sentence": "The white goat is eating grass on the hill."
+      "sentence": "The white goat is eating grass on the hill.",
+      "sentences": [
+        "The white goat is eating grass on the hill.",
+        "At the petting zoo, a friendly little goat ate carrots right from my hand.",
+        "Can a mountain goat really climb up those rocky cliffs without falling?"
+      ]
     },
     {
       "word": "mistake",
       "pos": "n.",
       "enDef": "Something you do or write that is wrong.",
       "zh": "錯誤",
-      "sentence": "Check your spelling so you don't make a mistake."
+      "sentence": "Check your spelling so you don't make a mistake.",
+      "sentences": [
+        "Check your spelling so you don't make a mistake.",
+        "I accidentally put salt in my tea instead of sugar—what a silly mistake!",
+        "Don't feel bad about one math mistake; just erase it and try again."
+      ]
     },
     {
       "word": "perfect",
       "pos": "adj.",
       "enDef": "Completely good with nothing wrong at all.",
       "zh": "完美的",
-      "sentence": "The warm sunny weather is perfect for swimming."
+      "sentence": "The warm sunny weather is perfect for swimming.",
+      "sentences": [
+        "The warm sunny weather is perfect for swimming.",
+        "Mia drew a perfect circle on the board without even using a ruler.",
+        "This strawberry cake tastes amazing—it is the perfect birthday treat!"
+      ]
     },
     {
       "word": "remember",
       "pos": "v.",
       "enDef": "To keep something in your mind and not forget it.",
       "zh": "記得",
-      "sentence": "Please remember to bring your water bottle tomorrow."
+      "sentence": "Please remember to bring your water bottle tomorrow.",
+      "sentences": [
+        "Please remember to bring your water bottle tomorrow.",
+        "Do you remember the name of the funny cartoon we watched last week?",
+        "I always write a list on my desk so I remember all my library books."
+      ]
     },
     {
       "word": "forget",
       "pos": "v.",
       "enDef": "To not remember something.",
       "zh": "忘記",
-      "sentence": "Don't forget to do your English homework!"
+      "sentence": "Don't forget to do your English homework!",
+      "sentences": [
+        "Don't forget to do your English homework!",
+        "Sometimes I forget where I put my keys, so I hang them by the door.",
+        "We had so much fun at summer camp that I will never forget it."
+      ]
     },
     {
       "word": "famous sights",
       "pos": "n. phr.",
       "enDef": "Well-known places that tourists love to visit and see.",
       "zh": "著名景點",
-      "sentence": "We took many photos of the famous sights in London."
+      "sentence": "We took many photos of the famous sights in London.",
+      "sentences": [
+        "We took many photos of the famous sights in London.",
+        "Our tour guide showed us all the famous sights around the old city.",
+        "Before traveling to Italy, I read a guidebook about its famous sights."
+      ]
     },
     {
       "word": "ketchup",
       "pos": "n.",
       "enDef": "A thick, sweet red sauce made from tomatoes.",
       "zh": "番茄醬",
-      "sentence": "I like dipping my French fries in red ketchup."
+      "sentence": "I like dipping my French fries in red ketchup.",
+      "sentences": [
+        "I like dipping my French fries in red ketchup.",
+        "Could you please pass the ketchup for my hot dog?",
+        "My little brother even puts ketchup on his scrambled eggs!"
+      ]
     }
   ]
 }

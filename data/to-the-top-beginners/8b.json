@@ -10,70 +10,120 @@
       "pos": "n.",
       "enDef": "The largest continent in the world, including Taiwan, Japan, and China.",
       "zh": "亞洲",
-      "sentence": "Taiwan and Japan are both in Asia."
+      "sentence": "Taiwan and Japan are both in Asia.",
+      "sentences": [
+        "Taiwan and Japan are both in Asia.",
+        "Giant pandas, tigers, and elephants all live in different parts of Asia.",
+        "Millions of people in Asia eat rice and noodles every day."
+      ]
     },
     {
       "word": "capital",
       "pos": "n.",
       "enDef": "The main city where a country's government is located.",
       "zh": "首都",
-      "sentence": "Taipei is the capital city of Taiwan."
+      "sentence": "Taipei is the capital city of Taiwan.",
+      "sentences": [
+        "Taipei is the capital city of Taiwan.",
+        "Do you know the capital of Japan? It is Tokyo!",
+        "The country's largest museum and parliament building are in the capital."
+      ]
     },
     {
       "word": "continent",
       "pos": "n.",
       "enDef": "One of the seven huge land areas on Earth, like Asia or Africa.",
       "zh": "洲／大陸",
-      "sentence": "Asia is the biggest continent on Earth."
+      "sentence": "Asia is the biggest continent on Earth.",
+      "sentences": [
+        "Asia is the biggest continent on Earth.",
+        "Antarctica is the coldest and iciest continent in the world.",
+        "Can you name every continent on this colorful classroom globe?"
+      ]
     },
     {
       "word": "information",
       "pos": "n.",
       "enDef": "Facts or details you learn about something.",
       "zh": "資訊／資料",
-      "sentence": "We found helpful information about pandas on the Internet."
+      "sentence": "We found helpful information about pandas on the Internet.",
+      "sentences": [
+        "We found helpful information about pandas on the Internet.",
+        "Ask the librarian if you need more information for your science report.",
+        "This zoo sign gives fun information about what giraffes eat."
+      ]
     },
     {
       "word": "project",
       "pos": "n.",
       "enDef": "A special piece of schoolwork where you research and present a topic.",
       "zh": "專題報告／計畫",
-      "sentence": "Our group is making a Geography project about Asia."
+      "sentence": "Our group is making a Geography project about Asia.",
+      "sentences": [
+        "Our group is making a Geography project about Asia.",
+        "For my art project, I built a tiny cardboard house with painted windows.",
+        "Maya and Sam finished their volcano project just before the school fair."
+      ]
     },
     {
       "word": "shout",
       "pos": "v.",
       "enDef": "To speak or call out in a very loud voice.",
       "zh": "大喊／呼喊",
-      "sentence": "Please don't shout inside the quiet library."
+      "sentence": "Please don't shout inside the quiet library.",
+      "sentences": [
+        "Please don't shout inside the quiet library.",
+        "The fans began to shout and cheer when our team scored a goal!",
+        "You don't need to shout—I am standing right next to you."
+      ]
     },
     {
       "word": "East",
       "pos": "n. / adj.",
       "enDef": "The direction where the sun rises in the morning.",
       "zh": "東方",
-      "sentence": "The sun rises in the East every morning."
+      "sentence": "The sun rises in the East every morning.",
+      "sentences": [
+        "The sun rises in the East every morning.",
+        "Hualien is a scenic city on the east coast of Taiwan.",
+        "Walk two blocks to the east, and you will see the train station."
+      ]
     },
     {
       "word": "South",
       "pos": "n. / adj.",
       "enDef": "The direction at the bottom of a map, opposite North.",
       "zh": "南方",
-      "sentence": "Kaohsiung is a warm city in the South of Taiwan."
+      "sentence": "Kaohsiung is a warm city in the South of Taiwan.",
+      "sentences": [
+        "Kaohsiung is a warm city in the South of Taiwan.",
+        "Many birds fly south in autumn to find warmer weather.",
+        "Penguin colonies live near the icy South Pole."
+      ]
     },
     {
       "word": "West",
       "pos": "n. / adj.",
       "enDef": "The direction where the sun sets in the evening.",
       "zh": "西方",
-      "sentence": "The sun goes down in the West every evening."
+      "sentence": "The sun goes down in the West every evening.",
+      "sentences": [
+        "The sun goes down in the West every evening.",
+        "The sky turned orange and pink in the west at sunset.",
+        "Our classroom windows face west, so the room gets sunny in the afternoon."
+      ]
     },
     {
       "word": "North",
       "pos": "n. / adj.",
       "enDef": "The direction at the top of a map, opposite South.",
       "zh": "北方",
-      "sentence": "Taipei is in the North of Taiwan."
+      "sentence": "Taipei is in the North of Taiwan.",
+      "sentences": [
+        "Taipei is in the North of Taiwan.",
+        "A compass needle always points toward the north.",
+        "Cold winter winds often blow down from the north."
+      ]
     }
   ]
 }

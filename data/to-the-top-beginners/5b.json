@@ -10,70 +10,120 @@
       "pos": "n.",
       "enDef": "Small white or brown grains cooked in water and eaten as food.",
       "zh": "米飯",
-      "sentence": "People in Taiwan eat warm white rice every day."
+      "sentence": "People in Taiwan eat warm white rice every day.",
+      "sentences": [
+        "People in Taiwan eat warm white rice every day.",
+        "We cooked sticky rice wrapped in bamboo leaves for the festival.",
+        "Would you like some steamed rice or noodles with your curry?"
+      ]
     },
     {
       "word": "pepper",
       "pos": "n.",
       "enDef": "A black or white spice powder that makes food taste hot.",
       "zh": "胡椒粉",
-      "sentence": "Please pass me the salt and black pepper."
+      "sentence": "Please pass me the salt and black pepper.",
+      "sentences": [
+        "Please pass me the salt and black pepper.",
+        "Too much white pepper in the corn soup made my brother sneeze!",
+        "The chef sprinkled fresh ground pepper over the hot steak."
+      ]
     },
     {
       "word": "fries",
       "pos": "n.",
       "enDef": "Thin strips of potato fried in hot oil.",
       "zh": "薯條",
-      "sentence": "I like eating crispy fries with my burger."
+      "sentence": "I like eating crispy fries with my burger.",
+      "sentences": [
+        "I like eating crispy fries with my burger.",
+        "Do you prefer dipping your golden fries in ketchup or cheese sauce?",
+        "Mom baked sweet potato fries in the oven for our afternoon snack."
+      ]
     },
     {
       "word": "lemonade",
       "pos": "n.",
       "enDef": "A sweet and sour drink made from lemon juice, water, and sugar.",
       "zh": "檸檬汁／檸檬汽水",
-      "sentence": "We drink cold lemonade on a hot summer day."
+      "sentence": "We drink cold lemonade on a hot summer day.",
+      "sentences": [
+        "We drink cold lemonade on a hot summer day.",
+        "Two kids on our street set up a stand selling fresh homemade lemonade.",
+        "This pink lemonade has juicy strawberries floating in the pitcher."
+      ]
     },
     {
       "word": "milkshake",
       "pos": "n.",
       "enDef": "A cold, sweet drink made by mixing milk and ice cream.",
       "zh": "奶昔",
-      "sentence": "Tom ordered a tall chocolate milkshake at the cafe."
+      "sentence": "Tom ordered a tall chocolate milkshake at the cafe.",
+      "sentences": [
+        "Tom ordered a tall chocolate milkshake at the cafe.",
+        "We blended frozen bananas and milk to make a thick, creamy milkshake.",
+        "Mia shared her giant strawberry milkshake with her little brother."
+      ]
     },
     {
       "word": "salt",
       "pos": "n.",
       "enDef": "White crystals added to food to give it flavor.",
       "zh": "鹽",
-      "sentence": "Add a little salt to the soup so it tastes better."
+      "sentence": "Add a little salt to the soup so it tastes better.",
+      "sentences": [
+        "Add a little salt to the soup so it tastes better.",
+        "Ocean water tastes very bitter because it is full of salt.",
+        "Be careful not to spill the salt shaker on the tablecloth."
+      ]
     },
     {
       "word": "soft drinks",
       "pos": "n. phr.",
       "enDef": "Sweet fizzy drinks with bubbles, like cola or soda.",
       "zh": "汽水／不含酒精飲料",
-      "sentence": "Drinking too many sweet soft drinks is bad for your teeth."
+      "sentence": "Drinking too many sweet soft drinks is bad for your teeth.",
+      "sentences": [
+        "Drinking too many sweet soft drinks is bad for your teeth.",
+        "Instead of soft drinks, our school cafeteria serves water and fresh milk.",
+        "They put bottles of chilled juice and soft drinks in a cooler for the picnic."
+      ]
     },
     {
       "word": "spaghetti",
       "pos": "n.",
       "enDef": "Long, thin Italian noodles usually served with tomato or meat sauce.",
       "zh": "義大利麵",
-      "sentence": "My brother loves eating spaghetti with meatballs."
+      "sentence": "My brother loves eating spaghetti with meatballs.",
+      "sentences": [
+        "My brother loves eating spaghetti with meatballs.",
+        "Twirling long strands of spaghetti around a fork takes a little practice.",
+        "On Friday nights, Dad makes creamy garlic spaghetti for the whole family."
+      ]
     },
     {
       "word": "salad",
       "pos": "n.",
       "enDef": "A cold dish of raw vegetables like lettuce, tomatoes, and cucumbers.",
       "zh": "沙拉",
-      "sentence": "She eats a fresh green salad before her main meal."
+      "sentence": "She eats a fresh green salad before her main meal.",
+      "sentences": [
+        "She eats a fresh green salad before her main meal.",
+        "We tossed diced apples, grapes, and yogurt together to make a fruit salad.",
+        "Could you wash the lettuce and cherry tomatoes for tonight's salad?"
+      ]
     },
     {
       "word": "bread",
       "pos": "n.",
       "enDef": "A common food made from flour and water and baked in an oven.",
       "zh": "麵包",
-      "sentence": "I make a sandwich with two slices of soft bread."
+      "sentence": "I make a sandwich with two slices of soft bread.",
+      "sentences": [
+        "I make a sandwich with two slices of soft bread.",
+        "The bakery smells heavenly when fresh loaves of bread come out of the oven.",
+        "We tore off warm pieces of crusty bread to dip into the tomato soup."
+      ]
     }
   ]
 }

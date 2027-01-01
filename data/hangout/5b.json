@@ -10,7 +10,12 @@
       "pos": "n. / v.",
       "enDef": "A special sweet snack or fun surprise, like candy on Halloween.",
       "zh": "點心／招待",
-      "sentence": "We trick or treat on Halloween."
+      "sentence": "We trick or treat on Halloween.",
+      "sentences": [
+        "We trick or treat on Halloween.",
+        "Our puppy gets a crunchy dog treat when he sits nicely.",
+        "Ice cream on a hot day is a wonderful sweet treat."
+      ]
     },
     {
       "word": "snake",
@@ -22,6 +27,14 @@
       "acceptedAnswers": [
         "snake",
         "Snakes"
+      ],
+      "sentences": [
+        {
+          "text": "Snakes can glide.",
+          "answerOverride": "Snakes"
+        },
+        "A long green snake slid quietly through the tall grass.",
+        "We saw a sleepy yellow snake behind the glass at the zoo."
       ]
     },
     {
@@ -34,6 +47,14 @@
       "acceptedAnswers": [
         "rabbit",
         "Rabbits"
+      ],
+      "sentences": [
+        {
+          "text": "Rabbits can hop.",
+          "answerOverride": "Rabbits"
+        },
+        "A fluffy white rabbit nibbled on a crunchy orange carrot.",
+        "Look at the little rabbit twitching its pink nose!"
       ]
     },
     {
@@ -46,6 +67,14 @@
       "acceptedAnswers": [
         "horse",
         "Horses"
+      ],
+      "sentences": [
+        {
+          "text": "Horses can run very fast.",
+          "answerOverride": "Horses"
+        },
+        "The brown horse galloped happily across the green field.",
+        "We brushed the gentle horse at the sunny farm."
       ]
     },
     {
@@ -53,42 +82,72 @@
       "pos": "v.",
       "enDef": "To move and train your body to stay strong and healthy.",
       "zh": "運動",
-      "sentence": "We exercise in P.E. class."
+      "sentence": "We exercise in P.E. class.",
+      "sentences": [
+        "We exercise in P.E. class.",
+        "Grandma and Grandpa exercise in the park every morning.",
+        "We stretch our arms and legs before we exercise."
+      ]
     },
     {
       "word": "helmet",
       "pos": "n.",
       "enDef": "A hard protective hat you wear on your head when riding a bike.",
       "zh": "安全帽",
-      "sentence": "You should wear a helmet when you ride."
+      "sentence": "You should wear a helmet when you ride.",
+      "sentences": [
+        "You should wear a helmet when you ride.",
+        "Buckle your blue helmet to keep your head safe.",
+        "Mia puts stickers of stars on her shiny bike helmet."
+      ]
     },
     {
       "word": "trampoline",
       "pos": "n.",
       "enDef": "A big bouncy mat stretched on a frame for jumping high.",
       "zh": "彈簧床",
-      "sentence": "We jump on the trampoline."
+      "sentence": "We jump on the trampoline.",
+      "sentences": [
+        "We jump on the trampoline.",
+        "Ben bounces high into the air on the big trampoline.",
+        "Jumping on a trampoline makes everyone giggle."
+      ]
     },
     {
       "word": "climb",
       "pos": "v.",
       "enDef": "To move up a tree, hill, or ladder using hands and feet.",
       "zh": "爬／攀爬",
-      "sentence": "Monkeys like to climb on trees."
+      "sentence": "Monkeys like to climb on trees.",
+      "sentences": [
+        "Monkeys like to climb on trees.",
+        "Little squirrels climb up the tall oak tree so fast.",
+        "We like to climb the wooden ladder on the playground."
+      ]
     },
     {
       "word": "ride",
       "pos": "v.",
       "enDef": "To sit on and travel on a bike, horse, or scooter.",
       "zh": "騎",
-      "sentence": "I can ride a bike."
+      "sentence": "I can ride a bike.",
+      "sentences": [
+        "I can ride a bike.",
+        "We ride the yellow bus to the science museum.",
+        "Can you ride a scooter down the smooth park path?"
+      ]
     },
     {
       "word": "bay",
       "pos": "n.",
       "enDef": "A curved part of the coast where the ocean comes into the land.",
       "zh": "海灣",
-      "sentence": "You see the ocean at the bay."
+      "sentence": "You see the ocean at the bay.",
+      "sentences": [
+        "You see the ocean at the bay.",
+        "White sailboats float gently across the calm blue bay.",
+        "We watched the orange sunset over the quiet bay."
+      ]
     }
   ]
 }

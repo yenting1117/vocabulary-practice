@@ -10,84 +10,144 @@
       "pos": "n.",
       "enDef": "One of the body parts that a bird, insect, or fairy uses to fly.",
       "zh": "翅膀",
-      "sentence": "The bird hurt its left wing."
+      "sentence": "The bird hurt its left wing.",
+      "sentences": [
+        "The bird hurt its left wing.",
+        "We spotted a bright blue butterfly with a tiny tear on one wing.",
+        "From my airplane window, I could see soft white clouds below the wing."
+      ]
     },
     {
       "word": "tail",
       "pos": "n.",
       "enDef": "The long part at the back of an animal's body.",
       "zh": "尾巴",
-      "sentence": "Our dog wags its tail when it is happy."
+      "sentence": "Our dog wags its tail when it is happy.",
+      "sentences": [
+        "Our dog wags its tail when it is happy.",
+        "A squirrel uses its big fluffy tail to keep balance on tree branches.",
+        "Our cat flicked its striped tail back and forth while watching a bird."
+      ]
     },
     {
       "word": "tongue",
       "pos": "n.",
       "enDef": "The soft moving part inside your mouth used for tasting and speaking.",
       "zh": "舌頭",
-      "sentence": "A frog catches flies with its long tongue."
+      "sentence": "A frog catches flies with its long tongue.",
+      "sentences": [
+        "A frog catches flies with its long tongue.",
+        "My tongue turned bright purple after eating a grape popsicle.",
+        "Don't sip the hot soup too fast, or you will burn your tongue!"
+      ]
     },
     {
       "word": "mythical",
       "pos": "adj.",
       "enDef": "Existing only in old stories and legends, not real.",
       "zh": "神話的／傳說中的",
-      "sentence": "Dragons and unicorns are mythical animals."
+      "sentence": "Dragons and unicorns are mythical animals.",
+      "sentences": [
+        "Dragons and unicorns are mythical animals.",
+        "In old legends, the phoenix is a mythical bird that rises from fire.",
+        "Our art project is to draw our own mythical monster with three special powers."
+      ]
     },
     {
       "word": "creature",
       "pos": "n.",
       "enDef": "Any living animal or imaginary monster.",
       "zh": "生物",
-      "sentence": "The blue whale is a huge sea creature."
+      "sentence": "The blue whale is a huge sea creature.",
+      "sentences": [
+        "The blue whale is a huge sea creature.",
+        "Every forest creature hides in its nest when a big storm rolls in.",
+        "The glowing jellyfish looked like an alien creature inside the dark tank."
+      ]
     },
     {
       "word": "mermaid",
       "pos": "n.",
       "enDef": "An imaginary sea creature with a woman's body and a fish's tail.",
       "zh": "美人魚",
-      "sentence": "Ariel is a famous mermaid in a fairy tale."
+      "sentence": "Ariel is a famous mermaid in a fairy tale.",
+      "sentences": [
+        "Ariel is a famous mermaid in a fairy tale.",
+        "My little sister painted a smiling mermaid sitting on a shiny rock.",
+        "In the bedtime story, a kind mermaid returned the sailor's lost ring."
+      ]
     },
     {
       "word": "fairy",
       "pos": "n.",
       "enDef": "A small imaginary person with wings and magic powers.",
       "zh": "小精靈／仙女",
-      "sentence": "The little fairy has shiny wings."
+      "sentence": "The little fairy has shiny wings.",
+      "sentences": [
+        "The little fairy has shiny wings.",
+        "Legend says the tooth fairy leaves a coin under your pillow at night.",
+        "A tiny fairy sprinkled golden dust over the sleeping garden in the story."
+      ]
     },
     {
       "word": "lion",
       "pos": "n.",
       "enDef": "A large wild cat known as the king of the jungle.",
       "zh": "獅子",
-      "sentence": "The lion has a loud roar."
+      "sentence": "The lion has a loud roar.",
+      "sentences": [
+        "The lion has a loud roar.",
+        "The male lion has a thick golden mane around his head.",
+        "We watched a sleepy lion stretch out on a warm rock at the zoo."
+      ]
     },
     {
       "word": "butterfly",
       "pos": "n.",
       "enDef": "An insect with large, colorful wings.",
       "zh": "蝴蝶",
-      "sentence": "A yellow butterfly landed on the flower."
+      "sentence": "A yellow butterfly landed on the flower.",
+      "sentences": [
+        "A yellow butterfly landed on the flower.",
+        "A caterpillar spins a cozy cocoon before turning into a butterfly.",
+        "Stay very still so the orange butterfly doesn't fly away."
+      ]
     },
     {
       "word": "snake",
       "pos": "n.",
       "enDef": "A long, thin reptile with no legs.",
       "zh": "蛇",
-      "sentence": "A snake moves quietly through the grass."
+      "sentence": "A snake moves quietly through the grass.",
+      "sentences": [
+        "A snake moves quietly through the grass.",
+        "The striped snake curled up quietly beside the warm garden wall.",
+        "At the nature center, the guide let us gently touch a harmless green snake."
+      ]
     },
     {
       "word": "ostrich",
       "pos": "n.",
       "enDef": "A very large bird with long legs that runs fast but cannot fly.",
       "zh": "鴕鳥",
-      "sentence": "An ostrich is the biggest bird in the world."
+      "sentence": "An ostrich is the biggest bird in the world.",
+      "sentences": [
+        "An ostrich is the biggest bird in the world.",
+        "An ostrich lays the largest egg of any living bird.",
+        "Even though an ostrich cannot fly, it can outrun a fast horse!"
+      ]
     },
     {
       "word": "parrot",
       "pos": "n.",
       "enDef": "A colorful bird that can learn to copy human words.",
       "zh": "鸚鵡",
-      "sentence": "The green parrot can say 'Hello!'"
+      "sentence": "The green parrot can say 'Hello!'",
+      "sentences": [
+        "The green parrot can say 'Hello!'",
+        "The clever parrot at the pet shop whistled a tune whenever people walked in.",
+        "Our neighbor's bright red parrot loves cracking open sunflower seeds."
+      ]
     }
   ]
 }

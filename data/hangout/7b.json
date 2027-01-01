@@ -10,70 +10,120 @@
       "pos": "n.",
       "enDef": "Footwear you put on your feet before going outside.",
       "zh": "鞋子",
-      "sentence": "We wear shoes on our feet."
+      "sentence": "We wear shoes on our feet.",
+      "sentences": [
+        "We wear shoes on our feet.",
+        "I learned how to tie my own red shoes.",
+        "Please take off your muddy shoes at the front door."
+      ]
     },
     {
       "word": "ice cream",
       "pos": "n.",
       "enDef": "A cold, sweet frozen dessert made from milk and cream.",
       "zh": "冰淇淋",
-      "sentence": "I eat ice cream in summer."
+      "sentence": "I eat ice cream in summer.",
+      "sentences": [
+        "I eat ice cream in summer.",
+        "My favorite flavor of ice cream is chocolate chip.",
+        "Eat your ice cream quickly before it melts in the sun!"
+      ]
     },
     {
       "word": "hurry up",
       "pos": "v. phr.",
       "enDef": "To move faster so you won't be late.",
       "zh": "快一點",
-      "sentence": "A: Hurry up! B: Ok, I'm coming!"
+      "sentence": "A: Hurry up! B: Ok, I'm coming!",
+      "sentences": [
+        "A: Hurry up! B: Ok, I'm coming!",
+        "Let's hurry up so we don't miss the school bus.",
+        "Please hurry up, the cartoon is about to start!"
+      ]
     },
     {
       "word": "living room",
       "pos": "n.",
       "enDef": "The main room in a home where the family sits on the sofa and relaxes.",
       "zh": "客廳",
-      "sentence": "There is a TV in the living room."
+      "sentence": "There is a TV in the living room.",
+      "sentences": [
+        "There is a TV in the living room.",
+        "We built a cozy blanket fort in the living room.",
+        "Grandpa is reading the newspaper on the living room sofa."
+      ]
     },
     {
       "word": "dining room",
       "pos": "n.",
       "enDef": "The room in a home with a big table for eating meals together.",
       "zh": "飯廳／餐廳",
-      "sentence": "There is a table in the dining room."
+      "sentence": "There is a table in the dining room.",
+      "sentences": [
+        "There is a table in the dining room.",
+        "Our whole family eats breakfast together in the dining room.",
+        "Please set the plates and bowls on the dining room table."
+      ]
     },
     {
       "word": "garage",
       "pos": "n.",
       "enDef": "A covered space or building where a family parks its car.",
       "zh": "車庫",
-      "sentence": "We park the car in the garage."
+      "sentence": "We park the car in the garage.",
+      "sentences": [
+        "We park the car in the garage.",
+        "I keep my red bicycle and scooter inside the garage.",
+        "Dad is looking for his hammer in the garage."
+      ]
     },
     {
       "word": "backyard",
       "pos": "n.",
       "enDef": "An outdoor grassy space behind a house where kids can play.",
       "zh": "後院",
-      "sentence": "I play in the backyard."
+      "sentence": "I play in the backyard.",
+      "sentences": [
+        "I play in the backyard.",
+        "Our dog loves chasing a yellow ball in the backyard.",
+        "We planted bright sunflowers along the backyard fence."
+      ]
     },
     {
       "word": "office",
       "pos": "n.",
       "enDef": "A room or building with desks where adults do their jobs.",
       "zh": "辦公室",
-      "sentence": "My mom works in an office."
+      "sentence": "My mom works in an office.",
+      "sentences": [
+        "My mom works in an office.",
+        "The school nurse has a bright, clean office near the gym.",
+        "Dad has a big computer and a green plant in his office."
+      ]
     },
     {
       "word": "hall",
       "pos": "n.",
       "enDef": "A long indoor walkway connecting rooms in a building or school.",
       "zh": "走廊",
-      "sentence": "Please don't run in the hall."
+      "sentence": "Please don't run in the hall.",
+      "sentences": [
+        "Please don't run in the hall.",
+        "Our colorful drawings hang on the wall in the school hall.",
+        "Walk quietly down the hall so we don't disturb other classes."
+      ]
     },
     {
       "word": "supermarket",
       "pos": "n.",
       "enDef": "A big store where families buy food, drinks, and groceries.",
       "zh": "超級市場",
-      "sentence": "You can buy groceries at the supermarket."
+      "sentence": "You can buy groceries at the supermarket.",
+      "sentences": [
+        "You can buy groceries at the supermarket.",
+        "I push the little shopping cart at the supermarket.",
+        "We went to the supermarket to pick up milk and apples."
+      ]
     }
   ]
 }

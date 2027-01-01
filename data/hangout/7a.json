@@ -10,70 +10,120 @@
       "pos": "v.",
       "enDef": "To pay attention with your ears to music or someone talking.",
       "zh": "聽／聆聽",
-      "sentence": "I like to listen to music."
+      "sentence": "I like to listen to music.",
+      "sentences": [
+        "I like to listen to music.",
+        "Please listen closely while the teacher tells the story.",
+        "We sit quietly and listen to the birds singing."
+      ]
     },
     {
       "word": "watch TV",
       "pos": "v. phr.",
       "enDef": "To look at shows or cartoons on a television screen.",
       "zh": "看電視",
-      "sentence": "I like to watch TV."
+      "sentence": "I like to watch TV.",
+      "sentences": [
+        "I like to watch TV.",
+        "After dinner, my family likes to watch TV together.",
+        "I can watch TV for twenty minutes when my chores are done."
+      ]
     },
     {
       "word": "read",
       "pos": "v.",
       "enDef": "To look at written words in a book and understand them.",
       "zh": "閱讀／看書",
-      "sentence": "I like to read."
+      "sentence": "I like to read.",
+      "sentences": [
+        "I like to read.",
+        "Mom and I read a funny bedtime story every night.",
+        "I love to read picture books about space and rockets."
+      ]
     },
     {
       "word": "study",
       "pos": "v.",
       "enDef": "To review lessons and practice hard for a class or test.",
       "zh": "讀書／溫習",
-      "sentence": "We have to study for the test."
+      "sentence": "We have to study for the test.",
+      "sentences": [
+        "We have to study for the test.",
+        "I sit at my desk to study my English words.",
+        "My sister and I study together at the quiet library."
+      ]
     },
     {
       "word": "play soccer",
       "pos": "v. phr.",
       "enDef": "To kick a ball on a field with teammates to score goals.",
       "zh": "踢足球",
-      "sentence": "I play soccer on the field."
+      "sentence": "I play soccer on the field.",
+      "sentences": [
+        "I play soccer on the field.",
+        "My friends and I play soccer after school on Fridays.",
+        "Wear your sneakers if you want to play soccer today."
+      ]
     },
     {
       "word": "use the computer",
       "pos": "v. phr.",
       "enDef": "To work, learn, or watch videos on a desktop or laptop.",
       "zh": "使用電腦",
-      "sentence": "I use the computer to watch videos."
+      "sentence": "I use the computer to watch videos.",
+      "sentences": [
+        "I use the computer to watch videos.",
+        "We use the computer in class to practice typing.",
+        "May I use the computer to look up facts about penguins?"
+      ]
     },
     {
       "word": "homework",
       "pos": "n.",
       "enDef": "Schoolwork that teachers ask you to finish at home.",
       "zh": "家庭作業",
-      "sentence": "I do my homework every day."
+      "sentence": "I do my homework every day.",
+      "sentences": [
+        "I do my homework every day.",
+        "I finished my math homework before dinner.",
+        "Please put your homework neatly in your backpack."
+      ]
     },
     {
       "word": "doing",
       "pos": "v.",
       "enDef": "The '-ing' form of 'do', showing an action happening right now.",
       "zh": "正在做",
-      "sentence": "A: What is she doing? B: She is doing her homework."
+      "sentence": "A: What is she doing? B: She is doing her homework.",
+      "sentences": [
+        "A: What is she doing? B: She is doing her homework.",
+        "My dad is doing the dishes right now.",
+        "Look at those playful kittens doing silly tricks!"
+      ]
     },
     {
       "word": "kitchen",
       "pos": "n.",
       "enDef": "The room in a house where people cook meals.",
       "zh": "廚房",
-      "sentence": "My mom is cooking in the kitchen."
+      "sentence": "My mom is cooking in the kitchen.",
+      "sentences": [
+        "My mom is cooking in the kitchen.",
+        "The kitchen smells yummy when Grandma bakes bread.",
+        "Please put your empty cup on the kitchen counter."
+      ]
     },
     {
       "word": "bedroom",
       "pos": "n.",
       "enDef": "The room in a house where you sleep in your bed.",
       "zh": "臥室",
-      "sentence": "We are sleeping in our bedroom."
+      "sentence": "We are sleeping in our bedroom.",
+      "sentences": [
+        "We are sleeping in our bedroom.",
+        "I have glow-in-the-dark stars on my bedroom ceiling.",
+        "Let's tidy up all the toys in your bedroom."
+      ]
     }
   ]
 }

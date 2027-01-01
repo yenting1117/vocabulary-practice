@@ -10,70 +10,120 @@
       "pos": "v. phr.",
       "enDef": "To pass hours doing something enjoyable with someone.",
       "zh": "花時間相處",
-      "sentence": "I spend time with my grandpa."
+      "sentence": "I spend time with my grandpa.",
+      "sentences": [
+        "I spend time with my grandpa.",
+        "We love to spend time baking cookies on Saturday.",
+        "I like to spend time reading funny books with my dad."
+      ]
     },
     {
       "word": "aunt",
       "pos": "n.",
       "enDef": "The sister of your mother or father.",
       "zh": "阿姨／姑姑／伯母",
-      "sentence": "I have an aunt."
+      "sentence": "I have an aunt.",
+      "sentences": [
+        "I have an aunt.",
+        "My aunt brought us sweet peaches from her garden.",
+        "We are going to visit my aunt and her funny dog today."
+      ]
     },
     {
       "word": "uncle",
       "pos": "n.",
       "enDef": "The brother of your mother or father.",
       "zh": "叔叔／伯伯／舅舅",
-      "sentence": "I have an uncle."
+      "sentence": "I have an uncle.",
+      "sentences": [
+        "I have an uncle.",
+        "My uncle can do cool magic tricks with a coin.",
+        "We went fishing by the lake with my uncle."
+      ]
     },
     {
       "word": "grandparents",
       "pos": "n.",
       "enDef": "Your grandmother and grandfather together.",
       "zh": "祖父母／外祖父母",
-      "sentence": "My grandparents live in Taipei."
+      "sentence": "My grandparents live in Taipei.",
+      "sentences": [
+        "My grandparents live in Taipei.",
+        "I love visiting my grandparents during summer vacation.",
+        "My grandparents grow bright red tomatoes in their yard."
+      ]
     },
     {
       "word": "cell phone",
       "pos": "n.",
       "enDef": "A small telephone you can carry in your pocket or bag.",
       "zh": "手機",
-      "sentence": "We can call with our cell phone."
+      "sentence": "We can call with our cell phone.",
+      "sentences": [
+        "We can call with our cell phone.",
+        "Dad took a cute photo of the rainbow on his cell phone.",
+        "Mom's cell phone rang while she was cooking dinner."
+      ]
     },
     {
       "word": "city",
       "pos": "n.",
       "enDef": "A large town with many buildings, streets, and people.",
       "zh": "城市",
-      "sentence": "Taichung is a city."
+      "sentence": "Taichung is a city.",
+      "sentences": [
+        "Taichung is a city.",
+        "Tall buildings light up the busy city at night.",
+        "There is a big green park right in the middle of our city."
+      ]
     },
     {
       "word": "celery",
       "pos": "n.",
       "enDef": "A crunchy green vegetable with long stalks.",
       "zh": "芹菜",
-      "sentence": "I don't like to eat celery."
+      "sentence": "I don't like to eat celery.",
+      "sentences": [
+        "I don't like to eat celery.",
+        "Fresh green celery makes a loud crunch when you bite it.",
+        "Mom puts carrots and chopped celery into the warm soup."
+      ]
     },
     {
       "word": "neighbor",
       "pos": "n.",
       "enDef": "A person who lives right next door or very close to your home.",
       "zh": "鄰居",
-      "sentence": "I have a neighbor."
+      "sentence": "I have a neighbor.",
+      "sentences": [
+        "I have a neighbor.",
+        "Our friendly neighbor waves hello from her front porch.",
+        "The kind neighbor shared sweet mangoes with our family."
+      ]
     },
     {
       "word": "grandma",
       "pos": "n.",
       "enDef": "Your mother's or father's mom; grandmother.",
       "zh": "奶奶／外婆",
-      "sentence": "My grandma has short hair."
+      "sentence": "My grandma has short hair.",
+      "sentences": [
+        "My grandma has short hair.",
+        "My grandma knits warm scarves for us in winter.",
+        "I love listening to my grandma tell stories about the old days."
+      ]
     },
     {
       "word": "grandpa",
       "pos": "n.",
       "enDef": "Your mother's or father's dad; grandfather.",
       "zh": "爺爺／外公",
-      "sentence": "My grandpa has black hair."
+      "sentence": "My grandpa has black hair.",
+      "sentences": [
+        "My grandpa has black hair.",
+        "My grandpa waters his pretty roses every morning.",
+        "We walk slowly to the bakery with my grandpa."
+      ]
     }
   ]
 }

@@ -15,6 +15,14 @@
       "acceptedAnswers": [
         "fix",
         "fixing"
+      ],
+      "sentences": [
+        {
+          "text": "The man is fixing the fridge.",
+          "answerOverride": "fixing"
+        },
+        "My dad used glue to fix my broken toy robot.",
+        "Can you help me fix the chain on my bicycle?"
       ]
     },
     {
@@ -22,56 +30,96 @@
       "pos": "n.",
       "enDef": "A wooden musical instrument with six strings you strum.",
       "zh": "吉他",
-      "sentence": "My brother can play the guitar."
+      "sentence": "My brother can play the guitar.",
+      "sentences": [
+        "My brother can play the guitar.",
+        "Our music teacher strums a wooden guitar while we sing.",
+        "We sat around the campfire listening to Uncle Sam play guitar."
+      ]
     },
     {
       "word": "amazing",
       "pos": "adj.",
       "enDef": "So wonderful and awesome that it surprises you.",
       "zh": "令人驚嘆的／太棒的",
-      "sentence": "Getting a hundred on the test feels amazing."
+      "sentence": "Getting a hundred on the test feels amazing.",
+      "sentences": [
+        "Getting a hundred on the test feels amazing.",
+        "The bright fireworks in the night sky looked amazing!",
+        "You built an amazing sandcastle with four tall towers."
+      ]
     },
     {
       "word": "hunt",
       "pos": "v.",
       "enDef": "To chase and catch wild animals for food.",
       "zh": "打獵／獵捕",
-      "sentence": "Lions hunt for food."
+      "sentence": "Lions hunt for food.",
+      "sentences": [
+        "Lions hunt for food.",
+        "Clever owls hunt for tiny mice in the dark.",
+        "Hungry cheetahs run fast when they hunt on the grass."
+      ]
     },
     {
       "word": "energy",
       "pos": "n.",
       "enDef": "The strength and power your body needs to run, play, and think.",
       "zh": "精力／活力",
-      "sentence": "You need to take a nap so you have more energy in the afternoon."
+      "sentence": "You need to take a nap so you have more energy in the afternoon.",
+      "sentences": [
+        "You need to take a nap so you have more energy in the afternoon.",
+        "A healthy breakfast gives you lots of energy for school.",
+        "My playful puppy has so much energy in the morning!"
+      ]
     },
     {
       "word": "quiet",
       "pos": "adj.",
       "enDef": "Making very little or no sound at all.",
       "zh": "安靜的",
-      "sentence": "You need to be quiet in the library."
+      "sentence": "You need to be quiet in the library.",
+      "sentences": [
+        "You need to be quiet in the library.",
+        "Please use a quiet voice so we don't wake the baby.",
+        "The snowy forest felt peaceful and quiet."
+      ]
     },
     {
       "word": "loud",
       "pos": "adj.",
       "enDef": "Making a very big, noisy sound.",
       "zh": "大聲的／吵雜的",
-      "sentence": "The noise is so loud."
+      "sentence": "The noise is so loud.",
+      "sentences": [
+        "The noise is so loud.",
+        "The big marching band drum makes a very loud boom.",
+        "My puppy barked a loud hello at the mail carrier."
+      ]
     },
     {
       "word": "jungle",
       "pos": "n.",
       "enDef": "A thick, hot tropical forest full of vines and wild animals.",
       "zh": "叢林",
-      "sentence": "Monkeys live in the jungle."
+      "sentence": "Monkeys live in the jungle.",
+      "sentences": [
+        "Monkeys live in the jungle.",
+        "Bright green parrots fly high above the jungle trees.",
+        "Tigers hide quietly in the thick, leafy jungle."
+      ]
     },
     {
       "word": "smile",
       "pos": "v.",
       "enDef": "To curve your mouth upward to show you are happy.",
       "zh": "微笑",
-      "sentence": "I smile when I am happy."
+      "sentence": "I smile when I am happy.",
+      "sentences": [
+        "I smile when I am happy.",
+        "Say cheese and smile for the class photo!",
+        "Seeing cute baby ducklings always makes me smile."
+      ]
     },
     {
       "word": "can / can't",
@@ -85,6 +133,20 @@
         "can / can't",
         "can",
         "can't"
+      ],
+      "sentences": [
+        {
+          "text": "I can swim.",
+          "answerOverride": "can"
+        },
+        {
+          "text": "A baby bird can't fly until its wings grow strong.",
+          "answerOverride": "can't"
+        },
+        {
+          "text": "My little sister can tie her shoelaces all by herself.",
+          "answerOverride": "can"
+        }
       ]
     }
   ]

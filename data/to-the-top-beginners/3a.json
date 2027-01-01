@@ -10,77 +10,132 @@
       "pos": "adv.",
       "enDef": "Each day, or on all days.",
       "zh": "每天",
-      "sentence": "I brush my teeth every day."
+      "sentence": "I brush my teeth every day.",
+      "sentences": [
+        "I brush my teeth every day.",
+        "Grandpa waters his red tomato plants on the balcony every day.",
+        "We walk past the warm bread bakery on our way to school every day."
+      ]
     },
     {
       "word": "fast food",
       "pos": "n.",
       "enDef": "Food that is made and served very quickly, like burgers and fries.",
       "zh": "速食",
-      "sentence": "Burgers and fries are fast food."
+      "sentence": "Burgers and fries are fast food.",
+      "sentences": [
+        "Burgers and fries are fast food.",
+        "We only eat fast food once a month as a fun Friday treat.",
+        "Making homemade sandwiches is healthier than buying fast food all the time."
+      ]
     },
     {
       "word": "restaurant",
       "pos": "n.",
       "enDef": "A place where people buy and eat meals.",
       "zh": "餐廳",
-      "sentence": "We eat noodles at a nice restaurant."
+      "sentence": "We eat noodles at a nice restaurant.",
+      "sentences": [
+        "We eat noodles at a nice restaurant.",
+        "Our family booked a big round table at a dumpling restaurant for Grandpa's birthday.",
+        "The friendly chef at that little restaurant waves to us through the window."
+      ]
     },
     {
       "word": "go out with",
       "pos": "v. phr.",
       "enDef": "To go outside and spend time with someone.",
       "zh": "和⋯⋯出去",
-      "sentence": "I like to go out with my friends after school."
+      "sentence": "I like to go out with my friends after school.",
+      "sentences": [
+        "I like to go out with my friends after school.",
+        "On sunny Sundays, I go out with my cousins to fly kites at the riverside.",
+        "May I go out with Mia to buy mango shaved ice down the street?"
+      ]
     },
     {
       "word": "model airplane",
       "pos": "n.",
       "enDef": "A small plane made as a toy or for display.",
       "zh": "模型飛機",
-      "sentence": "My brother can build a model airplane."
+      "sentence": "My brother can build a model airplane.",
+      "sentences": [
+        "My brother can build a model airplane.",
+        "Grandpa helped me paint tiny silver wings on my wooden model airplane.",
+        "A bright blue model airplane hangs from the ceiling above Leo's desk."
+      ]
     },
     {
       "word": "on the weekend",
       "pos": "prep. phr.",
       "enDef": "Saturday and Sunday.",
       "zh": "在週末",
-      "sentence": "We do not have school on the weekend."
+      "sentence": "We do not have school on the weekend.",
+      "sentences": [
+        "We do not have school on the weekend.",
+        "My family often goes hiking up the forest trail on the weekend.",
+        "I love sleeping in a little later on the weekend."
+      ]
     },
     {
       "word": "on weekdays",
       "pos": "prep. phr.",
       "enDef": "From Monday to Friday.",
       "zh": "在平日（週一至週五）",
-      "sentence": "Students go to school on weekdays."
+      "sentence": "Students go to school on weekdays.",
+      "sentences": [
+        "Students go to school on weekdays.",
+        "Mom wakes up at six thirty to make hot breakfast on weekdays.",
+        "The neighborhood library is extra peaceful and quiet on weekdays."
+      ]
     },
     {
       "word": "table tennis",
       "pos": "n.",
       "enDef": "A sport on a table where players hit a small ball.",
       "zh": "桌球",
-      "sentence": "I play table tennis with my dad after school."
+      "sentence": "I play table tennis with my dad after school.",
+      "sentences": [
+        "I play table tennis with my dad after school.",
+        "Our community center has three green tables for playing table tennis.",
+        "She hit the little white table tennis ball so fast that I missed it!"
+      ]
     },
     {
       "word": "comics",
       "pos": "n.",
       "enDef": "Books or magazines with stories told using pictures.",
       "zh": "漫畫",
-      "sentence": "She likes to read comics at home."
+      "sentence": "She likes to read comics at home.",
+      "sentences": [
+        "She likes to read comics at home.",
+        "I stack my favorite superhero comics neatly on the bottom bookshelf.",
+        "Ben draws funny four-panel comics about his clumsy dog."
+      ]
     },
     {
       "word": "relax",
       "pos": "v.",
       "enDef": "To rest and feel calm.",
       "zh": "放鬆",
-      "sentence": "I sit on the sofa and relax after a long day."
+      "sentence": "I sit on the sofa and relax after a long day.",
+      "sentences": [
+        "I sit on the sofa and relax after a long day.",
+        "Listening to soft rain sounds helps me relax before bedtime.",
+        "After the big math test, our teacher gave us ten minutes to relax and chat."
+      ]
     },
     {
       "word": "schedule",
       "pos": "n.",
       "enDef": "A plan of activities and times.",
       "zh": "時間表／課表",
-      "sentence": "My school schedule starts at eight o'clock."
+      "sentence": "My school schedule starts at eight o'clock.",
+      "sentences": [
+        "My school schedule starts at eight o'clock.",
+        "I taped my colorful class schedule to the wall above my study desk.",
+        "Let's check the train schedule before we walk to the station."
+      ]
     },
     {
       "word": "take... for a walk",
@@ -89,7 +144,24 @@
       "zh": "帶⋯⋯去散步",
       "sentence": "Please take the dog for a walk later.",
       "answerOverride": "take the dog for a walk",
-      "displaySentence": "Please ______ later. (提示片語：take... for a walk)"
+      "displaySentence": "Please ______ later. (提示片語：take... for a walk)",
+      "sentences": [
+        {
+          "text": "Please take the dog for a walk later.",
+          "answerOverride": "take the dog for a walk",
+          "displaySentence": "Please ______ later. (提示片語：take... for a walk)"
+        },
+        {
+          "text": "Every morning, I take my puppy for a walk in the park.",
+          "answerOverride": "take my puppy for a walk",
+          "displaySentence": "Every morning, I ______ in the park. (提示片語：take... for a walk)"
+        },
+        {
+          "text": "Grandpa likes to take his dog for a walk after dinner.",
+          "answerOverride": "take his dog for a walk",
+          "displaySentence": "Grandpa likes to ______ after dinner. (提示片語：take... for a walk)"
+        }
+      ]
     }
   ]
 }

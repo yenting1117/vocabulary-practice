@@ -10,56 +10,96 @@
       "pos": "n.",
       "enDef": "A long, thin orange vegetable that grows under the ground.",
       "zh": "紅蘿蔔",
-      "sentence": "The cute rabbit is eating a fresh orange carrot."
+      "sentence": "The cute rabbit is eating a fresh orange carrot.",
+      "sentences": [
+        "The cute rabbit is eating a fresh orange carrot.",
+        "We used a crunchy carrot to make the snowman's nose.",
+        "Mom grated a sweet carrot into the batter for our weekend cake."
+      ]
     },
     {
       "word": "chocolate",
       "pos": "n.",
       "enDef": "A sweet brown food made from cocoa beans.",
       "zh": "巧克力",
-      "sentence": "My sister loves eating sweet dark chocolate."
+      "sentence": "My sister loves eating sweet dark chocolate.",
+      "sentences": [
+        "My sister loves eating sweet dark chocolate.",
+        "A mug of hot chocolate feels wonderful after playing in the cold wind.",
+        "Would you prefer vanilla or chocolate ice cream in your waffle cone?"
+      ]
     },
     {
       "word": "dairy",
       "pos": "n. / adj.",
       "enDef": "Foods made from milk, such as cheese, butter, and yogurt.",
       "zh": "乳製品（的）",
-      "sentence": "Milk, cheese, and yogurt are healthy dairy foods."
+      "sentence": "Milk, cheese, and yogurt are healthy dairy foods.",
+      "sentences": [
+        "Milk, cheese, and yogurt are healthy dairy foods.",
+        "You can find fresh butter and cream in the dairy section of the supermarket.",
+        "My classmate drinks oat milk because she cannot eat dairy."
+      ]
     },
     {
       "word": "dessert",
       "pos": "n.",
       "enDef": "Sweet food eaten at the end of a meal, like cake or ice cream.",
       "zh": "甜點",
-      "sentence": "We had strawberry ice cream for dessert after dinner."
+      "sentence": "We had strawberry ice cream for dessert after dinner.",
+      "sentences": [
+        "We had strawberry ice cream for dessert after dinner.",
+        "Finish your vegetables first, and then you can choose a fruit dessert.",
+        "Grandma made mango pudding as a special Sunday dessert."
+      ]
     },
     {
       "word": "extra",
       "pos": "adj.",
       "enDef": "More than usual or more than what is included.",
       "zh": "額外的",
-      "sentence": "Can I have extra cheese on my pizza, please?"
+      "sentence": "Can I have extra cheese on my pizza, please?",
+      "sentences": [
+        "Can I have extra cheese on my pizza, please?",
+        "I always keep an extra pencil and eraser in my schoolbag.",
+        "Bring an extra sweater just in case the mountain air gets chilly."
+      ]
     },
     {
       "word": "mushroom",
       "pos": "n.",
       "enDef": "A soft fungus with a round top that people cook and eat.",
       "zh": "蘑菇／香菇",
-      "sentence": "Mom puts sliced mushroom and onions in the soup."
+      "sentence": "Mom puts sliced mushroom and onions in the soup.",
+      "sentences": [
+        "Mom puts sliced mushroom and onions in the soup.",
+        "We spotted a tiny white mushroom growing near the damp tree trunk.",
+        "Creamy mushroom soup with warm bread is my favorite rainy-day lunch."
+      ]
     },
     {
       "word": "pepper",
       "pos": "n.",
       "enDef": "A red, green, or yellow vegetable, or a spicy black powder.",
       "zh": "甜椒／胡椒",
-      "sentence": "Dad cuts a red pepper for our salad."
+      "sentence": "Dad cuts a red pepper for our salad.",
+      "sentences": [
+        "Dad cuts a red pepper for our salad.",
+        "Add a pinch of black pepper to your scrambled eggs if you like a little spice.",
+        "Yellow bell pepper tastes sweet and crunchy when dipped in yogurt sauce."
+      ]
     },
     {
       "word": "sausage",
       "pos": "n.",
       "enDef": "Chopped meat inside a thin skin, often grilled or fried.",
       "zh": "香腸",
-      "sentence": "I had an egg and a grilled sausage for breakfast."
+      "sentence": "I had an egg and a grilled sausage for breakfast.",
+      "sentences": [
+        "I had an egg and a grilled sausage for breakfast.",
+        "We ordered a large pizza topped with cheese, corn, and sliced sausage.",
+        "The smell of sizzling sausage at the night market made everyone hungry."
+      ]
     },
     {
       "word": "a / an",
@@ -68,14 +108,36 @@
       "zh": "一個（不定冠詞）",
       "sentence": "I eat a banana and an apple every morning.",
       "answerOverride": "an",
-      "displaySentence": "I eat a banana and ______ apple every morning. (提示：a / an)"
+      "displaySentence": "I eat a banana and ______ apple every morning. (提示：a / an)",
+      "sentences": [
+        {
+          "text": "I eat a banana and an apple every morning.",
+          "answerOverride": "an",
+          "displaySentence": "I eat a banana and ______ apple every morning. (提示：a / an)"
+        },
+        {
+          "text": "My cousin wants a puppy for his tenth birthday.",
+          "answerOverride": "a",
+          "displaySentence": "My cousin wants ______ puppy for his tenth birthday. (提示：a / an)"
+        },
+        {
+          "text": "Take an umbrella with you because dark clouds are coming.",
+          "answerOverride": "an",
+          "displaySentence": "Take ______ umbrella with you because dark clouds are coming. (提示：a / an)"
+        }
+      ]
     },
     {
       "word": "vegetarian",
       "pos": "n. / adj.",
       "enDef": "A person who does not eat any meat or fish.",
       "zh": "素食者／素食的",
-      "sentence": "My aunt is a vegetarian, so she only eats vegetables and fruit."
+      "sentence": "My aunt is a vegetarian, so she only eats vegetables and fruit.",
+      "sentences": [
+        "My aunt is a vegetarian, so she only eats vegetables and fruit.",
+        "This cafe makes a tasty vegetarian burger using beans and mushrooms.",
+        "Since Ben became a vegetarian, he tries lots of new tofu dishes."
+      ]
     }
   ]
 }

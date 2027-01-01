@@ -10,77 +10,132 @@
       "pos": "adj.",
       "enDef": "Feeling tired and not interested because nothing is fun.",
       "zh": "感到無聊的",
-      "sentence": "I feel bored when I have nothing to do."
+      "sentence": "I feel bored when I have nothing to do.",
+      "sentences": [
+        "I feel bored when I have nothing to do.",
+        "When I get bored on a rainy afternoon, I fold paper airplanes.",
+        "Our dog looks bored when we don't throw his squeaky toy."
+      ]
     },
     {
       "word": "boring",
       "pos": "adj.",
       "enDef": "Not fun or not interesting.",
       "zh": "令人無聊的",
-      "sentence": "This long TV show is very boring."
+      "sentence": "This long TV show is very boring.",
+      "sentences": [
+        "This long TV show is very boring.",
+        "Waiting in a long line at the bank can feel really boring.",
+        "This board game is never boring because every round is different."
+      ]
     },
     {
       "word": "adventure",
       "pos": "n.",
       "enDef": "An exciting trip or story with fun or danger.",
       "zh": "冒險",
-      "sentence": "They go on an exciting adventure in the forest."
+      "sentence": "They go on an exciting adventure in the forest.",
+      "sentences": [
+        "They go on an exciting adventure in the forest.",
+        "Camping under the stars for the first time was a wonderful adventure.",
+        "I love reading adventure books about kids who find secret treasure maps."
+      ]
     },
     {
       "word": "animated",
       "pos": "adj.",
       "enDef": "Made with drawings or computer pictures that move.",
       "zh": "動畫的",
-      "sentence": "Frozen is a famous animated movie."
+      "sentence": "Frozen is a famous animated movie.",
+      "sentences": [
+        "Frozen is a famous animated movie.",
+        "It takes hundreds of drawings to make a short animated cartoon.",
+        "My whole family laughed out loud at the new animated film about talking pets."
+      ]
     },
     {
       "word": "comedy",
       "pos": "n.",
       "enDef": "A funny movie that makes people laugh.",
       "zh": "喜劇片",
-      "sentence": "That funny movie is a great comedy."
+      "sentence": "That funny movie is a great comedy.",
+      "sentences": [
+        "That funny movie is a great comedy.",
+        "That silly comedy about a clumsy penguin made my dad laugh until he cried.",
+        "Whenever I feel gloomy, watching a light comedy cheers me right up."
+      ]
     },
     {
       "word": "action film",
       "pos": "n.",
       "enDef": "A movie with lots of fighting, running, or fast cars.",
       "zh": "動作片",
-      "sentence": "Transformers is an exciting action film."
+      "sentence": "Transformers is an exciting action film.",
+      "sentences": [
+        "Transformers is an exciting action film.",
+        "Dad and I shared a big bucket of popcorn while watching an action film.",
+        "The brave hero in that action film leaped right onto a moving boat!"
+      ]
     },
     {
       "word": "horror",
       "pos": "n.",
       "enDef": "A scary movie or story that makes people feel afraid.",
       "zh": "恐怖片／恐怖",
-      "sentence": "I do not watch horror movies because they are scary."
+      "sentence": "I do not watch horror movies because they are scary.",
+      "sentences": [
+        "I do not watch horror movies because they are scary.",
+        "My older brother likes reading a spooky horror story under his blanket.",
+        "No thanks—a horror movie before bedtime will give me bad dreams!"
+      ]
     },
     {
       "word": "romantic",
       "pos": "adj.",
       "enDef": "About love and sweet feelings.",
       "zh": "浪漫的",
-      "sentence": "My sister likes to watch romantic movies."
+      "sentence": "My sister likes to watch romantic movies.",
+      "sentences": [
+        "My sister likes to watch romantic movies.",
+        "My parents watched a sweet romantic movie on their wedding anniversary.",
+        "The fairy tale ended with a romantic ball inside the sparkling palace."
+      ]
     },
     {
       "word": "science fiction",
       "pos": "n.",
       "enDef": "A story about space, robots, or the future.",
       "zh": "科幻小說／電影",
-      "sentence": "Star Wars is a famous science fiction movie."
+      "sentence": "Star Wars is a famous science fiction movie.",
+      "sentences": [
+        "Star Wars is a famous science fiction movie.",
+        "I borrowed a cool science fiction book about kids living on Mars.",
+        "Do you enjoy science fiction stories with time machines and friendly robots?"
+      ]
     },
     {
       "word": "magazine",
       "pos": "n.",
       "enDef": "A thin book with pictures and stories that comes out every week or month.",
       "zh": "雜誌",
-      "sentence": "My mom reads a fashion magazine every morning."
+      "sentence": "My mom reads a fashion magazine every morning.",
+      "sentences": [
+        "My mom reads a fashion magazine every morning.",
+        "My nature magazine comes in the mail with a giant animal poster inside.",
+        "I read a comic magazine while waiting at the dentist's office."
+      ]
     },
     {
       "word": "reporter",
       "pos": "n.",
       "enDef": "A person whose job is to find news and report it on TV or in newspapers.",
       "zh": "記者",
-      "sentence": "The TV reporter asked him many questions."
+      "sentence": "The TV reporter asked him many questions.",
+      "sentences": [
+        "The TV reporter asked him many questions.",
+        "The young reporter held a microphone and interviewed the winning coach.",
+        "I want to be a school newspaper reporter and write stories about our clubs."
+      ]
     }
   ]
 }

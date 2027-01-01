@@ -10,182 +10,312 @@
       "pos": "n.",
       "enDef": "An area of land with its own people and government.",
       "zh": "國家",
-      "sentence": "Taiwan is a beautiful country."
+      "sentence": "Taiwan is a beautiful country.",
+      "sentences": [
+        "Taiwan is a beautiful country.",
+        "Which country do you want to visit on your next summer vacation?",
+        "Japan is a clean country with fast trains and tasty noodles."
+      ]
     },
     {
       "word": "nationality",
       "pos": "n.",
       "enDef": "The country that you belong to.",
       "zh": "國籍",
-      "sentence": "What is your nationality?"
+      "sentence": "What is your nationality?",
+      "sentences": [
+        "What is your nationality?",
+        "Please write your full name and nationality on this form.",
+        "Students of every nationality are welcome at our international camp."
+      ]
     },
     {
       "word": "world",
       "pos": "n.",
       "enDef": "The earth and all the countries and people on it.",
       "zh": "世界",
-      "sentence": "There are many countries around the world."
+      "sentence": "There are many countries around the world.",
+      "sentences": [
+        "There are many countries around the world.",
+        "Blue whales are the largest animals in the world.",
+        "Our class spun the big globe to see all the oceans in the world."
+      ]
     },
     {
       "word": "flag",
       "pos": "n.",
       "enDef": "A piece of cloth with special colors and shapes for a country.",
       "zh": "國旗",
-      "sentence": "Every country has its own flag."
+      "sentence": "Every country has its own flag.",
+      "sentences": [
+        "Every country has its own flag.",
+        "The red and white flag waved high above the schoolyard.",
+        "We painted our country's flag on our cheeks before the big game."
+      ]
     },
     {
       "word": "first name",
       "pos": "n.",
       "enDef": "The name that was given to you when you were born.",
       "zh": "名字",
-      "sentence": "My first name is Kevin."
+      "sentence": "My first name is Kevin.",
+      "sentences": [
+        "My first name is Kevin.",
+        "Everyone at camp wears a sticker with their first name on it.",
+        "Can you spell your first name for the librarian?"
+      ]
     },
     {
       "word": "last name",
       "pos": "n.",
       "enDef": "Your family name that comes after your first name.",
       "zh": "姓氏",
-      "sentence": "Her last name is Chen."
+      "sentence": "Her last name is Chen.",
+      "sentences": [
+        "Her last name is Chen.",
+        "My teacher writes each student's last name in alphabetical order.",
+        "My cousin and I share the same last name because our dads are brothers."
+      ]
     },
     {
       "word": "Italy",
       "pos": "n.",
       "enDef": "A country in Europe famous for pizza and pasta.",
       "zh": "義大利",
-      "sentence": "Rome is a big city in Italy."
+      "sentence": "Rome is a big city in Italy.",
+      "sentences": [
+        "Rome is a big city in Italy.",
+        "My uncle brought back yummy chocolate from his trip to Italy.",
+        "On the map, Italy looks just like a tall boot."
+      ]
     },
     {
       "word": "Italian",
       "pos": "adj. / n.",
       "enDef": "From Italy, or a person from Italy.",
       "zh": "義大利的／義大利人",
-      "sentence": "My friend Marco is Italian."
+      "sentence": "My friend Marco is Italian.",
+      "sentences": [
+        "My friend Marco is Italian.",
+        "We went to a cozy Italian restaurant and ordered hot cheesy pizza.",
+        "Sofia is an Italian girl who teaches us how to say hello in her language."
+      ]
     },
     {
       "word": "Mexico",
       "pos": "n.",
       "enDef": "A country in North America south of the USA.",
       "zh": "墨西哥",
-      "sentence": "Tacos are popular food in Mexico."
+      "sentence": "Tacos are popular food in Mexico.",
+      "sentences": [
+        "Tacos are popular food in Mexico.",
+        "Colorful butterflies fly thousands of miles to Mexico every autumn.",
+        "My aunt sent me a bright postcard from a sunny beach in Mexico."
+      ]
     },
     {
       "word": "Mexican",
       "pos": "adj. / n.",
       "enDef": "From Mexico, or a person from Mexico.",
       "zh": "墨西哥的／墨西哥人",
-      "sentence": "Carlos is a Mexican student."
+      "sentence": "Carlos is a Mexican student.",
+      "sentences": [
+        "Carlos is a Mexican student.",
+        "Our class broke a colorful Mexican pinata full of candy at the party.",
+        "Diego is Mexican, and he makes the best homemade guacamole."
+      ]
     },
     {
       "word": "Egypt",
       "pos": "n.",
       "enDef": "A country in Africa famous for the pyramids.",
       "zh": "埃及",
-      "sentence": "We want to see the pyramids in Egypt."
+      "sentence": "We want to see the pyramids in Egypt.",
+      "sentences": [
+        "We want to see the pyramids in Egypt.",
+        "The long Nile River flows right through Egypt.",
+        "I checked out a picture book about ancient kings in Egypt."
+      ]
     },
     {
       "word": "Egyptian",
       "pos": "adj. / n.",
       "enDef": "From Egypt, or a person from Egypt.",
       "zh": "埃及的／埃及人",
-      "sentence": "My new classmate is Egyptian."
+      "sentence": "My new classmate is Egyptian.",
+      "sentences": [
+        "My new classmate is Egyptian.",
+        "We saw old Egyptian statues and gold jewelry at the museum.",
+        "Omar is an Egyptian boy who loves playing soccer after school."
+      ]
     },
     {
       "word": "Spain",
       "pos": "n.",
       "enDef": "A country in Europe where people speak Spanish.",
       "zh": "西班牙",
-      "sentence": "Madrid is the capital of Spain."
+      "sentence": "Madrid is the capital of Spain.",
+      "sentences": [
+        "Madrid is the capital of Spain.",
+        "People in Spain enjoy eating fresh oranges and sweet churros.",
+        "My older brother wants to watch a real soccer match in Spain."
+      ]
     },
     {
       "word": "Spanish",
       "pos": "adj. / n.",
       "enDef": "From Spain, or the language spoken in Spain.",
       "zh": "西班牙的／西班牙語",
-      "sentence": "Maria speaks Spanish very well."
+      "sentence": "Maria speaks Spanish very well.",
+      "sentences": [
+        "Maria speaks Spanish very well.",
+        "Our neighborhood bakery sells warm Spanish bread every morning.",
+        "Leo is learning a fun Spanish song for International Day."
+      ]
     },
     {
       "word": "China",
       "pos": "n.",
       "enDef": "A very large country in East Asia.",
       "zh": "中國",
-      "sentence": "Pandas live in China."
+      "sentence": "Pandas live in China.",
+      "sentences": [
+        "Pandas live in China.",
+        "The Great Wall is a famous old wall in China.",
+        "Tea and silk have a very long history in China."
+      ]
     },
     {
       "word": "Chinese",
       "pos": "adj. / n.",
       "enDef": "From China, or the Chinese language.",
       "zh": "中國的／中文",
-      "sentence": "We can write Chinese characters."
+      "sentence": "We can write Chinese characters.",
+      "sentences": [
+        "We can write Chinese characters.",
+        "Grandma makes steamed Chinese dumplings for us every Sunday.",
+        "My pen pal from Canada wants to learn how to speak Chinese."
+      ]
     },
     {
       "word": "Poland",
       "pos": "n.",
       "enDef": "A country in Central Europe.",
       "zh": "波蘭",
-      "sentence": "Anna comes from Poland."
+      "sentence": "Anna comes from Poland.",
+      "sentences": [
+        "Anna comes from Poland.",
+        "Warsaw is a lively city with pretty parks in Poland.",
+        "It gets snowy and cold in Poland during the winter."
+      ]
     },
     {
       "word": "Polish",
       "pos": "adj. / n.",
       "enDef": "From Poland, or a person from Poland.",
       "zh": "波蘭的／波蘭人",
-      "sentence": "She is a Polish singer."
+      "sentence": "She is a Polish singer.",
+      "sentences": [
+        "She is a Polish singer.",
+        "Our neighbor baked sweet Polish donuts for the street fair.",
+        "Marek is Polish, and his family moved to our town last spring."
+      ]
     },
     {
       "word": "Brazil",
       "pos": "n.",
       "enDef": "The largest country in South America.",
       "zh": "巴西",
-      "sentence": "Soccer is very popular in Brazil."
+      "sentence": "Soccer is very popular in Brazil.",
+      "sentences": [
+        "Soccer is very popular in Brazil.",
+        "Huge green rainforests cover much of Brazil.",
+        "Colorful parrots and monkeys live in the trees of Brazil."
+      ]
     },
     {
       "word": "Brazilian",
       "pos": "adj. / n.",
       "enDef": "From Brazil, or a person from Brazil.",
       "zh": "巴西的／巴西人",
-      "sentence": "Neymar is a famous Brazilian soccer player."
+      "sentence": "Neymar is a famous Brazilian soccer player.",
+      "sentences": [
+        "Neymar is a famous Brazilian soccer player.",
+        "We danced to cheerful Brazilian music during our school festival.",
+        "Lucas is a Brazilian kid who joined our basketball team."
+      ]
     },
     {
       "word": "Greece",
       "pos": "n.",
       "enDef": "A country in southern Europe with many islands.",
       "zh": "希臘",
-      "sentence": "Athens is an old city in Greece."
+      "sentence": "Athens is an old city in Greece.",
+      "sentences": [
+        "Athens is an old city in Greece.",
+        "White houses with bright blue roofs sit by the sea in Greece.",
+        "The very first Olympic Games started in Greece long ago."
+      ]
     },
     {
       "word": "Greek",
       "pos": "adj. / n.",
       "enDef": "From Greece, or a person from Greece.",
       "zh": "希臘的／希臘人",
-      "sentence": "We like eating Greek salad."
+      "sentence": "We like eating Greek salad.",
+      "sentences": [
+        "We like eating Greek salad.",
+        "I love reading Greek myths about brave heroes and winged horses.",
+        "Elena is Greek, and she brought honey cookies to share with our class."
+      ]
     },
     {
       "word": "England",
       "pos": "n.",
       "enDef": "A country that is part of the United Kingdom.",
       "zh": "英格蘭／英國",
-      "sentence": "London is the capital of England."
+      "sentence": "London is the capital of England.",
+      "sentences": [
+        "London is the capital of England.",
+        "Big red double-decker buses drive along the streets of England.",
+        "It rains a lot in England, so people often carry umbrellas."
+      ]
     },
     {
       "word": "English",
       "pos": "adj. / n.",
       "enDef": "From England, or the English language.",
       "zh": "英國的／英文",
-      "sentence": "We learn English at school."
+      "sentence": "We learn English at school.",
+      "sentences": [
+        "We learn English at school.",
+        "My grandma drinks hot English tea with milk every afternoon.",
+        "Reading short English storybooks before bed helps me learn new words."
+      ]
     },
     {
       "word": "Taiwan",
       "pos": "n.",
       "enDef": "A beautiful island country in East Asia.",
       "zh": "台灣",
-      "sentence": "I live in Taiwan with my family."
+      "sentence": "I live in Taiwan with my family.",
+      "sentences": [
+        "I live in Taiwan with my family.",
+        "Tall green mountains and night markets make Taiwan fun to explore.",
+        "Sweet mangoes grow really well in the warm sun of Taiwan."
+      ]
     },
     {
       "word": "Taiwanese",
       "pos": "adj. / n.",
       "enDef": "From Taiwan, or a person from Taiwan.",
       "zh": "台灣的／台灣人",
-      "sentence": "Bubble tea is a famous Taiwanese drink."
+      "sentence": "Bubble tea is a famous Taiwanese drink.",
+      "sentences": [
+        "Bubble tea is a famous Taiwanese drink.",
+        "My foreign friend tried Taiwanese pineapple cakes and loved them.",
+        "Emma is Taiwanese, and she was born in Kaohsiung."
+      ]
     }
   ]
 }

@@ -15,6 +15,14 @@
       "acceptedAnswers": [
         "ear",
         "ears"
+      ],
+      "sentences": [
+        {
+          "text": "I hear with my ears.",
+          "answerOverride": "ears"
+        },
+        "My puppy has a soft brown spot on one ear.",
+        "She whispered a funny joke into my ear."
       ]
     },
     {
@@ -27,6 +35,14 @@
       "acceptedAnswers": [
         "eye",
         "eyes"
+      ],
+      "sentences": [
+        {
+          "text": "I see with my eyes.",
+          "answerOverride": "eyes"
+        },
+        "The friendly pirate wears a black patch over one eye.",
+        "My sleepy cat opened one green eye to look at me."
       ]
     },
     {
@@ -34,14 +50,24 @@
       "pos": "n.",
       "enDef": "The body part in the middle of your face used to breathe and smell.",
       "zh": "鼻子",
-      "sentence": "I smell with my nose."
+      "sentence": "I smell with my nose.",
+      "sentences": [
+        "I smell with my nose.",
+        "The snowman has a crunchy orange carrot for a nose.",
+        "A butterfly landed right on the tip of my nose!"
+      ]
     },
     {
       "word": "mouth",
       "pos": "n.",
       "enDef": "The opening on your face used for speaking, smiling, and eating.",
       "zh": "嘴巴",
-      "sentence": "I have a mouth."
+      "sentence": "I have a mouth.",
+      "sentences": [
+        "I have a mouth.",
+        "Open your mouth wide so the dentist can check.",
+        "Please cover your mouth when you yawn or cough."
+      ]
     },
     {
       "word": "tooth / teeth",
@@ -55,6 +81,20 @@
         "tooth / teeth",
         "tooth",
         "teeth"
+      ],
+      "sentences": [
+        {
+          "text": "I brush my teeth in the morning.",
+          "answerOverride": "teeth"
+        },
+        {
+          "text": "My wiggly front tooth finally fell out today!",
+          "answerOverride": "tooth"
+        },
+        {
+          "text": "The little bunny has two big white front teeth.",
+          "answerOverride": "teeth"
+        }
       ]
     },
     {
@@ -62,28 +102,48 @@
       "pos": "n.",
       "enDef": "The top part of your body where your brain, hair, and face are.",
       "zh": "頭",
-      "sentence": "We wear a hat on our head."
+      "sentence": "We wear a hat on our head.",
+      "sentences": [
+        "We wear a hat on our head.",
+        "Always wear a helmet on your head when you ride a bike.",
+        "The silly clown balanced a red ball on his head."
+      ]
     },
     {
       "word": "face",
       "pos": "n.",
       "enDef": "The front part of your head with your eyes, nose, and mouth.",
       "zh": "臉",
-      "sentence": "Please wash your face."
+      "sentence": "Please wash your face.",
+      "sentences": [
+        "Please wash your face.",
+        "A big smile lit up her face when she saw the puppy.",
+        "I painted colorful tiger stripes on my face at the fair."
+      ]
     },
     {
       "word": "hair",
       "pos": "n.",
       "enDef": "The thin strands growing on top of your head.",
       "zh": "頭髮",
-      "sentence": "I brush my hair with a comb."
+      "sentence": "I brush my hair with a comb.",
+      "sentences": [
+        "I brush my hair with a comb.",
+        "The strong wind blew my hair across my eyes.",
+        "My sister put a shiny pink ribbon in her hair."
+      ]
     },
     {
       "word": "costume",
       "pos": "n.",
       "enDef": "Special dress-up clothes worn for Halloween or a school play.",
       "zh": "裝扮服裝／戲服",
-      "sentence": "A: Which costume will you wear? B: I will be a witch."
+      "sentence": "A: Which costume will you wear? B: I will be a witch.",
+      "sentences": [
+        "A: Which costume will you wear? B: I will be a witch.",
+        "Leo wore a green dinosaur costume for Halloween.",
+        "I made a shiny robot costume out of a cardboard box."
+      ]
     },
     {
       "word": "monster",
@@ -95,6 +155,14 @@
       "acceptedAnswers": [
         "monster",
         "Monsters"
+      ],
+      "sentences": [
+        {
+          "text": "Monsters are scary!",
+          "answerOverride": "Monsters"
+        },
+        "I drew a friendly blue monster with three silly eyes.",
+        "The fluffy purple monster in this book loves eating cookies."
       ]
     }
   ]

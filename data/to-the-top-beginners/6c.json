@@ -10,70 +10,120 @@
       "pos": "v.",
       "enDef": "To make a place look pretty by adding lights, ribbons, or pictures.",
       "zh": "裝飾",
-      "sentence": "We decorate our house with lights for the holiday."
+      "sentence": "We decorate our house with lights for the holiday.",
+      "sentences": [
+        "We decorate our house with lights for the holiday.",
+        "Let's decorate the birthday cupcakes with colorful frosting and stars.",
+        "Our class made paper snowflakes to decorate the hallway windows."
+      ]
     },
     {
       "word": "cranberry",
       "pos": "n.",
       "enDef": "A small, sour red berry often made into sauce.",
       "zh": "蔓越莓",
-      "sentence": "We eat sweet red cranberry sauce with turkey."
+      "sentence": "We eat sweet red cranberry sauce with turkey.",
+      "sentences": [
+        "We eat sweet red cranberry sauce with turkey.",
+        "Mom baked chewy oatmeal cookies filled with dried cranberry pieces.",
+        "A splash of tart cranberry juice gives sparkling water a pretty ruby color."
+      ]
     },
     {
       "word": "Mother's Day",
       "pos": "n. phr.",
       "enDef": "A special day in May to thank and celebrate mothers.",
       "zh": "母親節",
-      "sentence": "I gave Mom a card and flowers on Mother's Day."
+      "sentence": "I gave Mom a card and flowers on Mother's Day.",
+      "sentences": [
+        "I gave Mom a card and flowers on Mother's Day.",
+        "My brother and I made pancakes in bed as a Mother's Day surprise.",
+        "Every second Sunday in May, families celebrate Mother's Day together."
+      ]
     },
     {
       "word": "poem",
       "pos": "n.",
       "enDef": "A piece of writing with short lines and words that often rhyme.",
       "zh": "詩",
-      "sentence": "I wrote a short, sweet poem for my mother."
+      "sentence": "I wrote a short, sweet poem for my mother.",
+      "sentences": [
+        "I wrote a short, sweet poem for my mother.",
+        "In English class, we memorized a funny poem about a runaway cat.",
+        "Every line of Lily's autumn poem ended with a rhyming word."
+      ]
     },
     {
       "word": "prepare",
       "pos": "v.",
       "enDef": "To get ready or make food and things ready for an event.",
       "zh": "準備",
-      "sentence": "Dad and Mom prepare a big dinner for the family."
+      "sentence": "Dad and Mom prepare a big dinner for the family.",
+      "sentences": [
+        "Dad and Mom prepare a big dinner for the family.",
+        "Pack your backpack the night before to prepare for the field trip.",
+        "The choir practiced every afternoon to prepare for the spring concert."
+      ]
     },
     {
       "word": "pumpkin",
       "pos": "n.",
       "enDef": "A large round orange vegetable used for pies and Halloween.",
       "zh": "南瓜",
-      "sentence": "We carve a funny face into a big orange pumpkin."
+      "sentence": "We carve a funny face into a big orange pumpkin.",
+      "sentences": [
+        "We carve a funny face into a big orange pumpkin.",
+        "A bowl of warm pumpkin soup with croutons tastes wonderful in October.",
+        "We picked the roundest pumpkin at the farm and carried it to the car."
+      ]
     },
     {
       "word": "stuffing",
       "pos": "n.",
       "enDef": "A tasty bread and herb mixture cooked inside a turkey.",
       "zh": "火雞填料／餡料",
-      "sentence": "Grandma makes delicious bread stuffing for Thanksgiving."
+      "sentence": "Grandma makes delicious bread stuffing for Thanksgiving.",
+      "sentences": [
+        "Grandma makes delicious bread stuffing for Thanksgiving.",
+        "Our holiday stuffing has toasted bread cubes, celery, onions, and herbs.",
+        "Could you pass the bowl of warm stuffing and mashed potatoes, please?"
+      ]
     },
     {
       "word": "Thanksgiving",
       "pos": "n.",
       "enDef": "An autumn holiday when families gather to give thanks and share a meal.",
       "zh": "感恩節",
-      "sentence": "Families eat turkey together on Thanksgiving."
+      "sentence": "Families eat turkey together on Thanksgiving.",
+      "sentences": [
+        "Families eat turkey together on Thanksgiving.",
+        "Before dinner on Thanksgiving, each person shares one thing they feel grateful for.",
+        "My cousins travel across the country to visit us for Thanksgiving weekend."
+      ]
     },
     {
       "word": "turkey",
       "pos": "n.",
       "enDef": "A large bird eaten as a special meal on Thanksgiving.",
       "zh": "火雞",
-      "sentence": "Mom roasted a big golden turkey in the oven."
+      "sentence": "Mom roasted a big golden turkey in the oven.",
+      "sentences": [
+        "Mom roasted a big golden turkey in the oven.",
+        "We made yummy turkey and cranberry sandwiches with the holiday leftovers.",
+        "At the farm, a noisy wild turkey strutted across the grassy path."
+      ]
     },
     {
       "word": "sauce",
       "pos": "n.",
       "enDef": "A thick liquid served on food to add flavor.",
       "zh": "醬汁",
-      "sentence": "I like red tomato sauce on my pasta."
+      "sentence": "I like red tomato sauce on my pasta.",
+      "sentences": [
+        "I like red tomato sauce on my pasta.",
+        "Pour a little warm caramel sauce over your baked apples.",
+        "Grandpa's secret barbecue sauce is both sweet and slightly smoky."
+      ]
     }
   ]
 }

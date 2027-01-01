@@ -10,70 +10,120 @@
       "pos": "adj.",
       "enDef": "Feeling amazed when something unexpected happens.",
       "zh": "驚訝的",
-      "sentence": "I was surprised when my parents gave me a present!"
+      "sentence": "I was surprised when my parents gave me a present!",
+      "sentences": [
+        "I was surprised when my parents gave me a present!",
+        "She looked surprised when a bunny jumped out of the magic hat.",
+        "Dad was surprised to see the birthday card I made for him."
+      ]
     },
     {
       "word": "worried",
       "pos": "adj.",
       "enDef": "Feeling nervous because you think something bad might happen.",
       "zh": "擔心的",
-      "sentence": "My parents were worried about me."
+      "sentence": "My parents were worried about me.",
+      "sentences": [
+        "My parents were worried about me.",
+        "Ben was worried because he couldn't find his library book.",
+        "Don't be worried about the spelling test, you practiced hard."
+      ]
     },
     {
       "word": "excited",
       "pos": "adj.",
       "enDef": "Feeling super happy and eager about something fun.",
       "zh": "興奮的",
-      "sentence": "She is excited about the dance."
+      "sentence": "She is excited about the dance.",
+      "sentences": [
+        "She is excited about the dance.",
+        "The kids are excited to go camping this weekend.",
+        "I get so excited when it starts to snow outside."
+      ]
     },
     {
       "word": "relaxed",
       "pos": "adj.",
       "enDef": "Feeling calm, cozy, and not stressed at all.",
       "zh": "放鬆的",
-      "sentence": "He felt relaxed on the sofa."
+      "sentence": "He felt relaxed on the sofa.",
+      "sentences": [
+        "He felt relaxed on the sofa.",
+        "Listening to soft music helps me feel calm and relaxed.",
+        "The warm bath made me feel cozy and relaxed before bed."
+      ]
     },
     {
       "word": "scared",
       "pos": "adj.",
       "enDef": "Feeling afraid or frightened of something.",
       "zh": "害怕的",
-      "sentence": "I am scared of the spider."
+      "sentence": "I am scared of the spider.",
+      "sentences": [
+        "I am scared of the spider.",
+        "My puppy gets scared when he hears loud thunder.",
+        "I hold my flashlight when I feel scared in the dark."
+      ]
     },
     {
       "word": "upset",
       "pos": "adj.",
       "enDef": "Feeling sad, disappointed, or bothered about something.",
       "zh": "沮喪的／難過生氣的",
-      "sentence": "My mom was upset because I lost my pencil case."
+      "sentence": "My mom was upset because I lost my pencil case.",
+      "sentences": [
+        "My mom was upset because I lost my pencil case.",
+        "Mia felt upset when her tall block tower fell down.",
+        "He was upset because rain canceled the picnic."
+      ]
     },
     {
       "word": "share",
       "pos": "v.",
       "enDef": "To let others use or have part of what is yours.",
       "zh": "分享",
-      "sentence": "I can share my toys with you."
+      "sentence": "I can share my toys with you.",
+      "sentences": [
+        "I can share my toys with you.",
+        "Let's share these sweet strawberries with our friends.",
+        "Kind classmates always share their crayons at art time."
+      ]
     },
     {
       "word": "is",
       "pos": "v.",
       "enDef": "Form of the verb 'be' used with he, she, it, or one thing.",
       "zh": "是（單數用）",
-      "sentence": "The spider is very cool!"
+      "sentence": "The spider is very cool!",
+      "sentences": [
+        "The spider is very cool!",
+        "My favorite color is bright yellow.",
+        "That fluffy rabbit is hopping in the grass."
+      ]
     },
     {
       "word": "am",
       "pos": "v.",
       "enDef": "Form of the verb 'be' used only with 'I'.",
       "zh": "是（與 I 連用）",
-      "sentence": "I am playing with my friends."
+      "sentence": "I am playing with my friends.",
+      "sentences": [
+        "I am playing with my friends.",
+        "I am eight years old today.",
+        "I am ready to read my new comic book."
+      ]
     },
     {
       "word": "are",
       "pos": "v.",
       "enDef": "Form of the verb 'be' used with you, we, they, or plural nouns.",
       "zh": "是（複數／you 連用）",
-      "sentence": "They are having a party."
+      "sentence": "They are having a party.",
+      "sentences": [
+        "They are having a party.",
+        "You are a very kind friend.",
+        "We are baking chocolate cookies together."
+      ]
     }
   ]
 }

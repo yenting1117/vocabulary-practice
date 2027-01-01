@@ -10,70 +10,120 @@
       "pos": "adj.",
       "enDef": "Better or more important than usual.",
       "zh": "特別的",
-      "sentence": "Today is a special day because it is Mom's birthday."
+      "sentence": "Today is a special day because it is Mom's birthday.",
+      "sentences": [
+        "Today is a special day because it is Mom's birthday.",
+        "Grandma keeps her old family photos in a special wooden box.",
+        "Our teacher gave us a special sticker for finishing our reading challenge."
+      ]
     },
     {
       "word": "birthday",
       "pos": "n.",
       "enDef": "The day each year when you celebrate being born.",
       "zh": "生日",
-      "sentence": "We sing a happy song on my friend's birthday."
+      "sentence": "We sing a happy song on my friend's birthday.",
+      "sentences": [
+        "We sing a happy song on my friend's birthday.",
+        "I invited eight classmates to a bowling party for my tenth birthday.",
+        "Don't forget to sign the big colorful birthday card for Grandpa."
+      ]
     },
     {
       "word": "candle",
       "pos": "n.",
       "enDef": "A stick of wax with a string that burns to give light.",
       "zh": "蠟燭",
-      "sentence": "Make a wish and blow out the candle on your cupcake!"
+      "sentence": "Make a wish and blow out the candle on your cupcake!",
+      "sentences": [
+        "Make a wish and blow out the candle on your cupcake!",
+        "When the power went out during the storm, Dad lit a tall white candle.",
+        "This lavender candle makes our living room smell calm and cozy."
+      ]
     },
     {
       "word": "celebrate",
       "pos": "v.",
       "enDef": "To do something fun for a special day or happy event.",
       "zh": "慶祝",
-      "sentence": "We celebrate New Year's Day with fireworks."
+      "sentence": "We celebrate New Year's Day with fireworks.",
+      "sentences": [
+        "We celebrate New Year's Day with fireworks.",
+        "Our soccer team went out for ice cream to celebrate winning the match.",
+        "How does your family usually celebrate the Moon Festival?"
+      ]
     },
     {
       "word": "pie",
       "pos": "n.",
       "enDef": "A baked dish with fruit or meat inside a pastry crust.",
       "zh": "派／餡餅",
-      "sentence": "Grandma baked a warm apple pie for us."
+      "sentence": "Grandma baked a warm apple pie for us.",
+      "sentences": [
+        "Grandma baked a warm apple pie for us.",
+        "The sweet pumpkin pie cooled by the window before Thanksgiving dinner.",
+        "Would you like a scoop of vanilla ice cream on your warm berry pie?"
+      ]
     },
     {
       "word": "candy",
       "pos": "n.",
       "enDef": "Sweet food made with sugar, like lollipops or gummies.",
       "zh": "糖果",
-      "sentence": "Kids get lots of sweet candy on Halloween."
+      "sentence": "Kids get lots of sweet candy on Halloween.",
+      "sentences": [
+        "Kids get lots of sweet candy on Halloween.",
+        "Remember to brush your teeth carefully after eating sticky candy.",
+        "My aunt brought back a jar of colorful fruit candy from her trip."
+      ]
     },
     {
       "word": "date",
       "pos": "n.",
       "enDef": "A specific day of the month or year.",
       "zh": "日期",
-      "sentence": "What is the date today? It is May tenth."
+      "sentence": "What is the date today? It is May tenth.",
+      "sentences": [
+        "What is the date today? It is May tenth.",
+        "Write your name and today's date at the top of your math worksheet.",
+        "Let's circle the date of our school sports day on the kitchen calendar."
+      ]
     },
     {
       "word": "tenth",
       "pos": "ord. num.",
       "enDef": "Number 10 in order (10th).",
       "zh": "第十（的）",
-      "sentence": "My birthday is on October tenth."
+      "sentence": "My birthday is on October tenth.",
+      "sentences": [
+        "My birthday is on October tenth.",
+        "Our apartment is on the tenth floor, so we have a great view of the park.",
+        "Nina finished in tenth place out of fifty runners in the city race."
+      ]
     },
     {
       "word": "twentieth",
       "pos": "ord. num.",
       "enDef": "Number 20 in order (20th).",
       "zh": "第二十（的）",
-      "sentence": "Our school trip is on the twentieth of June."
+      "sentence": "Our school trip is on the twentieth of June.",
+      "sentences": [
+        "Our school trip is on the twentieth of June.",
+        "The science museum opens its new space show on April twentieth.",
+        "We counted all the way to the twentieth page of our adventure book."
+      ]
     },
     {
       "word": "thirty-first",
       "pos": "ord. num.",
       "enDef": "Number 31 in order (31st), the last day of some months.",
       "zh": "第三十一（的）",
-      "sentence": "Halloween is on October thirty-first."
+      "sentence": "Halloween is on October thirty-first.",
+      "sentences": [
+        "Halloween is on October thirty-first.",
+        "People stay awake until midnight on December thirty-first to welcome the New Year.",
+        "My cousin's birthday falls on August thirty-first, the very last day of August."
+      ]
     }
   ]
 }

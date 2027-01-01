@@ -10,112 +10,192 @@
       "pos": "n.",
       "enDef": "A group of similar things that someone keeps as a hobby.",
       "zh": "收藏品",
-      "sentence": "My brother has a big collection of toy cars."
+      "sentence": "My brother has a big collection of toy cars.",
+      "sentences": [
+        "My brother has a big collection of toy cars.",
+        "Grandpa keeps his stamp collection neatly inside three thick albums.",
+        "My cousin started a collection of smooth seashells from every beach trip."
+      ]
     },
     {
       "word": "mug",
       "pos": "n.",
       "enDef": "A large cup with a handle used for hot drinks.",
       "zh": "馬克杯",
-      "sentence": "Dad drinks hot coffee from his favorite mug."
+      "sentence": "Dad drinks hot coffee from his favorite mug.",
+      "sentences": [
+        "Dad drinks hot coffee from his favorite mug.",
+        "I poured warm hot chocolate with tiny marshmallows into my dinosaur mug.",
+        "Be careful carrying that ceramic mug so you don't drop it."
+      ]
     },
     {
       "word": "sunglasses",
       "pos": "n.",
       "enDef": "Dark glasses that protect your eyes from bright sunlight.",
       "zh": "太陽眼鏡",
-      "sentence": "Wear your sunglasses on a sunny day."
+      "sentence": "Wear your sunglasses on a sunny day.",
+      "sentences": [
+        "Wear your sunglasses on a sunny day.",
+        "Mom puts on her sunglasses before driving into the bright afternoon sun.",
+        "My cool star-shaped sunglasses made everyone laugh at the beach."
+      ]
     },
     {
       "word": "scarf",
       "pos": "n.",
       "enDef": "A long piece of cloth worn around the neck to keep warm.",
       "zh": "圍巾",
-      "sentence": "I wear a warm scarf in winter."
+      "sentence": "I wear a warm scarf in winter.",
+      "sentences": [
+        "I wear a warm scarf in winter.",
+        "Wrap this soft plaid scarf around your neck before going out in the wind.",
+        "We put a red scarf and a carrot nose on the snowman."
+      ]
     },
     {
       "word": "giraffe",
       "pos": "n.",
       "enDef": "A very tall African animal with a very long neck and spots.",
       "zh": "長頸鹿",
-      "sentence": "A giraffe has a long neck to eat leaves."
+      "sentence": "A giraffe has a long neck to eat leaves.",
+      "sentences": [
+        "A giraffe has a long neck to eat leaves.",
+        "At the zoo, a gentle giraffe stretched down to nibble leaves from our hands.",
+        "Even a baby giraffe is taller than most grown-ups!"
+      ]
     },
     {
       "word": "this",
       "pos": "pron. / det.",
       "enDef": "Used for one person or thing that is close to you.",
       "zh": "這個（單數、近）",
-      "sentence": "This is my new red backpack."
+      "sentence": "This is my new red backpack.",
+      "sentences": [
+        "This is my new red backpack.",
+        "This strawberry cake tastes so fresh and sweet!",
+        "Look at this—I found a four-leaf clover in the grass."
+      ]
     },
     {
       "word": "these",
       "pos": "pron. / det.",
       "enDef": "Used for two or more people or things close to you.",
       "zh": "這些（複數、近）",
-      "sentence": "These are my favorite comic books."
+      "sentence": "These are my favorite comic books.",
+      "sentences": [
+        "These are my favorite comic books.",
+        "Can you help me carry these heavy grocery bags into the kitchen?",
+        "These are the seashells I painted during summer camp."
+      ]
     },
     {
       "word": "that",
       "pos": "pron. / det.",
       "enDef": "Used for one person or thing that is far from you.",
       "zh": "那個（單數、遠）",
-      "sentence": "Look at that tall tree over there."
+      "sentence": "Look at that tall tree over there.",
+      "sentences": [
+        "Look at that tall tree over there.",
+        "Is that your umbrella leaning against the classroom door?",
+        "We can see that bright mountain peak from our bedroom window."
+      ]
     },
     {
       "word": "those",
       "pos": "pron. / det.",
       "enDef": "Used for two or more people or things far from you.",
       "zh": "那些（複數、遠）",
-      "sentence": "Those birds in the sky are flying south."
+      "sentence": "Those birds in the sky are flying south.",
+      "sentences": [
+        "Those birds in the sky are flying south.",
+        "Who owns those muddy sneakers left outside on the porch?",
+        "Those are the tallest sunflowers in the entire garden."
+      ]
     },
     {
       "word": "person",
       "pos": "n.",
       "enDef": "One human being (man, woman, or child).",
       "zh": "人（單數）",
-      "sentence": "Only one person is in the room."
+      "sentence": "Only one person is in the room.",
+      "sentences": [
+        "Only one person is in the room.",
+        "My grandmother is the kindest person I know.",
+        "Each person in line gets one free scoop of ice cream."
+      ]
     },
     {
       "word": "people",
       "pos": "n.",
       "enDef": "More than one person; human beings.",
       "zh": "人們（person 的複數）",
-      "sentence": "Many people are waiting for the bus."
+      "sentence": "Many people are waiting for the bus.",
+      "sentences": [
+        "Many people are waiting for the bus.",
+        "Hundreds of people gathered at the square to watch the lantern show.",
+        "Friendly people in our neighborhood always say good morning to each other."
+      ]
     },
     {
       "word": "man",
       "pos": "n.",
       "enDef": "One adult male human being.",
       "zh": "男人（單數）",
-      "sentence": "The man with glasses is my uncle."
+      "sentence": "The man with glasses is my uncle.",
+      "sentences": [
+        "The man with glasses is my uncle.",
+        "A tall man in a chef's hat flipped pizza dough high into the air.",
+        "The man holding the blue umbrella is waiting for his daughter."
+      ]
     },
     {
       "word": "men",
       "pos": "n.",
       "enDef": "More than one adult male human being.",
       "zh": "男人們（man 的複數）",
-      "sentence": "Two men are fixing the car."
+      "sentence": "Two men are fixing the car.",
+      "sentences": [
+        "Two men are fixing the car.",
+        "Three strong men helped carry the heavy piano up the stairs.",
+        "The men in orange vests are painting fresh white lines on the road."
+      ]
     },
     {
       "word": "fish",
       "pos": "n.",
       "enDef": "An animal that lives and swims in water and has fins.",
       "zh": "魚（單複數同形）",
-      "sentence": "There are five colorful fish in the tank."
+      "sentence": "There are five colorful fish in the tank.",
+      "sentences": [
+        "There are five colorful fish in the tank.",
+        "A tiny orange fish darted under the smooth river stone.",
+        "We counted twelve shiny silver fish swimming together in the pond."
+      ]
     },
     {
       "word": "tooth",
       "pos": "n.",
       "enDef": "One of the hard white things in your mouth for biting.",
       "zh": "牙齒（單數）",
-      "sentence": "My little sister lost her first baby tooth."
+      "sentence": "My little sister lost her first baby tooth.",
+      "sentences": [
+        "My little sister lost her first baby tooth.",
+        "My front tooth is wiggly, so I have to chew apples carefully.",
+        "The dentist checked every single tooth with a tiny round mirror."
+      ]
     },
     {
       "word": "teeth",
       "pos": "n.",
       "enDef": "More than one tooth in your mouth.",
       "zh": "牙齒（tooth 的複數）",
-      "sentence": "We brush our teeth twice a day."
+      "sentence": "We brush our teeth twice a day.",
+      "sentences": [
+        "We brush our teeth twice a day.",
+        "Eating too much sticky candy is not good for your teeth.",
+        "Sharks have rows of sharp teeth that grow back when they fall out."
+      ]
     }
   ]
 }

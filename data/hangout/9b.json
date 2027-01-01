@@ -10,35 +10,60 @@
       "pos": "n.",
       "enDef": "A large place where airplanes take off and land for travelers.",
       "zh": "機場",
-      "sentence": "We need to bring our passport when we go to the airport."
+      "sentence": "We need to bring our passport when we go to the airport.",
+      "sentences": [
+        "We need to bring our passport when we go to the airport.",
+        "We watched giant silver airplanes land at the airport.",
+        "Grandma picked us up from the airport with big hugs."
+      ]
     },
     {
       "word": "hospital",
       "pos": "n.",
       "enDef": "A building where doctors and nurses care for sick or hurt people.",
       "zh": "醫院",
-      "sentence": "If you don't feel well, you can go to the hospital."
+      "sentence": "If you don't feel well, you can go to the hospital.",
+      "sentences": [
+        "If you don't feel well, you can go to the hospital.",
+        "We brought bright yellow balloons to the hospital for Grandpa.",
+        "Nurses and doctors help people get better at the hospital."
+      ]
     },
     {
       "word": "restaurant",
       "pos": "n.",
       "enDef": "A place where you sit at a table and order cooked meals.",
       "zh": "餐廳",
-      "sentence": "The waiter works at the restaurant."
+      "sentence": "The waiter works at the restaurant.",
+      "sentences": [
+        "The waiter works at the restaurant.",
+        "We went to a cozy noodle restaurant for Dad's birthday.",
+        "The pizza at that corner restaurant smells so good!"
+      ]
     },
     {
       "word": "flower shop",
       "pos": "n.",
       "enDef": "A pretty store where people buy fresh bouquets and plants.",
       "zh": "花店",
-      "sentence": "You can buy flowers at the flower shop."
+      "sentence": "You can buy flowers at the flower shop.",
+      "sentences": [
+        "You can buy flowers at the flower shop.",
+        "The little flower shop smells like fresh roses and lilies.",
+        "Dad stopped by the flower shop to get tulips for Mom."
+      ]
     },
     {
       "word": "theater",
       "pos": "n.",
       "enDef": "A large room with a stage or screen for watching plays or movies.",
       "zh": "劇院／電影院",
-      "sentence": "There is a stage in the theater."
+      "sentence": "There is a stage in the theater.",
+      "sentences": [
+        "There is a stage in the theater.",
+        "We ate buttery popcorn while watching a cartoon at the theater.",
+        "Everyone clapped loudly when the school play ended at the theater."
+      ]
     },
     {
       "word": "vegetable",
@@ -50,6 +75,14 @@
       "acceptedAnswers": [
         "vegetable",
         "vegetables"
+      ],
+      "sentences": [
+        {
+          "text": "We eat vegetables and fruit to stay healthy.",
+          "answerOverride": "vegetables"
+        },
+        "A crunchy orange carrot is my favorite vegetable.",
+        "Try to eat at least one green vegetable with dinner."
       ]
     },
     {
@@ -57,28 +90,48 @@
       "pos": "n.",
       "enDef": "A shop where people buy everyday food and kitchen items.",
       "zh": "雜貨店／生鮮超市",
-      "sentence": "We can buy food at the grocery store."
+      "sentence": "We can buy food at the grocery store.",
+      "sentences": [
+        "We can buy food at the grocery store.",
+        "Mom and I walk to the neighborhood grocery store for fresh bread.",
+        "Let's check our list before we leave the grocery store."
+      ]
     },
     {
       "word": "building",
       "pos": "n.",
       "enDef": "A structure with walls and a roof, like a tower, school, or house.",
       "zh": "建築物／大樓",
-      "sentence": "Taipei 101 is a tall building."
+      "sentence": "Taipei 101 is a tall building.",
+      "sentences": [
+        "Taipei 101 is a tall building.",
+        "Our town library is inside a big brick building.",
+        "Look at that shiny glass building reaching up to the clouds!"
+      ]
     },
     {
       "word": "spoon",
       "pos": "n.",
       "enDef": "A small round utensil with a handle used to eat soup or ice cream.",
       "zh": "湯匙",
-      "sentence": "I use a spoon to eat."
+      "sentence": "I use a spoon to eat.",
+      "sentences": [
+        "I use a spoon to eat.",
+        "Stir your warm hot chocolate gently with a spoon.",
+        "I need a clean spoon to eat my bowl of cereal."
+      ]
     },
     {
       "word": "slide",
       "pos": "n.",
       "enDef": "A smooth sloped playground toy that kids sit on and glide down.",
       "zh": "溜滑梯",
-      "sentence": "There is a slide at the park."
+      "sentence": "There is a slide at the park.",
+      "sentences": [
+        "There is a slide at the park.",
+        "My little sister laughed all the way down the twisty slide.",
+        "Wait for your turn at the top of the playground slide."
+      ]
     }
   ]
 }

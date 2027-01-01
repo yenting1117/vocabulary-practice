@@ -10,84 +10,144 @@
       "pos": "adj.",
       "enDef": "Old, traditional music like Mozart or Beethoven.",
       "zh": "古典的",
-      "sentence": "Beethoven wrote a lot of classical music."
+      "sentence": "Beethoven wrote a lot of classical music.",
+      "sentences": [
+        "Beethoven wrote a lot of classical music.",
+        "Soft classical music plays in the library while students read quietly.",
+        "My sister is learning a famous classical piece by Mozart on the piano."
+      ]
     },
     {
       "word": "band",
       "pos": "n.",
       "enDef": "A small group of people who play music together.",
       "zh": "樂團",
-      "sentence": "He plays guitar in a rock band."
+      "sentence": "He plays guitar in a rock band.",
+      "sentences": [
+        "He plays guitar in a rock band.",
+        "Our school marching band plays loud drums and shiny trumpets at sports day.",
+        "Four friends from my neighborhood started a garage band together."
+      ]
     },
     {
       "word": "talent contest",
       "pos": "n. phr.",
       "enDef": "A show where people show what they can do best to win.",
       "zh": "才藝競賽",
-      "sentence": "I will sing a song in the school talent contest."
+      "sentence": "I will sing a song in the school talent contest.",
+      "sentences": [
+        "I will sing a song in the school talent contest.",
+        "Leo practiced his card magic tricks for weeks before the talent contest.",
+        "Who won first prize at the elementary school talent contest?"
+      ]
     },
     {
       "word": "enjoy",
       "pos": "v.",
       "enDef": "To like doing something very much.",
       "zh": "享受／喜愛",
-      "sentence": "I enjoy swimming in the pool."
+      "sentence": "I enjoy swimming in the pool.",
+      "sentences": [
+        "I enjoy swimming in the pool.",
+        "I really enjoy baking banana muffins with my mom on cold Sundays.",
+        "Did you enjoy the puppet show at the art museum?"
+      ]
     },
     {
       "word": "hate",
       "pos": "v.",
       "enDef": "To dislike something very much.",
       "zh": "討厭",
-      "sentence": "I hate studying for long tests."
+      "sentence": "I hate studying for long tests.",
+      "sentences": [
+        "I hate studying for long tests.",
+        "I hate stepping in a deep puddle and getting my socks all wet.",
+        "My little brother used to hate broccoli, but now he likes it with cheese."
+      ]
     },
     {
       "word": "love",
       "pos": "v.",
       "enDef": "To like something a lot.",
       "zh": "熱愛／非常喜歡",
-      "sentence": "I love going to the movies with my friends."
+      "sentence": "I love going to the movies with my friends.",
+      "sentences": [
+        "I love going to the movies with my friends.",
+        "We love riding bikes along the river when the weather is cool.",
+        "I love hearing my grandpa's stories about when he was ten years old."
+      ]
     },
     {
       "word": "musical instrument",
       "pos": "n. phr.",
       "enDef": "Something you play to make music, like a piano or guitar.",
       "zh": "樂器",
-      "sentence": "Can you play any musical instrument?"
+      "sentence": "Can you play any musical instrument?",
+      "sentences": [
+        "Can you play any musical instrument?",
+        "Learning a musical instrument takes a little bit of practice every day.",
+        "If you could play any musical instrument, would you pick the flute or the cello?"
+      ]
     },
     {
       "word": "piano",
       "pos": "n.",
       "enDef": "A big instrument with black and white keys played with fingers.",
       "zh": "鋼琴",
-      "sentence": "She plays the piano every evening."
+      "sentence": "She plays the piano every evening.",
+      "sentences": [
+        "She plays the piano every evening.",
+        "Grandma's old wooden piano still sounds warm and clear.",
+        "I practice scales on the piano for twenty minutes after school."
+      ]
     },
     {
       "word": "saxophone",
       "pos": "n.",
       "enDef": "A shiny metal music instrument you blow into, often in jazz.",
       "zh": "薩克斯風",
-      "sentence": "My uncle owns a shiny saxophone."
+      "sentence": "My uncle owns a shiny saxophone.",
+      "sentences": [
+        "My uncle owns a shiny saxophone.",
+        "A street musician played a smooth jazz song on his golden saxophone.",
+        "You need plenty of breath to blow loud notes on a saxophone."
+      ]
     },
     {
       "word": "drums",
       "pos": "n.",
       "enDef": "Round instruments you hit with sticks to make a beat.",
       "zh": "鼓",
-      "sentence": "My cousin is good at playing the drums."
+      "sentence": "My cousin is good at playing the drums.",
+      "sentences": [
+        "My cousin is good at playing the drums.",
+        "I tapped out a lively rhythm on the big drums in the music room.",
+        "The band waited for the steady beat of the drums before starting the song."
+      ]
     },
     {
       "word": "violin",
       "pos": "n.",
       "enDef": "A wooden string instrument played with a bow under your chin.",
       "zh": "小提琴",
-      "sentence": "She plays the violin very well."
+      "sentence": "She plays the violin very well.",
+      "sentences": [
+        "She plays the violin very well.",
+        "She tucked the wooden violin under her chin and raised her bow.",
+        "The sweet sound of the violin filled the quiet concert hall."
+      ]
     },
     {
       "word": "guitar",
       "pos": "n.",
       "enDef": "A string instrument with six strings played with your fingers.",
       "zh": "吉他",
-      "sentence": "My dad has a brown guitar."
+      "sentence": "My dad has a brown guitar.",
+      "sentences": [
+        "My dad has a brown guitar.",
+        "Around the campfire, Uncle Sam played an acoustic guitar while we sang.",
+        "One string on my guitar snapped, so Dad helped me put on a new one."
+      ]
     }
   ]
 }

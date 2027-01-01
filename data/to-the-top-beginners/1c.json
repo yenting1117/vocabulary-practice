@@ -10,70 +10,120 @@
       "pos": "adj.",
       "enDef": "Liked more than all others.",
       "zh": "最喜愛的",
-      "sentence": "Blue is my favorite color."
+      "sentence": "Blue is my favorite color.",
+      "sentences": [
+        "Blue is my favorite color.",
+        "Saturday is my favorite day of the week because we eat pancakes.",
+        "What is your favorite animal to see at the aquarium?"
+      ]
     },
     {
       "word": "subject",
       "pos": "n.",
       "enDef": "Something you study at school, like Math or Art.",
       "zh": "科目",
-      "sentence": "What is your favorite school subject?"
+      "sentence": "What is your favorite school subject?",
+      "sentences": [
+        "What is your favorite school subject?",
+        "Every subject has its own notebook in my backpack.",
+        "I find Science an exciting subject because we do hands-on experiments."
+      ]
     },
     {
       "word": "Geography",
       "pos": "n.",
       "enDef": "The study of countries, maps, mountains, and rivers.",
       "zh": "地理",
-      "sentence": "We look at world maps in Geography class."
+      "sentence": "We look at world maps in Geography class.",
+      "sentences": [
+        "We look at world maps in Geography class.",
+        "In Geography today, we learned the names of the five big oceans.",
+        "Our Geography teacher showed us photos of snowy mountains and dry deserts."
+      ]
     },
     {
       "word": "Math",
       "pos": "n.",
       "enDef": "The study of numbers, shapes, and counting.",
       "zh": "數學",
-      "sentence": "I like solving number puzzles in Math."
+      "sentence": "I like solving number puzzles in Math.",
+      "sentences": [
+        "I like solving number puzzles in Math.",
+        "We used rulers to measure triangles in Math class this morning.",
+        "Practicing times tables every night helps me feel ready for Math."
+      ]
     },
     {
       "word": "History",
       "pos": "n.",
       "enDef": "The study of people and events from the past.",
       "zh": "歷史",
-      "sentence": "We read stories about old kings in History."
+      "sentence": "We read stories about old kings in History.",
+      "sentences": [
+        "We read stories about old kings in History.",
+        "Our class visited an old fort for a special History field trip.",
+        "In History, we made a timeline of famous inventions like the airplane."
+      ]
     },
     {
       "word": "Gym",
       "pos": "n.",
       "enDef": "Physical education class where you exercise and play sports.",
       "zh": "體育課",
-      "sentence": "We run and play basketball in Gym."
+      "sentence": "We run and play basketball in Gym.",
+      "sentences": [
+        "We run and play basketball in Gym.",
+        "Remember to bring your sneakers and a water bottle on Gym days.",
+        "We played a super fun game of dodgeball during Gym today."
+      ]
     },
     {
       "word": "Art",
       "pos": "n.",
       "enDef": "The school subject where you draw and paint pictures.",
       "zh": "美術",
-      "sentence": "I love drawing animals in Art class."
+      "sentence": "I love drawing animals in Art class.",
+      "sentences": [
+        "I love drawing animals in Art class.",
+        "My fingers got covered in bright green clay during Art class.",
+        "Our Art teacher hung all of our watercolor paintings in the hallway."
+      ]
     },
     {
       "word": "Music",
       "pos": "n.",
       "enDef": "The school subject where you sing and play instruments.",
       "zh": "音樂",
-      "sentence": "We sing songs together in Music class."
+      "sentence": "We sing songs together in Music class.",
+      "sentences": [
+        "We sing songs together in Music class.",
+        "We practiced playing the recorder together in Music this afternoon.",
+        "In Music class, we clapped along to the beat of a cheerful march."
+      ]
     },
     {
       "word": "Science",
       "pos": "n.",
       "enDef": "The study of nature, animals, plants, and experiments.",
       "zh": "自然／科學",
-      "sentence": "We learn about plants and animals in Science."
+      "sentence": "We learn about plants and animals in Science.",
+      "sentences": [
+        "We learn about plants and animals in Science.",
+        "We looked at tiny onion cells under a microscope in Science.",
+        "Our Science project is about how rain clouds form in the sky."
+      ]
     },
     {
       "word": "good at",
       "pos": "adj. phr.",
       "enDef": "Able to do something very well.",
       "zh": "擅長於⋯⋯",
-      "sentence": "My sister is very good at drawing."
+      "sentence": "My sister is very good at drawing.",
+      "sentences": [
+        "My sister is very good at drawing.",
+        "Are you good at jumping rope without tripping?",
+        "Ben is really good at remembering everyone's birthday."
+      ]
     }
   ]
 }

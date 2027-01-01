@@ -10,84 +10,144 @@
       "pos": "adv.",
       "enDef": "At all times; every time.",
       "zh": "總是",
-      "sentence": "I always brush my teeth before bed."
+      "sentence": "I always brush my teeth before bed.",
+      "sentences": [
+        "I always brush my teeth before bed.",
+        "My mom always reminds me to look both ways before crossing the road.",
+        "Our dog always runs to the front door as soon as he hears my keys."
+      ]
     },
     {
       "word": "usually",
       "pos": "adv.",
       "enDef": "Most of the time; normally.",
       "zh": "通常",
-      "sentence": "I usually walk to school with my sister."
+      "sentence": "I usually walk to school with my sister.",
+      "sentences": [
+        "I usually walk to school with my sister.",
+        "We usually eat steamed rice and fresh vegetables for dinner.",
+        "On rainy days, I usually take the bus instead of walking home."
+      ]
     },
     {
       "word": "often",
       "pos": "adv.",
       "enDef": "Many times; frequently.",
       "zh": "經常",
-      "sentence": "We often play soccer in the park."
+      "sentence": "We often play soccer in the park.",
+      "sentences": [
+        "We often play soccer in the park.",
+        "How often do you go to the public library to borrow new books?",
+        "My cousins and I often trade stickers when we meet on Sundays."
+      ]
     },
     {
       "word": "sometimes",
       "pos": "adv.",
       "enDef": "At certain times, but not always.",
       "zh": "有時",
-      "sentence": "Sometimes I eat noodles for lunch."
+      "sentence": "Sometimes I eat noodles for lunch.",
+      "sentences": [
+        "Sometimes I eat noodles for lunch.",
+        "Sometimes we eat breakfast on the balcony when the morning air is cool.",
+        "My cat sometimes falls asleep right on top of my open notebook."
+      ]
     },
     {
       "word": "never",
       "pos": "adv.",
       "enDef": "Not at any time; not ever.",
       "zh": "從不",
-      "sentence": "He never drinks coffee at night."
+      "sentence": "He never drinks coffee at night.",
+      "sentences": [
+        "He never drinks coffee at night.",
+        "I have never seen real snow, so I hope to build a snowman one day.",
+        "A true friend will never laugh at you when you make a small mistake."
+      ]
     },
     {
       "word": "club",
       "pos": "n.",
       "enDef": "A group of people who meet to do an activity together.",
       "zh": "社團／俱樂部",
-      "sentence": "She joins the art club after school."
+      "sentence": "She joins the art club after school.",
+      "sentences": [
+        "She joins the art club after school.",
+        "I signed up for the robotics club so I can build a mini car.",
+        "My cousin takes diving lessons at the neighborhood swimming club."
+      ]
     },
     {
       "word": "downtown",
       "pos": "adv. / n.",
       "enDef": "In or toward the main business area of a city.",
       "zh": "市中心",
-      "sentence": "My mom works in a big office downtown."
+      "sentence": "My mom works in a big office downtown.",
+      "sentences": [
+        "My mom works in a big office downtown.",
+        "Let's take the subway downtown to visit the giant three-story bookstore.",
+        "The tall buildings downtown sparkle with colorful lights at night."
+      ]
     },
     {
       "word": "breakfast",
       "pos": "n.",
       "enDef": "The first meal of the day, eaten in the morning.",
       "zh": "早餐",
-      "sentence": "I eat bread and eggs for breakfast."
+      "sentence": "I eat bread and eggs for breakfast.",
+      "sentences": [
+        "I eat bread and eggs for breakfast.",
+        "Eating a healthy breakfast gives you plenty of energy for morning classes.",
+        "On Sundays, we make blueberry pancakes and warm milk for breakfast."
+      ]
     },
     {
       "word": "horse",
       "pos": "n.",
       "enDef": "A large animal with four legs that people can ride.",
       "zh": "馬",
-      "sentence": "My cousin can ride a brown horse."
+      "sentence": "My cousin can ride a brown horse.",
+      "sentences": [
+        "My cousin can ride a brown horse.",
+        "The gentle white horse ate a crunchy carrot right out of my flat palm.",
+        "We watched a fast horse gallop happily across the green farm field."
+      ]
     },
     {
       "word": "pet store",
       "pos": "n. phr.",
       "enDef": "A shop that sells animals and pet food.",
       "zh": "寵物店",
-      "sentence": "We buy dog food at the pet store."
+      "sentence": "We buy dog food at the pet store.",
+      "sentences": [
+        "We buy dog food at the pet store.",
+        "We stopped by the pet store to watch the tiny hamsters spin on their wheel.",
+        "The kind worker at the pet store helped us pick a cozy cage for our bird."
+      ]
     },
     {
       "word": "stay up",
       "pos": "v. phr.",
       "enDef": "To stay awake and not go to bed at night.",
       "zh": "熬夜／晚睡",
-      "sentence": "Do not stay up too late on school nights."
+      "sentence": "Do not stay up too late on school nights.",
+      "sentences": [
+        "Do not stay up too late on school nights.",
+        "On New Year's Eve, my parents let me stay up to watch the countdown.",
+        "If I stay up too late reading comics, I yawn all morning in class."
+      ]
     },
     {
       "word": "get up",
       "pos": "v. phr.",
       "enDef": "To wake up and get out of bed.",
       "zh": "起床",
-      "sentence": "I get up at seven o'clock every morning."
+      "sentence": "I get up at seven o'clock every morning.",
+      "sentences": [
+        "I get up at seven o'clock every morning.",
+        "It feels so hard to get up out of a warm blanket on winter mornings.",
+        "What time do you usually get up when there is no school?"
+      ]
     }
   ]
 }

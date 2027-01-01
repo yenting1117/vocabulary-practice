@@ -10,14 +10,24 @@
       "pos": "n.",
       "enDef": "A bag you carry on your back for school things.",
       "zh": "後背包／書包",
-      "sentence": "I put my pencil in my backpack."
+      "sentence": "I put my pencil in my backpack.",
+      "sentences": [
+        "I put my pencil in my backpack.",
+        "My new backpack is bright yellow.",
+        "Ben carries his blue backpack to school every morning."
+      ]
     },
     {
       "word": "textbook",
       "pos": "n.",
       "enDef": "A book with lessons that students use in class.",
       "zh": "課本",
-      "sentence": "I write in my textbook."
+      "sentence": "I write in my textbook.",
+      "sentences": [
+        "I write in my textbook.",
+        "Please open your English textbook to page ten.",
+        "Mia reads a short story in her textbook."
+      ]
     },
     {
       "word": "crayon",
@@ -29,6 +39,14 @@
       "acceptedAnswers": [
         "crayon",
         "crayons"
+      ],
+      "sentences": [
+        {
+          "text": "I color with my crayons.",
+          "answerOverride": "crayons"
+        },
+        "Can I borrow your green crayon for this tree?",
+        "A little red crayon rolled under the table."
       ]
     },
     {
@@ -36,7 +54,12 @@
       "pos": "n.",
       "enDef": "A small rubber tool used to remove pencil marks.",
       "zh": "橡皮擦",
-      "sentence": "I have an eraser and a textbook."
+      "sentence": "I have an eraser and a textbook.",
+      "sentences": [
+        "I have an eraser and a textbook.",
+        "This pink eraser smells like sweet strawberries.",
+        "Sam uses his eraser to fix a small mistake."
+      ]
     },
     {
       "word": "marker",
@@ -48,6 +71,14 @@
       "acceptedAnswers": [
         "marker",
         "markers"
+      ],
+      "sentences": [
+        {
+          "text": "The teacher uses markers on the whiteboard.",
+          "answerOverride": "markers"
+        },
+        "Lily draws a big sun with an orange marker.",
+        "Please put the cap back on the black marker."
       ]
     },
     {
@@ -55,21 +86,36 @@
       "pos": "n.",
       "enDef": "A small tool that joins sheets of paper with metal pins.",
       "zh": "釘書機",
-      "sentence": "I staple with a stapler."
+      "sentence": "I staple with a stapler.",
+      "sentences": [
+        "I staple with a stapler.",
+        "Dad keeps a silver stapler on his desk.",
+        "Our teacher uses a stapler to keep the pages together."
+      ]
     },
     {
       "word": "notebook",
       "pos": "n.",
       "enDef": "A book of blank or lined paper for writing notes.",
       "zh": "筆記本",
-      "sentence": "We do our writing in our notebook."
+      "sentence": "We do our writing in our notebook.",
+      "sentences": [
+        "We do our writing in our notebook.",
+        "I draw cute stars on the cover of my notebook.",
+        "Emma writes new words in her little notebook."
+      ]
     },
     {
       "word": "ruler",
       "pos": "n.",
       "enDef": "A straight tool used to measure length or draw lines.",
       "zh": "尺",
-      "sentence": "I use my ruler to draw a line."
+      "sentence": "I use my ruler to draw a line.",
+      "sentences": [
+        "I use my ruler to draw a line.",
+        "My plastic ruler is thirty centimeters long.",
+        "Can you pass me the wooden ruler, please?"
+      ]
     },
     {
       "word": "do / does",
@@ -83,6 +129,20 @@
         "do / does",
         "do",
         "does"
+      ],
+      "sentences": [
+        {
+          "text": "Do you have a pencil?",
+          "answerOverride": "Do"
+        },
+        {
+          "text": "Does your sister like sweet ice cream?",
+          "answerOverride": "Does"
+        },
+        {
+          "text": "Do the boys play soccer after school?",
+          "answerOverride": "Do"
+        }
       ]
     },
     {
@@ -97,6 +157,20 @@
         "have / has",
         "have",
         "has"
+      ],
+      "sentences": [
+        {
+          "text": "She has a blue pencil.",
+          "answerOverride": "has"
+        },
+        {
+          "text": "We have a happy little puppy at home.",
+          "answerOverride": "have"
+        },
+        {
+          "text": "Leo has a shiny new bike in the yard.",
+          "answerOverride": "has"
+        }
       ]
     }
   ]

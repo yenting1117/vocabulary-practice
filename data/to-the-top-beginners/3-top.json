@@ -10,70 +10,120 @@
       "pos": "adj.",
       "enDef": "Hard to do or understand; not easy.",
       "zh": "困難的",
-      "sentence": "This math homework is very difficult."
+      "sentence": "This math homework is very difficult.",
+      "sentences": [
+        "This math homework is very difficult.",
+        "That thousand-piece jigsaw puzzle was difficult, but we finished it together!",
+        "It is difficult to skate on ice at first until you find your balance."
+      ]
     },
     {
       "word": "go rock climbing",
       "pos": "v. phr.",
       "enDef": "To climb up steep rocks or a climbing wall as a sport.",
       "zh": "去攀岩",
-      "sentence": "We go rock climbing at the sports center."
+      "sentence": "We go rock climbing at the sports center.",
+      "sentences": [
+        "We go rock climbing at the sports center.",
+        "My cousin wants to go rock climbing on the colorful indoor wall for his birthday.",
+        "Always check your safety harness carefully before you go rock climbing."
+      ]
     },
     {
       "word": "go rollerblading",
       "pos": "v. phr.",
       "enDef": "To skate using boots with a single row of small wheels.",
       "zh": "去溜直排輪",
-      "sentence": "The kids go rollerblading in the park."
+      "sentence": "The kids go rollerblading in the park.",
+      "sentences": [
+        "The kids go rollerblading in the park.",
+        "Let's go rollerblading along the smooth riverside path this afternoon!",
+        "Mia and I wear bright helmets whenever we go rollerblading in the square."
+      ]
     },
     {
       "word": "go shopping",
       "pos": "v. phr.",
       "enDef": "To visit stores to look at and buy things.",
       "zh": "去購物",
-      "sentence": "My mom and I go shopping on Sunday."
+      "sentence": "My mom and I go shopping on Sunday.",
+      "sentences": [
+        "My mom and I go shopping on Sunday.",
+        "I need to go shopping with Dad for a new pair of running shoes.",
+        "Before the new semester begins, we go shopping for notebooks and colored pens."
+      ]
     },
     {
       "word": "go skateboarding",
       "pos": "v. phr.",
       "enDef": "To ride on a board with small wheels.",
       "zh": "去玩滑板",
-      "sentence": "He likes to go skateboarding with his friends."
+      "sentence": "He likes to go skateboarding with his friends.",
+      "sentences": [
+        "He likes to go skateboarding with his friends.",
+        "The kids go skateboarding at the smooth concrete ramp behind the gym.",
+        "Don't forget your knee pads when you go skateboarding with your friends."
+      ]
     },
     {
       "word": "hobby",
       "pos": "n.",
       "enDef": "An activity you enjoy doing in your free time.",
       "zh": "嗜好",
-      "sentence": "Drawing animals is my favorite hobby."
+      "sentence": "Drawing animals is my favorite hobby.",
+      "sentences": [
+        "Drawing animals is my favorite hobby.",
+        "Collecting colorful leaves and pressing them in books is a peaceful hobby.",
+        "My grandfather's favorite hobby is growing small bonsai trees on the roof."
+      ]
     },
     {
       "word": "spare time",
       "pos": "n. phr.",
       "enDef": "Free time when you are not working or studying.",
       "zh": "空閒時間",
-      "sentence": "I read comic books in my spare time."
+      "sentence": "I read comic books in my spare time.",
+      "sentences": [
+        "I read comic books in my spare time.",
+        "In her spare time, my aunt sews cute cloth bags for her friends.",
+        "What do you like doing in your spare time after you finish your chores?"
+      ]
     },
     {
       "word": "Internet cafe",
       "pos": "n. phr.",
       "enDef": "A place where people pay to use computers and the Internet.",
       "zh": "網咖",
-      "sentence": "Some people play online games at an Internet cafe."
+      "sentence": "Some people play online games at an Internet cafe.",
+      "sentences": [
+        "Some people play online games at an Internet cafe.",
+        "My older cousin met his gaming teammates at an Internet cafe near his college.",
+        "A bright neon sign glows outside the Internet cafe on the corner."
+      ]
     },
     {
       "word": "surf the Net",
       "pos": "v. phr.",
       "enDef": "To look at different websites on the Internet.",
       "zh": "上網瀏覽",
-      "sentence": "I surf the Net to find information for school."
+      "sentence": "I surf the Net to find information for school.",
+      "sentences": [
+        "I surf the Net to find information for school.",
+        "I only surf the Net after I finish my homework and practice piano.",
+        "Grandpa learned how to surf the Net to look up easy soup recipes."
+      ]
     },
     {
       "word": "afraid of",
       "pos": "adj. phr.",
       "enDef": "Feeling scared or frightened of something.",
       "zh": "害怕⋯⋯",
-      "sentence": "My little sister is afraid of big dogs."
+      "sentence": "My little sister is afraid of big dogs.",
+      "sentences": [
+        "My little sister is afraid of big dogs.",
+        "I used to be afraid of the dark, so I kept a star nightlight beside my bed.",
+        "Why is our big fluffy dog afraid of loud summer thunder?"
+      ]
     }
   ]
 }

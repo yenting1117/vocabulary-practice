@@ -10,70 +10,120 @@
       "pos": "v.",
       "enDef": "To say words out loud using your voice.",
       "zh": "說話／發言",
-      "sentence": "Raise your hand before you speak."
+      "sentence": "Raise your hand before you speak.",
+      "sentences": [
+        "Raise your hand before you speak.",
+        "My grandmother can speak both English and Chinese.",
+        "Please speak clearly so everyone in the back can hear you."
+      ]
     },
     {
       "word": "juggle",
       "pos": "v.",
       "enDef": "To toss and catch three or more balls in the air at the same time.",
       "zh": "雜耍／拋接",
-      "sentence": "The clown can juggle."
+      "sentence": "The clown can juggle.",
+      "sentences": [
+        "The clown can juggle.",
+        "I am practicing how to juggle three soft scarves.",
+        "Watch the funny monkey juggle four bright oranges!"
+      ]
     },
     {
       "word": "skate",
       "pos": "v.",
       "enDef": "To glide smoothly on ice or wheels using special boots.",
       "zh": "溜冰／滑冰",
-      "sentence": "My brother likes to skate on ice."
+      "sentence": "My brother likes to skate on ice.",
+      "sentences": [
+        "My brother likes to skate on ice.",
+        "We went to the park to skate on our roller wheels.",
+        "Hold onto the rail while you learn how to skate."
+      ]
     },
     {
       "word": "cook",
       "pos": "v.",
       "enDef": "To heat and prepare tasty food in a kitchen.",
       "zh": "煮飯／烹飪",
-      "sentence": "My mom can cook very well."
+      "sentence": "My mom can cook very well.",
+      "sentences": [
+        "My mom can cook very well.",
+        "I like to help my dad cook pancakes on Sunday morning.",
+        "We can cook vegetable soup together for lunch."
+      ]
     },
     {
       "word": "sing",
       "pos": "v.",
       "enDef": "To make musical sounds and tunes with your voice.",
       "zh": "唱歌",
-      "sentence": "She can sing with a microphone."
+      "sentence": "She can sing with a microphone.",
+      "sentences": [
+        "She can sing with a microphone.",
+        "The happy birds sing outside my window every morning.",
+        "Let's sing the birthday song before she blows out the candles!"
+      ]
     },
     {
       "word": "bike",
       "pos": "n.",
       "enDef": "A two-wheeled vehicle you pedal with your feet; a bicycle.",
       "zh": "腳踏車",
-      "sentence": "I can ride my bike at the park."
+      "sentence": "I can ride my bike at the park.",
+      "sentences": [
+        "I can ride my bike at the park.",
+        "My new blue bike has a shiny silver bell.",
+        "Dad helped me pump air into my flat bike tire."
+      ]
     },
     {
       "word": "sew",
       "pos": "v.",
       "enDef": "To join pieces of cloth together using a needle and thread.",
       "zh": "縫紉／縫補",
-      "sentence": "You sew with a needle."
+      "sentence": "You sew with a needle.",
+      "sentences": [
+        "You sew with a needle.",
+        "Grandma showed me how to sew a button onto my jacket.",
+        "We can sew a tiny felt star onto this pillow."
+      ]
     },
     {
       "word": "picture",
       "pos": "n.",
       "enDef": "A photo, drawing, or painting of someone or something.",
       "zh": "照片／圖畫",
-      "sentence": "This is a picture of my family."
+      "sentence": "This is a picture of my family.",
+      "sentences": [
+        "This is a picture of my family.",
+        "I painted a bright picture of a castle and a dragon.",
+        "Let's take a fun picture in front of the big waterfall!"
+      ]
     },
     {
       "word": "ski",
       "pos": "v.",
       "enDef": "To glide down snowy hills on two long flat boards.",
       "zh": "滑雪",
-      "sentence": "You can ski if there is enough snow."
+      "sentence": "You can ski if there is enough snow.",
+      "sentences": [
+        "You can ski if there is enough snow.",
+        "Bundle up in a warm coat before you ski down the hill.",
+        "My cousin learned how to ski during winter break."
+      ]
     },
     {
       "word": "surf",
       "pos": "v.",
       "enDef": "To stand on a board and ride ocean waves.",
       "zh": "衝浪",
-      "sentence": "You can surf on a surfboard."
+      "sentence": "You can surf on a surfboard.",
+      "sentences": [
+        "You can surf on a surfboard.",
+        "My uncle likes to surf on the big ocean waves.",
+        "It takes good balance to stand up and surf."
+      ]
     }
   ]
 }

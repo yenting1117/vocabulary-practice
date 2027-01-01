@@ -10,70 +10,120 @@
       "pos": "n.",
       "enDef": "A female parent; mom.",
       "zh": "媽媽／母親",
-      "sentence": "My mother is very kind."
+      "sentence": "My mother is very kind.",
+      "sentences": [
+        "My mother is very kind.",
+        "My mother bakes warm banana bread on Sunday mornings.",
+        "The mother bird brings little bugs to her hungry babies."
+      ]
     },
     {
       "word": "father",
       "pos": "n.",
       "enDef": "A male parent; dad.",
       "zh": "爸爸／父親",
-      "sentence": "My father is very strong."
+      "sentence": "My father is very strong.",
+      "sentences": [
+        "My father is very strong.",
+        "My father teaches me how to swim at the pool.",
+        "Ben rides bikes with his father on sunny afternoons."
+      ]
     },
     {
       "word": "sister",
       "pos": "n.",
       "enDef": "A girl who has the same parents as you.",
       "zh": "姊姊／妹妹",
-      "sentence": "I have a sister."
+      "sentence": "I have a sister.",
+      "sentences": [
+        "I have a sister.",
+        "My little sister loves singing silly songs in the bath.",
+        "Lucy shares her red umbrella with her older sister."
+      ]
     },
     {
       "word": "brother",
       "pos": "n.",
       "enDef": "A boy who has the same parents as you.",
       "zh": "哥哥／弟弟",
-      "sentence": "I don't have a brother."
+      "sentence": "I don't have a brother.",
+      "sentences": [
+        "I don't have a brother.",
+        "My big brother helps me reach the cookies on the shelf.",
+        "Leo plays catch with his brother in the backyard."
+      ]
     },
     {
       "word": "parents",
       "pos": "n.",
       "enDef": "Your mother and father together.",
       "zh": "父母",
-      "sentence": "I live with my parents."
+      "sentence": "I live with my parents.",
+      "sentences": [
+        "I live with my parents.",
+        "My parents cheer loudly at every school soccer game.",
+        "We thanked our parents for the fun trip to the beach."
+      ]
     },
     {
       "word": "children",
       "pos": "n.",
       "enDef": "Young boys and girls; more than one child.",
       "zh": "孩子們／小朋友",
-      "sentence": "There are many children at the park."
+      "sentence": "There are many children at the park.",
+      "sentences": [
+        "There are many children at the park.",
+        "Happy children laugh and slide down the yellow slide.",
+        "The storytime lady reads to the children at the library."
+      ]
     },
     {
       "word": "family",
       "pos": "n.",
       "enDef": "Your parents, brothers, sisters, and relatives together.",
       "zh": "家人／家庭",
-      "sentence": "There are many people in my family."
+      "sentence": "There are many people in my family.",
+      "sentences": [
+        "There are many people in my family.",
+        "Our whole family eats warm soup together on rainy nights.",
+        "We took a silly family photo under the big tree."
+      ]
     },
     {
       "word": "friend",
       "pos": "n.",
       "enDef": "Someone you like and enjoy playing with.",
       "zh": "朋友",
-      "sentence": "I like to play with my friend."
+      "sentence": "I like to play with my friend.",
+      "sentences": [
+        "I like to play with my friend.",
+        "A good friend always shares and listens kindly.",
+        "My best friend sits right next to me at lunch."
+      ]
     },
     {
       "word": "isn't",
       "pos": "v.",
       "enDef": "Short form of 'is not'.",
       "zh": "不是（is not 縮寫）",
-      "sentence": "It isn't a pencil. It's a pen."
+      "sentence": "It isn't a pencil. It's a pen.",
+      "sentences": [
+        "It isn't a pencil. It's a pen.",
+        "Today isn't rainy, so we can play outside!",
+        "That little puppy isn't scary at all. He is very friendly!"
+      ]
     },
     {
       "word": "aren't",
       "pos": "v.",
       "enDef": "Short form of 'are not'.",
       "zh": "不是（are not 縮寫）",
-      "sentence": "We aren't playing, we are doing our homework."
+      "sentence": "We aren't playing, we are doing our homework.",
+      "sentences": [
+        "We aren't playing, we are doing our homework.",
+        "My socks aren't under the bed. They are in the basket.",
+        "The green bananas aren't sweet enough to eat yet."
+      ]
     }
   ]
 }

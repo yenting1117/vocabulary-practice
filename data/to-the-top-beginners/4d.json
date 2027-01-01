@@ -10,70 +10,120 @@
       "pos": "n. phr.",
       "enDef": "A building or room where people go to look at paintings and art.",
       "zh": "美術館；畫廊",
-      "sentence": "We see many colorful paintings in the art gallery."
+      "sentence": "We see many colorful paintings in the art gallery.",
+      "sentences": [
+        "We see many colorful paintings in the art gallery.",
+        "Please do not touch the sculptures when you walk through the art gallery.",
+        "Our class drew sketches of our favorite landscapes at the city art gallery."
+      ]
     },
     {
       "word": "bridge",
       "pos": "n.",
       "enDef": "Something built over a river or road so people and cars can cross.",
       "zh": "橋樑",
-      "sentence": "Cars drive across the long bridge over the river."
+      "sentence": "Cars drive across the long bridge over the river.",
+      "sentences": [
+        "Cars drive across the long bridge over the river.",
+        "We stopped halfway across the wooden bridge to watch the ducks below.",
+        "At night, bright colorful lights shine along the tall steel bridge."
+      ]
     },
     {
       "word": "castle",
       "pos": "n.",
       "enDef": "A large, strong old building where kings and queens lived.",
       "zh": "城堡",
-      "sentence": "The king and queen live in a huge stone castle."
+      "sentence": "The king and queen live in a huge stone castle.",
+      "sentences": [
+        "The king and queen live in a huge stone castle.",
+        "In the fairy tale, a sleepy dragon guards a hidden castle on the mountain.",
+        "We built a giant sand castle with four tall walls on the beach."
+      ]
     },
     {
       "word": "museum",
       "pos": "n.",
       "enDef": "A building where old, famous, or interesting things are kept for people to see.",
       "zh": "博物館",
-      "sentence": "We look at dinosaur bones in the science museum."
+      "sentence": "We look at dinosaur bones in the science museum.",
+      "sentences": [
+        "We look at dinosaur bones in the science museum.",
+        "Our school bus parked right outside the history museum for our field trip.",
+        "You can see old trains and wooden ships inside the transport museum."
+      ]
     },
     {
       "word": "palace",
       "pos": "n.",
       "enDef": "A very large, beautiful house where a king, queen, or president lives.",
       "zh": "宮殿",
-      "sentence": "The royal palace has a big, pretty garden."
+      "sentence": "The royal palace has a big, pretty garden.",
+      "sentences": [
+        "The royal palace has a big, pretty garden.",
+        "Tourists take lots of photos in front of the golden gates of the palace.",
+        "Hundreds of years ago, emperors and their families lived inside that grand palace."
+      ]
     },
     {
       "word": "popular",
       "pos": "adj.",
       "enDef": "Liked or enjoyed by many people.",
       "zh": "受歡迎的",
-      "sentence": "Ice cream is a very popular treat in summer."
+      "sentence": "Ice cream is a very popular treat in summer.",
+      "sentences": [
+        "Ice cream is a very popular treat in summer.",
+        "Badminton is a really popular sport among students at my school.",
+        "That funny comic series is so popular that every copy is checked out."
+      ]
     },
     {
       "word": "tower",
       "pos": "n.",
       "enDef": "A very tall, narrow building or part of a building.",
       "zh": "塔；高塔",
-      "sentence": "Taipei 101 is a very tall tower in Taiwan."
+      "sentence": "Taipei 101 is a very tall tower in Taiwan.",
+      "sentences": [
+        "Taipei 101 is a very tall tower in Taiwan.",
+        "From the top of the clock tower, you can see the whole city below.",
+        "My little sister stacked wooden blocks into a wobbly tower."
+      ]
     },
     {
       "word": "square",
       "pos": "n.",
       "enDef": "An open, flat area in a city or town, often with buildings around it.",
       "zh": "廣場",
-      "sentence": "Many people meet in the town square on Sundays."
+      "sentence": "Many people meet in the town square on Sundays.",
+      "sentences": [
+        "Many people meet in the town square on Sundays.",
+        "Street musicians played guitars in the sunny city square.",
+        "During winter holidays, a giant sparkling tree stands in the main square."
+      ]
     },
     {
       "word": "stadium",
       "pos": "n.",
       "enDef": "A very large sports ground with rows of seats all around it.",
       "zh": "體育場；運動場",
-      "sentence": "Thousands of fans watch the soccer game in the stadium."
+      "sentence": "Thousands of fans watch the soccer game in the stadium.",
+      "sentences": [
+        "Thousands of fans watch the soccer game in the stadium.",
+        "We cheered loudly from the upper seats of the baseball stadium.",
+        "The big music concert will take place in the national stadium this Friday."
+      ]
     },
     {
       "word": "statue",
       "pos": "n.",
       "enDef": "A figure of a person or animal made from stone, metal, or wood.",
       "zh": "雕像",
-      "sentence": "There is a big stone statue in the middle of the park."
+      "sentence": "There is a big stone statue in the middle of the park.",
+      "sentences": [
+        "There is a big stone statue in the middle of the park.",
+        "A brave bronze lion statue stands on each side of the museum entrance.",
+        "We learned about the famous Statue of Liberty in our English class."
+      ]
     }
   ]
 }

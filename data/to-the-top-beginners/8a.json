@@ -10,70 +10,120 @@
       "pos": "n.",
       "enDef": "A continent with countries like England, France, Spain, and Germany.",
       "zh": "歐洲",
-      "sentence": "France, Italy, and Spain are countries in Europe."
+      "sentence": "France, Italy, and Spain are countries in Europe.",
+      "sentences": [
+        "France, Italy, and Spain are countries in Europe.",
+        "Many old castles and famous museums stand across Europe.",
+        "You can travel between different countries in Europe by fast train."
+      ]
     },
     {
       "word": "pack",
       "pos": "v.",
       "enDef": "To put clothes and things into a suitcase or bag for a trip.",
       "zh": "打包／收拾行李",
-      "sentence": "Help me pack my clothes into the suitcase tonight."
+      "sentence": "Help me pack my clothes into the suitcase tonight.",
+      "sentences": [
+        "Help me pack my clothes into the suitcase tonight.",
+        "Every morning, I pack an apple and a cheese sandwich in my lunchbox.",
+        "Don't pack too many heavy toys, or your travel bag will be hard to lift!"
+      ]
     },
     {
       "word": "go on a trip",
       "pos": "v. phr.",
       "enDef": "To travel to another place for fun or learning.",
       "zh": "去旅行",
-      "sentence": "My family will go on a trip to Europe next month."
+      "sentence": "My family will go on a trip to Europe next month.",
+      "sentences": [
+        "My family will go on a trip to Europe next month.",
+        "Before we go on a trip, we ask our neighbor to feed our goldfish.",
+        "Where would you like to go on a trip if you had a magic airplane?"
+      ]
     },
     {
       "word": "arrive",
       "pos": "v.",
       "enDef": "To reach a city, airport, or destination.",
       "zh": "抵達",
-      "sentence": "What time does our airplane arrive in Paris?"
+      "sentence": "What time does our airplane arrive in Paris?",
+      "sentences": [
+        "What time does our airplane arrive in Paris?",
+        "Wait at the airport gate until Grandma and Grandpa arrive.",
+        "We left early so we could arrive at the museum before the big crowds."
+      ]
     },
     {
       "word": "stop",
       "pos": "v. / n.",
       "enDef": "To visit a place briefly during a journey, or a bus/train station.",
       "zh": "停留／站牌",
-      "sentence": "Our tour bus will stop in Madrid for two days."
+      "sentence": "Our tour bus will stop in Madrid for two days.",
+      "sentences": [
+        "Our tour bus will stop in Madrid for two days.",
+        "Wait for me at the bus stop right across from the bakery.",
+        "Let's stop at the souvenir shop to buy a few postcards."
+      ]
     },
     {
       "word": "tomorrow",
       "pos": "adv. / n.",
       "enDef": "The day after today.",
       "zh": "明天",
-      "sentence": "Today is Friday, so tomorrow will be Saturday."
+      "sentence": "Today is Friday, so tomorrow will be Saturday.",
+      "sentences": [
+        "Today is Friday, so tomorrow will be Saturday.",
+        "We have a spelling test tomorrow, so let's review the words together.",
+        "The weather report says it will be sunny and warm tomorrow afternoon."
+      ]
     },
     {
       "word": "Madrid",
       "pos": "n.",
       "enDef": "The capital city of Spain.",
       "zh": "馬德里（西班牙首都）",
-      "sentence": "Madrid is the big capital city of Spain."
+      "sentence": "Madrid is the big capital city of Spain.",
+      "sentences": [
+        "Madrid is the big capital city of Spain.",
+        "People in Madrid love watching exciting soccer matches at the stadium.",
+        "We walked through a sunny green park and ate sweet churros in Madrid."
+      ]
     },
     {
       "word": "London",
       "pos": "n.",
       "enDef": "The capital city of England and the United Kingdom.",
       "zh": "倫敦（英國首都）",
-      "sentence": "Big Ben is a famous clock tower in London."
+      "sentence": "Big Ben is a famous clock tower in London.",
+      "sentences": [
+        "Big Ben is a famous clock tower in London.",
+        "Tall red buses with two floors drive through the busy streets of London.",
+        "We took a boat ride down the river and saw famous bridges in London."
+      ]
     },
     {
       "word": "Paris",
       "pos": "n.",
       "enDef": "The capital city of France, famous for the Eiffel Tower.",
       "zh": "巴黎（法國首都）",
-      "sentence": "We want to see the Eiffel Tower in Paris."
+      "sentence": "We want to see the Eiffel Tower in Paris.",
+      "sentences": [
+        "We want to see the Eiffel Tower in Paris.",
+        "Small cafes in Paris sell warm croissants and hot chocolate every morning.",
+        "Artists love to paint pictures beside the bridges of Paris."
+      ]
     },
     {
       "word": "Berlin",
       "pos": "n.",
       "enDef": "The capital city of Germany.",
       "zh": "柏林（德國首都）",
-      "sentence": "Berlin is a famous city in Germany."
+      "sentence": "Berlin is a famous city in Germany.",
+      "sentences": [
+        "Berlin is a famous city in Germany.",
+        "My pen pal lives in Berlin and tells me about the big zoo there.",
+        "We rode bikes along a wide tree-lined street in Berlin."
+      ]
     }
   ]
 }

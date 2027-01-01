@@ -10,84 +10,144 @@
       "pos": "n.",
       "enDef": "A game or physical activity with rules, like soccer or tennis.",
       "zh": "運動",
-      "sentence": "Basketball is my favorite sport."
+      "sentence": "Basketball is my favorite sport.",
+      "sentences": [
+        "Basketball is my favorite sport.",
+        "Trying a new sport is a great way to stay strong and make friends.",
+        "Badminton is a fast sport that you can play indoors or outdoors."
+      ]
     },
     {
       "word": "address",
       "pos": "n.",
       "enDef": "The number and street name where someone lives.",
       "zh": "地址",
-      "sentence": "Write your name and address on the envelope."
+      "sentence": "Write your name and address on the envelope.",
+      "sentences": [
+        "Write your name and address on the envelope.",
+        "The delivery driver checked the address on the box before knocking.",
+        "Every kid should memorize their home address and phone number."
+      ]
     },
     {
       "word": "fan",
       "pos": "n.",
       "enDef": "Someone who likes a sport, team, or singer very much.",
       "zh": "迷／粉絲",
-      "sentence": "My dad is a big fan of baseball."
+      "sentence": "My dad is a big fan of baseball.",
+      "sentences": [
+        "My dad is a big fan of baseball.",
+        "My older sister is a huge fan of that pop singer and knows all her songs.",
+        "Are you a fan of soccer, or do you like watching tennis better?"
+      ]
     },
     {
       "word": "letter",
       "pos": "n.",
       "enDef": "A written message sent to someone in an envelope.",
       "zh": "信件",
-      "sentence": "I wrote a letter to my pen pal."
+      "sentence": "I wrote a letter to my pen pal.",
+      "sentences": [
+        "I wrote a letter to my pen pal.",
+        "Grandma smiled brightly when she opened my thank-you letter.",
+        "I stuck a pretty stamp on the letter and dropped it in the red mailbox."
+      ]
     },
     {
       "word": "volleyball",
       "pos": "n.",
       "enDef": "A sport where two teams hit a ball over a high net with their hands.",
       "zh": "排球",
-      "sentence": "The girls are playing volleyball in the gym."
+      "sentence": "The girls are playing volleyball in the gym.",
+      "sentences": [
+        "The girls are playing volleyball in the gym.",
+        "We set up a net on the sandy beach to play volleyball.",
+        "Hit the volleyball gently with both hands so it goes over the net."
+      ]
     },
     {
       "word": "baseball",
       "pos": "n.",
       "enDef": "A sport where players hit a small ball with a bat and run around bases.",
       "zh": "棒球",
-      "sentence": "He hits the ball hard in baseball."
+      "sentence": "He hits the ball hard in baseball.",
+      "sentences": [
+        "He hits the ball hard in baseball.",
+        "I put on my leather glove to catch the baseball in the backyard.",
+        "Our whole family wore matching caps to the baseball stadium."
+      ]
     },
     {
       "word": "basketball",
       "pos": "n.",
       "enDef": "A sport where players throw a large ball through a high hoop.",
       "zh": "籃球",
-      "sentence": "Tall players are often good at basketball."
+      "sentence": "Tall players are often good at basketball.",
+      "sentences": [
+        "Tall players are often good at basketball.",
+        "He bounced the basketball twice and took a clean shot at the hoop.",
+        "We shoot basketball hoops on the outdoor court after school."
+      ]
     },
     {
       "word": "gymnastics",
       "pos": "n.",
       "enDef": "A sport with jumping, balancing, and turning on mats or bars.",
       "zh": "體操",
-      "sentence": "She can do a handstand in gymnastics."
+      "sentence": "She can do a handstand in gymnastics.",
+      "sentences": [
+        "She can do a handstand in gymnastics.",
+        "You need good balance to walk across the narrow beam in gymnastics.",
+        "My little sister practices somersaults on the soft mat in gymnastics class."
+      ]
     },
     {
       "word": "soccer",
       "pos": "n.",
       "enDef": "A sport where two teams kick a ball to score goals.",
       "zh": "足球",
-      "sentence": "We kick the ball on the soccer field."
+      "sentence": "We kick the ball on the soccer field.",
+      "sentences": [
+        "We kick the ball on the soccer field.",
+        "Our goalkeeper made an awesome save during the soccer match.",
+        "Remember to wear your shin guards before soccer practice starts."
+      ]
     },
     {
       "word": "swimming",
       "pos": "n.",
       "enDef": "The sport of moving through water using your arms and legs.",
       "zh": "游泳",
-      "sentence": "I go swimming in the pool every summer."
+      "sentence": "I go swimming in the pool every summer.",
+      "sentences": [
+        "I go swimming in the pool every summer.",
+        "Don't forget your goggles and cap for swimming lessons today.",
+        "Swimming is my favorite way to cool off on a hot August day."
+      ]
     },
     {
       "word": "tennis",
       "pos": "n.",
       "enDef": "A sport where players hit a ball over a net using rackets.",
       "zh": "網球",
-      "sentence": "You need a racket and a yellow ball to play tennis."
+      "sentence": "You need a racket and a yellow ball to play tennis.",
+      "sentences": [
+        "You need a racket and a yellow ball to play tennis.",
+        "The tennis match lasted two hours under the sunny sky.",
+        "My dad taught me how to serve the ball on the tennis court."
+      ]
     },
     {
       "word": "track and field",
       "pos": "n.",
       "enDef": "Sports that include running races, jumping, and throwing.",
       "zh": "田徑運動",
-      "sentence": "Our school has a track and field day every year."
+      "sentence": "Our school has a track and field day every year.",
+      "sentences": [
+        "Our school has a track and field day every year.",
+        "My cousin joined the track and field team to practice the long jump.",
+        "Everyone cheered loudly during the relay race at the track and field meet."
+      ]
     }
   ]
 }

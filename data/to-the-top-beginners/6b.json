@@ -10,70 +10,120 @@
       "pos": "n.",
       "enDef": "A short coat worn over other clothes to keep warm.",
       "zh": "夾克／外套",
-      "sentence": "Put on your warm jacket before going outside."
+      "sentence": "Put on your warm jacket before going outside.",
+      "sentences": [
+        "Put on your warm jacket before going outside.",
+        "Zip up your waterproof jacket because it is starting to drizzle.",
+        "I left my green denim jacket hanging on the back of my classroom chair."
+      ]
     },
     {
       "word": "skirt",
       "pos": "n.",
       "enDef": "A piece of clothing worn by girls or women that hangs from the waist.",
       "zh": "裙子",
-      "sentence": "She is wearing a pretty blue skirt today."
+      "sentence": "She is wearing a pretty blue skirt today.",
+      "sentences": [
+        "She is wearing a pretty blue skirt today.",
+        "Her bright yellow skirt spun in a wide circle when she danced.",
+        "My sister paired a plaid skirt with white sneakers for picture day."
+      ]
     },
     {
       "word": "dress",
       "pos": "n.",
       "enDef": "A one-piece piece of clothing that covers the body and legs.",
       "zh": "洋裝／連身裙",
-      "sentence": "The princess wore a beautiful pink dress."
+      "sentence": "The princess wore a beautiful pink dress.",
+      "sentences": [
+        "The princess wore a beautiful pink dress.",
+        "Mia chose a light cotton dress with small daisies for the summer wedding.",
+        "That sparkly silver dress looked amazing under the theater spotlights."
+      ]
     },
     {
       "word": "jeans",
       "pos": "n.",
       "enDef": "Strong pants usually made of blue denim cloth.",
       "zh": "牛仔褲",
-      "sentence": "I like wearing comfortable blue jeans on weekends."
+      "sentence": "I like wearing comfortable blue jeans on weekends.",
+      "sentences": [
+        "I like wearing comfortable blue jeans on weekends.",
+        "Grass stains covered the knees of my jeans after our park treasure hunt.",
+        "Roll up the bottoms of your jeans before walking along the wet sand."
+      ]
     },
     {
       "word": "sweater",
       "pos": "n.",
       "enDef": "A warm knitted top with long sleeves worn in cold weather.",
       "zh": "毛衣",
-      "sentence": "I wear a thick wool sweater in winter."
+      "sentence": "I wear a thick wool sweater in winter.",
+      "sentences": [
+        "I wear a thick wool sweater in winter.",
+        "Grandma knitted a soft red sweater with white snowflakes for me.",
+        "If you feel chilly in the movie theater, pull your sweater out of your bag."
+      ]
     },
     {
       "word": "boots",
       "pos": "n.",
       "enDef": "Strong shoes that cover your feet and ankles or lower legs.",
       "zh": "靴子",
-      "sentence": "Wear your rain boots when you jump in puddles."
+      "sentence": "Wear your rain boots when you jump in puddles.",
+      "sentences": [
+        "Wear your rain boots when you jump in puddles.",
+        "Hiking in sturdy leather boots protects your ankles on rocky trails.",
+        "Knock the snow off your winter boots before stepping inside the hallway."
+      ]
     },
     {
       "word": "incredible",
       "pos": "adj.",
       "enDef": "Amazing, wonderful, and hard to believe.",
       "zh": "令人驚嘆的／極好的",
-      "sentence": "The magician did an incredible magic trick!"
+      "sentence": "The magician did an incredible magic trick!",
+      "sentences": [
+        "The magician did an incredible magic trick!",
+        "Watching green sea turtles swim right beside our boat was an incredible experience.",
+        "Our class built an incredible cardboard city in just two hours."
+      ]
     },
     {
       "word": "torn",
       "pos": "adj.",
       "enDef": "Ripped or having holes in paper or cloth.",
       "zh": "撕破的／破洞的",
-      "sentence": "He wore old, torn jeans for his pirate costume."
+      "sentence": "He wore old, torn jeans for his pirate costume.",
+      "sentences": [
+        "He wore old, torn jeans for his pirate costume.",
+        "I used clear tape to fix a torn page in my favorite comic book.",
+        "My old backpack has a torn pocket, so coins keep slipping out."
+      ]
     },
     {
       "word": "costume",
       "pos": "n.",
       "enDef": "Special clothes worn to look like someone or something else.",
       "zh": "戲服／裝扮服裝",
-      "sentence": "My little brother wore a superhero costume."
+      "sentence": "My little brother wore a superhero costume.",
+      "sentences": [
+        "My little brother wore a superhero costume.",
+        "We painted a giant cardboard box to build a silver robot costume.",
+        "Every actor in the school play tried on their animal costume before rehearsal."
+      ]
     },
     {
       "word": "Halloween",
       "pos": "n.",
       "enDef": "A fun holiday on October 31st when kids wear costumes.",
       "zh": "萬聖節",
-      "sentence": "Children say 'Trick or treat!' on Halloween."
+      "sentence": "Children say 'Trick or treat!' on Halloween.",
+      "sentences": [
+        "Children say 'Trick or treat!' on Halloween.",
+        "Our neighbor hangs glowing paper bats on the porch every Halloween.",
+        "We carved three funny pumpkins and roasted the seeds before Halloween."
+      ]
     }
   ]
 }

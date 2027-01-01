@@ -15,6 +15,14 @@
       "acceptedAnswers": [
         "video game",
         "video games"
+      ],
+      "sentences": [
+        {
+          "text": "I like to play video games with my family.",
+          "answerOverride": "video games"
+        },
+        "Max got a fun racing video game from his cousin.",
+        "Let's play one round of this video game together."
       ]
     },
     {
@@ -22,14 +30,24 @@
       "pos": "n.",
       "enDef": "A game where you fit many small pieces together to make a picture.",
       "zh": "拼圖",
-      "sentence": "I can do a four piece puzzle."
+      "sentence": "I can do a four piece puzzle.",
+      "sentences": [
+        "I can do a four piece puzzle.",
+        "We found the last missing piece of the dinosaur puzzle!",
+        "Grandpa and I like doing a big animal puzzle on rainy days."
+      ]
     },
     {
       "word": "blocks",
       "pos": "n.",
       "enDef": "Small wooden or plastic shapes used to build towers and bridges.",
       "zh": "積木",
-      "sentence": "I build a bridge with blocks."
+      "sentence": "I build a bridge with blocks.",
+      "sentences": [
+        "I build a bridge with blocks.",
+        "My little brother stacked ten colorful blocks into a tall tower.",
+        "Please put the wooden blocks back in the toy box."
+      ]
     },
     {
       "word": "is / are",
@@ -43,6 +61,20 @@
         "is / are",
         "is",
         "are"
+      ],
+      "sentences": [
+        {
+          "text": "It is a red airplane.",
+          "answerOverride": "is"
+        },
+        {
+          "text": "The warm soup is ready on the table.",
+          "answerOverride": "is"
+        },
+        {
+          "text": "My new shoes are very soft and light.",
+          "answerOverride": "are"
+        }
       ]
     },
     {
@@ -50,7 +82,12 @@
       "pos": "n. / v. phr.",
       "enDef": "A long cord you swing and hop over for fun or exercise.",
       "zh": "跳繩",
-      "sentence": "I can jump rope."
+      "sentence": "I can jump rope.",
+      "sentences": [
+        "I can jump rope.",
+        "Two friends swing the long jump rope while I hop inside.",
+        "Chloe takes her pink jump rope to the playground."
+      ]
     },
     {
       "word": "doll",
@@ -62,6 +99,14 @@
       "acceptedAnswers": [
         "doll",
         "dolls"
+      ],
+      "sentences": [
+        {
+          "text": "She has many dolls.",
+          "answerOverride": "dolls"
+        },
+        "Sofia made a tiny paper hat for her favorite doll.",
+        "The smiling doll sits neatly on the bed."
       ]
     },
     {
@@ -69,14 +114,24 @@
       "pos": "n.",
       "enDef": "The special day each year when you celebrate being born.",
       "zh": "生日",
-      "sentence": "I got a toy on my birthday."
+      "sentence": "I got a toy on my birthday.",
+      "sentences": [
+        "I got a toy on my birthday.",
+        "We sang a happy song and ate cake on Mia's birthday.",
+        "How old will you be on your next birthday?"
+      ]
     },
     {
       "word": "presents",
       "pos": "n.",
       "enDef": "Wrapped gifts you give or get on special days.",
       "zh": "禮物",
-      "sentence": "I got many presents on Christmas."
+      "sentence": "I got many presents on Christmas.",
+      "sentences": [
+        "I got many presents on Christmas.",
+        "Bright ribbons are tied around all the birthday presents.",
+        "Kids love opening colorful presents in the morning."
+      ]
     },
     {
       "word": "airplane",
@@ -88,6 +143,14 @@
       "acceptedAnswers": [
         "airplane",
         "Airplanes"
+      ],
+      "sentences": [
+        {
+          "text": "Airplanes fly in the sky.",
+          "answerOverride": "Airplanes"
+        },
+        "Look up! A white airplane is flying above the clouds.",
+        "Sam folded a sheet of paper into a fast airplane."
       ]
     },
     {
@@ -95,7 +158,12 @@
       "pos": "n.",
       "enDef": "Small stiff paper pieces with pictures or numbers used to play games.",
       "zh": "紙牌／撲克牌",
-      "sentence": "He likes to play cards."
+      "sentence": "He likes to play cards.",
+      "sentences": [
+        "He likes to play cards.",
+        "Grandma taught us a fun game with number cards.",
+        "We sit on the rug and play cards after dinner."
+      ]
     }
   ]
 }

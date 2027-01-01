@@ -10,70 +10,120 @@
       "pos": "adj. phr.",
       "enDef": "Liking someone or something very, very much.",
       "zh": "對⋯⋯著迷／非常喜歡",
-      "sentence": "My brother is crazy about basketball."
+      "sentence": "My brother is crazy about basketball.",
+      "sentences": [
+        "My brother is crazy about basketball.",
+        "All of my classmates are crazy about that new puzzle card game.",
+        "Our playful puppy is crazy about chasing yellow tennis balls."
+      ]
     },
     {
       "word": "pet",
       "pos": "n.",
       "enDef": "An animal you keep at home and care for, like a dog or cat.",
       "zh": "寵物",
-      "sentence": "Do you have a pet at home?"
+      "sentence": "Do you have a pet at home?",
+      "sentences": [
+        "Do you have a pet at home?",
+        "Taking care of a pet means feeding it and giving it fresh water every day.",
+        "My cousin's pet turtle loves climbing onto its flat rock under the lamp."
+      ]
     },
     {
       "word": "computer",
       "pos": "n.",
       "enDef": "An electronic machine used for studying, working, and playing games.",
       "zh": "電腦",
-      "sentence": "I use my computer to do school projects."
+      "sentence": "I use my computer to do school projects.",
+      "sentences": [
+        "I use my computer to do school projects.",
+        "Remember to save your writing before you turn off the computer.",
+        "Our class goes to the computer lab every Tuesday to practice typing."
+      ]
     },
     {
       "word": "skateboard",
       "pos": "n.",
       "enDef": "A short board with four small wheels that you stand on and ride.",
       "zh": "滑板",
-      "sentence": "He rides his skateboard in the park."
+      "sentence": "He rides his skateboard in the park.",
+      "sentences": [
+        "He rides his skateboard in the park.",
+        "I decorated the bottom of my skateboard with cool lightning stickers.",
+        "Keep both feet steady on the skateboard as you roll down the gentle path."
+      ]
     },
     {
       "word": "skateboarder",
       "pos": "n.",
       "enDef": "A person who rides a skateboard.",
       "zh": "玩滑板的人",
-      "sentence": "My cousin is a cool skateboarder."
+      "sentence": "My cousin is a cool skateboarder.",
+      "sentences": [
+        "My cousin is a cool skateboarder.",
+        "We clapped when the skateboarder jumped smoothly over the wooden box.",
+        "Every smart skateboarder wears a helmet and wrist guards at the skate park."
+      ]
     },
     {
       "word": "appearance",
       "pos": "n.",
       "enDef": "The way a person or thing looks on the outside.",
       "zh": "外表／外貌",
-      "sentence": "We describe a person's appearance, like tall or slim."
+      "sentence": "We describe a person's appearance, like tall or slim.",
+      "sentences": [
+        "We describe a person's appearance, like tall or slim.",
+        "A chameleon can change its appearance to match the green leaves around it.",
+        "You should never judge a new classmate only by their appearance."
+      ]
     },
     {
       "word": "of course",
       "pos": "phr.",
       "enDef": "Yes, certainly; without any doubt.",
       "zh": "當然",
-      "sentence": "Can you help me? Yes, of course!"
+      "sentence": "Can you help me? Yes, of course!",
+      "sentences": [
+        "Can you help me? Yes, of course!",
+        "Of course you can borrow my colored pencils for your poster!",
+        "Did you save a slice of pizza for me? Yes, of course I did!"
+      ]
     },
     {
       "word": "cell phone",
       "pos": "n.",
       "enDef": "A small phone that you can carry with you anywhere.",
       "zh": "手機",
-      "sentence": "Mom calls me on her cell phone after school."
+      "sentence": "Mom calls me on her cell phone after school.",
+      "sentences": [
+        "Mom calls me on her cell phone after school.",
+        "Please switch your cell phone to silent mode before the movie starts.",
+        "Dad snapped a funny picture of our sleeping cat with his cell phone."
+      ]
     },
     {
       "word": "friend",
       "pos": "n.",
       "enDef": "Someone you know well, like, and trust.",
       "zh": "朋友",
-      "sentence": "A good friend always helps you."
+      "sentence": "A good friend always helps you.",
+      "sentences": [
+        "A good friend always helps you.",
+        "My friend from summer camp sent me a birthday postcard in the mail.",
+        "It feels nice to walk home with a friend when it is raining."
+      ]
     },
     {
       "word": "crazy",
       "pos": "adj.",
       "enDef": "Very silly, wild, or super excited about something.",
       "zh": "瘋狂的／狂熱的",
-      "sentence": "That funny dance looks really crazy!"
+      "sentence": "That funny dance looks really crazy!",
+      "sentences": [
+        "That funny dance looks really crazy!",
+        "We had a crazy idea to build a cardboard rocket ship in the garage.",
+        "The fans went crazy when our school team scored in the last second!"
+      ]
     }
   ]
 }

@@ -10,21 +10,36 @@
       "pos": "adv.",
       "enDef": "Used after a number from 1 to 12 to show the exact hour.",
       "zh": "⋯⋯點鐘",
-      "sentence": "Our first class starts at eight o'clock."
+      "sentence": "Our first class starts at eight o'clock.",
+      "sentences": [
+        "Our first class starts at eight o'clock.",
+        "My favorite cartoon comes on TV at five o'clock.",
+        "Dad gets off work at six o'clock and cooks dinner for us."
+      ]
     },
     {
       "word": "quarter past",
       "pos": "phr.",
       "enDef": "Fifteen minutes after the hour.",
       "zh": "⋯⋯點十五分（過一刻）",
-      "sentence": "It is a quarter past nine now."
+      "sentence": "It is a quarter past nine now.",
+      "sentences": [
+        "It is a quarter past nine now.",
+        "The school bus stops at our corner at a quarter past seven.",
+        "Let's meet by the library door at a quarter past two."
+      ]
     },
     {
       "word": "quarter to",
       "pos": "phr.",
       "enDef": "Fifteen minutes before the next hour.",
       "zh": "差十五分到⋯⋯點",
-      "sentence": "It is a quarter to ten; let's go!"
+      "sentence": "It is a quarter to ten; let's go!",
+      "sentences": [
+        "It is a quarter to ten; let's go!",
+        "Mom picks me up from piano lessons at a quarter to six.",
+        "We need to leave at a quarter to eight so we are not late."
+      ]
     },
     {
       "word": "It's (minute) to (hour)",
@@ -33,7 +48,24 @@
       "zh": "現在是差（幾）分到（幾）點",
       "sentence": "It's ten to five.",
       "answerOverride": "It's ten to five",
-      "displaySentence": "______ (提示句型：It's + 分鐘 + to + 小時，表示「差10分到5點」)"
+      "displaySentence": "______ (提示句型：It's + 分鐘 + to + 小時，表示「差10分到5點」)",
+      "sentences": [
+        {
+          "text": "It's ten to five.",
+          "answerOverride": "It's ten to five",
+          "displaySentence": "______ (提示句型：It's + 分鐘 + to + 小時，表示「差10分到5點」)"
+        },
+        {
+          "text": "Hurry up! It's five to eight.",
+          "answerOverride": "It's five to eight",
+          "displaySentence": "Hurry up! ______. (提示句型：It's + 分鐘 + to + 小時，表示「差5分到8點」)"
+        },
+        {
+          "text": "It's twenty to six, so dinner is almost ready.",
+          "answerOverride": "It's twenty to six",
+          "displaySentence": "______, so dinner is almost ready. (提示句型：It's + 分鐘 + to + 小時，表示「差20分到6點」)"
+        }
+      ]
     },
     {
       "word": "It's (minute) past (hour)",
@@ -42,42 +74,84 @@
       "zh": "現在是（幾）點過（幾）分",
       "sentence": "It's twenty past three.",
       "answerOverride": "It's twenty past three",
-      "displaySentence": "______ (提示句型：It's + 分鐘 + past + 小時，表示「3點過20分」)"
+      "displaySentence": "______ (提示句型：It's + 分鐘 + past + 小時，表示「3點過20分」)",
+      "sentences": [
+        {
+          "text": "It's twenty past three.",
+          "answerOverride": "It's twenty past three",
+          "displaySentence": "______ (提示句型：It's + 分鐘 + past + 小時，表示「3點過20分」)"
+        },
+        {
+          "text": "It's ten past eight, and the morning bell is ringing.",
+          "answerOverride": "It's ten past eight",
+          "displaySentence": "______, and the morning bell is ringing. (提示句型：It's + 分鐘 + past + 小時，表示「8點過10分」)"
+        },
+        {
+          "text": "Look at the clock! It's five past four.",
+          "answerOverride": "It's five past four",
+          "displaySentence": "Look at the clock! ______. (提示句型：It's + 分鐘 + past + 小時，表示「4點過5分」)"
+        }
+      ]
     },
     {
       "word": "morning",
       "pos": "n.",
       "enDef": "The early part of the day from sunrise until noon.",
       "zh": "早上／上午",
-      "sentence": "I eat breakfast in the morning."
+      "sentence": "I eat breakfast in the morning.",
+      "sentences": [
+        "I eat breakfast in the morning.",
+        "Birds sing outside my window early in the morning.",
+        "I pack my folders into my backpack every morning before leaving."
+      ]
     },
     {
       "word": "midday",
       "pos": "n.",
       "enDef": "Twelve o'clock in the middle of the day; noon.",
       "zh": "正午／中午十二點",
-      "sentence": "We eat lunch at midday."
+      "sentence": "We eat lunch at midday.",
+      "sentences": [
+        "We eat lunch at midday.",
+        "The summer sun shines straight down and feels very hot at midday.",
+        "The farmer stops working to drink cold tea in the shade at midday."
+      ]
     },
     {
       "word": "afternoon",
       "pos": "n.",
       "enDef": "The part of the day between noon and evening.",
       "zh": "下午",
-      "sentence": "We play soccer in the afternoon."
+      "sentence": "We play soccer in the afternoon.",
+      "sentences": [
+        "We play soccer in the afternoon.",
+        "A cool breeze blows through the park in the late afternoon.",
+        "I finish my homework first, and then I ride my bike in the afternoon."
+      ]
     },
     {
       "word": "evening",
       "pos": "n.",
       "enDef": "The part of the day between late afternoon and night.",
       "zh": "傍晚／晚上",
-      "sentence": "My family eats dinner together in the evening."
+      "sentence": "My family eats dinner together in the evening.",
+      "sentences": [
+        "My family eats dinner together in the evening.",
+        "The sky turns orange and pink in the evening as the sun goes down.",
+        "Grandpa walks our dog around the block every evening."
+      ]
     },
     {
       "word": "midnight",
       "pos": "n.",
       "enDef": "Twelve o'clock at night.",
       "zh": "午夜／半夜十二點",
-      "sentence": "Everyone is sleeping at midnight."
+      "sentence": "Everyone is sleeping at midnight.",
+      "sentences": [
+        "Everyone is sleeping at midnight.",
+        "We watched colorful fireworks light up the dark sky at midnight on New Year's Eve.",
+        "My playful cat loves running down the hallway near midnight."
+      ]
     }
   ]
 }

@@ -15,6 +15,14 @@
       "acceptedAnswers": [
         "actor",
         "actors"
+      ],
+      "sentences": [
+        {
+          "text": "There are many actors in the movie.",
+          "answerOverride": "actors"
+        },
+        "The funny actor made the whole crowd laugh out loud.",
+        "My older cousin wants to be a famous movie actor."
       ]
     },
     {
@@ -22,63 +30,108 @@
       "pos": "n.",
       "enDef": "A man who works in a company or runs a business.",
       "zh": "商人／上班族",
-      "sentence": "The businessman goes to work by MRT."
+      "sentence": "The businessman goes to work by MRT.",
+      "sentences": [
+        "The businessman goes to work by MRT.",
+        "The busy businessman carries a neat black briefcase.",
+        "A friendly businessman waved to us from the coffee shop."
+      ]
     },
     {
       "word": "cook",
       "pos": "n.",
       "enDef": "A person whose job is preparing delicious food in a kitchen.",
       "zh": "廚師",
-      "sentence": "The cook works in a restaurant."
+      "sentence": "The cook works in a restaurant.",
+      "sentences": [
+        "The cook works in a restaurant.",
+        "The cheerful cook wears a tall white hat in the kitchen.",
+        "Our school cook makes warm, tasty soup every Tuesday."
+      ]
     },
     {
       "word": "doctor",
       "pos": "n.",
       "enDef": "A trained person who helps sick people get healthy again.",
       "zh": "醫生",
-      "sentence": "The doctor works in the hospital."
+      "sentence": "The doctor works in the hospital.",
+      "sentences": [
+        "The doctor works in the hospital.",
+        "The kind doctor listened to my heartbeat today.",
+        "When I had a fever, the doctor gave me a cute sticker."
+      ]
     },
     {
       "word": "farmer",
       "pos": "n.",
       "enDef": "A person who grows crops and takes care of animals on a farm.",
       "zh": "農夫",
-      "sentence": "The farmer works on a farm."
+      "sentence": "The farmer works on a farm.",
+      "sentences": [
+        "The farmer works on a farm.",
+        "The farmer wakes up early to feed the hungry chickens.",
+        "Every morning, the farmer drives a big red tractor."
+      ]
     },
     {
       "word": "pilot",
       "pos": "n.",
       "enDef": "A person trained to fly an airplane safely in the sky.",
       "zh": "機師／飛行員",
-      "sentence": "The pilot flies an airplane."
+      "sentence": "The pilot flies an airplane.",
+      "sentences": [
+        "The pilot flies an airplane.",
+        "The pilot smiled and welcomed everyone onto the plane.",
+        "My aunt is a brave pilot who flies all around the world."
+      ]
     },
     {
       "word": "police officer",
       "pos": "n.",
       "enDef": "A person who keeps the city safe and helps people follow laws.",
       "zh": "警察",
-      "sentence": "The police officer works at the police station."
+      "sentence": "The police officer works at the police station.",
+      "sentences": [
+        "The police officer works at the police station.",
+        "A helpful police officer guided the kids across the road.",
+        "The police officer found the lost puppy and brought it home."
+      ]
     },
     {
       "word": "florist",
       "pos": "n.",
       "enDef": "A person who arranges and sells pretty flowers in a shop.",
       "zh": "花店老闆／花藝師",
-      "sentence": "The florist works in a flower shop."
+      "sentence": "The florist works in a flower shop.",
+      "sentences": [
+        "The florist works in a flower shop.",
+        "The florist tied a pretty pink ribbon around the roses.",
+        "We asked the florist to help us pick flowers for Mom."
+      ]
     },
     {
       "word": "busy",
       "pos": "adj.",
       "enDef": "Having a lot of things to do and no free time right now.",
       "zh": "忙碌的",
-      "sentence": "I'm sorry but I'm busy right now."
+      "sentence": "I'm sorry but I'm busy right now.",
+      "sentences": [
+        "I'm sorry but I'm busy right now.",
+        "Little bees are very busy making sweet honey.",
+        "The park is always busy with families on sunny Sundays."
+      ]
     },
     {
       "word": "job",
       "pos": "n.",
       "enDef": "The regular work a person does to earn money.",
       "zh": "工作／職業",
-      "sentence": "What is your dream job?"
+      "sentence": "What is your dream job?",
+      "sentences": [
+        "What is your dream job?",
+        "My uncle loves his job as a zookeeper.",
+        "You did a wonderful job cleaning up your desk!"
+      ]
     }
   ]
 }

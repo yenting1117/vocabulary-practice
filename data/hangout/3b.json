@@ -10,70 +10,120 @@
       "pos": "n. phr.",
       "enDef": "A picture made with a pencil, pen, or crayon.",
       "zh": "一幅畫",
-      "sentence": "I made a drawing in art class."
+      "sentence": "I made a drawing in art class.",
+      "sentences": [
+        "I made a drawing in art class.",
+        "Mom hung a drawing of our cat on the fridge.",
+        "Tim gave his teacher a drawing of a smiling sun."
+      ]
     },
     {
       "word": "wastebasket",
       "pos": "n.",
       "enDef": "A small bin in a room where you throw trash.",
       "zh": "垃圾桶",
-      "sentence": "Please throw the trash in the wastebasket."
+      "sentence": "Please throw the trash in the wastebasket.",
+      "sentences": [
+        "Please throw the trash in the wastebasket.",
+        "The small blue wastebasket sits right beside my desk.",
+        "I tossed the old paper scraps into the wastebasket."
+      ]
     },
     {
       "word": "calendar",
       "pos": "n.",
       "enDef": "A chart showing all the days, weeks, and months of the year.",
       "zh": "月曆／日曆",
-      "sentence": "We can see the dates on the calendar."
+      "sentence": "We can see the dates on the calendar.",
+      "sentences": [
+        "We can see the dates on the calendar.",
+        "I drew a red heart around my birthday on the calendar.",
+        "Let's check the kitchen calendar to see when our trip starts."
+      ]
     },
     {
       "word": "mat",
       "pos": "n.",
       "enDef": "A small flat rug placed on the floor near a door.",
       "zh": "地墊／腳踏墊",
-      "sentence": "There is a mat in front of the door."
+      "sentence": "There is a mat in front of the door.",
+      "sentences": [
+        "There is a mat in front of the door.",
+        "Please wipe your muddy shoes on the green mat.",
+        "Our dog loves taking a sunny nap on the soft mat."
+      ]
     },
     {
       "word": "map",
       "pos": "n.",
       "enDef": "A drawing of streets, cities, or countries to help find your way.",
       "zh": "地圖",
-      "sentence": "We can use a map to find the way."
+      "sentence": "We can use a map to find the way.",
+      "sentences": [
+        "We can use a map to find the way.",
+        "We looked at the zoo map to find the giant pandas.",
+        "Our classroom has a colorful map of the whole world."
+      ]
     },
     {
       "word": "drawer",
       "pos": "n.",
       "enDef": "A sliding box inside a desk or cabinet for keeping things.",
       "zh": "抽屜",
-      "sentence": "I put my books and pencils in my drawer."
+      "sentence": "I put my books and pencils in my drawer.",
+      "sentences": [
+        "I put my books and pencils in my drawer.",
+        "Open the top drawer to find the clean spoons.",
+        "Mia keeps her warm socks neatly inside her drawer."
+      ]
     },
     {
       "word": "clock",
       "pos": "n.",
       "enDef": "A round or square device on a wall or desk that tells the time.",
       "zh": "時鐘",
-      "sentence": "There is a clock on the wall."
+      "sentence": "There is a clock on the wall.",
+      "sentences": [
+        "There is a clock on the wall.",
+        "The little clock by my bed wakes me up at seven.",
+        "Look at the big clock! It is almost time for lunch."
+      ]
     },
     {
       "word": "learning",
       "pos": "n. / v.",
       "enDef": "Getting new knowledge or skills by studying and practicing.",
       "zh": "學習",
-      "sentence": "I like learning about science."
+      "sentence": "I like learning about science.",
+      "sentences": [
+        "I like learning about science.",
+        "Sam is learning how to ride his new blue bike.",
+        "We have so much fun learning new English songs together."
+      ]
     },
     {
       "word": "favorite",
       "pos": "adj.",
       "enDef": "Liked more than all the others.",
       "zh": "最喜歡的",
-      "sentence": "My favorite color is blue."
+      "sentence": "My favorite color is blue.",
+      "sentences": [
+        "My favorite color is blue.",
+        "Strawberries and sweet mangoes are my favorite fruits.",
+        "What is your favorite storybook to read before bed?"
+      ]
     },
     {
       "word": "teacher",
       "pos": "n.",
       "enDef": "A person at school whose job is to help students learn.",
       "zh": "老師",
-      "sentence": "The math teacher teaches us math."
+      "sentence": "The math teacher teaches us math.",
+      "sentences": [
+        "The math teacher teaches us math.",
+        "Our music teacher plays the piano while we sing.",
+        "The kind teacher helped Emma tie her shoelaces."
+      ]
     }
   ]
 }

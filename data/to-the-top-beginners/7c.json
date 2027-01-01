@@ -10,70 +10,120 @@
       "pos": "adj.",
       "enDef": "Very bad or unpleasant.",
       "zh": "糟糕的／可怕的",
-      "sentence": "We stayed inside because the stormy weather was terrible."
+      "sentence": "We stayed inside because the stormy weather was terrible.",
+      "sentences": [
+        "We stayed inside because the stormy weather was terrible.",
+        "I dropped my ice cream cone on the sidewalk, and it felt terrible.",
+        "Leo had a terrible stomachache after eating way too much candy."
+      ]
     },
     {
       "word": "scared",
       "pos": "adj.",
       "enDef": "Feeling afraid or frightened.",
       "zh": "害怕的",
-      "sentence": "The little boy was scared of the loud thunder."
+      "sentence": "The little boy was scared of the loud thunder.",
+      "sentences": [
+        "The little boy was scared of the loud thunder.",
+        "Our cat hides under the sofa whenever she feels scared.",
+        "Are you scared of riding the tall roller coaster, or are you ready to try?"
+      ]
     },
     {
       "word": "skiing",
       "pos": "n.",
       "enDef": "The winter sport of sliding down snowy hills on long skis.",
       "zh": "滑雪",
-      "sentence": "We went skiing on the snowy mountain in winter."
+      "sentence": "We went skiing on the snowy mountain in winter.",
+      "sentences": [
+        "We went skiing on the snowy mountain in winter.",
+        "Before your first skiing lesson, make sure you wear warm gloves and goggles.",
+        "My older sister thinks skiing is faster and more exciting than skating."
+      ]
     },
     {
       "word": "on the slope",
       "pos": "prep. phr.",
       "enDef": "On the slanted side of a snowy hill or mountain.",
       "zh": "在山坡／滑雪道上",
-      "sentence": "Many skiers were sliding down on the slope."
+      "sentence": "Many skiers were sliding down on the slope.",
+      "sentences": [
+        "Many skiers were sliding down on the slope.",
+        "The beginners practiced turning slowly on the slope.",
+        "The snow on the slope was soft and powdery after the big storm."
+      ]
     },
     {
       "word": "avalanche",
       "pos": "n.",
       "enDef": "A huge amount of snow sliding quickly down a mountain.",
       "zh": "雪崩",
-      "sentence": "The loud noise started a big snow avalanche."
+      "sentence": "The loud noise started a big snow avalanche.",
+      "sentences": [
+        "The loud noise started a big snow avalanche.",
+        "Mountain guides check the deep snow carefully to warn people about an avalanche.",
+        "In the adventure movie, the climbers ran to a safe cave during an avalanche."
+      ]
     },
     {
       "word": "helicopter",
       "pos": "n.",
       "enDef": "An aircraft with spinning blades on top that can fly straight up.",
       "zh": "直升機",
-      "sentence": "A rescue helicopter landed on top of the mountain."
+      "sentence": "A rescue helicopter landed on top of the mountain.",
+      "sentences": [
+        "A rescue helicopter landed on top of the mountain.",
+        "We looked up at the sky when we heard the loud blades of a helicopter.",
+        "A news helicopter flew over the stadium to film the big parade."
+      ]
     },
     {
       "word": "suddenly",
       "pos": "adv.",
       "enDef": "Happening very quickly and without warning.",
       "zh": "突然地",
-      "sentence": "We were walking home when it suddenly started to rain."
+      "sentence": "We were walking home when it suddenly started to rain.",
+      "sentences": [
+        "We were walking home when it suddenly started to rain.",
+        "The room went dark when all the lights suddenly turned off.",
+        "A cute squirrel suddenly jumped out of the bush right in front of me!"
+      ]
     },
     {
       "word": "bright",
       "pos": "adj.",
       "enDef": "Full of strong light or shining clearly.",
       "zh": "明亮的／耀眼的",
-      "sentence": "Wear sunglasses because the sun is very bright today."
+      "sentence": "Wear sunglasses because the sun is very bright today.",
+      "sentences": [
+        "Wear sunglasses because the sun is very bright today.",
+        "Emma painted her bedroom door a bright yellow color.",
+        "Out in the countryside, the stars look super bright in the night sky."
+      ]
     },
     {
       "word": "wasn't",
       "pos": "v.",
       "enDef": "Short form of 'was not' (past tense for I, he, she, it).",
       "zh": "不是／不在（過去式單數）",
-      "sentence": "She wasn't at school yesterday because she was sick."
+      "sentence": "She wasn't at school yesterday because she was sick.",
+      "sentences": [
+        "She wasn't at school yesterday because she was sick.",
+        "The math quiz wasn't hard at all because I practiced last night.",
+        "My dog wasn't in the yard—he was sleeping quietly on my bed!"
+      ]
     },
     {
       "word": "weren't",
       "pos": "v.",
       "enDef": "Short form of 'were not' (past tense for you, we, they).",
       "zh": "不是／不在（過去式複數）",
-      "sentence": "They weren't hungry after eating a big pizza."
+      "sentence": "They weren't hungry after eating a big pizza.",
+      "sentences": [
+        "They weren't hungry after eating a big pizza.",
+        "We weren't late for the movie even though the bus was slow.",
+        "My sneakers weren't clean after I stepped in a muddy puddle."
+      ]
     }
   ]
 }

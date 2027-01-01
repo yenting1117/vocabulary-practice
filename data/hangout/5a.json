@@ -10,70 +10,120 @@
       "pos": "v.",
       "enDef": "To swallow water, milk, or juice through your mouth.",
       "zh": "喝",
-      "sentence": "I drink water every day."
+      "sentence": "I drink water every day.",
+      "sentences": [
+        "I drink water every day.",
+        "I like to drink warm milk before I go to bed.",
+        "Do you want to drink cold apple juice after playing?"
+      ]
     },
     {
       "word": "eat",
       "pos": "v.",
       "enDef": "To put food in your mouth, chew it, and swallow it.",
       "zh": "吃",
-      "sentence": "I like to eat rice."
+      "sentence": "I like to eat rice.",
+      "sentences": [
+        "I like to eat rice.",
+        "Pandas love to eat fresh green bamboo leaves.",
+        "Let's wash our hands before we eat dinner."
+      ]
     },
     {
       "word": "run",
       "pos": "v.",
       "enDef": "To move very fast on your legs.",
       "zh": "跑",
-      "sentence": "I run at the park."
+      "sentence": "I run at the park.",
+      "sentences": [
+        "I run at the park.",
+        "Fast cheetahs can run across the grassy field.",
+        "Please don't run in the school hallway."
+      ]
     },
     {
       "word": "walk",
       "pos": "v.",
       "enDef": "To move along slowly by putting one foot in front of the other.",
       "zh": "走／走路",
-      "sentence": "Snakes can't walk."
+      "sentence": "Snakes can't walk.",
+      "sentences": [
+        "Snakes can't walk.",
+        "My dad and I walk to the library on sunny mornings.",
+        "Baby ducks walk in a neat line behind their mom."
+      ]
     },
     {
       "word": "swim",
       "pos": "v.",
       "enDef": "To move through water using your arms and legs.",
       "zh": "游泳",
-      "sentence": "I can swim."
+      "sentence": "I can swim.",
+      "sentences": [
+        "I can swim.",
+        "Orange goldfish swim happily around the clear pond.",
+        "In summer, we swim at the cool blue pool."
+      ]
     },
     {
       "word": "fly",
       "pos": "v.",
       "enDef": "To move high through the air like a bird.",
       "zh": "飛",
-      "sentence": "I can fly."
+      "sentence": "I can fly.",
+      "sentences": [
+        "I can fly.",
+        "Colorful kites fly high on a windy afternoon.",
+        "Baby birds learn how to fly from their nest."
+      ]
     },
     {
       "word": "jump",
       "pos": "v.",
       "enDef": "To push off the ground and spring up into the air.",
       "zh": "跳",
-      "sentence": "Frogs can jump very high."
+      "sentence": "Frogs can jump very high.",
+      "sentences": [
+        "Frogs can jump very high.",
+        "Kangaroos can jump far across the dusty ground.",
+        "Kids love to jump in puddles wearing rain boots."
+      ]
     },
     {
       "word": "sleep",
       "pos": "v.",
       "enDef": "To rest in bed with your eyes closed at night.",
       "zh": "睡覺",
-      "sentence": "We sleep at night."
+      "sentence": "We sleep at night.",
+      "sentences": [
+        "We sleep at night.",
+        "Little kittens sleep in a warm, sunny spot on the rug.",
+        "Bears sleep through the cold winter in cozy caves."
+      ]
     },
     {
       "word": "breakfast",
       "pos": "n.",
       "enDef": "The first meal you eat in the morning.",
       "zh": "早餐",
-      "sentence": "We eat breakfast in the morning."
+      "sentence": "We eat breakfast in the morning.",
+      "sentences": [
+        "We eat breakfast in the morning.",
+        "Dad made warm toast and eggs for breakfast today.",
+        "I always feel happy and strong after a good breakfast."
+      ]
     },
     {
       "word": "late",
       "pos": "adj.",
       "enDef": "Arriving after the time you were supposed to be there.",
       "zh": "遲到的",
-      "sentence": "Don't be late for class!"
+      "sentence": "Don't be late for class!",
+      "sentences": [
+        "Don't be late for class!",
+        "Hurry up, or we will be late for the school bus!",
+        "It is getting late, so let's brush our teeth and go to bed."
+      ]
     }
   ]
 }

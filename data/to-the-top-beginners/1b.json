@@ -10,77 +10,132 @@
       "pos": "n.",
       "enDef": "How old someone or something is.",
       "zh": "年齡",
-      "sentence": "What is your age? I am ten years old."
+      "sentence": "What is your age? I am ten years old.",
+      "sentences": [
+        "What is your age? I am ten years old.",
+        "Kids of any age can enjoy building castles out of Lego bricks.",
+        "At the age of six, I learned how to ride a two-wheel bicycle."
+      ]
     },
     {
       "word": "classmate",
       "pos": "n.",
       "enDef": "A student who is in the same class as you.",
       "zh": "同班同學",
-      "sentence": "Tom is my classmate in English class."
+      "sentence": "Tom is my classmate in English class.",
+      "sentences": [
+        "Tom is my classmate in English class.",
+        "I lent my extra eraser to a classmate who forgot his pencil case.",
+        "Every classmate signed the big get-well card for our teacher."
+      ]
     },
     {
       "word": "friend",
       "pos": "n.",
       "enDef": "Someone you like and enjoy spending time with.",
       "zh": "朋友",
-      "sentence": "Amy is my best friend at school."
+      "sentence": "Amy is my best friend at school.",
+      "sentences": [
+        "Amy is my best friend at school.",
+        "I shared half of my peanut butter sandwich with my friend at lunch.",
+        "Making a new friend on the playground always makes recess better."
+      ]
     },
     {
       "word": "boy",
       "pos": "n.",
       "enDef": "A male child or young man.",
       "zh": "男孩",
-      "sentence": "The boy is playing soccer on the grass."
+      "sentence": "The boy is playing soccer on the grass.",
+      "sentences": [
+        "The boy is playing soccer on the grass.",
+        "The little boy laughed as he chased bubbles across the yard.",
+        "A boy in a red jacket helped pick up the books I dropped."
+      ]
     },
     {
       "word": "girl",
       "pos": "n.",
       "enDef": "A female child or young woman.",
       "zh": "女孩",
-      "sentence": "The girl has a pink schoolbag."
+      "sentence": "The girl has a pink schoolbag.",
+      "sentences": [
+        "The girl has a pink schoolbag.",
+        "The girl sitting next to me draws amazing cartoon cats.",
+        "A brave girl climbed all the way to the top of the rope ladder."
+      ]
     },
     {
       "word": "man",
       "pos": "n.",
       "enDef": "An adult male person.",
       "zh": "男人",
-      "sentence": "That tall man is our new PE teacher."
+      "sentence": "That tall man is our new PE teacher.",
+      "sentences": [
+        "That tall man is our new PE teacher.",
+        "The friendly man at the corner shop sells fresh strawberries.",
+        "An old man sat on the park bench feeding crumbs to the pigeons."
+      ]
     },
     {
       "word": "woman",
       "pos": "n.",
       "enDef": "An adult female person.",
       "zh": "女人",
-      "sentence": "The woman in the classroom is my mom."
+      "sentence": "The woman in the classroom is my mom.",
+      "sentences": [
+        "The woman in the classroom is my mom.",
+        "The woman wearing the blue hat is our neighborhood mail carrier.",
+        "A kind woman showed us the way to the subway station."
+      ]
     },
     {
       "word": "school",
       "pos": "n.",
       "enDef": "A place where children go to learn.",
       "zh": "學校",
-      "sentence": "I walk to school every morning."
+      "sentence": "I walk to school every morning.",
+      "sentences": [
+        "I walk to school every morning.",
+        "Our school has a big library with soft beanbag chairs.",
+        "After school, my friends and I wait by the front gate for our parents."
+      ]
     },
     {
       "word": "teacher",
       "pos": "n.",
       "enDef": "A person whose job is to teach students.",
       "zh": "老師",
-      "sentence": "Our English teacher is very kind."
+      "sentence": "Our English teacher is very kind.",
+      "sentences": [
+        "Our English teacher is very kind.",
+        "Raise your hand if you want to ask the teacher a question.",
+        "My music teacher let me try playing the shiny triangle today."
+      ]
     },
     {
       "word": "student",
       "pos": "n.",
       "enDef": "A person who is studying at a school.",
       "zh": "學生",
-      "sentence": "I am a student in grade five."
+      "sentence": "I am a student in grade five.",
+      "sentences": [
+        "I am a student in grade five.",
+        "A new student from Taichung joined our class this Monday.",
+        "Each student planted a sunflower seed in a small paper cup."
+      ]
     },
     {
       "word": "too",
       "pos": "adv.",
       "enDef": "Also; as well.",
       "zh": "也",
-      "sentence": "I like music, and my sister likes it too."
+      "sentence": "I like music, and my sister likes it too.",
+      "sentences": [
+        "I like music, and my sister likes it too.",
+        "Can my little brother come to the zoo with us, too?",
+        "I love mango shaved ice, and my mom likes it too."
+      ]
     }
   ]
 }

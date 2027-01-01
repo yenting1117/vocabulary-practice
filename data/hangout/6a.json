@@ -10,49 +10,84 @@
       "pos": "adj.",
       "enDef": "Feeling glad, cheerful, and smiling.",
       "zh": "開心的",
-      "sentence": "I'm happy when I'm playing."
+      "sentence": "I'm happy when I'm playing.",
+      "sentences": [
+        "I'm happy when I'm playing.",
+        "My dog wags his tail when he feels happy.",
+        "We were so happy to see the sunny rainbow."
+      ]
     },
     {
       "word": "sad",
       "pos": "adj.",
       "enDef": "Feeling unhappy or wanting to cry.",
       "zh": "難過的",
-      "sentence": "I'm sad when I get in trouble."
+      "sentence": "I'm sad when I get in trouble.",
+      "sentences": [
+        "I'm sad when I get in trouble.",
+        "The little boy felt sad when his balloon flew away.",
+        "Don't be sad, we can play again tomorrow."
+      ]
     },
     {
       "word": "angry",
       "pos": "adj.",
       "enDef": "Feeling mad or upset when something unfair happens.",
       "zh": "生氣的",
-      "sentence": "I'm angry when someone takes my toys."
+      "sentence": "I'm angry when someone takes my toys.",
+      "sentences": [
+        "I'm angry when someone takes my toys.",
+        "The cat got angry when the puppy pulled her tail.",
+        "Take a deep breath when you feel angry."
+      ]
     },
     {
       "word": "tired",
       "pos": "adj.",
       "enDef": "Feeling sleepy and needing to rest.",
       "zh": "累的／疲倦的",
-      "sentence": "I'm tired when I don't sleep."
+      "sentence": "I'm tired when I don't sleep.",
+      "sentences": [
+        "I'm tired when I don't sleep.",
+        "After running at the park, I feel very tired.",
+        "The sleepy kitten looks tired and curls up in a ball."
+      ]
     },
     {
       "word": "hungry",
       "pos": "adj.",
       "enDef": "Wanting and needing food to eat.",
       "zh": "肚子餓的",
-      "sentence": "I'm hungry, can I eat a banana?"
+      "sentence": "I'm hungry, can I eat a banana?",
+      "sentences": [
+        "I'm hungry, can I eat a banana?",
+        "My tummy is rumbling because I am so hungry.",
+        "The hungry squirrel hid five acorns in the tree."
+      ]
     },
     {
       "word": "thirsty",
       "pos": "adj.",
       "enDef": "Wanting and needing water to drink.",
       "zh": "口渴的",
-      "sentence": "I'm thirsty, can I drink water?"
+      "sentence": "I'm thirsty, can I drink water?",
+      "sentences": [
+        "I'm thirsty, can I drink water?",
+        "Playing outside in the hot sun makes me thirsty.",
+        "The thirsty puppy drank a whole bowl of cold water."
+      ]
     },
     {
       "word": "bored",
       "pos": "adj.",
       "enDef": "Feeling uninterested because you have nothing fun to do.",
       "zh": "無聊的",
-      "sentence": "I'm bored when I have nothing to do."
+      "sentence": "I'm bored when I have nothing to do.",
+      "sentences": [
+        "I'm bored when I have nothing to do.",
+        "On rainy afternoons, my little brother sometimes gets bored.",
+        "I am never bored when I have a good storybook."
+      ]
     },
     {
       "word": "How are you?",
@@ -65,6 +100,23 @@
       "acceptedAnswers": [
         "How are you?",
         "How are you"
+      ],
+      "sentences": [
+        {
+          "text": "A: How are you? B: I am happy.",
+          "answerOverride": "How are you?",
+          "displaySentence": "A: ______ B: I am happy."
+        },
+        {
+          "text": "A: How are you? B: I am fine, thank you.",
+          "answerOverride": "How are you?",
+          "displaySentence": "A: ______ B: I am fine, thank you."
+        },
+        {
+          "text": "A: How are you? B: I am great today!",
+          "answerOverride": "How are you?",
+          "displaySentence": "A: ______ B: I am great today!"
+        }
       ]
     },
     {
@@ -72,14 +124,24 @@
       "pos": "n.",
       "enDef": "A building where you can see art, dinosaurs, or old history things.",
       "zh": "博物館",
-      "sentence": "We can go to the museum to learn."
+      "sentence": "We can go to the museum to learn.",
+      "sentences": [
+        "We can go to the museum to learn.",
+        "We saw giant dinosaur bones at the science museum.",
+        "There are many colorful paintings inside the art museum."
+      ]
     },
     {
       "word": "field trip",
       "pos": "n.",
       "enDef": "A fun school outing to visit and learn at a special place.",
       "zh": "校外教學",
-      "sentence": "I want to go on a field trip to the museum."
+      "sentence": "I want to go on a field trip to the museum.",
+      "sentences": [
+        "I want to go on a field trip to the museum.",
+        "Our class rode a big yellow bus for the zoo field trip.",
+        "Don't forget to pack your lunch for tomorrow's field trip."
+      ]
     }
   ]
 }

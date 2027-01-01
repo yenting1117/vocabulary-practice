@@ -10,70 +10,120 @@
       "pos": "adj.",
       "enDef": "Known and recognized by very many people.",
       "zh": "有名的",
-      "sentence": "He is a famous singer around the world."
+      "sentence": "He is a famous singer around the world.",
+      "sentences": [
+        "He is a famous singer around the world.",
+        "Taipei 101 is a famous skyscraper that people visit from all over the world.",
+        "That little noodle stand became famous after it appeared on TV."
+      ]
     },
     {
       "word": "chubby",
       "pos": "adj.",
       "enDef": "Slightly fat in a cute or healthy way.",
       "zh": "圓胖的／肉肉的",
-      "sentence": "The baby has cute, chubby cheeks."
+      "sentence": "The baby has cute, chubby cheeks.",
+      "sentences": [
+        "The baby has cute, chubby cheeks.",
+        "Our chubby orange cat loves napping right in the sunny spot on the rug.",
+        "The chubby hamster stuffed both cheeks full of sunflower seeds."
+      ]
     },
     {
       "word": "blond",
       "pos": "adj.",
       "enDef": "Having light yellow or gold hair.",
       "zh": "金髮的",
-      "sentence": "The girl in the movie has long blond hair."
+      "sentence": "The girl in the movie has long blond hair.",
+      "sentences": [
+        "The girl in the movie has long blond hair.",
+        "My new classmate has short blond hair and bright blue eyes.",
+        "The doll in the shop window wears a red ribbon in her curly blond hair."
+      ]
     },
     {
       "word": "slim",
       "pos": "adj.",
       "enDef": "Thin in an attractive and healthy way.",
       "zh": "苗條的／纖細的",
-      "sentence": "The dancer is tall and slim."
+      "sentence": "The dancer is tall and slim.",
+      "sentences": [
+        "The dancer is tall and slim.",
+        "The slim greyhound can run faster than any other dog at the park.",
+        "I slipped my slim notebook easily into the front pocket of my bag."
+      ]
     },
     {
       "word": "beautiful",
       "pos": "adj.",
       "enDef": "Very pretty and nice to look at.",
       "zh": "美麗的",
-      "sentence": "The princess wears a beautiful dress."
+      "sentence": "The princess wears a beautiful dress.",
+      "sentences": [
+        "The princess wears a beautiful dress.",
+        "A beautiful rainbow stretched across the sky right after the rain stopped.",
+        "The lanterns looked so beautiful glowing along the quiet river."
+      ]
     },
     {
       "word": "actress",
       "pos": "n.",
       "enDef": "A woman or girl who acts in movies or plays.",
       "zh": "女演員",
-      "sentence": "She is a famous actress in Hollywood."
+      "sentence": "She is a famous actress in Hollywood.",
+      "sentences": [
+        "She is a famous actress in Hollywood.",
+        "The young actress smiled and waved to the crowd after the play ended.",
+        "My sister wants to become an actress and perform on a big theater stage."
+      ]
     },
     {
       "word": "movie",
       "pos": "n.",
       "enDef": "A story shown in moving pictures at a theater or on TV.",
       "zh": "電影",
-      "sentence": "We watch a funny movie on Friday night."
+      "sentence": "We watch a funny movie on Friday night.",
+      "sentences": [
+        "We watch a funny movie on Friday night.",
+        "Let's make buttered popcorn before we start the movie!",
+        "The ending of that space movie surprised everyone in the room."
+      ]
     },
     {
       "word": "model",
       "pos": "n.",
       "enDef": "A person whose job is to wear clothes for photos or fashion shows.",
       "zh": "模特兒",
-      "sentence": "The model wears cool clothes in the magazine."
+      "sentence": "The model wears cool clothes in the magazine.",
+      "sentences": [
+        "The model wears cool clothes in the magazine.",
+        "The model walked down the bright runway wearing a yellow raincoat.",
+        "My aunt works as a model for a children's sports clothing catalog."
+      ]
     },
     {
       "word": "don't",
       "pos": "v.",
       "enDef": "Short form of 'do not', used with I, you, we, or they.",
       "zh": "不（do not 的縮寫）",
-      "sentence": "I don't like scary horror movies."
+      "sentence": "I don't like scary horror movies.",
+      "sentences": [
+        "I don't like scary horror movies.",
+        "We don't have any school on Monday because it is a national holiday.",
+        "Please don't forget your raincoat—those dark clouds look heavy."
+      ]
     },
     {
       "word": "doesn't",
       "pos": "v.",
       "enDef": "Short form of 'does not', used with he, she, or it.",
       "zh": "不（does not 的縮寫）",
-      "sentence": "He doesn't have a brother."
+      "sentence": "He doesn't have a brother.",
+      "sentences": [
+        "He doesn't have a brother.",
+        "My puppy doesn't like taking a bath, so he hides under the sofa.",
+        "Leo doesn't eat spicy curry because it makes his tongue burn."
+      ]
     }
   ]
 }

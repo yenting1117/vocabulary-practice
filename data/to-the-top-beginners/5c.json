@@ -10,70 +10,120 @@
       "pos": "n.",
       "enDef": "A hot brown drink made from roasted coffee beans.",
       "zh": "咖啡",
-      "sentence": "My dad drinks a hot cup of coffee every morning."
+      "sentence": "My dad drinks a hot cup of coffee every morning.",
+      "sentences": [
+        "My dad drinks a hot cup of coffee every morning.",
+        "My teacher always brings a travel mug of iced coffee to class.",
+        "The roasted coffee beans gave the whole cafe a warm, cozy smell."
+      ]
     },
     {
       "word": "junk food",
       "pos": "n. phr.",
       "enDef": "Food that is unhealthy because it has lots of sugar, salt, or fat.",
       "zh": "垃圾食物",
-      "sentence": "Chips and candy are junk food, so don't eat too much."
+      "sentence": "Chips and candy are junk food, so don't eat too much.",
+      "sentences": [
+        "Chips and candy are junk food, so don't eat too much.",
+        "I swapped greasy junk food for apple slices and nuts during movie night.",
+        "Too much salty junk food makes me feel thirsty and tired."
+      ]
     },
     {
       "word": "nickname",
       "pos": "n.",
       "enDef": "A fun or short name given to someone by friends or family.",
       "zh": "綽號／小名",
-      "sentence": "His name is Robert, and his nickname is Bobby."
+      "sentence": "His name is Robert, and his nickname is Bobby.",
+      "sentences": [
+        "His name is Robert, and his nickname is Bobby.",
+        "Because Chloe runs so fast on the track team, her teammates gave her the nickname 'Flash'.",
+        "My grandparents still call me by the cute nickname I had as a baby."
+      ]
     },
     {
       "word": "healthy",
       "pos": "adj.",
       "enDef": "Good for your body and helping you stay strong and well.",
       "zh": "健康的",
-      "sentence": "Eating fruit and vegetables keeps you strong and healthy."
+      "sentence": "Eating fruit and vegetables keeps you strong and healthy.",
+      "sentences": [
+        "Eating fruit and vegetables keeps you strong and healthy.",
+        "Getting plenty of sleep every night helps kids grow tall and healthy.",
+        "Riding your bicycle to the park is a fun, healthy way to exercise."
+      ]
     },
     {
       "word": "toast",
       "pos": "n.",
       "enDef": "Slices of bread made brown and crisp by heating.",
       "zh": "烤吐司",
-      "sentence": "I like eating warm toast with strawberry jam."
+      "sentence": "I like eating warm toast with strawberry jam.",
+      "sentences": [
+        "I like eating warm toast with strawberry jam.",
+        "Watch the toaster carefully so your morning toast does not burn.",
+        "Peanut butter and banana slices on crispy toast make a quick breakfast."
+      ]
     },
     {
       "word": "cereal",
       "pos": "n.",
       "enDef": "Breakfast food made from grains, usually eaten with cold milk.",
       "zh": "早餐麥片",
-      "sentence": "She eats a bowl of crunchy cereal with milk."
+      "sentence": "She eats a bowl of crunchy cereal with milk.",
+      "sentences": [
+        "She eats a bowl of crunchy cereal with milk.",
+        "My little brother always pours his cereal into the bowl before adding the milk.",
+        "We picked a box of honey oat cereal from the grocery store shelf."
+      ]
     },
     {
       "word": "a bottle of",
       "pos": "phr.",
       "enDef": "A glass or plastic container full of liquid like water or juice.",
       "zh": "一瓶⋯⋯",
-      "sentence": "I bring a bottle of water to soccer practice."
+      "sentence": "I bring a bottle of water to soccer practice.",
+      "sentences": [
+        "I bring a bottle of water to soccer practice.",
+        "Dad packed a bottle of cold green tea for our mountain hike.",
+        "Please hand me a bottle of apple juice from the bottom shelf."
+      ]
     },
     {
       "word": "a glass of",
       "pos": "phr.",
       "enDef": "A drinking cup filled with milk, juice, or water.",
       "zh": "一杯⋯⋯（玻璃杯）",
-      "sentence": "Please drink a glass of warm milk before bed."
+      "sentence": "Please drink a glass of warm milk before bed.",
+      "sentences": [
+        "Please drink a glass of warm milk before bed.",
+        "Nothing beats a glass of fresh orange juice on a sunny morning.",
+        "After running around the playground, I drank a glass of cool water."
+      ]
     },
     {
       "word": "a piece of",
       "pos": "phr.",
       "enDef": "One slice or portion cut from a larger food like cake or pizza.",
       "zh": "一片／一塊⋯⋯",
-      "sentence": "Would you like a piece of birthday cake?"
+      "sentence": "Would you like a piece of birthday cake?",
+      "sentences": [
+        "Would you like a piece of birthday cake?",
+        "I saved a piece of pepperoni pizza for my sister after her piano lesson.",
+        "Grandpa cut a piece of warm cherry pie for each of us."
+      ]
     },
     {
       "word": "a bar of",
       "pos": "phr.",
       "enDef": "A solid rectangular block of chocolate or soap.",
       "zh": "一條／一塊⋯⋯",
-      "sentence": "Grandma gave me a bar of sweet milk chocolate."
+      "sentence": "Grandma gave me a bar of sweet milk chocolate.",
+      "sentences": [
+        "Grandma gave me a bar of sweet milk chocolate.",
+        "Please put a bar of clean soap next to the bathroom sink.",
+        "We packed a bar of dark chocolate in our backpack for trail snacks."
+      ]
     }
   ]
 }

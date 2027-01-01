@@ -10,70 +10,120 @@
       "pos": "v.",
       "enDef": "To start to be something or grow into something.",
       "zh": "成為／變成",
-      "sentence": "I want to become a pilot when I grow up."
+      "sentence": "I want to become a pilot when I grow up.",
+      "sentences": [
+        "I want to become a pilot when I grow up.",
+        "Small green caterpillars eat lots of leaves and then become butterflies.",
+        "If you practice piano every day, you will become a great player."
+      ]
     },
     {
       "word": "in the past",
       "pos": "prep. phr.",
       "enDef": "In earlier times; long ago.",
       "zh": "在過去",
-      "sentence": "People rode horses instead of cars in the past."
+      "sentence": "People rode horses instead of cars in the past.",
+      "sentences": [
+        "People rode horses instead of cars in the past.",
+        "Did kids send paper letters instead of text messages in the past?",
+        "Our history museum shows what school classrooms looked like in the past."
+      ]
     },
     {
       "word": "pony",
       "pos": "n.",
       "enDef": "A small horse.",
       "zh": "小馬",
-      "sentence": "The little girl rode a cute brown pony at the farm."
+      "sentence": "The little girl rode a cute brown pony at the farm.",
+      "sentences": [
+        "The little girl rode a cute brown pony at the farm.",
+        "We brushed the soft white mane of a gentle pony at the fair.",
+        "A small pony stood beside the wooden fence waiting for an apple."
+      ]
     },
     {
       "word": "donkey",
       "pos": "n.",
       "enDef": "An animal like a small horse with long ears.",
       "zh": "驢子",
-      "sentence": "A gray donkey has much longer ears than a horse."
+      "sentence": "A gray donkey has much longer ears than a horse.",
+      "sentences": [
+        "A gray donkey has much longer ears than a horse.",
+        "In the storybook, a stubborn little donkey refused to cross the bridge.",
+        "The farmer's strong donkey carried two heavy baskets of oranges up the hill."
+      ]
     },
     {
       "word": "railway",
       "pos": "n.",
       "enDef": "The metal tracks that trains run on.",
       "zh": "鐵路",
-      "sentence": "The fast train travels along the metal railway."
+      "sentence": "The fast train travels along the metal railway.",
+      "sentences": [
+        "The fast train travels along the metal railway.",
+        "Always stop, look, and listen before you cross a railway track.",
+        "Workers built a new mountain railway so visitors can reach the forest easily."
+      ]
     },
     {
       "word": "resort",
       "pos": "n.",
       "enDef": "A holiday place where people stay to relax and have fun.",
       "zh": "度假勝地／度假村",
-      "sentence": "We stayed at a sunny beach resort during vacation."
+      "sentence": "We stayed at a sunny beach resort during vacation.",
+      "sentences": [
+        "We stayed at a sunny beach resort during vacation.",
+        "In December, lots of families visit the ski resort in the snowy hills.",
+        "The tropical resort had tall palm trees and a fun water slide for kids."
+      ]
     },
     {
       "word": "ride",
       "pos": "v. / n.",
       "enDef": "To sit on and travel on a bike, horse, or train.",
       "zh": "騎／搭乘",
-      "sentence": "I like to ride my bicycle in the park."
+      "sentence": "I like to ride my bicycle in the park.",
+      "sentences": [
+        "I like to ride my bicycle in the park.",
+        "Our ferry ride across the sparkling bay only took twenty minutes.",
+        "Can you teach me how to ride a skateboard safely?"
+      ]
     },
     {
       "word": "seaside",
       "pos": "n.",
       "enDef": "An area by the sea or beach where people go on holiday.",
       "zh": "海邊／海濱",
-      "sentence": "We built sandcastles by the sunny seaside."
+      "sentence": "We built sandcastles by the sunny seaside.",
+      "sentences": [
+        "We built sandcastles by the sunny seaside.",
+        "We collected pretty pink shells along the windy seaside.",
+        "Grandma loves eating fresh fish and chips at a little cafe by the seaside."
+      ]
     },
     {
       "word": "suntan",
       "pos": "n.",
       "enDef": "Brown skin color from spending time in the warm sun.",
       "zh": "曬黑的膚色",
-      "sentence": "He got a nice suntan after playing at the beach."
+      "sentence": "He got a nice suntan after playing at the beach.",
+      "sentences": [
+        "He got a nice suntan after playing at the beach.",
+        "Even if you want a light suntan, remember to wear sunscreen outdoors.",
+        "After a week of summer swimming camp, everyone came home with a suntan."
+      ]
     },
     {
       "word": "thousand",
       "pos": "num.",
       "enDef": "The number 1,000.",
       "zh": "一千",
-      "sentence": "There are one thousand meters in a kilometer."
+      "sentence": "There are one thousand meters in a kilometer.",
+      "sentences": [
+        "There are one thousand meters in a kilometer.",
+        "Over two thousand excited fans cheered inside the basketball arena.",
+        "This huge old library has more than ten thousand children's books!"
+      ]
     }
   ]
 }

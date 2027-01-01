@@ -10,70 +10,120 @@
       "pos": "v.",
       "enDef": "To reach the place you are traveling to.",
       "zh": "到達",
-      "sentence": "Our train will arrive at the station at ten o'clock."
+      "sentence": "Our train will arrive at the station at ten o'clock.",
+      "sentences": [
+        "Our train will arrive at the station at ten o'clock.",
+        "Let's clean the living room before our cousins arrive for dinner.",
+        "What time does the school bus usually arrive at your corner?"
+      ]
     },
     {
       "word": "by the river",
       "pos": "prep. phr.",
       "enDef": "Next to a large stream of flowing water.",
       "zh": "在河邊",
-      "sentence": "We sat on the grass by the river to eat lunch."
+      "sentence": "We sat on the grass by the river to eat lunch.",
+      "sentences": [
+        "We sat on the grass by the river to eat lunch.",
+        "My dad and I love to ride our bikes along the path by the river.",
+        "Look at those little frogs jumping on the rocks by the river!"
+      ]
     },
     {
       "word": "forest",
       "pos": "n.",
       "enDef": "A large area of land covered with many tall trees.",
       "zh": "森林",
-      "sentence": "Bears, deer, and birds live in the green forest."
+      "sentence": "Bears, deer, and birds live in the green forest.",
+      "sentences": [
+        "Bears, deer, and birds live in the green forest.",
+        "We heard owls hooting in the dark forest at night.",
+        "Sunlight came through the tall trees as we hiked through the forest."
+      ]
     },
     {
       "word": "go for a walk",
       "pos": "v. phr.",
       "enDef": "To walk outside slowly for exercise or fun.",
       "zh": "去散步",
-      "sentence": "My grandparents go for a walk in the park every evening."
+      "sentence": "My grandparents go for a walk in the park every evening.",
+      "sentences": [
+        "My grandparents go for a walk in the park every evening.",
+        "After dinner, I always take my puppy outside to go for a walk.",
+        "It is cool and breezy today, so let's go for a walk around the lake."
+      ]
     },
     {
       "word": "go on holiday",
       "pos": "v. phr.",
       "enDef": "To travel away from home for a vacation or rest.",
       "zh": "去度假",
-      "sentence": "We will go on holiday to Japan this summer."
+      "sentence": "We will go on holiday to Japan this summer.",
+      "sentences": [
+        "We will go on holiday to Japan this summer.",
+        "Where does your family like to go on holiday in the winter?",
+        "My aunt and uncle pack their suitcases early before they go on holiday."
+      ]
     },
     {
       "word": "national park",
       "pos": "n. phr.",
       "enDef": "A large area of natural land protected by the government.",
       "zh": "國家公園",
-      "sentence": "We saw tall mountains and waterfalls in the national park."
+      "sentence": "We saw tall mountains and waterfalls in the national park.",
+      "sentences": [
+        "We saw tall mountains and waterfalls in the national park.",
+        "Visitors must not feed the wild monkeys inside the national park.",
+        "Last weekend, our family took a map and explored a huge national park."
+      ]
     },
     {
       "word": "lake",
       "pos": "n.",
       "enDef": "A large area of water surrounded by land.",
       "zh": "湖泊",
-      "sentence": "Ducks are swimming in the calm blue lake."
+      "sentence": "Ducks are swimming in the calm blue lake.",
+      "sentences": [
+        "Ducks are swimming in the calm blue lake.",
+        "Grandpa taught me how to skip flat stones across the lake.",
+        "You can rent a small yellow boat and row around the lake."
+      ]
     },
     {
       "word": "mountain",
       "pos": "n.",
       "enDef": "A very high hill, often with rocks or snow at the top.",
       "zh": "高山",
-      "sentence": "Jade Mountain is the highest mountain in Taiwan."
+      "sentence": "Jade Mountain is the highest mountain in Taiwan.",
+      "sentences": [
+        "Jade Mountain is the highest mountain in Taiwan.",
+        "White clouds covered the snowy top of the mountain this morning.",
+        "We took a cable car up the steep mountain to see the whole valley."
+      ]
     },
     {
       "word": "town",
       "pos": "n.",
       "enDef": "A place with houses and shops that is smaller than a city.",
       "zh": "城鎮",
-      "sentence": "My grandma lives in a quiet small town."
+      "sentence": "My grandma lives in a quiet small town.",
+      "sentences": [
+        "My grandma lives in a quiet small town.",
+        "There is a fun night market in the center of our town every Friday.",
+        "Everyone in this friendly town knows the baker who makes warm bread."
+      ]
     },
     {
       "word": "village",
       "pos": "n.",
       "enDef": "A very small group of houses in the countryside.",
       "zh": "村莊",
-      "sentence": "Only two hundred people live in that mountain village."
+      "sentence": "Only two hundred people live in that mountain village.",
+      "sentences": [
+        "Only two hundred people live in that mountain village.",
+        "A narrow stone bridge connects the little village to the main road.",
+        "In the fishing village, colorful wooden boats wait along the harbor."
+      ]
     }
   ]
 }

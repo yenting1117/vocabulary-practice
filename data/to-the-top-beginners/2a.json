@@ -10,84 +10,144 @@
       "pos": "n.",
       "enDef": "Parents, children, and relatives living together or related.",
       "zh": "家庭／家人",
-      "sentence": "I love spending weekends with my family."
+      "sentence": "I love spending weekends with my family.",
+      "sentences": [
+        "I love spending weekends with my family.",
+        "We took a big group photo with our whole family at Lunar New Year.",
+        "Every family in our apartment building decorated its front door."
+      ]
     },
     {
       "word": "grandfather",
       "pos": "n.",
       "enDef": "The father of your mother or father.",
       "zh": "祖父／外祖父",
-      "sentence": "My grandfather tells funny stories."
+      "sentence": "My grandfather tells funny stories.",
+      "sentences": [
+        "My grandfather tells funny stories.",
+        "My grandfather taught me how to fold a paper boat out of newspaper.",
+        "We visit my grandfather in the countryside and pick fresh oranges."
+      ]
     },
     {
       "word": "grandmother",
       "pos": "n.",
       "enDef": "The mother of your mother or father.",
       "zh": "祖母／外祖母",
-      "sentence": "My grandmother bakes delicious cookies."
+      "sentence": "My grandmother bakes delicious cookies.",
+      "sentences": [
+        "My grandmother bakes delicious cookies.",
+        "My grandmother knits soft wool scarves for all her grandchildren.",
+        "I love helping my grandmother water the flowers on her balcony."
+      ]
     },
     {
       "word": "father",
       "pos": "n.",
       "enDef": "A male parent; dad.",
       "zh": "父親",
-      "sentence": "My father drives me to school."
+      "sentence": "My father drives me to school.",
+      "sentences": [
+        "My father drives me to school.",
+        "My father fixed the loose chain on my bicycle in five minutes.",
+        "On Sunday mornings, my father makes crispy egg pancakes for everyone."
+      ]
     },
     {
       "word": "mother",
       "pos": "n.",
       "enDef": "A female parent; mom.",
       "zh": "母親",
-      "sentence": "My mother helps me with my homework."
+      "sentence": "My mother helps me with my homework.",
+      "sentences": [
+        "My mother helps me with my homework.",
+        "My mother always packs a sweet note inside my lunchbox.",
+        "I gave my mother a handmade card and yellow flowers on Mother's Day."
+      ]
     },
     {
       "word": "brother",
       "pos": "n.",
       "enDef": "A boy or man who has the same parents as you.",
       "zh": "兄弟",
-      "sentence": "My little brother likes toy cars."
+      "sentence": "My little brother likes toy cars.",
+      "sentences": [
+        "My little brother likes toy cars.",
+        "My older brother lets me sit on his shoulders to see the parade.",
+        "Sometimes my brother and I build giant pillow forts in the living room."
+      ]
     },
     {
       "word": "sister",
       "pos": "n.",
       "enDef": "A girl or woman who has the same parents as you.",
       "zh": "姊妹",
-      "sentence": "My older sister plays the piano."
+      "sentence": "My older sister plays the piano.",
+      "sentences": [
+        "My older sister plays the piano.",
+        "My little sister loves dressing up our dog in funny hats.",
+        "I share a bunk bed with my sister, and I sleep on the top bunk."
+      ]
     },
     {
       "word": "uncle",
       "pos": "n.",
       "enDef": "The brother of your mother or father.",
       "zh": "叔叔／伯伯／舅舅",
-      "sentence": "My uncle lives in Taipei."
+      "sentence": "My uncle lives in Taipei.",
+      "sentences": [
+        "My uncle lives in Taipei.",
+        "My uncle is a firefighter who showed us his shiny red truck.",
+        "Whenever my uncle visits, he brings us board games to play together."
+      ]
     },
     {
       "word": "aunt",
       "pos": "n.",
       "enDef": "The sister of your mother or father.",
       "zh": "阿姨／姑姑／伯母",
-      "sentence": "My aunt gave me a book for my birthday."
+      "sentence": "My aunt gave me a book for my birthday.",
+      "sentences": [
+        "My aunt gave me a book for my birthday.",
+        "My aunt owns a tiny bakery that smells like warm cinnamon.",
+        "We rode the train to visit my aunt and her two playful kittens."
+      ]
     },
     {
       "word": "cousin",
       "pos": "n.",
       "enDef": "The child of your uncle or aunt.",
       "zh": "堂／表兄弟姊妹",
-      "sentence": "I play video games with my cousin."
+      "sentence": "I play video games with my cousin.",
+      "sentences": [
+        "I play video games with my cousin.",
+        "My cousin is the same age as me, so we always have fun together.",
+        "I am going to my cousin's birthday party at the bowling alley."
+      ]
     },
     {
       "word": "character",
       "pos": "n.",
       "enDef": "A person or animal in a story, book, or movie.",
       "zh": "角色／人物",
-      "sentence": "Mickey Mouse is a famous cartoon character."
+      "sentence": "Mickey Mouse is a famous cartoon character.",
+      "sentences": [
+        "Mickey Mouse is a famous cartoon character.",
+        "My favorite character in this storybook is a clever little fox.",
+        "Which character will you dress up as for the school book parade?"
+      ]
     },
     {
       "word": "moustache",
       "pos": "n.",
       "enDef": "Hair that grows above a man's upper lip.",
       "zh": "八字鬍／小鬍子",
-      "sentence": "My uncle has a black moustache."
+      "sentence": "My uncle has a black moustache.",
+      "sentences": [
+        "My uncle has a black moustache.",
+        "The waiter in the French cartoon has a curly black moustache.",
+        "When I drink warm cocoa, I get a funny foam moustache above my lip."
+      ]
     }
   ]
 }

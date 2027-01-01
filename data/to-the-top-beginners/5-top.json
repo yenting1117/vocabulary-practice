@@ -10,70 +10,120 @@
       "pos": "n.",
       "enDef": "A small round sweet cake shaped like a ring.",
       "zh": "甜甜圈",
-      "sentence": "I ate a pink strawberry doughnut for a snack."
+      "sentence": "I ate a pink strawberry doughnut for a snack.",
+      "sentences": [
+        "I ate a pink strawberry doughnut for a snack.",
+        "There is a glazed chocolate doughnut with rainbow sprinkles waiting in the box.",
+        "Why does almost every doughnut have a round hole in the middle?"
+      ]
     },
     {
       "word": "omelet",
       "pos": "n.",
       "enDef": "Eggs beaten together and fried flat with cheese or vegetables.",
       "zh": "歐姆蛋／煎蛋捲",
-      "sentence": "Dad cooked a cheese omelet for our breakfast."
+      "sentence": "Dad cooked a cheese omelet for our breakfast.",
+      "sentences": [
+        "Dad cooked a cheese omelet for our breakfast.",
+        "I helped Mom whisk three eggs to make a fluffy mushroom omelet.",
+        "Folding a hot omelet in half without breaking it is tricky!"
+      ]
     },
     {
       "word": "pasta",
       "pos": "n.",
       "enDef": "Italian food made from flour and water in different shapes.",
       "zh": "義大利麵食",
-      "sentence": "We ordered tomato pasta at the Italian restaurant."
+      "sentence": "We ordered tomato pasta at the Italian restaurant.",
+      "sentences": [
+        "We ordered tomato pasta at the Italian restaurant.",
+        "Bow-tie pasta looks so fun in a cold vegetable salad.",
+        "Boil the dry pasta in salted water for ten minutes until it is soft."
+      ]
     },
     {
       "word": "order",
       "pos": "v. / n.",
       "enDef": "To ask for food or drinks in a restaurant.",
       "zh": "點餐",
-      "sentence": "Are you ready to order your food now?"
+      "sentence": "Are you ready to order your food now?",
+      "sentences": [
+        "Are you ready to order your food now?",
+        "Let's order a large vegetable pizza to share after the soccer game.",
+        "The friendly waiter wrote down our lunch order on a small notepad."
+      ]
     },
     {
       "word": "pancake",
       "pos": "n.",
       "enDef": "A thin, flat, round cake cooked in a pan and eaten with syrup.",
       "zh": "鬆餅／煎餅",
-      "sentence": "I like eating a warm pancake with honey on Sunday."
+      "sentence": "I like eating a warm pancake with honey on Sunday.",
+      "sentences": [
+        "I like eating a warm pancake with honey on Sunday.",
+        "Dad flipped a golden pancake high into the air and caught it cleanly!",
+        "Add a scoop of fresh blueberries on top of your fluffy pancake."
+      ]
     },
     {
       "word": "seafood",
       "pos": "n.",
       "enDef": "Fish and sea animals that people eat, like shrimp and crabs.",
       "zh": "海鮮",
-      "sentence": "Fish, shrimp, and crabs are all yummy seafood."
+      "sentence": "Fish, shrimp, and crabs are all yummy seafood.",
+      "sentences": [
+        "Fish, shrimp, and crabs are all yummy seafood.",
+        "At the harbor market, we saw fishermen unloading baskets of fresh seafood.",
+        "My parents ordered spicy seafood noodles at the beachside restaurant."
+      ]
     },
     {
       "word": "dish",
       "pos": "n.",
       "enDef": "Food prepared in a particular way as part of a meal, or a plate.",
       "zh": "一道菜／盤子",
-      "sentence": "Fried rice is my favorite dish at this restaurant."
+      "sentence": "Fried rice is my favorite dish at this restaurant.",
+      "sentences": [
+        "Fried rice is my favorite dish at this restaurant.",
+        "Every family brought one homemade dish to share at the neighborhood potluck.",
+        "Please wash every dirty dish and place it on the drying rack."
+      ]
     },
     {
       "word": "sugar",
       "pos": "n.",
       "enDef": "A sweet white powder added to tea, coffee, and cakes.",
       "zh": "糖",
-      "sentence": "Do not put too much white sugar in your tea."
+      "sentence": "Do not put too much white sugar in your tea.",
+      "sentences": [
+        "Do not put too much white sugar in your tea.",
+        "We dusted powdered sugar over the warm waffles so they looked like snow.",
+        "Sweet ripe strawberries taste wonderful without any extra sugar."
+      ]
     },
     {
       "word": "potato",
       "pos": "n.",
       "enDef": "A round vegetable with brown skin that grows underground.",
       "zh": "馬鈴薯",
-      "sentence": "French fries are made from cut potato strips."
+      "sentence": "French fries are made from cut potato strips.",
+      "sentences": [
+        "French fries are made from cut potato strips.",
+        "Wrap a scrubbed potato in foil to bake it soft over the campfire.",
+        "Creamy mashed potato goes really well with roasted chicken."
+      ]
     },
     {
       "word": "sandwich",
       "pos": "n.",
       "enDef": "Two pieces of bread with cheese, meat, or vegetables between them.",
       "zh": "三明治",
-      "sentence": "I packed a ham and cheese sandwich for lunch."
+      "sentence": "I packed a ham and cheese sandwich for lunch.",
+      "sentences": [
+        "I packed a ham and cheese sandwich for lunch.",
+        "Mom cut my tuna sandwich into neat triangles for the picnic.",
+        "Would you like toasted bread for your egg salad sandwich?"
+      ]
     }
   ]
 }

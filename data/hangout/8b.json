@@ -15,6 +15,14 @@
       "acceptedAnswers": [
         "hand",
         "hands"
+      ],
+      "sentences": [
+        {
+          "text": "Please wash your hands with soap.",
+          "answerOverride": "hands"
+        },
+        "Hold my hand tightly when we cross the busy street.",
+        "Raise your hand if you want to answer the question."
       ]
     },
     {
@@ -29,6 +37,20 @@
         "foot / feet",
         "foot",
         "feet"
+      ],
+      "sentences": [
+        {
+          "text": "I have two feet.",
+          "answerOverride": "feet"
+        },
+        {
+          "text": "Can you balance on one foot like a pink flamingo?",
+          "answerOverride": "foot"
+        },
+        {
+          "text": "The warm beach sand feels soft under my bare feet.",
+          "answerOverride": "feet"
+        }
       ]
     },
     {
@@ -36,14 +58,24 @@
       "pos": "adj.",
       "enDef": "Shaped in soft loops, waves, or rings.",
       "zh": "捲的（頭髮）",
-      "sentence": "She has curly hair."
+      "sentence": "She has curly hair.",
+      "sentences": [
+        "She has curly hair.",
+        "The little brown poodle has soft, curly fur.",
+        "My baby brother has cute curly hair on top of his head."
+      ]
     },
     {
       "word": "straight",
       "pos": "adj.",
       "enDef": "Smooth and flat without any curls or bends.",
       "zh": "直的",
-      "sentence": "We have straight hair."
+      "sentence": "We have straight hair.",
+      "sentences": [
+        "We have straight hair.",
+        "Use a ruler to draw a neat straight line.",
+        "Please stand in a straight line by the classroom door."
+      ]
     },
     {
       "word": "arm",
@@ -55,6 +87,14 @@
       "acceptedAnswers": [
         "arm",
         "arms"
+      ],
+      "sentences": [
+        {
+          "text": "I have two arms.",
+          "answerOverride": "arms"
+        },
+        "The playful monkey swung from the tree by one arm.",
+        "I carried my favorite teddy bear under my arm."
       ]
     },
     {
@@ -67,6 +107,14 @@
       "acceptedAnswers": [
         "finger",
         "fingers"
+      ],
+      "sentences": [
+        {
+          "text": "I have ten fingers.",
+          "answerOverride": "fingers"
+        },
+        "A tiny red ladybug crawled onto my finger.",
+        "She pointed her finger at the bright star in the sky."
       ]
     },
     {
@@ -79,6 +127,14 @@
       "acceptedAnswers": [
         "shark",
         "Sharks"
+      ],
+      "sentences": [
+        {
+          "text": "Sharks live in the ocean.",
+          "answerOverride": "Sharks"
+        },
+        "We saw a huge gray shark swimming at the aquarium.",
+        "A fast shark can glide quietly through the deep water."
       ]
     },
     {
@@ -86,21 +142,36 @@
       "pos": "n.",
       "enDef": "The long flexible part sticking out at the back of an animal.",
       "zh": "尾巴",
-      "sentence": "The dog has a tail."
+      "sentence": "The dog has a tail.",
+      "sentences": [
+        "The dog has a tail.",
+        "The fluffy squirrel flicked its bushy tail in the tree.",
+        "A happy cat holds its tail straight up in the air."
+      ]
     },
     {
       "word": "sloth",
       "pos": "n.",
       "enDef": "A furry tree animal that hangs upside down and moves very slowly.",
       "zh": "樹懶",
-      "sentence": "The sloth moves very slowly."
+      "sentence": "The sloth moves very slowly.",
+      "sentences": [
+        "The sloth moves very slowly.",
+        "A sleepy sloth hangs upside down on a tree branch.",
+        "The gentle sloth loves eating green leaves all day."
+      ]
     },
     {
       "word": "ocean",
       "pos": "n.",
       "enDef": "A huge body of salty blue water covering most of the Earth.",
       "zh": "海洋",
-      "sentence": "The ocean is blue and beautiful."
+      "sentence": "The ocean is blue and beautiful.",
+      "sentences": [
+        "The ocean is blue and beautiful.",
+        "Dolphins leap happily over the sparkly ocean waves.",
+        "Many colorful fish and sea turtles live in the ocean."
+      ]
     }
   ]
 }

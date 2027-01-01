@@ -10,84 +10,144 @@
       "pos": "n.",
       "enDef": "A big, soft chair with side parts to rest your arms.",
       "zh": "扶手椅",
-      "sentence": "Grandpa sits in the soft armchair to read."
+      "sentence": "Grandpa sits in the soft armchair to read.",
+      "sentences": [
+        "Grandpa sits in the soft armchair to read.",
+        "Our sleepy puppy curled up in the blue armchair by the window.",
+        "Would you like to sit in this cozy armchair while we watch TV?"
+      ]
     },
     {
       "word": "bookcase",
       "pos": "n.",
       "enDef": "A piece of furniture with shelves for holding books.",
       "zh": "書櫃",
-      "sentence": "I put all my storybooks in the bookcase."
+      "sentence": "I put all my storybooks in the bookcase.",
+      "sentences": [
+        "I put all my storybooks in the bookcase.",
+        "The tall wooden bookcase next to my desk holds comics and board games.",
+        "Can you reach the dictionary on the top shelf of the bookcase?"
+      ]
     },
     {
       "word": "closet",
       "pos": "n.",
       "enDef": "A small room or cupboard for keeping clothes.",
       "zh": "衣櫃",
-      "sentence": "Hang your clean jackets inside the closet."
+      "sentence": "Hang your clean jackets inside the closet.",
+      "sentences": [
+        "Hang your clean jackets inside the closet.",
+        "I keep my winter boots and backpack at the bottom of the closet.",
+        "Open the bedroom closet and pick out a clean shirt for school."
+      ]
     },
     {
       "word": "lamp",
       "pos": "n.",
       "enDef": "A light that sits on a desk or table.",
       "zh": "檯燈",
-      "sentence": "Turn on the lamp when you read at night."
+      "sentence": "Turn on the lamp when you read at night.",
+      "sentences": [
+        "Turn on the lamp when you read at night.",
+        "A small yellow lamp sits beside my bed so I am not afraid of the dark.",
+        "Please switch off the desk lamp before you leave your room."
+      ]
     },
     {
       "word": "refrigerator",
       "pos": "n.",
       "enDef": "A large kitchen appliance that keeps food and drinks cold.",
       "zh": "冰箱",
-      "sentence": "Put the milk and fruit in the refrigerator."
+      "sentence": "Put the milk and fruit in the refrigerator.",
+      "sentences": [
+        "Put the milk and fruit in the refrigerator.",
+        "Do we have any cold orange juice left in the refrigerator?",
+        "My little brother sticks his colorful drawings on the front of the refrigerator."
+      ]
     },
     {
       "word": "stove",
       "pos": "n.",
       "enDef": "A kitchen appliance used for cooking food with heat.",
       "zh": "瓦斯爐／爐子",
-      "sentence": "Mom cooks hot soup on the stove."
+      "sentence": "Mom cooks hot soup on the stove.",
+      "sentences": [
+        "Mom cooks hot soup on the stove.",
+        "Be careful not to touch the stove because the pot is very hot.",
+        "Dad boiled water for noodles on the kitchen stove."
+      ]
     },
     {
       "word": "washing machine",
       "pos": "n. phr.",
       "enDef": "A machine that washes dirty clothes.",
       "zh": "洗衣機",
-      "sentence": "Put your dirty socks in the washing machine."
+      "sentence": "Put your dirty socks in the washing machine.",
+      "sentences": [
+        "Put your dirty socks in the washing machine.",
+        "Our muddy soccer jerseys need to go straight into the washing machine.",
+        "The washing machine beeps loudly when all the clothes are clean."
+      ]
     },
     {
       "word": "under",
       "pos": "prep.",
       "enDef": "Below or beneath something.",
       "zh": "在⋯⋯下面",
-      "sentence": "The cat is sleeping under the wooden table."
+      "sentence": "The cat is sleeping under the wooden table.",
+      "sentences": [
+        "The cat is sleeping under the wooden table.",
+        "I found my missing pencil rolling under the sofa.",
+        "We stood under a big umbrella while waiting for the rain to stop."
+      ]
     },
     {
       "word": "between",
       "pos": "prep.",
       "enDef": "In the space separating two things or people.",
       "zh": "在⋯⋯之間",
-      "sentence": "The bank is between the park and the school."
+      "sentence": "The bank is between the park and the school.",
+      "sentences": [
+        "The bank is between the park and the school.",
+        "Lucy sat between her two best friends on the school bus.",
+        "Our classroom is right between the music room and the art room."
+      ]
     },
     {
       "word": "behind",
       "pos": "prep.",
       "enDef": "At or toward the back of something.",
       "zh": "在⋯⋯後面",
-      "sentence": "The dog is hiding behind the big tree."
+      "sentence": "The dog is hiding behind the big tree.",
+      "sentences": [
+        "The dog is hiding behind the big tree.",
+        "Someone tapped my shoulder from behind the classroom door.",
+        "There is a small vegetable garden behind our grandparents' house."
+      ]
     },
     {
       "word": "in front of",
       "pos": "prep. phr.",
       "enDef": "Facing or ahead of something.",
       "zh": "在⋯⋯前面",
-      "sentence": "A red car is parked in front of our house."
+      "sentence": "A red car is parked in front of our house.",
+      "sentences": [
+        "A red car is parked in front of our house.",
+        "Please stand in front of the whiteboard so everyone can hear your story.",
+        "A long line of hungry students waited in front of the lunch counter."
+      ]
     },
     {
       "word": "across",
       "pos": "prep. / adv.",
       "enDef": "On the other side of a street or area.",
       "zh": "在對面／橫越",
-      "sentence": "The bakery is right across the street."
+      "sentence": "The bakery is right across the street.",
+      "sentences": [
+        "The bakery is right across the street.",
+        "Look both ways before you walk across the busy road.",
+        "Our cousins live just across the river from our town."
+      ]
     }
   ]
 }

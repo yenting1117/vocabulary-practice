@@ -10,28 +10,48 @@
       "pos": "n.",
       "enDef": "A solid stick of sticky paste in a tube for paper crafts.",
       "zh": "口紅膠",
-      "sentence": "I use a glue stick in art class."
+      "sentence": "I use a glue stick in art class.",
+      "sentences": [
+        "I use a glue stick in art class.",
+        "Turn the bottom of the glue stick to move it up.",
+        "Maya puts paper stars on her card with a glue stick."
+      ]
     },
     {
       "word": "lunchbox",
       "pos": "n.",
       "enDef": "A small container used to carry your midday meal to school.",
       "zh": "便當盒",
-      "sentence": "What color is your lunchbox? My lunch box is blue."
+      "sentence": "What color is your lunchbox? My lunch box is blue.",
+      "sentences": [
+        "What color is your lunchbox? My lunch box is blue.",
+        "Mom packed two yummy rice balls in my lunchbox.",
+        "Don't forget to wash your lunchbox after school."
+      ]
     },
     {
       "word": "paintbrush",
       "pos": "n.",
       "enDef": "A brush with a handle used for putting color on paper.",
       "zh": "水彩筆／畫筆",
-      "sentence": "I use a paintbrush to paint."
+      "sentence": "I use a paintbrush to paint.",
+      "sentences": [
+        "I use a paintbrush to paint.",
+        "Dip the paintbrush in clean water before changing colors.",
+        "Noah painted a big blue whale with his soft paintbrush."
+      ]
     },
     {
       "word": "tablet",
       "pos": "n.",
       "enDef": "A flat touch-screen computer you can hold in your hands.",
       "zh": "平板電腦",
-      "sentence": "I can play video games on my tablet."
+      "sentence": "I can play video games on my tablet.",
+      "sentences": [
+        "I can play video games on my tablet.",
+        "Grandma likes to read bedtime stories on her tablet.",
+        "I put my tablet away before dinner."
+      ]
     },
     {
       "word": "video",
@@ -43,6 +63,14 @@
       "acceptedAnswers": [
         "video",
         "videos"
+      ],
+      "sentences": [
+        {
+          "text": "I like to watch videos.",
+          "answerOverride": "videos"
+        },
+        "We watched a funny cat video after lunch.",
+        "Dad made a short video of my birthday song."
       ]
     },
     {
@@ -50,35 +78,60 @@
       "pos": "adj.",
       "enDef": "Very important, loved, or different from usual.",
       "zh": "特別的",
-      "sentence": "Mom is very special to me."
+      "sentence": "Mom is very special to me.",
+      "sentences": [
+        "Mom is very special to me.",
+        "Today is a special day because Grandma is visiting.",
+        "My little sister made a special card for Dad."
+      ]
     },
     {
       "word": "sharpener",
       "pos": "n.",
       "enDef": "A small tool that makes the tip of a pencil pointy.",
       "zh": "削鉛筆機",
-      "sentence": "I use a pencil sharpener to sharpen the pencil."
+      "sentence": "I use a pencil sharpener to sharpen the pencil.",
+      "sentences": [
+        "I use a pencil sharpener to sharpen the pencil.",
+        "This cute panda sharpener sits on my desk.",
+        "May I use your sharpener? My pencil broke."
+      ]
     },
     {
       "word": "cute",
       "pos": "adj.",
       "enDef": "Sweet, pretty, and adorable to look at.",
       "zh": "可愛的",
-      "sentence": "Cats are very cute."
+      "sentence": "Cats are very cute.",
+      "sentences": [
+        "Cats are very cute.",
+        "Look at that cute baby duck in the pond!",
+        "Amy wears a cute yellow hat on sunny days."
+      ]
     },
     {
       "word": "Tuesday",
       "pos": "n.",
       "enDef": "The day of the week right after Monday.",
       "zh": "星期二",
-      "sentence": "We don't have English class on Tuesday."
+      "sentence": "We don't have English class on Tuesday.",
+      "sentences": [
+        "We don't have English class on Tuesday.",
+        "We have fun music class every Tuesday morning.",
+        "Tuesday comes right after Monday."
+      ]
     },
     {
       "word": "forest",
       "pos": "n.",
       "enDef": "A large area of land covered with many tall trees.",
       "zh": "森林",
-      "sentence": "There are many trees in the forest."
+      "sentence": "There are many trees in the forest.",
+      "sentences": [
+        "There are many trees in the forest.",
+        "Little birds sing high up in the green forest.",
+        "A brown bear lives deep inside the quiet forest."
+      ]
     }
   ]
 }

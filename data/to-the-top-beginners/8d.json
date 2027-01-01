@@ -10,70 +10,120 @@
       "pos": "n.",
       "enDef": "A big, colorful street festival with music, dancing, and costumes.",
       "zh": "嘉年華會",
-      "sentence": "People dance in colorful costumes at the Brazil carnival."
+      "sentence": "People dance in colorful costumes at the Brazil carnival.",
+      "sentences": [
+        "People dance in colorful costumes at the Brazil carnival.",
+        "Loud drums and cheerful samba music filled the streets during the carnival.",
+        "We wore feathered masks and watched giant floats pass by at the carnival."
+      ]
     },
     {
       "word": "official language",
       "pos": "n. phr.",
       "enDef": "The main language used by a country's government and schools.",
       "zh": "官方語言",
-      "sentence": "Portuguese is the official language of Brazil."
+      "sentence": "Portuguese is the official language of Brazil.",
+      "sentences": [
+        "Portuguese is the official language of Brazil.",
+        "English is an official language in Canada, Australia, and the United Kingdom.",
+        "Every street sign and school book is printed in the country's official language."
+      ]
     },
     {
       "word": "piranha",
       "pos": "n.",
       "enDef": "A small South American river fish with very sharp teeth.",
       "zh": "食人魚",
-      "sentence": "A piranha is a river fish with rows of sharp teeth."
+      "sentence": "A piranha is a river fish with rows of sharp teeth.",
+      "sentences": [
+        "A piranha is a river fish with rows of sharp teeth.",
+        "We saw a shiny silver piranha swimming behind thick glass at the aquarium.",
+        "Do not put your fingers in the water if a hungry piranha is nearby!"
+      ]
     },
     {
       "word": "Portuguese",
       "pos": "n. / adj.",
       "enDef": "The language spoken in Portugal and Brazil.",
       "zh": "葡萄牙語（的）",
-      "sentence": "People in Brazil speak Portuguese."
+      "sentence": "People in Brazil speak Portuguese.",
+      "sentences": [
+        "People in Brazil speak Portuguese.",
+        "We tasted warm Portuguese egg tarts at the bakery on Sunday.",
+        "My friend Ana is teaching me how to say hello and thank you in Portuguese."
+      ]
     },
     {
       "word": "rainforest",
       "pos": "n.",
       "enDef": "A thick, warm forest where it rains almost every day.",
       "zh": "熱帶雨林",
-      "sentence": "Many colorful birds and monkeys live in the Amazon rainforest."
+      "sentence": "Many colorful birds and monkeys live in the Amazon rainforest.",
+      "sentences": [
+        "Many colorful birds and monkeys live in the Amazon rainforest.",
+        "Tall green trees grow close together inside the damp rainforest.",
+        "Scientists discover amazing new frogs and butterflies in the rainforest every year."
+      ]
     },
     {
       "word": "tattoo",
       "pos": "n.",
       "enDef": "A permanent picture or pattern drawn on a person's skin.",
       "zh": "刺青／紋身",
-      "sentence": "The warrior had a traditional tribal tattoo on his arm."
+      "sentence": "The warrior had a traditional tribal tattoo on his arm.",
+      "sentences": [
+        "The warrior had a traditional tribal tattoo on his arm.",
+        "At the birthday party, kids put a fun washable star tattoo on their hands.",
+        "My aunt has a tiny blue butterfly tattoo on her wrist."
+      ]
     },
     {
       "word": "toucan",
       "pos": "n.",
       "enDef": "A tropical bird with a huge, brightly colored beak.",
       "zh": "大嘴鳥／巨嘴鳥",
-      "sentence": "The toucan has a huge orange and yellow beak."
+      "sentence": "The toucan has a huge orange and yellow beak.",
+      "sentences": [
+        "The toucan has a huge orange and yellow beak.",
+        "A bright toucan sat on a high branch eating sweet berries.",
+        "Even though a toucan looks like it has a heavy beak, it is actually very light!"
+      ]
     },
     {
       "word": "jewelry",
       "pos": "n.",
       "enDef": "Pretty things people wear, such as necklaces, rings, and bracelets.",
       "zh": "珠寶／首飾",
-      "sentence": "She wears shiny gold jewelry for the festival."
+      "sentence": "She wears shiny gold jewelry for the festival.",
+      "sentences": [
+        "She wears shiny gold jewelry for the festival.",
+        "Grandma keeps her pearl necklaces and silver rings inside a wooden jewelry box.",
+        "In art club, we made colorful bead jewelry for Mother's Day."
+      ]
     },
     {
       "word": "tribe",
       "pos": "n.",
       "enDef": "A group of people living together with the same traditions and language.",
       "zh": "部落",
-      "sentence": "A native tribe lives deep inside the rainforest."
+      "sentence": "A native tribe lives deep inside the rainforest.",
+      "sentences": [
+        "A native tribe lives deep inside the rainforest.",
+        "The elders of the tribe tell wonderful stories around the fire at night.",
+        "Each tribe has its own special songs, dances, and woven clothes."
+      ]
     },
     {
       "word": "dangerous",
       "pos": "adj.",
       "enDef": "Able to hurt or harm you; not safe.",
       "zh": "危險的",
-      "sentence": "Swimming near sharp-toothed fish is very dangerous."
+      "sentence": "Swimming near sharp-toothed fish is very dangerous.",
+      "sentences": [
+        "Swimming near sharp-toothed fish is very dangerous.",
+        "Playing with matches or sharp scissors can be very dangerous.",
+        "The steep, icy road was too dangerous for cars, so the police closed it."
+      ]
     }
   ]
 }

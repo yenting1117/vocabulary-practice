@@ -10,70 +10,120 @@
       "pos": "n.",
       "enDef": "A soft yellow food made from cream, spread on bread.",
       "zh": "奶油",
-      "sentence": "Put some yellow butter on your warm bread."
+      "sentence": "Put some yellow butter on your warm bread.",
+      "sentences": [
+        "Put some yellow butter on your warm bread.",
+        "Melted butter makes hot popcorn taste extra rich on movie night.",
+        "Mom warmed a spoonful of butter in the frying pan before cooking pancakes."
+      ]
     },
     {
       "word": "corn",
       "pos": "n.",
       "enDef": "A tall plant with sweet yellow seeds that people cook and eat.",
       "zh": "玉米",
-      "sentence": "We love eating sweet yellow corn at a barbecue."
+      "sentence": "We love eating sweet yellow corn at a barbecue.",
+      "sentences": [
+        "We love eating sweet yellow corn at a barbecue.",
+        "Tall stalks of green corn grew in neat rows across the sunny farm.",
+        "Hot buttered corn on the cob is messy to eat, but it is so yummy!"
+      ]
     },
     {
       "word": "durian",
       "pos": "n.",
       "enDef": "A large tropical fruit with a spiky shell and a very strong smell.",
       "zh": "榴槤",
-      "sentence": "Some people love durian, but others dislike its strong smell."
+      "sentence": "Some people love durian, but others dislike its strong smell.",
+      "sentences": [
+        "Some people love durian, but others dislike its strong smell.",
+        "You are not allowed to carry fresh durian on the subway because of its sharp scent.",
+        "My uncle bought a creamy durian cake from the fruit market."
+      ]
     },
     {
       "word": "garlic",
       "pos": "n.",
       "enDef": "A small white bulb with a strong taste and smell used in cooking.",
       "zh": "大蒜",
-      "sentence": "Mom cooks green vegetables with chopped garlic."
+      "sentence": "Mom cooks green vegetables with chopped garlic.",
+      "sentences": [
+        "Mom cooks green vegetables with chopped garlic.",
+        "Warm garlic bread is the best side dish to eat with tomato soup.",
+        "Don't forget to peel two cloves of garlic before stir-frying the spinach."
+      ]
     },
     {
       "word": "blood",
       "pos": "n.",
       "enDef": "The red liquid that flows inside the bodies of people and animals.",
       "zh": "血液",
-      "sentence": "Our heart pumps red blood all around our body."
+      "sentence": "Our heart pumps red blood all around our body.",
+      "sentences": [
+        "Our heart pumps red blood all around our body.",
+        "In science class, we learned how red blood cells carry oxygen.",
+        "When I scraped my elbow on the sidewalk, a tiny drop of blood appeared."
+      ]
     },
     {
       "word": "delicious",
       "pos": "adj.",
       "enDef": "Having a very good taste; yummy.",
       "zh": "美味的",
-      "sentence": "Grandma's homemade cookies are really delicious!"
+      "sentence": "Grandma's homemade cookies are really delicious!",
+      "sentences": [
+        "Grandma's homemade cookies are really delicious!",
+        "The dumplings at that small corner shop are hot, juicy, and delicious.",
+        "Thank you for cooking such a delicious birthday meal for us!"
+      ]
     },
     {
       "word": "smell",
       "pos": "v. / n.",
       "enDef": "To sense something with your nose, or the scent of something.",
       "zh": "聞起來／氣味",
-      "sentence": "These fresh flowers smell very sweet."
+      "sentence": "These fresh flowers smell very sweet.",
+      "sentences": [
+        "These fresh flowers smell very sweet.",
+        "Can you smell the cinnamon rolls baking in the oven right now?",
+        "After a summer rainstorm, the wet grass has a clean, earthy smell."
+      ]
     },
     {
       "word": "snail",
       "pos": "n.",
       "enDef": "A small slow animal with a round shell on its back.",
       "zh": "蝸牛",
-      "sentence": "A little snail is moving slowly across the wet leaf."
+      "sentence": "A little snail is moving slowly across the wet leaf.",
+      "sentences": [
+        "A little snail is moving slowly across the wet leaf.",
+        "When you gently touch a garden snail, it hides right inside its spiral shell.",
+        "A tiny snail left a shiny silver trail along the stone wall."
+      ]
     },
     {
       "word": "taste",
       "pos": "v. / n.",
       "enDef": "To sense the flavor of food in your mouth.",
       "zh": "品嚐／味道",
-      "sentence": "Does this lemon juice taste too sour?"
+      "sentence": "Does this lemon juice taste too sour?",
+      "sentences": [
+        "Does this lemon juice taste too sour?",
+        "Please taste the soup and tell me if it needs a bit more salt.",
+        "I love the sweet, juicy taste of ripe mangoes in July."
+      ]
     },
     {
       "word": "outside",
       "pos": "adv. / prep.",
       "enDef": "Not inside a building; in the open air.",
       "zh": "在外面",
-      "sentence": "It is sunny today, so let's go play outside."
+      "sentence": "It is sunny today, so let's go play outside.",
+      "sentences": [
+        "It is sunny today, so let's go play outside.",
+        "Leave your muddy sneakers outside the front door on the mat.",
+        "The birds are chirping loudly outside my bedroom window this morning."
+      ]
     }
   ]
 }
