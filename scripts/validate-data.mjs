@@ -105,7 +105,7 @@ for (const book of catalog.books || []) {
           }
         }
 
-        // Check that sentence blanking will work cleanly
+        // Check that sentence blanking will work cleanly (primary sentence + any optional rotating sentences[])
         if (!item.displaySentence && item.sentence && (item.answerOverride || item.word)) {
           const target = item.answerOverride || item.word;
           const escaped = target.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
@@ -114,6 +114,32 @@ for (const book of catalog.books || []) {
             warn(
               `${loc}: target '${target}' was not matched as a whole word in sentence "${item.sentence}". Consider adding 'answerOverride' or 'displaySentence'.`
             );
+          }
+        }
+
+        if (item.sentences !== undefined) {
+          if (!Array.isArray(item.sentences) || item.sentences.length === 0) {
+            fail(`${loc}: 'sentences' must be a non-empty array when provided.`);
+          } else {
+            item.sentences.forEach((sEntry, sIdx) => {
+              const sText = typeof sEntry === "string" ? sEntry : sEntry?.text;
+              const sOverride = typeof sEntry === "object" ? sEntry?.answerOverride : "";
+              const sDisplay = typeof sEntry === "object" ? sEntry?.displaySentence : "";
+              if (!sText || typeof sText !== "string" || !sText.trim()) {
+                fail(`${loc}: sentences[${sIdx}] is empty or invalid.`);
+                return;
+              }
+              if (!sDisplay) {
+                const target = sOverride || item.word;
+                const escaped = target.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+                const regex = new RegExp(`\\b${escaped}\\b`, "i");
+                if (!regex.test(sText)) {
+                  warn(
+                    `${loc}: sentences[${sIdx}] target '${target}' was not matched as a whole word in "${sText}".`
+                  );
+                }
+              }
+            });
           }
         }
       });

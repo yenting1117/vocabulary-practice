@@ -1,0 +1,153 @@
+{
+  "id": "s3-38",
+  "badge": "3-38",
+  "title": "核心抽象名詞 1",
+  "bookId": "ket-a2",
+  "sectionId": "s3-adv-prep",
+  "words": [
+    {
+      "word": "age",
+      "pos": "n.",
+      "enDef": "The exact number of years a person or pet has lived.",
+      "zh": "年齡；時代",
+      "sentence": "Children of any age can enjoy reading fun picture books.",
+      "sentences": [
+        "Children of any age can enjoy reading fun picture books.",
+        "At the age of ten, Clara already knew how to knit a cozy wool scarf.",
+        "We saw giant mammoth bones from the Ice Age at the natural history museum."
+      ]
+    },
+    {
+      "word": "bottom",
+      "pos": "n.",
+      "enDef": "The lowest part or base of stairs, a page, or a bag.",
+      "zh": "底部；最下方",
+      "sentence": "Tap the blue button at the bottom of the page.",
+      "sentences": [
+        "Tap the blue button at the bottom of the page.",
+        "My lucky pencil slipped all the way to the bottom of my heavy schoolbag.",
+        "All the hikers met at the bottom of the steep stone staircase to rest."
+      ]
+    },
+    {
+      "word": "difference",
+      "pos": "n.",
+      "enDef": "The way in which two things are not the same.",
+      "zh": "差異；不同之處",
+      "sentence": "Can you spot the difference between ai and ay?",
+      "sentences": [
+        "Can you spot the difference between ai and ay?",
+        "There is a huge difference between a sleepy tortoise and a speedy hare!",
+        "Adding fresh mint leaves makes a wonderful difference to cold lemonade."
+      ]
+    },
+    {
+      "word": "event",
+      "pos": "n.",
+      "enDef": "An organized public happening like a festival, race, or concert.",
+      "zh": "活動；大事",
+      "sentence": "Sports day is the most exciting school event of the year.",
+      "sentences": [
+        "Sports day is the most exciting school event of the year.",
+        "Our town's lantern parade is a joyful spring event that draws big crowds.",
+        "Every student helped decorate the gym for the charity book-swap event."
+      ]
+    },
+    {
+      "word": "example",
+      "pos": "n.",
+      "enDef": "A sample word or sentence that clearly shows how a rule works.",
+      "zh": "例子；範例",
+      "sentence": "Each phonics rule comes with five clear example words.",
+      "sentences": [
+        "Each phonics rule comes with five clear example words.",
+        "Could you give me an example of a mammal that lives in the ocean?",
+        "Our team captain sets a great example by always encouraging younger players."
+      ]
+    },
+    {
+      "word": "experience",
+      "pos": "n.",
+      "enDef": "Something memorable you live through, or knowledge gained by doing.",
+      "zh": "經驗；體驗",
+      "sentence": "Camping under the stars was a wonderful family experience.",
+      "sentences": [
+        "Camping under the stars was a wonderful family experience.",
+        "Our swimming coach has twelve years of experience teaching beginners.",
+        "Feeding gentle giraffes by hand at the wildlife park was an unforgettable experience."
+      ]
+    },
+    {
+      "word": "experiment",
+      "pos": "n.",
+      "enDef": "A scientific test carried out to discover how something works.",
+      "zh": "實驗",
+      "sentence": "Our class did a colorful volcano experiment in science.",
+      "sentences": [
+        "Our class did a colorful volcano experiment in science.",
+        "We ran a fun experiment to see which paper boat held the most marbles.",
+        "During the plant experiment, the bean in the sunny window sprouted first."
+      ]
+    },
+    {
+      "word": "fact",
+      "pos": "n.",
+      "enDef": "A real piece of true information that can be proven.",
+      "zh": "事實",
+      "sentence": "Here is a fun fact: butterflies taste with their feet!",
+      "sentences": [
+        "Here is a fun fact: butterflies taste with their feet!",
+        "Is it a real fact that octopuses have three beating hearts?",
+        "In fact, our neighbor's big woolly dog is gentler than a tiny kitten."
+      ]
+    },
+    {
+      "word": "feelings",
+      "pos": "n. pl.",
+      "enDef": "Inner emotions such as joy, pride, excitement, or sadness.",
+      "zh": "感受；情緒",
+      "sentence": "Sharing your feelings with parents always makes you feel better.",
+      "sentences": [
+        "Sharing your feelings with parents always makes you feel better.",
+        "Try to speak kindly so you do not accidentally hurt your friend's feelings.",
+        "Painting with bright colors helps me express my feelings after a busy day."
+      ]
+    },
+    {
+      "word": "front",
+      "pos": "n.",
+      "enDef": "The forward side facing ahead, opposite the back.",
+      "zh": "前面；正面",
+      "sentence": "We sat near the front of the hall to see the puppet show.",
+      "sentences": [
+        "We sat near the front of the hall to see the puppet show.",
+        "There is a cute embroidered bear on the front of my winter sweater.",
+        "Because we arrived twenty minutes early, we stood right at the front of the queue."
+      ]
+    },
+    {
+      "word": "future",
+      "pos": "n.",
+      "enDef": "The time yet to come after today.",
+      "zh": "未來；將來",
+      "sentence": "Good English skills will help you in the future.",
+      "sentences": [
+        "Good English skills will help you in the future.",
+        "In the future, I hope to design quiet solar-powered trains.",
+        "Nobody knows what amazing inventions kids will use in the future!"
+      ]
+    },
+    {
+      "word": "idea",
+      "pos": "n.",
+      "enDef": "A creative thought, plan, or suggestion in your mind.",
+      "zh": "主意；想法",
+      "sentence": "Keeping a spaced mistake notebook is a super smart idea.",
+      "sentences": [
+        "Keeping a spaced mistake notebook is a super smart idea.",
+        "What a brilliant idea to build a giant cardboard spaceship in the yard!",
+        "I honestly have no idea where my left soccer sock vanished this morning."
+      ]
+    }
+  ]
+}

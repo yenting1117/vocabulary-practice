@@ -1,0 +1,203 @@
+{
+  "id": "s4-07",
+  "badge": "4-07",
+  "title": "劍橋英式與美式對照詞 2",
+  "bookId": "ket-a2",
+  "sectionId": "s4-uk-us",
+  "words": [
+    {
+      "word": "aeroplane",
+      "pos": "n.",
+      "enDef": "The traditional British spelling for a passenger jet flying in the sky.",
+      "zh": "飛機（英式拼法）",
+      "sentence": "We watched the silver aeroplane climb above the white clouds.",
+      "ukNote": "美式拼法：airplane",
+      "acceptedAnswers": [
+        "airplane"
+      ],
+      "sentences": [
+        "We watched the silver aeroplane climb above the white clouds.",
+        "Look up! That tiny aeroplane is leaving a long white trail across the blue sky.",
+        "My grandpa built a wooden model aeroplane with spinning propellers for my room."
+      ]
+    },
+    {
+      "word": "film",
+      "pos": "n.",
+      "enDef": "The British English word for a full-length cinema story shown on a big screen.",
+      "zh": "電影（英式）",
+      "sentence": "That animated adventure film won three big awards.",
+      "ukNote": "美式常用：movie",
+      "acceptedAnswers": [
+        "movie"
+      ],
+      "sentences": [
+        "That animated adventure film won three big awards.",
+        "Our whole family curled up with popcorn to watch a hilarious penguin film.",
+        "We are going to film a short nature video of butterflies in our school garden."
+      ]
+    },
+    {
+      "word": "film star",
+      "pos": "n.",
+      "enDef": "The British English phrase for a world-famous cinema actor or actress.",
+      "zh": "電影明星（英式）",
+      "sentence": "Crowds waved cameras when the famous film star walked past.",
+      "ukNote": "美式常用：movie star",
+      "acceptedAnswers": [
+        "movie star"
+      ],
+      "sentences": [
+        "Crowds waved cameras when the famous film star walked past.",
+        "The young film star smiled warmly and thanked all the fans waiting outside.",
+        "My sister dressed up like a classic film star with sunglasses and a sparkly scarf."
+      ]
+    },
+    {
+      "word": "football player",
+      "pos": "n.",
+      "enDef": "An athlete who plays kicking football on a team.",
+      "zh": "足球選手",
+      "sentence": "The skilled football player scored with a neat header.",
+      "ukNote": "英式亦稱：footballer",
+      "acceptedAnswers": [
+        "footballer"
+      ],
+      "sentences": [
+        "The skilled football player scored with a neat header.",
+        "The tired football player drank cold water and cheered from the sideline.",
+        "Leo practices dribbling every afternoon because he dreams of becoming a football player."
+      ]
+    },
+    {
+      "word": "maths",
+      "pos": "n.",
+      "enDef": "The British English short form for the school subject about numbers.",
+      "zh": "數學（英式）",
+      "sentence": "She finished her daily maths practice in ten minutes.",
+      "ukNote": "美式常用：math",
+      "acceptedAnswers": [
+        "math",
+        "mathematics"
+      ],
+      "sentences": [
+        "She finished her daily maths practice in ten minutes.",
+        "Our friendly maths teacher turned fractions into a fun pizza-slicing game.",
+        "I used a ruler and colorful pencils to draw neat triangles in maths class."
+      ]
+    },
+    {
+      "word": "mum",
+      "pos": "n.",
+      "enDef": "The warm British English word children call their mother.",
+      "zh": "媽媽（英式）",
+      "sentence": "My mum packs fresh cut fruit in my lunchbox.",
+      "ukNote": "美式常用：mom",
+      "acceptedAnswers": [
+        "mom"
+      ],
+      "sentences": [
+        "My mum packs fresh cut fruit in my lunchbox.",
+        "I painted a bright sunflower card to surprise my mum on Mother's Day.",
+        "My mum taught me how to braid my hair and tie a neat double knot."
+      ]
+    },
+    {
+      "word": "parking lot",
+      "pos": "n.",
+      "enDef": "The American English term for an area where visitors leave their cars.",
+      "zh": "停車場（美式）",
+      "sentence": "The supermarket parking lot was full on Sunday morning.",
+      "ukNote": "英式常用：car park",
+      "acceptedAnswers": [
+        "car park"
+      ],
+      "sentences": [
+        "The supermarket parking lot was full on Sunday morning.",
+        "Hold my hand carefully while we walk across the busy mall parking lot.",
+        "A red food truck selling warm tacos parked at the edge of the parking lot."
+      ]
+    },
+    {
+      "word": "drugstore",
+      "pos": "n.",
+      "enDef": "The American English name for a neighborhood store selling medicine and toiletries.",
+      "zh": "藥妝店；藥局（美式）",
+      "sentence": "We bought band-aids and sunscreen at the corner drugstore.",
+      "ukNote": "英式常用：chemist",
+      "acceptedAnswers": [
+        "chemist",
+        "pharmacy"
+      ],
+      "sentences": [
+        "We bought band-aids and sunscreen at the corner drugstore.",
+        "Grandpa walked down to the neighborhood drugstore to pick up his eye drops.",
+        "Does that drugstore stay open late in case someone needs cough syrup?"
+      ]
+    },
+    {
+      "word": "movie star",
+      "pos": "n.",
+      "enDef": "The American English term for a very famous cinema actor.",
+      "zh": "電影明星（美式）",
+      "sentence": "The friendly movie star signed autographs for kids.",
+      "ukNote": "英式常用：film star",
+      "acceptedAnswers": [
+        "film star"
+      ],
+      "sentences": [
+        "The friendly movie star signed autographs for kids.",
+        "Everyone cheered when the famous movie star stepped onto the red carpet.",
+        "That clever rescue dog became a real movie star after acting in two comedies!"
+      ]
+    },
+    {
+      "word": "movie theater",
+      "pos": "n.",
+      "enDef": "The American English name for a big building showing new films.",
+      "zh": "電影院（美式）",
+      "sentence": "Let's buy tickets early at the movie theater.",
+      "ukNote": "英式常用：cinema",
+      "acceptedAnswers": [
+        "cinema"
+      ],
+      "sentences": [
+        "Let's buy tickets early at the movie theater.",
+        "The warm smell of buttered popcorn greeted us right inside the movie theater.",
+        "Remember to silence all watches and phones inside the dark movie theater."
+      ]
+    },
+    {
+      "word": "gas",
+      "pos": "n.",
+      "enDef": "The American English short word for car fuel, or air-like cooking fuel.",
+      "zh": "汽油（美式）；瓦斯",
+      "sentence": "Dad filled the family car with gas before our road trip.",
+      "ukNote": "英式汽油稱：petrol",
+      "acceptedAnswers": [
+        "petrol"
+      ],
+      "sentences": [
+        "Dad filled the family car with gas before our road trip.",
+        "Our kitchen stove uses gas to heat up the noodle soup in just minutes.",
+        "In science class, we learned that water turns into an invisible gas when it boils."
+      ]
+    },
+    {
+      "word": "rucksack",
+      "pos": "n.",
+      "enDef": "A British English word for a sturdy two-strap bag carried on your back.",
+      "zh": "後背包；登山包（英式）",
+      "sentence": "He packed water, snacks, and a map into his hiking rucksack.",
+      "ukNote": "美式常用：backpack",
+      "acceptedAnswers": [
+        "backpack"
+      ],
+      "sentences": [
+        "He packed water, snacks, and a map into his hiking rucksack.",
+        "Adjust the padded straps on your rucksack so your shoulders stay comfortable.",
+        "I tucked a lightweight rain poncho into the side pocket of my red rucksack."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "id": "s4-03",
+  "badge": "4-03",
+  "title": "學習、開關與運動片語",
+  "bookId": "ket-a2",
+  "sectionId": "s4-phrasal",
+  "words": [
+    {
+      "word": "fill in",
+      "pos": "phr. v.",
+      "enDef": "To write the requested details into blank lines on a form or quiz.",
+      "zh": "填寫（表格／空格）",
+      "sentence": "Please fill in your full name at the top of the sheet.",
+      "sentences": [
+        "Please fill in your full name at the top of the sheet.",
+        "Use a sharp pencil to fill in the missing numbers on your puzzle grid.",
+        "Our soccer coach asked Mia to fill in as goalkeeper for the second half."
+      ]
+    },
+    {
+      "word": "find out",
+      "pos": "phr. v.",
+      "enDef": "To discover a new fact or check an answer you did not know.",
+      "zh": "查明；發現",
+      "sentence": "Let's check the website to find out when the zoo opens.",
+      "sentences": [
+        "Let's check the website to find out when the zoo opens.",
+        "Read the last chapter tonight to find out who solved the lighthouse mystery!",
+        "Let's ask the librarian to find out where the books about space rockets are kept."
+      ]
+    },
+    {
+      "word": "pick up",
+      "pos": "phr. v.",
+      "enDef": "To lift something off the floor, or drive to collect someone after class.",
+      "zh": "撿起；接送",
+      "sentence": "Dad will pick up both sisters right after piano lesson.",
+      "sentences": [
+        "Dad will pick up both sisters right after piano lesson.",
+        "Could you please pick up those fallen autumn leaves from the front steps?",
+        "Let's stop at the corner bakery to pick up a warm loaf of sesame bread."
+      ]
+    },
+    {
+      "word": "turn on",
+      "pos": "phr. v.",
+      "enDef": "To press a switch to start a lamp, TV, or heater.",
+      "zh": "打開（電器開關）",
+      "sentence": "Please turn on the desk lamp so your eyes do not get tired.",
+      "sentences": [
+        "Please turn on the desk lamp so your eyes do not get tired.",
+        "Could you turn on the electric fan? The kitchen feels really warm today.",
+        "Turn on the garden hose gently so you do not wash away the tiny seedlings."
+      ]
+    },
+    {
+      "word": "turn off",
+      "pos": "phr. v.",
+      "enDef": "To press a switch to stop a light, fan, or tablet.",
+      "zh": "關掉（電器開關）",
+      "sentence": "Remember to turn off the bathroom light when you leave.",
+      "sentences": [
+        "Remember to turn off the bathroom light when you leave.",
+        "Please turn off the television before we sit down together for dinner.",
+        "Always check that you turn off the kitchen tap tightly so no water drips."
+      ]
+    },
+    {
+      "word": "work out",
+      "pos": "phr. v.",
+      "enDef": "To exercise at a gym, or think hard to solve a tricky problem.",
+      "zh": "健身運動；想出解法",
+      "sentence": "My parents like to work out at the sports center on Sundays.",
+      "sentences": [
+        "My parents like to work out at the sports center on Sundays.",
+        "Can you help me work out the clever answer to this math riddle?",
+        "My older sister likes to work out by jumping rope in the yard every morning."
+      ]
+    },
+    {
+      "word": "write down",
+      "pos": "phr. v.",
+      "enDef": "To note a word, date, or reminder on paper so you will not forget.",
+      "zh": "寫下來；記下來",
+      "sentence": "Always write down new vocabulary words in your notebook.",
+      "sentences": [
+        "Always write down new vocabulary words in your notebook.",
+        "Let's write down a grocery list before we walk over to the market.",
+        "Write down your grandma's secret dumpling recipe so we can make it next weekend!"
+      ]
+    },
+    {
+      "word": "take part",
+      "pos": "v. phr.",
+      "enDef": "To join actively in a race, concert, or school activity.",
+      "zh": "參加；參與",
+      "sentence": "Every Grade 4 student will take part in the relay race.",
+      "sentences": [
+        "Every Grade 4 student will take part in the relay race.",
+        "Over thirty kids signed up to take part in the summer sandcastle contest.",
+        "Would you like to take part in our neighborhood river cleanup this Saturday?"
+      ]
+    },
+    {
+      "word": "get fit",
+      "pos": "v. phr.",
+      "enDef": "To become healthier and stronger through regular sports.",
+      "zh": "鍛鍊變健康",
+      "sentence": "Swimming twice a week is a great way to get fit.",
+      "sentences": [
+        "Swimming twice a week is a great way to get fit.",
+        "Riding your bike to the park every afternoon is a fun way to get fit.",
+        "Our whole family started taking brisk evening walks to get fit together."
+      ]
+    },
+    {
+      "word": "get married",
+      "pos": "v. phr.",
+      "enDef": "To have a wedding and become husband and wife.",
+      "zh": "結婚",
+      "sentence": "My aunt and uncle will get married next spring.",
+      "sentences": [
+        "My aunt and uncle will get married next spring.",
+        "Did your parents get married in a sunny garden or in a big hotel hall?",
+        "My cousin plans to get married by the sea and invite all our relatives."
+      ]
+    },
+    {
+      "word": "go shopping",
+      "pos": "v. phr.",
+      "enDef": "To visit stores or a market to browse and buy things.",
+      "zh": "去購物；去逛街",
+      "sentence": "Let's go shopping for warm winter gloves this Saturday.",
+      "sentences": [
+        "Let's go shopping for warm winter gloves this Saturday.",
+        "We need to go shopping for colorful markers and glue before the art project starts.",
+        "Mom and I like to go shopping at the farmers' market early on Sunday mornings."
+      ]
+    },
+    {
+      "word": "make sure",
+      "pos": "v. phr.",
+      "enDef": "To double-check carefully so there is no doubt or mistake.",
+      "zh": "確保；再三確認",
+      "sentence": "Make sure you checked every blank before tapping submit.",
+      "sentences": [
+        "Make sure you checked every blank before tapping submit.",
+        "Please make sure the parrot's cage door is latched tightly before you leave.",
+        "Make sure you pack a spare sweater because the mountain air cools quickly."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "id": "s3-27",
+  "badge": "3-27",
+  "title": "狀態、外觀與特質 6",
+  "bookId": "ket-a2",
+  "sectionId": "s3-adj",
+  "words": [
+    {
+      "word": "long",
+      "pos": "adj.",
+      "enDef": "Measuring a great distance from end to end, or lasting much time.",
+      "zh": "長的；長久的",
+      "sentence": "Giraffes have amazingly long necks and legs.",
+      "sentences": [
+        "Giraffes have amazingly long necks and legs.",
+        "The ferry ride across the strait felt very long, so we played card games.",
+        "She braided her long dark hair so it would stay neat during gymnastics."
+      ]
+    },
+    {
+      "word": "lost",
+      "pos": "adj.",
+      "enDef": "Unable to find your way, or missing somewhere.",
+      "zh": "迷路的；遺失的",
+      "sentence": "Use the zoo map so you do not get lost.",
+      "sentences": [
+        "Use the zoo map so you do not get lost.",
+        "I finally found my lost library book tucked behind the living room couch.",
+        "Our soccer team lost the friendly match by only a single goal."
+      ]
+    },
+    {
+      "word": "loud",
+      "pos": "adj.",
+      "enDef": "Making a very strong noise that fills the room.",
+      "zh": "大聲的；響亮的",
+      "sentence": "A loud clap of thunder startled the sleepy dog.",
+      "sentences": [
+        "A loud clap of thunder startled the sleepy dog.",
+        "The parade band played loud drums and trumpets down Main Street.",
+        "A sudden loud splash told us that a frog had jumped into the pond."
+      ]
+    },
+    {
+      "word": "low",
+      "pos": "adj.",
+      "enDef": "Close to the ground, small in price, or quiet in volume.",
+      "zh": "低的；矮的",
+      "sentence": "The mountain clouds hung low over the green valley.",
+      "sentences": [
+        "The mountain clouds hung low over the green valley.",
+        "Please keep your voice low because my baby sister is napping upstairs.",
+        "Our car's fuel gauge was getting low, so Dad stopped at a gas station."
+      ]
+    },
+    {
+      "word": "married",
+      "pos": "adj.",
+      "enDef": "Joined together as husband and wife.",
+      "zh": "已婚的",
+      "sentence": "My uncle and aunt have been happily married for ten years.",
+      "sentences": [
+        "My uncle and aunt have been happily married for ten years.",
+        "My older cousin got married in a sunny flower garden last June.",
+        "Are both of your older brothers married, or does one still live at home?"
+      ]
+    },
+    {
+      "word": "missing",
+      "pos": "adj.",
+      "enDef": "Gone from where it belongs and not yet found.",
+      "zh": "不見的；缺少的",
+      "sentence": "Can you find the missing piece of this puzzle?",
+      "sentences": [
+        "Can you find the missing piece of this puzzle?",
+        "One button is missing from my winter coat, so Grandma will sew on a new one.",
+        "Everyone searched the backyard until we spotted our missing orange tabby."
+      ]
+    },
+    {
+      "word": "modern",
+      "pos": "adj.",
+      "enDef": "Up-to-date, stylish, and using recent technology or design.",
+      "zh": "現代的；新式的",
+      "sentence": "The new city library has a bright modern reading hall.",
+      "sentences": [
+        "The new city library has a bright modern reading hall.",
+        "The museum displays colorful modern sculptures next to ancient pottery.",
+        "Most modern trains run much faster and quieter than steam engines did."
+      ]
+    },
+    {
+      "word": "national",
+      "pos": "adj.",
+      "enDef": "Belonging to an entire country as a whole.",
+      "zh": "國家的；全國的",
+      "sentence": "Taroko is a famous national park in eastern Taiwan.",
+      "sentences": [
+        "Taroko is a famous national park in eastern Taiwan.",
+        "Everyone stood up proudly as the orchestra played the national anthem.",
+        "We watched the national gymnastics championship on television last night."
+      ]
+    },
+    {
+      "word": "natural",
+      "pos": "adj.",
+      "enDef": "Made by nature rather than by factories or machines.",
+      "zh": "自然的；天然的",
+      "sentence": "Fresh honey is a sweet natural treat made by bees.",
+      "sentences": [
+        "Fresh honey is a sweet natural treat made by bees.",
+        "Large tall windows fill the art studio with plenty of natural sunlight.",
+        "Caves, waterfalls, and coral reefs are amazing natural wonders."
+      ]
+    },
+    {
+      "word": "new",
+      "pos": "adj.",
+      "enDef": "Recently made, bought, or learned for the first time.",
+      "zh": "新的",
+      "sentence": "I love opening a crisp new notebook at the start of term.",
+      "sentences": [
+        "I love opening a crisp new notebook at the start of term.",
+        "A new classmate from Canada joined our music group this week.",
+        "Learning how to fold origami frogs was a fun new skill to try."
+      ]
+    },
+    {
+      "word": "noisy",
+      "pos": "adj.",
+      "enDef": "Filled with lots of loud chatter, traffic, or sound.",
+      "zh": "吵鬧的；喧嘩的",
+      "sentence": "The school playground gets cheerful and noisy during recess.",
+      "sentences": [
+        "The school playground gets cheerful and noisy during recess.",
+        "The noisy construction trucks woke up the entire street at seven o'clock.",
+        "Our neighbor's tiny terrier is surprisingly noisy whenever the doorbell rings."
+      ]
+    },
+    {
+      "word": "normal",
+      "pos": "adj.",
+      "enDef": "Ordinary, usual, and just as expected.",
+      "zh": "正常的；平常的",
+      "sentence": "It is completely normal to forget a tricky word once or twice.",
+      "sentences": [
+        "It is completely normal to forget a tricky word once or twice.",
+        "My temperature is back to normal, so I can return to school tomorrow.",
+        "On a normal weekday, our family eats dinner together at half past six."
+      ]
+    }
+  ]
+}

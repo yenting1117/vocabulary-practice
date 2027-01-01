@@ -1,0 +1,153 @@
+{
+  "id": "s3-19",
+  "badge": "3-19",
+  "title": "情緒與個性形容詞 3",
+  "bookId": "ket-a2",
+  "sectionId": "s3-adj",
+  "words": [
+    {
+      "word": "glad",
+      "pos": "adj.",
+      "enDef": "Feeling pleased, relieved, and happy about something.",
+      "zh": "高興的；欣慰的",
+      "sentence": "I am so glad you could come to my birthday party.",
+      "sentences": [
+        "I am so glad you could come to my birthday party.",
+        "I am really glad we brought our raincoats before the sky turned gray.",
+        "Mom was glad to hear that my friend made it home safely."
+      ]
+    },
+    {
+      "word": "great",
+      "pos": "adj.",
+      "enDef": "Very good, enjoyable, or large in size.",
+      "zh": "很棒的；偉大的",
+      "sentence": "Great work clearing all your due review words today!",
+      "sentences": [
+        "Great work clearing all your due review words today!",
+        "We had a great afternoon flying paper kites in the meadow.",
+        "Mozart was a great composer who wrote music when he was still a child."
+      ]
+    },
+    {
+      "word": "happy",
+      "pos": "adj.",
+      "enDef": "Feeling joyful, cheerful, and smiling inside.",
+      "zh": "快樂的；開心的",
+      "sentence": "Petting Mochi the hamster always makes Amelia happy.",
+      "sentences": [
+        "Petting Mochi the hamster always makes Amelia happy.",
+        "The kids looked so happy jumping through the garden sprinkler.",
+        "I am always happy to share my colored markers with my desk partner."
+      ]
+    },
+    {
+      "word": "helpful",
+      "pos": "adj.",
+      "enDef": "Willing to lend a hand, or genuinely useful for learning.",
+      "zh": "樂於助人的；有幫助的",
+      "sentence": "Slow clear audio is really helpful for phonics practice.",
+      "sentences": [
+        "Slow clear audio is really helpful for phonics practice.",
+        "The shopkeeper was very helpful and showed us where to find art brushes.",
+        "Making a packing checklist the night before a trip is super helpful."
+      ]
+    },
+    {
+      "word": "horrible",
+      "pos": "adj.",
+      "enDef": "Very nasty, unpleasant, or upsetting.",
+      "zh": "可怕的；討厭的",
+      "sentence": "The bitter cough syrup had a horrible taste.",
+      "sentences": [
+        "The bitter cough syrup had a horrible taste.",
+        "I woke up from a horrible dream about being chased by a giant spider.",
+        "We had horrible traffic on the highway and missed the start of the movie."
+      ]
+    },
+    {
+      "word": "interested",
+      "pos": "adj.",
+      "enDef": "Wanting to learn more and paying close attention to a topic.",
+      "zh": "感興趣的",
+      "sentence": "She is very interested in space, rockets, and stars.",
+      "sentences": [
+        "She is very interested in space, rockets, and stars.",
+        "My cousin is really interested in baking bread from scratch.",
+        "Are you interested in joining the after-school robotics club this term?"
+      ]
+    },
+    {
+      "word": "interesting",
+      "pos": "adj.",
+      "enDef": "Holding your attention because it is curious and fun to explore.",
+      "zh": "有趣的；引人入勝的",
+      "sentence": "This science museum has many interesting hands-on exhibits.",
+      "sentences": [
+        "This science museum has many interesting hands-on exhibits.",
+        "Our tour guide shared an interesting fact about how ancient bridges were built.",
+        "I met an interesting artist at the park who painted portraits with watercolors."
+      ]
+    },
+    {
+      "word": "kind",
+      "pos": "adj.",
+      "enDef": "Gentle, caring, and thoughtful toward people and animals.",
+      "zh": "善良的；親切的；種類",
+      "sentence": "Thank you—that is very kind of you to help.",
+      "sentences": [
+        "Thank you—that is very kind of you to help.",
+        "What kind of ice cream would you like on your cone today?",
+        "A kind woman returned the wallet that Dad accidentally dropped on the train."
+      ]
+    },
+    {
+      "word": "lazy",
+      "pos": "adj.",
+      "enDef": "Unwilling to work, move, or tidy up.",
+      "zh": "懶惰的",
+      "sentence": "Our sleepy orange cat feels lazy on rainy afternoons.",
+      "sentences": [
+        "Our sleepy orange cat feels lazy on rainy afternoons.",
+        "Sunday mornings are perfect for a lazy breakfast in our pajamas.",
+        "Do not be too lazy to brush your teeth before climbing into bed."
+      ]
+    },
+    {
+      "word": "lovely",
+      "pos": "adj.",
+      "enDef": "Charming, pleasant, and heartwarming.",
+      "zh": "可愛的；美好的",
+      "sentence": "What a lovely sunny morning for a family picnic!",
+      "sentences": [
+        "What a lovely sunny morning for a family picnic!",
+        "Thank you for the lovely bouquet of yellow sunflowers!",
+        "We stayed in a lovely wooden cabin right beside a peaceful mountain stream."
+      ]
+    },
+    {
+      "word": "lucky",
+      "pos": "adj.",
+      "enDef": "Having good fortune happen to you by happy chance.",
+      "zh": "幸運的",
+      "sentence": "We were lucky to catch the last express train home.",
+      "sentences": [
+        "We were lucky to catch the last express train home.",
+        "I found a four-leaf clover in the grass and kept it as a lucky charm.",
+        "We were lucky to spot a pod of whales from the ferry deck."
+      ]
+    },
+    {
+      "word": "nervous",
+      "pos": "adj.",
+      "enDef": "Feeling butterflies in your tummy before a test or performance.",
+      "zh": "緊張的；不安的",
+      "sentence": "She felt slightly nervous before stepping onto the piano stage.",
+      "sentences": [
+        "She felt slightly nervous before stepping onto the piano stage.",
+        "I felt a little nervous on my very first day at the new swimming pool.",
+        "The young actor looked nervous backstage, but he remembered every single line."
+      ]
+    }
+  ]
+}

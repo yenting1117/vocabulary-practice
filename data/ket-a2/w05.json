@@ -10,84 +10,144 @@
       "pos": "n.",
       "enDef": "A period of 24 hours from one midnight to the next.",
       "zh": "一天；白天",
-      "sentence": "I practice English for twenty minutes every day."
+      "sentence": "I practice English for twenty minutes every day.",
+      "sentences": [
+        "I practice English for twenty minutes every day.",
+        "Owls stay hidden in tall trees during the day and hunt after sunset.",
+        "What a wonderful day for riding scooters along the riverside!"
+      ]
     },
     {
       "word": "week",
       "pos": "n.",
       "enDef": "A period of seven days from Monday to Sunday.",
       "zh": "一週；星期",
-      "sentence": "We have a spelling quiz once a week."
+      "sentence": "We have a spelling quiz once a week.",
+      "sentences": [
+        "We have a spelling quiz once a week.",
+        "Only one more week remains until our class trip to the aquarium.",
+        "I helped water my neighbor's plants every day last week while they traveled."
+      ]
     },
     {
       "word": "month",
       "pos": "n.",
       "enDef": "One of the twelve parts of a year, about 30 days long.",
       "zh": "一個月",
-      "sentence": "Next month our class will visit the science museum."
+      "sentence": "Next month our class will visit the science museum.",
+      "sentences": [
+        "Next month our class will visit the science museum.",
+        "She saves a little pocket money each month to buy a new skateboard.",
+        "Which month of the year has the most rain where you live?"
+      ]
     },
     {
       "word": "year",
       "pos": "n.",
       "enDef": "A period of twelve months or 365 days.",
       "zh": "一年",
-      "sentence": "She grows a little taller every year."
+      "sentence": "She grows a little taller every year.",
+      "sentences": [
+        "She grows a little taller every year.",
+        "Our family takes a funny group photo in front of the same tree every year.",
+        "It takes Earth one full year to travel all the way around the sun."
+      ]
     },
     {
       "word": "today",
       "pos": "adv.",
       "enDef": "On this very present date right now.",
       "zh": "今天",
-      "sentence": "The weather is sunny and warm today."
+      "sentence": "The weather is sunny and warm today.",
+      "sentences": [
+        "The weather is sunny and warm today.",
+        "Let's try a brand-new sandwich recipe for lunch today.",
+        "Why did the school bell ring five minutes earlier than usual today?"
+      ]
     },
     {
       "word": "tomorrow",
       "pos": "adv.",
       "enDef": "On the next calendar date after this one.",
       "zh": "明天",
-      "sentence": "Don't forget to bring your gym shoes tomorrow."
+      "sentence": "Don't forget to bring your gym shoes tomorrow.",
+      "sentences": [
+        "Don't forget to bring your gym shoes tomorrow.",
+        "Check the weather forecast before choosing your jacket for tomorrow.",
+        "We are going to visit the dinosaur exhibit at the museum tomorrow."
+      ]
     },
     {
       "word": "yesterday",
       "pos": "adv.",
       "enDef": "On the date right before this one.",
       "zh": "昨天",
-      "sentence": "I finished my math homework yesterday evening."
+      "sentence": "I finished my math homework yesterday evening.",
+      "sentences": [
+        "I finished my math homework yesterday evening.",
+        "Did you hear the loud thunder rolling across the sky yesterday afternoon?",
+        "I returned the adventure novel to the school library yesterday."
+      ]
     },
     {
       "word": "morning",
       "pos": "n.",
       "enDef": "The early part of the day from sunrise until noon.",
       "zh": "早上；上午",
-      "sentence": "I always brush my teeth in the morning."
+      "sentence": "I always brush my teeth in the morning.",
+      "sentences": [
+        "I always brush my teeth in the morning.",
+        "Roosters crow loudly early in the morning to wake up the whole farm.",
+        "Cool mist floated above the quiet lake all morning long."
+      ]
     },
     {
       "word": "afternoon",
       "pos": "n.",
       "enDef": "The part of the day from 12 o'clock noon until about 6 p.m.",
       "zh": "下午",
-      "sentence": "Let's ride our bikes in the park this afternoon."
+      "sentence": "Let's ride our bikes in the park this afternoon.",
+      "sentences": [
+        "Let's ride our bikes in the park this afternoon.",
+        "Sunlight streams through the west windows during the late afternoon.",
+        "She practices playing the flute for half an hour every afternoon."
+      ]
     },
     {
       "word": "evening",
       "pos": "n.",
       "enDef": "The part of the day between late afternoon and bedtime.",
       "zh": "傍晚；晚上",
-      "sentence": "We eat dinner together every evening."
+      "sentence": "We eat dinner together every evening.",
+      "sentences": [
+        "We eat dinner together every evening.",
+        "Neighbors like strolling with their dogs around the block in the evening.",
+        "The streetlamps switch on automatically as evening settles over the town."
+      ]
     },
     {
       "word": "night",
       "pos": "n.",
       "enDef": "The dark hours when most people are asleep.",
       "zh": "夜晚",
-      "sentence": "You can see many bright stars at night."
+      "sentence": "You can see many bright stars at night.",
+      "sentences": [
+        "You can see many bright stars at night.",
+        "Crickets chirp outside my window almost every warm summer night.",
+        "Remember to lock the front gate before going upstairs for the night."
+      ]
     },
     {
       "word": "hour",
       "pos": "n.",
       "enDef": "A unit of time made up of 60 minutes.",
       "zh": "小時",
-      "sentence": "The train ride to Taipei takes one hour."
+      "sentence": "The train ride to Taipei takes one hour.",
+      "sentences": [
+        "The train ride to Taipei takes one hour.",
+        "Let the bread dough rest for one hour so it rises nice and fluffy.",
+        "We waited almost an hour in line to ride the wooden roller coaster."
+      ]
     }
   ]
 }

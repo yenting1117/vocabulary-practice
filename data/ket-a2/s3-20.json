@@ -1,0 +1,153 @@
+{
+  "id": "s3-20",
+  "badge": "3-20",
+  "title": "情緒與個性形容詞 4",
+  "bookId": "ket-a2",
+  "sectionId": "s3-adj",
+  "words": [
+    {
+      "word": "nice",
+      "pos": "adj.",
+      "enDef": "Pleasant, polite, and enjoyable.",
+      "zh": "好的；親切的；愉快的",
+      "sentence": "Have a nice weekend with your family!",
+      "sentences": [
+        "Have a nice weekend with your family!",
+        "That is a very nice drawing of a castle you made in art class.",
+        "It was really nice of Maya to share her umbrella when it started pouring."
+      ]
+    },
+    {
+      "word": "pleasant",
+      "pos": "adj.",
+      "enDef": "Agreeable, comfortable, and nice to experience.",
+      "zh": "令人愉快的；宜人的",
+      "sentence": "A gentle breeze made the evening walk very pleasant.",
+      "sentences": [
+        "A gentle breeze made the evening walk very pleasant.",
+        "The bakery fills the whole street with a pleasant smell of fresh bread.",
+        "Our new piano teacher has a warm, pleasant voice that puts kids at ease."
+      ]
+    },
+    {
+      "word": "pleased",
+      "pos": "adj.",
+      "enDef": "Feeling happy and satisfied with a good result.",
+      "zh": "滿意的；高興的",
+      "sentence": "Mom was really pleased to see our neat study records.",
+      "sentences": [
+        "Mom was really pleased to see our neat study records.",
+        "Grandpa was very pleased with the handmade scarf we knitted for his birthday.",
+        "Our coach looked pleased after we won three games in a row."
+      ]
+    },
+    {
+      "word": "polite",
+      "pos": "adj.",
+      "enDef": "Having good manners and speaking respectfully to everyone.",
+      "zh": "有禮貌的",
+      "sentence": "Saying thank you to the bus driver is very polite.",
+      "sentences": [
+        "Saying thank you to the bus driver is very polite.",
+        "It is polite to knock softly before entering someone else's bedroom.",
+        "The waiter was very polite and brought extra napkins right away."
+      ]
+    },
+    {
+      "word": "poor",
+      "pos": "adj.",
+      "enDef": "Having very little money, or used to express sympathy.",
+      "zh": "貧窮的；可憐的；不佳的",
+      "sentence": "Poor puppy! It stepped into a cold muddy puddle.",
+      "sentences": [
+        "Poor puppy! It stepped into a cold muddy puddle.",
+        "In the old folk tale, a poor woodcutter found a magic silver axe.",
+        "The soccer players struggled because the field had very poor lighting at dusk."
+      ]
+    },
+    {
+      "word": "popular",
+      "pos": "adj.",
+      "enDef": "Liked and enjoyed by very many people.",
+      "zh": "受歡迎的；熱門的",
+      "sentence": "Bubble tea is an internationally popular Taiwanese drink.",
+      "sentences": [
+        "Bubble tea is an internationally popular Taiwanese drink.",
+        "Table tennis is a very popular sport at our elementary school.",
+        "That comic series is so popular that every copy at the bookstore sold out."
+      ]
+    },
+    {
+      "word": "pretty",
+      "pos": "adj.",
+      "enDef": "Attractive and lovely to look at, especially flowers or dresses.",
+      "zh": "漂亮的；相當",
+      "sentence": "The cherry blossoms look so pretty in early spring.",
+      "sentences": [
+        "The cherry blossoms look so pretty in early spring.",
+        "The mountain trail was pretty steep, so we rested twice along the way.",
+        "She collected pretty pink shells along the shoreline after the tide went out."
+      ]
+    },
+    {
+      "word": "quiet",
+      "pos": "adj.",
+      "enDef": "Making very little noise; peaceful and calm.",
+      "zh": "安靜的",
+      "sentence": "Please keep your voice quiet inside the public library.",
+      "sentences": [
+        "Please keep your voice quiet inside the public library.",
+        "We walked down a quiet country lane where only birds could be heard.",
+        "The classroom fell completely quiet as the teacher began reading the ghost story."
+      ]
+    },
+    {
+      "word": "sad",
+      "pos": "adj.",
+      "enDef": "Feeling unhappy or disappointed.",
+      "zh": "難過的；悲傷的",
+      "sentence": "He felt a little sad when summer vacation ended.",
+      "sentences": [
+        "He felt a little sad when summer vacation ended.",
+        "The movie had a sad ending, yet it also made us smile at the very last scene.",
+        "My little brother looked sad after his red balloon floated into the sky."
+      ]
+    },
+    {
+      "word": "scared",
+      "pos": "adj.",
+      "enDef": "Feeling frightened or afraid of something.",
+      "zh": "害怕的",
+      "sentence": "Do not be scared of speaking English aloud—everyone learns by trying.",
+      "sentences": [
+        "Do not be scared of speaking English aloud—everyone learns by trying.",
+        "Our hamster gets scared whenever the vacuum cleaner starts roaring.",
+        "I felt scared looking down from the glass bridge, so I held Dad's hand."
+      ]
+    },
+    {
+      "word": "scary",
+      "pos": "adj.",
+      "enDef": "Causing fear or making people jump in fright.",
+      "zh": "嚇人的；恐怖的",
+      "sentence": "The giant moving T-Rex model looked a bit scary at first.",
+      "sentences": [
+        "The giant moving T-Rex model looked a bit scary at first.",
+        "Let's not tell scary stories right before bedtime, or I will not sleep!",
+        "Walking through the dark cave was a little scary until our guide lit the lanterns."
+      ]
+    },
+    {
+      "word": "serious",
+      "pos": "adj.",
+      "enDef": "Thoughtful, not joking, or important and needing care.",
+      "zh": "認真的；嚴肅的；嚴重的",
+      "sentence": "She kept a focused, serious expression during the chess match.",
+      "sentences": [
+        "She kept a focused, serious expression during the chess match.",
+        "Wearing a seatbelt is important because it prevents serious injuries.",
+        "Are you serious about cycling all twenty kilometers to the beach?"
+      ]
+    }
+  ]
+}

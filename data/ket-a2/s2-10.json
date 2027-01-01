@@ -1,0 +1,161 @@
+{
+  "id": "s2-10",
+  "badge": "2-10",
+  "title": "球類運動",
+  "bookId": "ket-a2",
+  "sectionId": "s2-sport",
+  "words": [
+    {
+      "word": "badminton",
+      "pos": "n.",
+      "enDef": "A fast indoor net sport played by hitting a feathered shuttlecock with light rackets.",
+      "zh": "羽毛球",
+      "sentence": "Victoria plays badminton with Dad every Sunday morning.",
+      "sentences": [
+        "Victoria plays badminton with Dad every Sunday morning.",
+        "A sudden gust of wind blew our white badminton shuttlecock right onto the park bench!",
+        "When it is too hot to run outside, playing badminton in the cool air-conditioned hall feels great."
+      ]
+    },
+    {
+      "word": "baseball",
+      "pos": "n.",
+      "enDef": "A popular team sport where batters hit a ball and run around four bases.",
+      "zh": "棒球",
+      "sentence": "Taiwan fans love cheering loudly at baseball games.",
+      "sentences": [
+        "Taiwan fans love cheering loudly at baseball games.",
+        "Put on your leather glove and come play catch with my new baseball in the backyard!",
+        "Our school baseball team wore shiny blue caps for the Saturday morning tournament."
+      ]
+    },
+    {
+      "word": "basketball",
+      "pos": "n.",
+      "enDef": "A lively court game where two teams bounce a ball and shoot it into a high hoop.",
+      "zh": "籃球",
+      "sentence": "Our class team practiced passing the ball in basketball.",
+      "sentences": [
+        "Our class team practiced passing the ball in basketball.",
+        "Swish! Maya tossed the orange basketball straight through the net from the free-throw line.",
+        "After finishing our homework, we meet at the playground hoop for a friendly game of basketball."
+      ]
+    },
+    {
+      "word": "bat",
+      "pos": "n.",
+      "enDef": "A smooth wooden or metal stick used to strike the ball in baseball or table tennis.",
+      "zh": "球棒；球拍；蝙蝠",
+      "sentence": "He swung the wooden bat and hit a home run.",
+      "sentences": [
+        "He swung the wooden bat and hit a home run.",
+        "At dusk, a tiny brown bat swooped silently across the garden chasing mosquitoes.",
+        "Can I borrow your red table-tennis bat? Mine has a loose rubber corner."
+      ]
+    },
+    {
+      "word": "cricket",
+      "pos": "n.",
+      "enDef": "A traditional British outdoor summer sport played with a flat bat and wooden wickets.",
+      "zh": "板球",
+      "sentence": "Students in England often play cricket on green grass fields.",
+      "sentences": [
+        "Students in England often play cricket on green grass fields.",
+        "Listen carefully by the flower bed—a small green cricket is chirping its evening song!",
+        "My pen pal from Australia sent me a photo of his brother bowling a red ball in a cricket game."
+      ]
+    },
+    {
+      "word": "football",
+      "pos": "n.",
+      "enDef": "The world's most popular kicking ball game, with eleven players on each team.",
+      "zh": "足球（英式）",
+      "sentence": "He scored two exciting goals in the school football match.",
+      "ukNote": "美式稱：soccer",
+      "acceptedAnswers": [
+        "soccer"
+      ],
+      "sentences": [
+        "He scored two exciting goals in the school football match.",
+        "Don't kick the muddy football against the freshly painted garage door, please!",
+        "My British cousin wakes up early every Saturday to cheer for his favorite football team on TV."
+      ]
+    },
+    {
+      "word": "goal",
+      "pos": "n.",
+      "enDef": "The netted frame you kick the ball into, or a point scored in a match.",
+      "zh": "球門；進球；目標",
+      "sentence": "The crowd jumped up when she scored the winning goal.",
+      "sentences": [
+        "The crowd jumped up when she scored the winning goal.",
+        "My personal reading goal this summer is to finish twelve chapter books before September.",
+        "The brave goalkeeper dived through the air to block the ball right in front of the goal."
+      ]
+    },
+    {
+      "word": "golf",
+      "pos": "n.",
+      "enDef": "An outdoor lawn game where players use long clubs to hit a tiny ball into distant holes.",
+      "zh": "高爾夫球",
+      "sentence": "Grandpa enjoys walking the green course while playing golf.",
+      "sentences": [
+        "Grandpa enjoys walking the green course while playing golf.",
+        "Last weekend, we played silly mini golf where you had to hit the ball through a spinning windmill.",
+        "In golf, the player who finishes all eighteen holes with the fewest hits wins the game."
+      ]
+    },
+    {
+      "word": "hockey",
+      "pos": "n.",
+      "enDef": "A fast team game played on grass or ice using curved sticks.",
+      "zh": "曲棍球",
+      "sentence": "She wears shin guards when playing field hockey.",
+      "sentences": [
+        "She wears shin guards when playing field hockey.",
+        "Players glide fast across the frozen rink while chasing a black puck in ice hockey.",
+        "Our PE teacher showed us how to hold a curved hockey stick safely without lifting it too high."
+      ]
+    },
+    {
+      "word": "racket",
+      "pos": "n.",
+      "enDef": "A light sports frame with tight strings used in tennis or badminton.",
+      "zh": "球拍（網球／羽球）",
+      "sentence": "May I borrow your extra tennis racket for practice?",
+      "sentences": [
+        "May I borrow your extra tennis racket for practice?",
+        "What is all that racket upstairs? Oh, the puppy knocked over a whole tower of plastic cups!",
+        "I replaced the worn grip tape on my badminton racket so it would not slip from my hand."
+      ]
+    },
+    {
+      "word": "rugby",
+      "pos": "n.",
+      "enDef": "A strong British team sport played by carrying and kicking an oval ball.",
+      "zh": "橄欖球",
+      "sentence": "Players pass the oval ball backward in rugby.",
+      "sentences": [
+        "Players pass the oval ball backward in rugby.",
+        "Catching an oval rugby ball takes practice because it bounces in surprising directions.",
+        "Kids at our sister school play tag rugby, where nobody gets tackled on the grass."
+      ]
+    },
+    {
+      "word": "soccer",
+      "pos": "n.",
+      "enDef": "The American English word for kicking a round black-and-white ball into a net.",
+      "zh": "足球（美式）",
+      "sentence": "My cousin practices soccer on the school field every Tuesday.",
+      "ukNote": "英式稱：football",
+      "acceptedAnswers": [
+        "football"
+      ],
+      "sentences": [
+        "My cousin practices soccer on the school field every Tuesday.",
+        "Remember to pack your shin guards and long striped socks before soccer practice.",
+        "Even in a light drizzle, our class refused to stop the exciting lunchtime soccer game."
+      ]
+    }
+  ]
+}

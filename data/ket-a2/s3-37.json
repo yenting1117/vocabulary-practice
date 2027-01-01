@@ -1,0 +1,169 @@
+{
+  "id": "s3-37",
+  "badge": "3-37",
+  "title": "時間、邏輯介系詞與連接詞",
+  "bookId": "ket-a2",
+  "sectionId": "s3-adv-prep",
+  "words": [
+    {
+      "word": "against",
+      "pos": "prep.",
+      "enDef": "Competing face-to-face with another team, or leaning on a wall.",
+      "zh": "對抗；靠著；反對",
+      "sentence": "Our school team played a friendly match against Class 4B.",
+      "sentences": [
+        "Our school team played a friendly match against Class 4B.",
+        "Please lean your wet umbrella against the brick wall outside the door.",
+        "We buttoned our thick coats tightly to guard against the freezing wind."
+      ]
+    },
+    {
+      "word": "although",
+      "pos": "conj.",
+      "enDef": "Even though; despite the fact that.",
+      "zh": "雖然；儘管",
+      "sentence": "Although it was chilly, we still enjoyed our morning hike.",
+      "sentences": [
+        "Although it was chilly, we still enjoyed our morning hike.",
+        "Although the puzzle had five hundred pieces, we finished it in one weekend.",
+        "Our kitten is very tiny, although she can jump higher than the sofa!"
+      ]
+    },
+    {
+      "word": "because",
+      "pos": "conj.",
+      "enDef": "For the reason that.",
+      "zh": "因為",
+      "sentence": "I brought an umbrella because dark clouds filled the sky.",
+      "sentences": [
+        "I brought an umbrella because dark clouds filled the sky.",
+        "We cheered loudly because our class relay team won the gold ribbon.",
+        "Ben stayed home from school today because he had a mild fever."
+      ]
+    },
+    {
+      "word": "before",
+      "pos": "prep.",
+      "enDef": "Earlier in time than another event.",
+      "zh": "在……之前",
+      "sentence": "Always check your spelling before tapping submit.",
+      "sentences": [
+        "Always check your spelling before tapping submit.",
+        "Wash the fresh strawberries carefully before putting them on the cake.",
+        "We reached the train station ten minutes before the express train departed."
+      ]
+    },
+    {
+      "word": "during",
+      "pos": "prep.",
+      "enDef": "All through or at some point within a period of time.",
+      "zh": "在……期間",
+      "sentence": "Please keep phones quiet during the music concert.",
+      "sentences": [
+        "Please keep phones quiet during the music concert.",
+        "We spotted three shooting stars during our summer camping trip.",
+        "Nobody is allowed to run in the hallway during the break between classes."
+      ]
+    },
+    {
+      "word": "except",
+      "pos": "prep.",
+      "enDef": "Not including; leaving out one item.",
+      "zh": "除了……之外",
+      "sentence": "The library is open every day except Monday.",
+      "sentences": [
+        "The library is open every day except Monday.",
+        "Everyone in my family likes spicy noodles except my little brother.",
+        "I packed all my hiking gear except my sunglasses, which were still on the desk."
+      ]
+    },
+    {
+      "word": "including",
+      "pos": "prep.",
+      "enDef": "Containing as part of the group.",
+      "zh": "包含；包括",
+      "sentence": "We learned six new words, including bridge and castle.",
+      "sentences": [
+        "We learned six new words, including bridge and castle.",
+        "The fruit basket holds five kinds of fruit, including sweet peaches and kiwis.",
+        "Twelve kids came to the magic show, including my two cousins from Taichung."
+      ]
+    },
+    {
+      "word": "near",
+      "pos": "prep.",
+      "enDef": "At a short distance away from something.",
+      "zh": "在……附近；靠近",
+      "sentence": "There is a great noodle shop near the train station.",
+      "sentences": [
+        "There is a great noodle shop near the train station.",
+        "Do not stand too near the edge of the duck pond when tossing oats.",
+        "We found a shady picnic spot near the big willow tree in the park."
+      ]
+    },
+    {
+      "word": "since",
+      "pos": "prep.",
+      "enDef": "From a past starting point continuously up to now.",
+      "zh": "自從……以來",
+      "sentence": "Victoria has practiced piano steadily since Grade 1.",
+      "sentences": [
+        "Victoria has practiced piano steadily since Grade 1.",
+        "It has been drizzling steadily since six o'clock this morning.",
+        "Since the grass is still muddy, let's build a Lego tower in the living room."
+      ]
+    },
+    {
+      "word": "through",
+      "pos": "prep.",
+      "enDef": "Going in one side and coming out the other side.",
+      "zh": "穿過；透過",
+      "sentence": "The train passed through a long dark mountain tunnel.",
+      "sentences": [
+        "The train passed through a long dark mountain tunnel.",
+        "Bright morning sunlight streamed through the sheer bedroom curtains.",
+        "We hiked through a quiet bamboo forest to reach the hidden waterfall."
+      ]
+    },
+    {
+      "word": "until",
+      "pos": "prep.",
+      "enDef": "Up to a certain time or moment and then stopping.",
+      "zh": "直到……為止",
+      "sentence": "We stayed awake until midnight to see the fireworks.",
+      "ukNote": "口語常見簡寫：till",
+      "acceptedAnswers": [
+        "till"
+      ],
+      "sentences": [
+        "We stayed awake until midnight to see the fireworks.",
+        "Keep stirring the pancake batter gently until all the lumps disappear.",
+        "Please stay inside the playground gate until your parents come to meet you."
+      ]
+    },
+    {
+      "word": "while",
+      "pos": "conj.",
+      "enDef": "During the exact same time that another action happens.",
+      "zh": "當……的時候；雖然",
+      "sentence": "Listen carefully while the teacher reads the short story.",
+      "sentences": [
+        "Listen carefully while the teacher reads the short story.",
+        "Dad hummed a cheerful tune while he chopped carrots for vegetable soup.",
+        "My parrot loves noisy music, while my hamster prefers a quiet corner."
+      ]
+    },
+    {
+      "word": "without",
+      "pos": "prep.",
+      "enDef": "Not having or not using something.",
+      "zh": "沒有；不用",
+      "sentence": "She spelled all ten words without a single mistake!",
+      "sentences": [
+        "She spelled all ten words without a single mistake!",
+        "Can you ride your bicycle for ten meters without touching the brakes?",
+        "I drank my hot herbal tea without adding any sugar or honey."
+      ]
+    }
+  ]
+}

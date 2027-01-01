@@ -1,0 +1,161 @@
+{
+  "id": "s2-07",
+  "badge": "2-07",
+  "title": "文化場館、社區與村鎮",
+  "bookId": "ket-a2",
+  "sectionId": "s2-places",
+  "words": [
+    {
+      "word": "area",
+      "pos": "n.",
+      "enDef": "A particular part of a city, country, or building.",
+      "zh": "區域；地區",
+      "sentence": "This quiet area near the river is great for cycling.",
+      "sentences": [
+        "This quiet area near the river is great for cycling.",
+        "In math class today, we learned how to calculate the area of a triangle and a square.",
+        "Please keep your shoes off the soft mats in the toddler play area."
+      ]
+    },
+    {
+      "word": "capital",
+      "pos": "n.",
+      "enDef": "The main important city where a country's government is located.",
+      "zh": "首都；大寫字母",
+      "sentence": "London is the famous capital of the United Kingdom.",
+      "sentences": [
+        "London is the famous capital of the United Kingdom.",
+        "Always begin a person's name and the first word of a sentence with a capital letter.",
+        "Can you name the capital of Japan? Yes—it is Tokyo!"
+      ]
+    },
+    {
+      "word": "cinema",
+      "pos": "n.",
+      "enDef": "A British English word for a theater with a huge screen showing films.",
+      "zh": "電影院（英式）",
+      "sentence": "We ate popcorn while watching a cartoon at the cinema.",
+      "ukNote": "美式常用：movie theater",
+      "acceptedAnswers": [
+        "movie theater"
+      ],
+      "sentences": [
+        "We ate popcorn while watching a cartoon at the cinema.",
+        "Remember to switch your phone to silent mode before the lights dim inside the cinema.",
+        "The new space adventure movie opens at our local cinema this Friday afternoon."
+      ]
+    },
+    {
+      "word": "country",
+      "pos": "n.",
+      "enDef": "A nation with its own government and flag, such as Japan or France.",
+      "zh": "國家；鄉村",
+      "sentence": "Which foreign country would you love to visit someday?",
+      "sentences": [
+        "Which foreign country would you love to visit someday?",
+        "Every summer, we leave the noisy apartments behind and spend a week in the quiet country.",
+        "Athletes from more than one hundred teams proudly carried their country flags at the opening ceremony."
+      ]
+    },
+    {
+      "word": "countryside",
+      "pos": "n.",
+      "enDef": "Quiet open land outside big cities with farms, green hills, and trees.",
+      "zh": "鄉村；郊區",
+      "sentence": "My grandparents live in the peaceful green countryside.",
+      "sentences": [
+        "My grandparents live in the peaceful green countryside.",
+        "Out in the countryside, you can see thousands of bright stars because there are no tall streetlights.",
+        "We rode our bikes down a sunny lane in the countryside and waved at grazing sheep."
+      ]
+    },
+    {
+      "word": "gallery",
+      "pos": "n.",
+      "enDef": "A quiet bright hall where paintings, photos, and sculptures are shown.",
+      "zh": "美術館；藝廊",
+      "sentence": "We saw colorful sunflower paintings at the art gallery.",
+      "sentences": [
+        "We saw colorful sunflower paintings at the art gallery.",
+        "Our elementary school turned the long hallway into a bright gallery for students' clay sculptures.",
+        "Scroll through the photo gallery on Mom's tablet to see the funny pictures of our puppy."
+      ]
+    },
+    {
+      "word": "museum",
+      "pos": "n.",
+      "enDef": "A public building displaying dinosaurs, ancient treasures, or science models.",
+      "zh": "博物館",
+      "sentence": "The dinosaur skeletons in the science museum were huge.",
+      "sentences": [
+        "The dinosaur skeletons in the science museum were huge.",
+        "Please do not touch the ancient pottery jars displayed inside the history museum.",
+        "At the interactive children's museum, you can step inside a giant soap bubble!"
+      ]
+    },
+    {
+      "word": "place",
+      "pos": "n.",
+      "enDef": "Any particular location, spot, town, or building.",
+      "zh": "地方；場所",
+      "sentence": "The sunny park bench is a lovely place to read.",
+      "sentences": [
+        "The sunny park bench is a lovely place to read.",
+        "The annual school kite festival will take place on the breezy hilltop next Sunday.",
+        "Maya practiced every day and won second place in the regional spelling bee!"
+      ]
+    },
+    {
+      "word": "sports center",
+      "pos": "n.",
+      "enDef": "A big community building with a gym, indoor pool, and badminton courts.",
+      "zh": "運動中心",
+      "sentence": "We play badminton every Saturday at the local sports center.",
+      "ukNote": "英式拼法：sports centre",
+      "acceptedAnswers": [
+        "sports centre"
+      ],
+      "sentences": [
+        "We play badminton every Saturday at the local sports center.",
+        "The indoor swimming pool at the community sports center stays warm even in January.",
+        "Sign up at the front desk of the sports center if you want to join the beginner judo class."
+      ]
+    },
+    {
+      "word": "stadium",
+      "pos": "n.",
+      "enDef": "A giant arena with rows of seats for watching big sports matches or concerts.",
+      "zh": "體育場；大巨蛋",
+      "sentence": "Thousands of excited fans cheered inside the baseball stadium.",
+      "sentences": [
+        "Thousands of excited fans cheered inside the baseball stadium.",
+        "You could hear the brass band playing from three streets away outside the football stadium.",
+        "A bright rainbow stretched right over the open roof of the stadium after the afternoon shower."
+      ]
+    },
+    {
+      "word": "town",
+      "pos": "n.",
+      "enDef": "A community larger than a village but smaller than a big city.",
+      "zh": "城鎮；小鎮",
+      "sentence": "We visited a charming seaside town famous for seafood.",
+      "sentences": [
+        "We visited a charming seaside town famous for seafood.",
+        "Every autumn, our small mountain town hangs glowing paper lanterns along the main street.",
+        "Let's ride our bikes into town on Saturday morning to buy fresh strawberries and bread."
+      ]
+    },
+    {
+      "word": "village",
+      "pos": "n.",
+      "enDef": "A very small quiet group of houses located in the countryside.",
+      "zh": "村莊",
+      "sentence": "A narrow stone path leads through the mountain village.",
+      "sentences": [
+        "A narrow stone path leads through the mountain village.",
+        "Almost everyone in the tiny fishing village knows each other's name and waves hello.",
+        "In my storybook, a brave baker saves her snowy village from a giant gingerbread monster."
+      ]
+    }
+  ]
+}

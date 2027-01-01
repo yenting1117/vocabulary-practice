@@ -10,84 +10,144 @@
       "pos": "n.",
       "enDef": "A living creature such as a dog, bird, or tiger, not a plant.",
       "zh": "動物",
-      "sentence": "What is your favorite animal at the zoo?"
+      "sentence": "What is your favorite animal at the zoo?",
+      "sentences": [
+        "What is your favorite animal at the zoo?",
+        "Every wild animal needs clean water, safe shelter, and enough food.",
+        "We read a fascinating book about the fastest land animal in the world."
+      ]
     },
     {
       "word": "bird",
       "pos": "n.",
       "enDef": "A creature with feathers and wings that usually flies.",
       "zh": "鳥",
-      "sentence": "A small blue bird is singing on the branch."
+      "sentence": "A small blue bird is singing on the branch.",
+      "sentences": [
+        "A small blue bird is singing on the branch.",
+        "A clever bird built a tidy nest out of dry twigs under our roof.",
+        "Look through the binoculars to spot the tiny green bird in the bamboo."
+      ]
     },
     {
       "word": "cat",
       "pos": "n.",
       "enDef": "A small furry pet with whiskers that says meow.",
       "zh": "貓",
-      "sentence": "Our cat loves sleeping on the warm sofa."
+      "sentence": "Our cat loves sleeping on the warm sofa.",
+      "sentences": [
+        "Our cat loves sleeping on the warm sofa.",
+        "The stray orange cat purred softly after we gave it a bowl of food.",
+        "A cat can land gracefully on its feet even after jumping from a high shelf."
+      ]
     },
     {
       "word": "cow",
       "pos": "n.",
       "enDef": "A large farm creature that gives us milk.",
       "zh": "母牛；乳牛",
-      "sentence": "We saw a black and white cow eating grass."
+      "sentence": "We saw a black and white cow eating grass.",
+      "sentences": [
+        "We saw a black and white cow eating grass.",
+        "A gentle cow rang the brass bell around its neck as it walked by.",
+        "Fresh milk from a healthy dairy cow can be turned into cheese and butter."
+      ]
     },
     {
       "word": "dog",
       "pos": "n.",
       "enDef": "A friendly four-legged pet that barks and wags its tail.",
       "zh": "狗",
-      "sentence": "Tom walks his dog in the park every morning."
+      "sentence": "Tom walks his dog in the park every morning.",
+      "sentences": [
+        "Tom walks his dog in the park every morning.",
+        "Our neighbor's dog always barks happily whenever the mail carrier arrives.",
+        "Do not forget to fill your dog's water bowl on hot afternoons."
+      ]
     },
     {
       "word": "duck",
       "pos": "n.",
       "enDef": "A water bird with a flat beak that swims on ponds.",
       "zh": "鴨子",
-      "sentence": "A mother duck swam across the lake with her babies."
+      "sentence": "A mother duck swam across the lake with her babies.",
+      "sentences": [
+        "A mother duck swam across the lake with her babies.",
+        "We tossed oats near the pond and watched a hungry duck waddle over.",
+        "Please duck your head as we walk under this low wooden doorway."
+      ]
     },
     {
       "word": "fish",
       "pos": "n.",
       "enDef": "A creature with fins and scales that lives underwater.",
       "zh": "魚",
-      "sentence": "Colorful little fish are swimming in the tank."
+      "sentence": "Colorful little fish are swimming in the tank.",
+      "sentences": [
+        "Colorful little fish are swimming in the tank.",
+        "Dad grilled fresh fish with slices of lemon and herbs for dinner.",
+        "My uncle wakes up at dawn to fish quietly beside the mountain stream."
+      ]
     },
     {
       "word": "horse",
       "pos": "n.",
       "enDef": "A large strong animal with four long legs that people can ride.",
       "zh": "馬",
-      "sentence": "She learned how to ride a brown horse at the farm."
+      "sentence": "She learned how to ride a brown horse at the farm.",
+      "sentences": [
+        "She learned how to ride a brown horse at the farm.",
+        "The swift horse galloped across the wide grassy meadow with its mane flying.",
+        "Always stand beside a horse rather than directly behind its back legs."
+      ]
     },
     {
       "word": "lion",
       "pos": "n.",
       "enDef": "A large wild cat from Africa known as the king of animals.",
       "zh": "獅子",
-      "sentence": "The lion roared loudly inside the zoo."
+      "sentence": "The lion roared loudly inside the zoo.",
+      "sentences": [
+        "The lion roared loudly inside the zoo.",
+        "A male lion grows a thick golden mane around his head and neck.",
+        "In the storybook, a tiny mouse helped free a trapped lion from a net."
+      ]
     },
     {
       "word": "monkey",
       "pos": "n.",
       "enDef": "A clever climbing animal with a long tail that loves fruit.",
       "zh": "猴子",
-      "sentence": "A funny monkey jumped from tree to tree."
+      "sentence": "A funny monkey jumped from tree to tree.",
+      "sentences": [
+        "A funny monkey jumped from tree to tree.",
+        "The playful monkey hung upside down by its tail to grab a mango.",
+        "Never leave snacks open at the mountain park, or a bold monkey might steal them!"
+      ]
     },
     {
       "word": "panda",
       "pos": "n.",
       "enDef": "A large black-and-white bear from China that eats bamboo.",
       "zh": "貓熊；熊貓",
-      "sentence": "The giant panda chewed fresh green bamboo."
+      "sentence": "The giant panda chewed fresh green bamboo.",
+      "sentences": [
+        "The giant panda chewed fresh green bamboo.",
+        "A baby panda is born tiny and pink, weighing less than a small apple.",
+        "Visitors spoke in hushed voices while watching the sleepy panda nap on a log."
+      ]
     },
     {
       "word": "pet",
       "pos": "n.",
       "enDef": "A friendly animal kept at home for company and care.",
       "zh": "寵物",
-      "sentence": "Taking care of a pet teaches you to be kind."
+      "sentence": "Taking care of a pet teaches you to be kind.",
+      "sentences": [
+        "Taking care of a pet teaches you to be kind.",
+        "Ask the owner politely before you reach out to pet an unfamiliar dog.",
+        "My classmate keeps a quiet little turtle as a classroom pet."
+      ]
     }
   ]
 }

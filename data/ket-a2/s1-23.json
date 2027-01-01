@@ -10,84 +10,144 @@
       "pos": "adj.",
       "enDef": "Happening or paid once every month.",
       "zh": "每月的",
-      "sentence": "Our family receives a fun monthly science magazine."
+      "sentence": "Our family receives a fun monthly science magazine.",
+      "sentences": [
+        "Our family receives a fun monthly science magazine.",
+        "Our school holds a monthly book swap where kids trade stories they have already finished.",
+        "A monthly pass lets you ride the city metro as many times as you like for thirty days."
+      ]
     },
     {
       "word": "noon",
       "pos": "n.",
       "enDef": "Exactly 12:00 in the daytime.",
       "zh": "中午",
-      "sentence": "Our school lunch bell rings right at noon."
+      "sentence": "Our school lunch bell rings right at noon.",
+      "sentences": [
+        "Our school lunch bell rings right at noon.",
+        "When the sun stands high overhead at noon, our shadows look super tiny.",
+        "Please finish checking out of the hotel room before noon on Sunday."
+      ]
     },
     {
       "word": "o'clock",
       "pos": "adv.",
       "enDef": "Used right after a number from 1 to 12 to tell the exact hour.",
       "zh": "……點鐘",
-      "sentence": "Our English class starts at nine o'clock sharp."
+      "sentence": "Our English class starts at nine o'clock sharp.",
+      "sentences": [
+        "Our English class starts at nine o'clock sharp.",
+        "The bakery pulls fresh, warm pineapple buns out of the oven at three o'clock.",
+        "By eight o'clock in the evening, the whole neighborhood smells like home-cooked dinner."
+      ]
     },
     {
       "word": "quarter",
       "pos": "n.",
       "enDef": "One of four equal parts, or fifteen minutes on a clock.",
       "zh": "四分之一；一刻鐘（15分）",
-      "sentence": "It is a quarter past seven, time to leave for school."
+      "sentence": "It is a quarter past seven, time to leave for school.",
+      "sentences": [
+        "It is a quarter past seven, time to leave for school.",
+        "Slice the round apple pie into four equal pieces so each person gets a quarter.",
+        "I slipped a shiny silver quarter into the claw machine and won a tiny plush frog!"
+      ]
     },
     {
       "word": "second",
       "pos": "n.",
       "enDef": "A very tiny unit of time; sixty of these make one minute.",
       "zh": "秒；第二",
-      "sentence": "The runner finished the race just one second faster."
+      "sentence": "The runner finished the race just one second faster.",
+      "sentences": [
+        "The runner finished the race just one second faster.",
+        "Maya crossed the finish line in second place and proudly wore her silver medal.",
+        "Our music room is on the second floor, right next to the art studio."
+      ]
     },
     {
       "word": "season",
       "pos": "n.",
       "enDef": "One of the four main weather periods of the year.",
       "zh": "季節",
-      "sentence": "Autumn is my favorite season because the breeze is cool."
+      "sentence": "Autumn is my favorite season because the breeze is cool.",
+      "sentences": [
+        "Autumn is my favorite season because the breeze is cool.",
+        "Juicy mangoes taste the sweetest during the warm summer season in Taiwan.",
+        "Mom likes to season the roasted broccoli with garlic and a pinch of sea salt."
+      ]
     },
     {
       "word": "tonight",
       "pos": "adv.",
       "enDef": "During the evening or night of this very day.",
       "zh": "今晚",
-      "sentence": "Let's watch a funny cartoon movie together tonight."
+      "sentence": "Let's watch a funny cartoon movie together tonight.",
+      "sentences": [
+        "Let's watch a funny cartoon movie together tonight.",
+        "The sky looks crystal clear, so we might spot shooting stars tonight.",
+        "What is Grandpa cooking for dinner tonight? Something smells amazing!"
+      ]
     },
     {
       "word": "weekday",
       "pos": "n.",
       "enDef": "Any working or school day from Monday through Friday.",
       "zh": "平日；工作日",
-      "sentence": "I wake up at seven on every weekday."
+      "sentence": "I wake up at seven on every weekday.",
+      "sentences": [
+        "I wake up at seven on every weekday.",
+        "The zoo is much quieter on a rainy weekday morning than on Sunday.",
+        "After school on a busy weekday, I always grab a banana before starting homework."
+      ]
     },
     {
       "word": "weekend",
       "pos": "n.",
       "enDef": "Saturday and Sunday, when most people do not go to school or work.",
       "zh": "週末",
-      "sentence": "We plan to ride bikes by the river this weekend."
+      "sentence": "We plan to ride bikes by the river this weekend.",
+      "sentences": [
+        "We plan to ride bikes by the river this weekend.",
+        "On a rainy weekend, our family loves spreading out a giant jigsaw puzzle on the floor.",
+        "Did you have a fun weekend visiting your grandparents in the countryside?"
+      ]
     },
     {
       "word": "weekly",
       "pos": "adj.",
       "enDef": "Happening once every seven days.",
       "zh": "每週的",
-      "sentence": "We have a friendly weekly spelling review on Fridays."
+      "sentence": "We have a friendly weekly spelling review on Fridays.",
+      "sentences": [
+        "We have a friendly weekly spelling review on Fridays.",
+        "Helping water the balcony plants earns me a small weekly allowance.",
+        "Our swim team meets for a weekly outdoor workout at the community pool."
+      ]
     },
     {
       "word": "working hours",
       "pos": "n. pl.",
       "enDef": "The daily open times when people do their job at an office or shop.",
       "zh": "營業時間；工作時間",
-      "sentence": "The museum's working hours are nine to five."
+      "sentence": "The museum's working hours are nine to five.",
+      "sentences": [
+        "The museum's working hours are nine to five.",
+        "You can call the neighborhood library anytime during regular working hours to renew a book.",
+        "During summer festival week, the night-market bakery extends its working hours until ten."
+      ]
     },
     {
       "word": "time",
       "pos": "n.",
       "enDef": "What clocks measure in hours and minutes.",
       "zh": "時間；次數",
-      "sentence": "What time does the train to Taichung leave?"
+      "sentence": "What time does the train to Taichung leave?",
+      "sentences": [
+        "What time does the train to Taichung leave?",
+        "That trip to the mountains was the first time I ever saw wild monkeys up close.",
+        "We had such a fantastic time flying kites at the windy seaside park."
+      ]
     }
   ]
 }

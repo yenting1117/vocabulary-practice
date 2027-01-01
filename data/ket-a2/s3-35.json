@@ -1,0 +1,153 @@
+{
+  "id": "s3-35",
+  "badge": "3-35",
+  "title": "語氣與方式副詞 2",
+  "bookId": "ket-a2",
+  "sectionId": "s3-adv-prep",
+  "words": [
+    {
+      "word": "nearly",
+      "pos": "adv.",
+      "enDef": "Almost completely; very close to.",
+      "zh": "幾乎；將近",
+      "sentence": "It is nearly bedtime, so let's pack our school bags.",
+      "sentences": [
+        "It is nearly bedtime, so let's pack our school bags.",
+        "We waited in the ticket line for nearly twenty minutes before the gates opened.",
+        "Watch your step—you nearly stepped on a tiny brown snail crossing the sidewalk!"
+      ]
+    },
+    {
+      "word": "only",
+      "pos": "adv.",
+      "enDef": "No more than; just this one.",
+      "zh": "只有；僅僅",
+      "sentence": "There are only two more questions left in this quiz.",
+      "sentences": [
+        "There are only two more questions left in this quiz.",
+        "There is only one cold slice of watermelon left in the fridge.",
+        "This cozy treehouse is only big enough for three kids to sit comfortably."
+      ]
+    },
+    {
+      "word": "perhaps",
+      "pos": "adv.",
+      "enDef": "A polite word meaning maybe or possibly.",
+      "zh": "或許；可能",
+      "sentence": "Perhaps Grandma would like some fresh pineapple cake.",
+      "sentences": [
+        "Perhaps Grandma would like some fresh pineapple cake.",
+        "The sky is turning bright orange; perhaps tomorrow will be a sunny beach day.",
+        "Perhaps we should call Uncle Sam first to make sure he is at home."
+      ]
+    },
+    {
+      "word": "probably",
+      "pos": "adv.",
+      "enDef": "Very likely to happen or be true.",
+      "zh": "大概；很可能",
+      "sentence": "It will probably rain tonight, so bring in the laundry.",
+      "sentences": [
+        "It will probably rain tonight, so bring in the laundry.",
+        "Sam is late for art club, so he probably forgot to set his afternoon alarm.",
+        "If we leave after rush hour, the drive to the lake will probably be smooth."
+      ]
+    },
+    {
+      "word": "quickly",
+      "pos": "adv.",
+      "enDef": "At a fast pace without wasting time.",
+      "zh": "迅速地；很快地",
+      "sentence": "The playful puppy ran quickly to catch the red ball.",
+      "sentences": [
+        "The playful puppy ran quickly to catch the red ball.",
+        "Grab your umbrella quickly before the heavy storm reaches our porch!",
+        "When the bell rang for recess, the students put away their markers quickly."
+      ]
+    },
+    {
+      "word": "quite",
+      "pos": "adv.",
+      "enDef": "Fairly or noticeably to a certain degree.",
+      "zh": "相當；頗為",
+      "sentence": "Today's morning mountain breeze feels quite cool.",
+      "sentences": [
+        "Today's morning mountain breeze feels quite cool.",
+        "The first riddle was simple, but the second one was quite tricky to solve.",
+        "Are you quite sure you locked the back gate before we left the house?"
+      ]
+    },
+    {
+      "word": "really",
+      "pos": "adv.",
+      "enDef": "Truly, very much, or in actual fact.",
+      "zh": "非常；真的",
+      "sentence": "Both girls really love the Taipei 101 firework backdrop.",
+      "sentences": [
+        "Both girls really love the Taipei 101 firework backdrop.",
+        "Did you really spot a shooting star while camping in the mountains?",
+        "This homemade lemon tart tastes really fresh and zesty!"
+      ]
+    },
+    {
+      "word": "slowly",
+      "pos": "adv.",
+      "enDef": "At a calm, unhurried speed.",
+      "zh": "慢慢地；緩慢地",
+      "sentence": "Walk slowly down the wet stone steps after the rain.",
+      "sentences": [
+        "Walk slowly down the wet stone steps after the rain.",
+        "The giant green tortoise crawled slowly across the warm garden lawn.",
+        "Stir the melted chocolate slowly so it becomes smooth and shiny."
+      ]
+    },
+    {
+      "word": "together",
+      "pos": "adv.",
+      "enDef": "With each other as a group or pair.",
+      "zh": "一起；共同",
+      "sentence": "Our family enjoys eating warm dinner together every evening.",
+      "sentences": [
+        "Our family enjoys eating warm dinner together every evening.",
+        "Let's put our allowance together so we can buy a giant bouquet for Mom.",
+        "The two cousins sat together on the porch swing reading comic books."
+      ]
+    },
+    {
+      "word": "unfortunately",
+      "pos": "adv.",
+      "enDef": "Sadly or by bad luck.",
+      "zh": "不幸地；遺憾地",
+      "sentence": "Unfortunately, the museum was closed on Monday.",
+      "sentences": [
+        "Unfortunately, the museum was closed on Monday.",
+        "We planned a kite picnic, but unfortunately there was no wind at all.",
+        "Unfortunately, the last train to the coastal village left five minutes ago."
+      ]
+    },
+    {
+      "word": "everywhere",
+      "pos": "adv.",
+      "enDef": "In every single place all around.",
+      "zh": "到處；處處",
+      "sentence": "Bright lanterns hung everywhere along the festival street.",
+      "sentences": [
+        "Bright lanterns hung everywhere along the festival street.",
+        "After our dog shook off the rainwater, wet paw prints appeared everywhere in the hallway.",
+        "We looked everywhere in the attic, yet we still could not find the old chessboard."
+      ]
+    },
+    {
+      "word": "anywhere",
+      "pos": "adv.",
+      "enDef": "In or to any place at all.",
+      "zh": "任何地方",
+      "sentence": "Have you seen my blue pencil case anywhere?",
+      "sentences": [
+        "Have you seen my blue pencil case anywhere?",
+        "If you could fly anywhere in the world by magic carpet, where would you go?",
+        "Put your muddy boots by the mat and do not wear them anywhere inside the house."
+      ]
+    }
+  ]
+}

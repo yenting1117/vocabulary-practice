@@ -10,7 +10,12 @@
       "pos": "n.",
       "enDef": "An official certificate given when you finish a course or school level.",
       "zh": "畢業證書；文憑",
-      "sentence": "She framed her music diploma and hung it in her room."
+      "sentence": "She framed her music diploma and hung it in her room.",
+      "sentences": [
+        "She framed her music diploma and hung it in her room.",
+        "My older sister smiled proudly while holding her college diploma on graduation day.",
+        "After finishing the junior swimming program, every kid received a bright blue diploma."
+      ]
     },
     {
       "word": "eraser",
@@ -21,6 +26,11 @@
       "ukNote": "英式常用：rubber",
       "acceptedAnswers": [
         "rubber"
+      ],
+      "sentences": [
+        "May I borrow your clean white eraser?",
+        "I rubbed away the extra pencil sketch with a soft pink eraser.",
+        "Look—this tiny strawberry eraser actually smells sweet when you use it!"
       ]
     },
     {
@@ -32,6 +42,11 @@
       "ukNote": "完整寫法：examination",
       "acceptedAnswers": [
         "examination"
+      ],
+      "sentences": [
+        "Victoria is preparing calmly for her Cambridge exam.",
+        "Get a full night of sleep before a big exam so your mind stays sharp.",
+        "After the math exam ended, everyone sighed with relief and went outside to play."
       ]
     },
     {
@@ -39,14 +54,24 @@
       "pos": "n.",
       "enDef": "The school subject about maps, countries, rivers, and mountains.",
       "zh": "地理",
-      "sentence": "In geography class, we learned the names of seven continents."
+      "sentence": "In geography class, we learned the names of seven continents.",
+      "sentences": [
+        "In geography class, we learned the names of seven continents.",
+        "Spinning the classroom globe made geography one of my favorite afternoons of the week.",
+        "Our geography quiz asks us to label the longest rivers in Asia and South America."
+      ]
     },
     {
       "word": "grade",
       "pos": "n.",
       "enDef": "A year level in elementary school, or a letter or number score on work.",
       "zh": "年級；成績等第",
-      "sentence": "She got a great grade on her English book report."
+      "sentence": "She got a great grade on her English book report.",
+      "sentences": [
+        "She got a great grade on her English book report.",
+        "My cousin starts fifth grade at a brand-new school in September.",
+        "Mr. Chen stayed late to grade all thirty science posters before Friday."
+      ]
     },
     {
       "word": "headteacher",
@@ -57,6 +82,11 @@
       "ukNote": "美式常用：principal",
       "acceptedAnswers": [
         "principal"
+      ],
+      "sentences": [
+        "Our headteacher greeted every student at the gate.",
+        "The headteacher announced on the loudspeaker that sports day would move indoors.",
+        "Three students met with our headteacher to share ideas for a school vegetable garden."
       ]
     },
     {
@@ -64,42 +94,72 @@
       "pos": "n.",
       "enDef": "The school subject that studies important people and events from the past.",
       "zh": "歷史",
-      "sentence": "We visited an old castle to learn about local history."
+      "sentence": "We visited an old castle to learn about local history.",
+      "sentences": [
+        "We visited an old castle to learn about local history.",
+        "Reading adventure stories about ancient Egypt made me fall in love with history.",
+        "Our history project explores how people crossed oceans before airplanes existed."
+      ]
     },
     {
       "word": "homework",
       "pos": "n.",
       "enDef": "School assignments that students finish at home after class.",
       "zh": "家庭作業",
-      "sentence": "I always finish my homework before playing with my pet."
+      "sentence": "I always finish my homework before playing with my pet.",
+      "sentences": [
+        "I always finish my homework before playing with my pet.",
+        "Can we work on our spelling homework together at the kitchen table?",
+        "Because we had a school festival today, our teacher gave us zero homework!"
+      ]
     },
     {
       "word": "information",
       "pos": "n.",
       "enDef": "Useful facts and details about a person, place, or topic.",
       "zh": "資訊；資料（不可數）",
-      "sentence": "We found helpful information about dolphins in the library."
+      "sentence": "We found helpful information about dolphins in the library.",
+      "sentences": [
+        "We found helpful information about dolphins in the library.",
+        "Ask the clerk at the airport information desk if you cannot find your gate.",
+        "This colorful poster gives clear information about how to recycle plastic bottles."
+      ]
     },
     {
       "word": "instructions",
       "pos": "n. pl.",
       "enDef": "Step-by-step directions explaining how to build or do something.",
       "zh": "說明；指示",
-      "sentence": "Read the Lego instructions carefully before starting."
+      "sentence": "Read the Lego instructions carefully before starting.",
+      "sentences": [
+        "Read the Lego instructions carefully before starting.",
+        "Follow the baking instructions on the box so your muffins rise nice and fluffy.",
+        "Our coach gave simple instructions before we started the relay game."
+      ]
     },
     {
       "word": "IT",
       "pos": "n.",
       "enDef": "Information Technology; the school subject about computers and digital skills.",
       "zh": "資訊科技課",
-      "sentence": "We practiced typing fast during IT class today."
+      "sentence": "We practiced typing fast during IT class today.",
+      "sentences": [
+        "We practiced typing fast during IT class today.",
+        "Our IT teacher showed everyone how to design a birthday card using drawing software.",
+        "During IT on Thursdays, students learn safe ways to search for school facts online."
+      ]
     },
     {
       "word": "language",
       "pos": "n.",
       "enDef": "A system of spoken and written words used by people in a country.",
       "zh": "語言",
-      "sentence": "Learning a second language opens up a whole new world."
+      "sentence": "Learning a second language opens up a whole new world.",
+      "sentences": [
+        "Learning a second language opens up a whole new world.",
+        "Sign language allows people to communicate clearly using their hands and expressions.",
+        "Before visiting Tokyo, our family practiced a few polite phrases in the local language."
+      ]
     }
   ]
 }

@@ -1,0 +1,165 @@
+{
+  "id": "s3-30",
+  "badge": "3-30",
+  "title": "狀態、外觀與材質 9",
+  "bookId": "ket-a2",
+  "sectionId": "s3-adj",
+  "words": [
+    {
+      "word": "sure",
+      "pos": "adj.",
+      "enDef": "Completely certain and having no doubt.",
+      "zh": "確定的；肯定的",
+      "sentence": "Are you sure you checked every spelling answer?",
+      "sentences": [
+        "Are you sure you checked every spelling answer?",
+        "Sure, I would be happy to lend you my green highlighter!",
+        "I am sure I saw a bright blue kingfisher perched near the stream."
+      ]
+    },
+    {
+      "word": "tall",
+      "pos": "adj.",
+      "enDef": "Having great height from bottom to top.",
+      "zh": "高的（人／建築／樹）",
+      "sentence": "Taipei 101 is an iconic tall tower in Taiwan.",
+      "sentences": [
+        "Taipei 101 is an iconic tall tower in Taiwan.",
+        "A row of tall pine trees shaded our tent from the noon sun.",
+        "My cousin grew so tall over the summer that he can touch the doorframe."
+      ]
+    },
+    {
+      "word": "tasty",
+      "pos": "adj.",
+      "enDef": "Having a yummy, enjoyable flavor.",
+      "zh": "美味的；可口的",
+      "sentence": "These warm strawberry pancakes are super tasty!",
+      "sentences": [
+        "These warm strawberry pancakes are super tasty!",
+        "Grandpa grilled tasty corn on the cob brushed with melted butter.",
+        "Trail mix with raisins and roasted almonds makes a tasty hiking snack."
+      ]
+    },
+    {
+      "word": "thin",
+      "pos": "adj.",
+      "enDef": "Not thick or wide; slender.",
+      "zh": "薄的；瘦的",
+      "sentence": "Slice the crisp cucumber into thin round pieces.",
+      "sentences": [
+        "Slice the crisp cucumber into thin round pieces.",
+        "Do not step onto the frozen pond because the ice is far too thin.",
+        "A thin ribbon of silver smoke curled up from the cozy chimney."
+      ]
+    },
+    {
+      "word": "true",
+      "pos": "adj.",
+      "enDef": "Matching real facts; not false or made up.",
+      "zh": "真實的；正確的",
+      "sentence": "Is it true that octopuses have three hearts?",
+      "sentences": [
+        "Is it true that octopuses have three hearts?",
+        "A true friend cheers you up even when you lose a big game.",
+        "This documentary tells the true story of sailors who crossed the Pacific."
+      ]
+    },
+    {
+      "word": "unusual",
+      "pos": "adj.",
+      "enDef": "Rare, uncommon, and noticeably different from everyday things.",
+      "zh": "不尋常的；特別的",
+      "sentence": "We spotted an unusual bright purple butterfly on our hike.",
+      "sentences": [
+        "We spotted an unusual bright purple butterfly on our hike.",
+        "It is very unusual for our desert town to get snow in April.",
+        "The bakery sells an unusual ice cream flavor made from roasted black sesame."
+      ]
+    },
+    {
+      "word": "useful",
+      "pos": "adj.",
+      "enDef": "Practical and genuinely helpful for getting things done.",
+      "zh": "有用的；實用的",
+      "sentence": "A good picture dictionary is really useful for young learners.",
+      "sentences": [
+        "A good picture dictionary is really useful for young learners.",
+        "A pocket flashlight is super useful when you camp under the stars.",
+        "Our art teacher gave us a useful tip for mixing bright orange paint."
+      ]
+    },
+    {
+      "word": "usual",
+      "pos": "adj.",
+      "enDef": "Normal and happening most of the time.",
+      "zh": "平常的；慣常的",
+      "sentence": "We met at our usual sunny bench after school.",
+      "sentences": [
+        "We met at our usual sunny bench after school.",
+        "Dad drank his usual cup of black coffee while reading the morning news.",
+        "The train took ten minutes longer than usual because of heavy fog."
+      ]
+    },
+    {
+      "word": "warm",
+      "pos": "adj.",
+      "enDef": "Pleasantly heated—not cold and not burning hot.",
+      "zh": "溫暖的",
+      "sentence": "A cup of warm cocoa feels great on a winter evening.",
+      "sentences": [
+        "A cup of warm cocoa feels great on a winter evening.",
+        "Our new neighbors gave us a warm welcome with a basket of peaches.",
+        "Put on your warm wool scarf before walking to the bus stop."
+      ]
+    },
+    {
+      "word": "wet",
+      "pos": "adj.",
+      "enDef": "Soaked or covered with rain or water.",
+      "zh": "濕的；下雨的",
+      "sentence": "Leave your wet umbrella in the stand outside the door.",
+      "sentences": [
+        "Leave your wet umbrella in the stand outside the door.",
+        "Be careful not to brush against the bench because the green paint is still wet.",
+        "Our playful golden retriever shook wet fur all over the front hallway."
+      ]
+    },
+    {
+      "word": "wide",
+      "pos": "adj.",
+      "enDef": "Broad across from one side to the other.",
+      "zh": "寬闊的",
+      "sentence": "The wide bike path runs smoothly along the river.",
+      "sentences": [
+        "The wide bike path runs smoothly along the river.",
+        "The hippo opened its wide mouth to catch a floating melon.",
+        "Our living room has a wide window that overlooks the maple trees."
+      ]
+    },
+    {
+      "word": "wrong",
+      "pos": "adj.",
+      "enDef": "Incorrect, mistaken, or not working right.",
+      "zh": "錯誤的；有問題的",
+      "sentence": "Any wrong spelling word automatically goes into your review list.",
+      "sentences": [
+        "Any wrong spelling word automatically goes into your review list.",
+        "Oops, I put my left shoe on the wrong foot in my rush this morning!",
+        "Something seems wrong with the kitchen toaster because it will not pop up."
+      ]
+    },
+    {
+      "word": "young",
+      "pos": "adj.",
+      "enDef": "Not old; still in childhood or early life.",
+      "zh": "年輕的；年幼的",
+      "sentence": "Every young learner can master phonics step by step.",
+      "sentences": [
+        "Every young learner can master phonics step by step.",
+        "The young panda cub tumbled playfully down the grassy slope.",
+        "When Grandma was young, she walked three miles to her village school."
+      ]
+    }
+  ]
+}

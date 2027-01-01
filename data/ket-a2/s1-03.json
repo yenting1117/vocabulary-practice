@@ -10,77 +10,132 @@
       "pos": "n. pl.",
       "enDef": "More than one human being; men, women, and children in general.",
       "zh": "人們",
-      "sentence": "Many people enjoy watching fireworks on New Year's Eve."
+      "sentence": "Many people enjoy watching fireworks on New Year's Eve.",
+      "sentences": [
+        "Many people enjoy watching fireworks on New Year's Eve.",
+        "How many people can fit inside that little sightseeing boat?",
+        "Friendly people on the street gave us directions to the train station."
+      ]
     },
     {
       "word": "person",
       "pos": "n.",
       "enDef": "One individual human being.",
       "zh": "一個人",
-      "sentence": "Who is the most helpful person in your class?"
+      "sentence": "Who is the most helpful person in your class?",
+      "sentences": [
+        "Who is the most helpful person in your class?",
+        "Only one person at a time is allowed on the rope bridge.",
+        "She is the kind of person who always remembers her friends' birthdays."
+      ]
     },
     {
       "word": "son",
       "pos": "n.",
       "enDef": "Someone's male child.",
       "zh": "兒子",
-      "sentence": "Mr. Chen taught his son how to swim."
+      "sentence": "Mr. Chen taught his son how to swim.",
+      "sentences": [
+        "Mr. Chen taught his son how to swim.",
+        "The proud mother watched her son ride a bicycle without training wheels.",
+        "Their youngest son loves reading comic books about space explorers."
+      ]
     },
     {
       "word": "surname",
       "pos": "n.",
       "enDef": "Your family name shared with your parents.",
       "zh": "姓氏",
-      "sentence": "Please write your first name and surname on the form."
+      "sentence": "Please write your first name and surname on the form.",
+      "sentences": [
+        "Please write your first name and surname on the form.",
+        "In English, people usually say their given name before their surname.",
+        "Lin is a very common surname across Taiwan."
+      ]
     },
     {
       "word": "teenager",
       "pos": "n.",
       "enDef": "A young person between 13 and 19 years old.",
       "zh": "青少年",
-      "sentence": "My cousin became a teenager on his thirteenth birthday."
+      "sentence": "My cousin became a teenager on his thirteenth birthday.",
+      "sentences": [
+        "My cousin became a teenager on his thirteenth birthday.",
+        "Now that my brother is a teenager, he likes picking out his own clothes.",
+        "The older teenager next door teaches skateboard tricks to younger kids."
+      ]
     },
     {
       "word": "uncle",
       "pos": "n.",
       "enDef": "The brother of your mother or father, or your aunt's husband.",
       "zh": "叔叔；舅舅；伯伯",
-      "sentence": "My uncle is a pilot who flies to Japan."
+      "sentence": "My uncle is a pilot who flies to Japan.",
+      "sentences": [
+        "My uncle is a pilot who flies to Japan.",
+        "My uncle took us camping in the mountains during the long weekend.",
+        "We laughed so hard at the magic tricks my uncle showed us."
+      ]
     },
     {
       "word": "wife",
       "pos": "n.",
       "enDef": "The woman that a man is married to.",
       "zh": "妻子；太太",
-      "sentence": "The baker and his wife open their shop at six."
+      "sentence": "The baker and his wife open their shop at six.",
+      "sentences": [
+        "The baker and his wife open their shop at six.",
+        "Dr. Wang and his wife enjoy hiking together every Sunday morning.",
+        "He bought a warm silver scarf for his wife on their anniversary."
+      ]
     },
     {
       "word": "woman",
       "pos": "n.",
       "enDef": "An adult female human being.",
       "zh": "女人；女士",
-      "sentence": "The woman at the library desk helped me find the book."
+      "sentence": "The woman at the library desk helped me find the book.",
+      "sentences": [
+        "The woman at the library desk helped me find the book.",
+        "A kind woman returned the umbrella I accidentally dropped on the bus.",
+        "The woman painting by the river uses bright watercolors."
+      ]
     },
     {
       "word": "birthday",
       "pos": "n.",
       "enDef": "The special annual date celebrating when someone was born.",
       "zh": "生日",
-      "sentence": "We sang a happy song for Emma's tenth birthday."
+      "sentence": "We sang a happy song for Emma's tenth birthday.",
+      "sentences": [
+        "We sang a happy song for Emma's tenth birthday.",
+        "What kind of cake would you like for your birthday this year?",
+        "Sam got a shiny red telescope as a birthday gift from his parents."
+      ]
     },
     {
       "word": "birth",
       "pos": "n.",
       "enDef": "The moment when a baby comes into the world.",
       "zh": "出生",
-      "sentence": "Write your date of birth clearly at the top."
+      "sentence": "Write your date of birth clearly at the top.",
+      "sentences": [
+        "Write your date of birth clearly at the top.",
+        "The whole zoo celebrated the birth of a tiny baby panda.",
+        "A newborn giraffe can stand up only an hour after birth."
+      ]
     },
     {
       "word": "first name",
       "pos": "n.",
       "enDef": "The personal name your family and friends call you, before your family name.",
       "zh": "名字（名）",
-      "sentence": "Victoria is my English first name."
+      "sentence": "Victoria is my English first name.",
+      "sentences": [
+        "Victoria is my English first name.",
+        "The new teacher quickly memorized every student's first name.",
+        "Please print your first name neatly on the front of your notebook."
+      ]
     }
   ]
 }

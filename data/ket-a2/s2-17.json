@@ -1,0 +1,153 @@
+{
+  "id": "s2-17",
+  "badge": "2-17",
+  "title": "電影、展覽與書報",
+  "bookId": "ket-a2",
+  "sectionId": "s2-media",
+  "words": [
+    {
+      "word": "adventure",
+      "pos": "n.",
+      "enDef": "An exciting, daring experience or story full of surprises.",
+      "zh": "冒險；歷險",
+      "sentence": "This storybook tells the exciting adventure of two brave kids.",
+      "sentences": [
+        "This storybook tells the exciting adventure of two brave kids.",
+        "Exploring the foggy forest trail felt like a real outdoor adventure.",
+        "Which space adventure novel should I pack for our long train ride?"
+      ]
+    },
+    {
+      "word": "article",
+      "pos": "n.",
+      "enDef": "A piece of factual writing printed in a newspaper, magazine, or website.",
+      "zh": "文章；報導",
+      "sentence": "I read an interesting magazine article about baby pandas.",
+      "sentences": [
+        "I read an interesting magazine article about baby pandas.",
+        "The school newspaper printed my short article about adopting shelter kittens.",
+        "Every winter article of clothing, from wool hats to mittens, goes in this bin."
+      ]
+    },
+    {
+      "word": "cartoon",
+      "pos": "n.",
+      "enDef": "An animated TV show or funny drawing made of colorful moving illustrations.",
+      "zh": "卡通；漫畫",
+      "sentence": "We love watching a funny Saturday morning cartoon.",
+      "sentences": [
+        "We love watching a funny Saturday morning cartoon.",
+        "Leo drew a hilarious four-panel cartoon about a cat who hates Mondays.",
+        "The voices in that animal cartoon are performed by famous comedy actors."
+      ]
+    },
+    {
+      "word": "celebrity",
+      "pos": "n.",
+      "enDef": "A very famous singer, actor, or sports star known by millions.",
+      "zh": "名人；明星",
+      "sentence": "Fans waved happily when the famous sports celebrity arrived.",
+      "sentences": [
+        "Fans waved happily when the famous sports celebrity arrived.",
+        "A friendly chef celebrity visited our city to judge the kids' baking contest.",
+        "Even as a big celebrity, the tennis star still signs autographs for young kids."
+      ]
+    },
+    {
+      "word": "channel",
+      "pos": "n.",
+      "enDef": "A numbered TV station or online video creator showing specific programs.",
+      "zh": "頻道",
+      "sentence": "Let's switch to the nature channel to watch sea turtles.",
+      "sentences": [
+        "Let's switch to the nature channel to watch sea turtles.",
+        "My cousin runs a tidy origami video channel that teaches paper folding step by step.",
+        "Small fishing boats sailed slowly through the narrow rocky channel toward the bay."
+      ]
+    },
+    {
+      "word": "character",
+      "pos": "n.",
+      "enDef": "A person or talking animal inside a story, comic, or movie.",
+      "zh": "角色；人物",
+      "sentence": "The clever little hamster is my favorite character in the book.",
+      "sentences": [
+        "The clever little hamster is my favorite character in the book.",
+        "Our teacher showed us how to brush each stroke of a Chinese character neatly.",
+        "Helping a lost classmate shows a kind and honest character."
+      ]
+    },
+    {
+      "word": "circus",
+      "pos": "n.",
+      "enDef": "A traveling big-tent show with acrobats, jugglers, and funny performers.",
+      "zh": "馬戲團",
+      "sentence": "The skilled acrobats amazed everyone at the circus.",
+      "sentences": [
+        "The skilled acrobats amazed everyone at the circus.",
+        "Bright red and white stripes covered the giant tent of the traveling circus.",
+        "My bedroom looked like a wild circus after my little cousins played pillow tag."
+      ]
+    },
+    {
+      "word": "clown",
+      "pos": "n.",
+      "enDef": "A silly performer with colorful clothes and a red nose who makes kids laugh.",
+      "zh": "小丑",
+      "sentence": "The funny clown juggled five bright balls at the festival.",
+      "sentences": [
+        "The funny clown juggled five bright balls at the festival.",
+        "The cheerful clown twisted long balloons into a purple giraffe for my sister.",
+        "Big floppy shoes and a painted smile helped the clown make shy kids laugh."
+      ]
+    },
+    {
+      "word": "comedy",
+      "pos": "n.",
+      "enDef": "A lighthearted movie or play meant to make people laugh happily.",
+      "zh": "喜劇",
+      "sentence": "Our family picked a funny comedy for Friday movie night.",
+      "sentences": [
+        "Our family picked a funny comedy for Friday movie night.",
+        "A good comedy can turn a gloomy rainy afternoon into hours of laughter.",
+        "We saw a lively stage comedy about two clumsy detectives looking for a lost pie."
+      ]
+    },
+    {
+      "word": "comic",
+      "pos": "n.",
+      "enDef": "A colorful storybook told through drawing panels and speech bubbles.",
+      "zh": "漫畫書",
+      "sentence": "He borrowed a science comic from the school library.",
+      "sentences": [
+        "He borrowed a science comic from the school library.",
+        "My brother sketches his own superhero comic in a thick notebook after dinner.",
+        "The play had a bright comic ending where even the grumpy king began to dance."
+      ]
+    },
+    {
+      "word": "disco",
+      "pos": "n.",
+      "enDef": "A lively dance party with colorful flashing lights and upbeat music.",
+      "zh": "迪斯可舞會",
+      "sentence": "The school summer camp ended with a fun kids' disco.",
+      "sentences": [
+        "The school summer camp ended with a fun kids' disco.",
+        "A shiny silver mirror ball spun slowly above the gym during our class disco.",
+        "Mom laughed and showed us funny disco dance moves from when she was young."
+      ]
+    },
+    {
+      "word": "exhibition",
+      "pos": "n.",
+      "enDef": "A special public show of artworks, fossils, or inventions at a museum.",
+      "zh": "展覽",
+      "sentence": "We visited a wonderful dinosaur exhibition last weekend.",
+      "sentences": [
+        "We visited a wonderful dinosaur exhibition last weekend.",
+        "Our class art exhibition filled the entire hallway with colorful clay bowls.",
+        "The natural history museum opened a glowing deep-sea exhibition this spring."
+      ]
+    }
+  ]
+}

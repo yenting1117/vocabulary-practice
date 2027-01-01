@@ -10,84 +10,144 @@
       "pos": "adj.",
       "enDef": "Having the bright shade of strawberries or fire trucks.",
       "zh": "紅色的",
-      "sentence": "Please stop when the traffic light turns red."
+      "sentence": "Please stop when the traffic light turns red.",
+      "sentences": [
+        "Please stop when the traffic light turns red.",
+        "Ripe red strawberries tasted wonderful on top of our Sunday pancakes.",
+        "The teacher marked the spelling mistake with a neat red check mark."
+      ]
     },
     {
       "word": "silver",
       "pos": "adj.",
       "enDef": "Shiny and pale gray, like a metal coin or spoon.",
       "zh": "銀色的",
-      "sentence": "Grandpa gave me a shiny silver watch."
+      "sentence": "Grandpa gave me a shiny silver watch.",
+      "sentences": [
+        "Grandpa gave me a shiny silver watch.",
+        "She won a shiny silver medal for coming in second in the swimming race.",
+        "Moonlight turned the calm river into a ribbon of bright silver."
+      ]
     },
     {
       "word": "white",
       "pos": "adj.",
       "enDef": "Having the clean bright shade of snow or milk.",
       "zh": "白色的",
-      "sentence": "Thick white clouds floated across the sky."
+      "sentence": "Thick white clouds floated across the sky.",
+      "sentences": [
+        "Thick white clouds floated across the sky.",
+        "Fresh white snow covered the wooden fence overnight.",
+        "Remember to wear clean white socks with your gym uniform on Friday."
+      ]
     },
     {
       "word": "yellow",
       "pos": "adj.",
       "enDef": "Having the bright shade of lemons or sunflowers.",
       "zh": "黃色的",
-      "sentence": "The school bus is bright yellow."
+      "sentence": "The school bus is bright yellow.",
+      "sentences": [
+        "The school bus is bright yellow.",
+        "A bright yellow taxi pulled up right outside the train station entrance.",
+        "Ripe bananas turn yellow and develop tiny brown spots when they get sweet."
+      ]
     },
     {
       "word": "circle",
       "pos": "n.",
       "enDef": "A completely round flat shape like a coin or wheel.",
       "zh": "圓形",
-      "sentence": "The children sat in a big circle on the floor."
+      "sentence": "The children sat in a big circle on the floor.",
+      "sentences": [
+        "The children sat in a big circle on the floor.",
+        "Use a lid from a jam jar to trace a neat circle on your poster.",
+        "Please circle the right answer on your quiz sheet before handing it in."
+      ]
     },
     {
       "word": "square",
       "pos": "n.",
       "enDef": "A shape with four equal straight sides and four corners.",
       "zh": "正方形；廣場",
-      "sentence": "Fold the paper into a neat square first."
+      "sentence": "Fold the paper into a neat square first.",
+      "sentences": [
+        "Fold the paper into a neat square first.",
+        "Families gathered in the sunny town square to watch the street musicians.",
+        "Each small square on the chessboard holds one piece at the start."
+      ]
     },
     {
       "word": "round",
       "pos": "adj.",
       "enDef": "Shaped like a ball or ring with no sharp corners.",
       "zh": "圓形的",
-      "sentence": "We ate lunch at a big round table."
+      "sentence": "We ate lunch at a big round table.",
+      "sentences": [
+        "We ate lunch at a big round table.",
+        "The full moon looked huge and round above the quiet rooftops last night.",
+        "Our team cheered loudly after winning the final round of the trivia game."
+      ]
     },
     {
       "word": "zero",
       "pos": "n.",
       "enDef": "The number 0, meaning nothing at all.",
       "zh": "零",
-      "sentence": "The temperature fell below zero last night."
+      "sentence": "The temperature fell below zero last night.",
+      "sentences": [
+        "The temperature fell below zero last night.",
+        "Any number multiplied by zero always gives the exact same answer.",
+        "With zero clouds overhead, tonight is ideal for watching shooting stars."
+      ]
     },
     {
       "word": "hundred",
       "pos": "n.",
       "enDef": "The number 100, equal to ten times ten.",
       "zh": "一百",
-      "sentence": "This storybook has one hundred pages."
+      "sentence": "This storybook has one hundred pages.",
+      "sentences": [
+        "This storybook has one hundred pages.",
+        "We collected over three hundred plastic bottles for the school recycling drive.",
+        "One hundred pennies add up to exactly one dollar."
+      ]
     },
     {
       "word": "thousand",
       "pos": "n.",
       "enDef": "The number 1,000, equal to ten times one hundred.",
       "zh": "一千",
-      "sentence": "More than a thousand people visited the zoo."
+      "sentence": "More than a thousand people visited the zoo.",
+      "sentences": [
+        "More than a thousand people visited the zoo.",
+        "The library lent out nearly two thousand picture books during summer break.",
+        "A small river flows a thousand meters down the valley to the village."
+      ]
     },
     {
       "word": "million",
       "pos": "n.",
       "enDef": "A very huge number written as 1,000,000.",
       "zh": "一百萬",
-      "sentence": "Over two million people live in this city."
+      "sentence": "Over two million people live in this city.",
+      "sentences": [
+        "Over two million people live in this city.",
+        "Astronomers can see more than a million distant stars through giant telescopes.",
+        "That funny cat video already reached five million views in two days."
+      ]
     },
     {
       "word": "half",
       "pos": "n.",
       "enDef": "One of two completely equal parts of a whole thing.",
       "zh": "一半",
-      "sentence": "I shared half of my sandwich with my sister."
+      "sentence": "I shared half of my sandwich with my sister.",
+      "sentences": [
+        "I shared half of my sandwich with my sister.",
+        "Our piano recital begins at half past seven, so please arrive early.",
+        "Slice the watermelon in half and chill both pieces in the fridge."
+      ]
     }
   ]
 }

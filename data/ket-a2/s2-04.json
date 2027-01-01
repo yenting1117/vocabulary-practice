@@ -1,0 +1,177 @@
+{
+  "id": "s2-04",
+  "badge": "2-04",
+  "title": "觀光、導覽與交通設備",
+  "bookId": "ket-a2",
+  "sectionId": "s2-travel",
+  "words": [
+    {
+      "word": "directions",
+      "pos": "n. pl.",
+      "enDef": "Helpful spoken or written instructions telling you how to reach a place.",
+      "zh": "方向；指路說明",
+      "sentence": "We asked a friendly police officer for directions to the zoo.",
+      "sentences": [
+        "We asked a friendly police officer for directions to the zoo.",
+        "Read the cooking directions on the back of the pancake box before cracking the eggs.",
+        "The frightened squirrels scattered in all directions when our dog barked loudly."
+      ]
+    },
+    {
+      "word": "harbor",
+      "pos": "n.",
+      "enDef": "A sheltered coastal area of water where ships and fishing boats dock safely.",
+      "zh": "港口；海港",
+      "sentence": "Dozens of colorful fishing boats rested in the harbor.",
+      "ukNote": "英式拼法：harbour",
+      "acceptedAnswers": [
+        "harbour"
+      ],
+      "sentences": [
+        "Dozens of colorful fishing boats rested in the harbor.",
+        "Every New Year's Eve, bright fireworks sparkle in the night sky above Sydney Harbor.",
+        "We sat on the wooden pier watching huge cargo ships glide slowly out of the harbor."
+      ]
+    },
+    {
+      "word": "port",
+      "pos": "n.",
+      "enDef": "A coastal town or dock area where large ships load and unload.",
+      "zh": "港埠；港口城市",
+      "sentence": "Kaohsiung is the largest busy port in Taiwan.",
+      "sentences": [
+        "Kaohsiung is the largest busy port in Taiwan.",
+        "After three weeks at sea, the tired sailors cheered when their ship finally reached port.",
+        "Plug the charging cable into the small USB port on the side of the tablet."
+      ]
+    },
+    {
+      "word": "seat",
+      "pos": "n.",
+      "enDef": "A chair or place made for sitting on a bus, plane, or theater.",
+      "zh": "座位",
+      "sentence": "I love sitting in a window seat on the train.",
+      "sentences": [
+        "I love sitting in a window seat on the train.",
+        "Please offer your seat to the elderly gentleman holding a walking stick.",
+        "This cozy theater can seat more than three hundred children for the puppet show."
+      ]
+    },
+    {
+      "word": "sightseeing",
+      "pos": "n.",
+      "enDef": "The fun holiday activity of visiting famous landmarks and taking photos.",
+      "zh": "觀光；遊覽名勝",
+      "sentence": "We spent the whole afternoon sightseeing around Kyoto.",
+      "sentences": [
+        "We spent the whole afternoon sightseeing around Kyoto.",
+        "Put on your comfiest sneakers today because we have a full day of sightseeing ahead!",
+        "The open-top sightseeing bus took us past five famous castles and a giant clock tower."
+      ]
+    },
+    {
+      "word": "taxi",
+      "pos": "n.",
+      "enDef": "A car with a driver that you pay to take you straight to your address.",
+      "zh": "計程車",
+      "sentence": "We called a yellow taxi because it was raining heavily.",
+      "sentences": [
+        "We called a yellow taxi because it was raining heavily.",
+        "Mom waved her hand at the curb, and a clean white taxi stopped right in front of us.",
+        "Our hotel is only a ten-minute taxi ride from the science museum."
+      ]
+    },
+    {
+      "word": "ticket",
+      "pos": "n.",
+      "enDef": "A printed pass or phone QR code showing you paid to enter or ride.",
+      "zh": "票券；車票",
+      "sentence": "Keep your train ticket safe until you exit the gate.",
+      "sentences": [
+        "Keep your train ticket safe until you exit the gate.",
+        "Hooray! Uncle Leo surprised me with a front-row ticket to Saturday's magic show.",
+        "Don't park near the red curb, or the police officer will leave a parking ticket on the windshield."
+      ]
+    },
+    {
+      "word": "tire",
+      "pos": "n.",
+      "enDef": "The thick round black rubber ring fitted around a bike or car wheel.",
+      "zh": "輪胎（美式）",
+      "sentence": "Dad pumped air into my flat bicycle tire.",
+      "ukNote": "英式拼法：tyre",
+      "acceptedAnswers": [
+        "tyre"
+      ],
+      "sentences": [
+        "Dad pumped air into my flat bicycle tire.",
+        "Before driving into the snowy mountains, we checked the spare tire in the trunk.",
+        "I never tire of listening to Grandpa's funny stories about his childhood farm."
+      ]
+    },
+    {
+      "word": "tour",
+      "pos": "n.",
+      "enDef": "A planned guided visit around a museum, castle, or new city.",
+      "zh": "導覽；巡迴旅遊",
+      "sentence": "Our family joined a morning walking tour of the old town.",
+      "sentences": [
+        "Our family joined a morning walking tour of the old town.",
+        "My favorite youth orchestra is going on a summer concert tour across five Asian cities.",
+        "The friendly librarian gave new students a quick tour of the reading room and comic shelves."
+      ]
+    },
+    {
+      "word": "tour guide",
+      "pos": "n.",
+      "enDef": "A knowledgeable person who leads visitors and explains famous sights.",
+      "zh": "導遊；導覽員",
+      "sentence": "The cheerful tour guide shared fun facts about the palace.",
+      "sentences": [
+        "The cheerful tour guide shared fun facts about the palace.",
+        "Follow the tour guide holding the bright orange umbrella so nobody gets lost in the crowd.",
+        "Our tour guide pointed out a tiny carved dragon hidden high above the temple door."
+      ]
+    },
+    {
+      "word": "tourist",
+      "pos": "n.",
+      "enDef": "A traveler visiting a city or country away from home for vacation.",
+      "zh": "觀光客；遊客",
+      "sentence": "Every tourist took a smiling photo in front of Taipei 101.",
+      "sentences": [
+        "Every tourist took a smiling photo in front of Taipei 101.",
+        "A lost tourist stopped to ask me which subway line goes to the night market.",
+        "That colorful souvenir shop near the beach is always packed with every curious tourist in town."
+      ]
+    },
+    {
+      "word": "underground",
+      "pos": "n.",
+      "enDef": "An electric metro train system running through tunnels beneath a city.",
+      "zh": "地鐵（英式）",
+      "sentence": "Taking the underground is the fastest way to cross London.",
+      "ukNote": "美式常用：subway",
+      "acceptedAnswers": [
+        "subway"
+      ],
+      "sentences": [
+        "Taking the underground is the fastest way to cross London.",
+        "Rabbits and moles dig warm underground tunnels to stay safe from winter snow.",
+        "We bought a day pass for the underground and visited four museums before dinner."
+      ]
+    },
+    {
+      "word": "wheel",
+      "pos": "n.",
+      "enDef": "A round turning circle underneath a car, bike, or suitcase that lets it roll.",
+      "zh": "輪子",
+      "sentence": "A small suitcase wheel got stuck on the bumpy path.",
+      "sentences": [
+        "A small suitcase wheel got stuck on the bumpy path.",
+        "From the very top of the giant Ferris wheel, the cars below looked like tiny ants.",
+        "My pet hamster loves running happily on his squeaky plastic wheel after bedtime."
+      ]
+    }
+  ]
+}

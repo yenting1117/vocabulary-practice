@@ -10,42 +10,72 @@
       "pos": "n.",
       "enDef": "A single period of teaching in a subject like piano, swimming, or English.",
       "zh": "一堂課；課程",
-      "sentence": "My piano lesson starts at four o'clock every Thursday."
+      "sentence": "My piano lesson starts at four o'clock every Thursday.",
+      "sentences": [
+        "My piano lesson starts at four o'clock every Thursday.",
+        "Forgetting my umbrella taught me an important lesson about checking the weather forecast.",
+        "Today's swimming lesson focused on breathing calmly while kicking across the pool."
+      ]
     },
     {
       "word": "level",
       "pos": "n.",
       "enDef": "A stage of skill or difficulty, from easy to hard.",
       "zh": "等級；程度",
-      "sentence": "A2 Key is a great English level for primary students."
+      "sentence": "A2 Key is a great English level for primary students.",
+      "sentences": [
+        "A2 Key is a great English level for primary students.",
+        "I finally beat the tricky ice-castle level in my favorite puzzle game!",
+        "Check the water level in the fish tank before adding any fresh drops."
+      ]
     },
     {
       "word": "library",
       "pos": "n.",
       "enDef": "A quiet public or school place full of books you can read and borrow.",
       "zh": "圖書館",
-      "sentence": "We borrowed five picture books from the city library."
+      "sentence": "We borrowed five picture books from the city library.",
+      "sentences": [
+        "We borrowed five picture books from the city library.",
+        "Speak in a gentle whisper inside the library so readers can concentrate.",
+        "Our school library has cozy beanbag chairs right next to the comic book shelf."
+      ]
     },
     {
       "word": "line",
       "pos": "n.",
       "enDef": "A long narrow mark drawn on paper, or a straight row of people waiting.",
       "zh": "線條；排隊的隊伍",
-      "sentence": "Draw a straight line under the correct answer."
+      "sentence": "Draw a straight line under the correct answer.",
+      "sentences": [
+        "Draw a straight line under the correct answer.",
+        "A long line of excited kids waited outside the bakery for warm cinnamon rolls.",
+        "Take the green subway line for three stops to reach the natural science museum."
+      ]
     },
     {
       "word": "list",
       "pos": "n.",
       "enDef": "Names or items written down neatly one below another.",
       "zh": "清單；列表",
-      "sentence": "Mom wrote a shopping list before going to the supermarket."
+      "sentence": "Mom wrote a shopping list before going to the supermarket.",
+      "sentences": [
+        "Mom wrote a shopping list before going to the supermarket.",
+        "Before packing for camp, check off every item on your camping list.",
+        "Our teacher hung the list of chorus singers on the classroom door."
+      ]
     },
     {
       "word": "mark",
       "pos": "n.",
       "enDef": "A score or point given by a teacher for a quiz or assignment.",
       "zh": "分數；記號",
-      "sentence": "She worked hard and got a top mark in English."
+      "sentence": "She worked hard and got a top mark in English.",
+      "sentences": [
+        "She worked hard and got a top mark in English.",
+        "There was a muddy paw mark right across the clean kitchen tiles.",
+        "Please mark your birthday on our shared wall calendar with a bright sticker."
+      ]
     },
     {
       "word": "math",
@@ -57,6 +87,11 @@
       "acceptedAnswers": [
         "maths",
         "mathematics"
+      ],
+      "sentences": [
+        "Practicing every day makes math much easier.",
+        "Using colorful blocks helped my little sister understand fractions in math today.",
+        "We solved a funny riddle about penguins and apples at the start of math club."
       ]
     },
     {
@@ -64,35 +99,60 @@
       "pos": "n.",
       "enDef": "An accidental error when you spell, write, or calculate something wrong.",
       "zh": "錯誤",
-      "sentence": "Reviewing each mistake helps you remember the word next time."
+      "sentence": "Reviewing each mistake helps you remember the word next time.",
+      "sentences": [
+        "Reviewing each mistake helps you remember the word next time.",
+        "Oops, I put salt into the pancake batter instead of sugar by mistake!",
+        "Do not feel shy about making a mistake when you try speaking a new phrase."
+      ]
     },
     {
       "word": "note",
       "pos": "n.",
       "enDef": "A short written message or reminder jotted down during class.",
       "zh": "筆記；便條",
-      "sentence": "Mom left a sweet note inside my lunch box."
+      "sentence": "Mom left a sweet note inside my lunch box.",
+      "sentences": [
+        "Mom left a sweet note inside my lunch box.",
+        "The violinist held the final musical note until the whole hall went quiet.",
+        "He paid for the fresh mango smoothie with a crisp ten-dollar note."
+      ]
     },
     {
       "word": "notebook",
       "pos": "n.",
       "enDef": "A book of lined blank pages for writing class notes.",
       "zh": "筆記本",
-      "sentence": "Write down the three new phrases in your notebook."
+      "sentence": "Write down the three new phrases in your notebook.",
+      "sentences": [
+        "Write down the three new phrases in your notebook.",
+        "I keep a small nature notebook in my bag to sketch birds and leaves at the park.",
+        "Please glue the science worksheet onto a clean sheet in your notebook."
+      ]
     },
     {
       "word": "page",
       "pos": "n.",
       "enDef": "One side of a sheet of paper inside a book or magazine.",
       "zh": "頁",
-      "sentence": "Please open your textbook to page twelve."
+      "sentence": "Please open your textbook to page twelve.",
+      "sentences": [
+        "Please open your textbook to page twelve.",
+        "I drew a smiling spaceship across the blank last page of my sketchbook.",
+        "Scroll to the bottom of the web page to see the museum's weekend schedule."
+      ]
     },
     {
       "word": "paragraph",
       "pos": "n.",
       "enDef": "A short group of connected sentences about one idea in a story.",
       "zh": "段落",
-      "sentence": "Write one short paragraph about your favorite weekend."
+      "sentence": "Write one short paragraph about your favorite weekend.",
+      "sentences": [
+        "Write one short paragraph about your favorite weekend.",
+        "Read the opening paragraph of the mystery story and guess who took the key.",
+        "Leave a small space at the start of each new paragraph in your essay."
+      ]
     }
   ]
 }

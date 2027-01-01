@@ -10,84 +10,144 @@
       "pos": "n.",
       "enDef": "A person whose job is to help students learn at school.",
       "zh": "老師",
-      "sentence": "Our English teacher tells very funny stories."
+      "sentence": "Our English teacher tells very funny stories.",
+      "sentences": [
+        "Our English teacher tells very funny stories.",
+        "Our art teacher showed us how to blend watercolor shades on wet paper.",
+        "Raise your hand quietly if you want to ask the teacher a question."
+      ]
     },
     {
       "word": "test",
       "pos": "n.",
       "enDef": "A set of questions to check how much you have learned.",
       "zh": "測驗；考試",
-      "sentence": "I studied hard for Friday's spelling test."
+      "sentence": "I studied hard for Friday's spelling test.",
+      "sentences": [
+        "I studied hard for Friday's spelling test.",
+        "Let's test our homemade paper parachute from the balcony to see how slowly it drops.",
+        "The nurse gave every fourth-grader a quick hearing test in the health room."
+      ]
     },
     {
       "word": "box",
       "pos": "n.",
       "enDef": "A square container with flat sides used for holding or packing things.",
       "zh": "盒子；箱子",
-      "sentence": "She kept all her crayons in a colorful box."
+      "sentence": "She kept all her crayons in a colorful box.",
+      "sentences": [
+        "She kept all her crayons in a colorful box.",
+        "A sturdy cardboard box full of fresh pears arrived from Grandpa's orchard.",
+        "Do not forget to pack a napkin and chopsticks inside your lunch box."
+      ]
     },
     {
       "word": "cup",
       "pos": "n.",
       "enDef": "A small round container with a handle for hot drinks like tea.",
       "zh": "杯子",
-      "sentence": "Mom made a warm cup of cocoa for me."
+      "sentence": "Mom made a warm cup of cocoa for me.",
+      "sentences": [
+        "Mom made a warm cup of cocoa for me.",
+        "Our school relay team proudly lifted the shiny silver cup after winning first place.",
+        "Measure one cup of oats carefully before pouring them into the pot."
+      ]
     },
     {
       "word": "fork",
       "pos": "n.",
       "enDef": "A small metal tool with pointed tips used for picking up food.",
       "zh": "叉子",
-      "sentence": "You can eat pasta easily with a fork."
+      "sentence": "You can eat pasta easily with a fork.",
+      "sentences": [
+        "You can eat pasta easily with a fork.",
+        "Use a small fork to mash the soft avocado before spreading it on toast.",
+        "Take the right path when you reach the fork in the forest trail."
+      ]
     },
     {
       "word": "glass",
       "pos": "n.",
       "enDef": "A clear cup for cold drinks, or the see-through material in windows.",
       "zh": "玻璃杯；玻璃",
-      "sentence": "Please bring me a glass of cold water."
+      "sentence": "Please bring me a glass of cold water.",
+      "sentences": [
+        "Please bring me a glass of cold water.",
+        "Workers installed a clear glass panel so visitors can watch the penguins swim.",
+        "Hold the tall glass with both hands so you do not spill the smoothie."
+      ]
     },
     {
       "word": "key",
       "pos": "n.",
       "enDef": "A small shaped piece of metal used to open a lock.",
       "zh": "鑰匙；關鍵",
-      "sentence": "Dad used his key to unlock the front door."
+      "sentence": "Dad used his key to unlock the front door.",
+      "sentences": [
+        "Dad used his key to unlock the front door.",
+        "Press the space key on your laptop whenever you want to pause the video.",
+        "Patient daily practice is the key to mastering any musical instrument."
+      ]
     },
     {
       "word": "knife",
       "pos": "n.",
       "enDef": "A sharp metal tool with a handle used for cutting food.",
       "zh": "刀子",
-      "sentence": "Be careful when using a sharp knife in the kitchen."
+      "sentence": "Be careful when using a sharp knife in the kitchen.",
+      "sentences": [
+        "Be careful when using a sharp knife in the kitchen.",
+        "Use a dull butter knife to spread creamy jam smoothly onto your muffin.",
+        "Always pass a kitchen knife handle-first when handing it to someone else."
+      ]
     },
     {
       "word": "map",
       "pos": "n.",
       "enDef": "A drawing of roads, cities, or countries that helps you find your way.",
       "zh": "地圖",
-      "sentence": "We looked at the zoo map to find the pandas."
+      "sentence": "We looked at the zoo map to find the pandas.",
+      "sentences": [
+        "We looked at the zoo map to find the pandas.",
+        "We pinned tiny red flags on our wall map for every city we visited.",
+        "Check the subway map carefully so we transfer to the blue line at the right stop."
+      ]
     },
     {
       "word": "spoon",
       "pos": "n.",
       "enDef": "A small round-ended tool used for eating soup or ice cream.",
       "zh": "湯匙",
-      "sentence": "Use a big spoon to eat your warm soup."
+      "sentence": "Use a big spoon to eat your warm soup.",
+      "sentences": [
+        "Use a big spoon to eat your warm soup.",
+        "Stir the hot chocolate gently with a metal spoon until the cocoa dissolves.",
+        "Scoop one wooden spoon of honey into the warm pitcher of lemonade."
+      ]
     },
     {
       "word": "toy",
       "pos": "n.",
       "enDef": "An object made for children to play with for fun.",
       "zh": "玩具",
-      "sentence": "My little cousin got a wooden train toy."
+      "sentence": "My little cousin got a wooden train toy.",
+      "sentences": [
+        "My little cousin got a wooden train toy.",
+        "Our playful puppy hid its favorite squeaky toy underneath the armchair.",
+        "We donated clean, gently used board games and a wooden toy to the children's ward."
+      ]
     },
     {
       "word": "umbrella",
       "pos": "n.",
       "enDef": "A folding round cover you hold over your head in the rain.",
       "zh": "雨傘",
-      "sentence": "Take an umbrella because it looks cloudy outside."
+      "sentence": "Take an umbrella because it looks cloudy outside.",
+      "sentences": [
+        "Take an umbrella because it looks cloudy outside.",
+        "Shake your wet umbrella outside the doorway before stepping onto the dry tile.",
+        "We sat under a giant striped beach umbrella to stay cool in the midday sun."
+      ]
     }
   ]
 }

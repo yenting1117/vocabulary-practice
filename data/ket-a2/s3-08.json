@@ -1,0 +1,153 @@
+{
+  "id": "s3-08",
+  "badge": "3-08",
+  "title": "日常動作 5",
+  "bookId": "ket-a2",
+  "sectionId": "s3-verbs",
+  "words": [
+    {
+      "word": "feel",
+      "pos": "v.",
+      "enDef": "To experience an emotion like joy or sadness, or notice by touching.",
+      "zh": "感覺；摸起來",
+      "sentence": "How do you feel after finishing the whole phonics stage?",
+      "sentences": [
+        "How do you feel after finishing the whole phonics stage?",
+        "Press the ripe peach gently with your thumb to feel how soft it is.",
+        "Sipping warm honey tea helps my throat feel much better in winter."
+      ]
+    },
+    {
+      "word": "fill",
+      "pos": "v.",
+      "enDef": "To pour water or put things into a container right up to the top.",
+      "zh": "裝滿；填滿",
+      "sentence": "Fill your bottle with cool water before PE class.",
+      "sentences": [
+        "Fill your bottle with cool water before PE class.",
+        "The sweet aroma of freshly baked cinnamon rolls began to fill the hallway.",
+        "Please fill in the missing dates on your weekly reading log."
+      ]
+    },
+    {
+      "word": "find",
+      "pos": "v.",
+      "enDef": "To spot something you were searching for.",
+      "zh": "找到；發現",
+      "sentence": "Did you find your missing eraser under the desk?",
+      "sentences": [
+        "Did you find your missing eraser under the desk?",
+        "We were thrilled to find four ripe strawberries hiding under the green leaves.",
+        "Many learners find English spelling much easier once they spot phonics patterns."
+      ]
+    },
+    {
+      "word": "finish",
+      "pos": "v.",
+      "enDef": "To complete the very last step of homework, a meal, or a race.",
+      "zh": "完成；結束",
+      "sentence": "Let's finish all ten questions before checking our score.",
+      "sentences": [
+        "Let's finish all ten questions before checking our score.",
+        "All the runners sprinted hard toward the bright red finish ribbon.",
+        "Hurry and finish your cereal so we can walk to the bus stop together."
+      ]
+    },
+    {
+      "word": "fix",
+      "pos": "v.",
+      "enDef": "To repair something broken so it works properly again.",
+      "zh": "修理；固定",
+      "sentence": "Dad used a small screwdriver to fix my toy robot.",
+      "sentences": [
+        "Dad used a small screwdriver to fix my toy robot.",
+        "We used colorful tape to fix the torn page in my favorite storybook.",
+        "Let's fix a convenient time on Sunday for our group science call."
+      ]
+    },
+    {
+      "word": "fly",
+      "pos": "v.",
+      "enDef": "To move smoothly through the air like a bird, kite, or jet.",
+      "zh": "飛；搭飛機；放（風箏）",
+      "sentence": "Let's fly our bright butterfly kite on the windy hill.",
+      "sentences": [
+        "Let's fly our bright butterfly kite on the windy hill.",
+        "Next July, our grandparents will fly from Osaka to visit us for two weeks.",
+        "A buzzing black fly kept circling around our bowl of sliced watermelon!"
+      ]
+    },
+    {
+      "word": "follow",
+      "pos": "v.",
+      "enDef": "To walk behind someone, obey rules, or subscribe to a creator online.",
+      "zh": "跟隨；遵守；追蹤（社群）",
+      "sentence": "Follow the museum guide closely so nobody gets lost.",
+      "sentences": [
+        "Follow the museum guide closely so nobody gets lost.",
+        "Smart cyclists always follow traffic lights and wear snug helmets.",
+        "Read the pancake recipe slowly and follow every measuring step carefully."
+      ]
+    },
+    {
+      "word": "get",
+      "pos": "v.",
+      "enDef": "To receive, buy, fetch, or reach a place or score.",
+      "zh": "得到；買；到達；變得",
+      "sentence": "I hope to get full marks on today's spelling test.",
+      "sentences": [
+        "I hope to get full marks on today's spelling test.",
+        "What time did your school bus get to the science museum this morning?",
+        "Put on your raincoat quickly before the dark clouds get even thicker."
+      ]
+    },
+    {
+      "word": "give",
+      "pos": "v.",
+      "enDef": "To hand a gift, snack, or help freely to someone.",
+      "zh": "給；贈送",
+      "sentence": "Let's give Grandma a handmade card on New Year's Day.",
+      "sentences": [
+        "Let's give Grandma a handmade card on New Year's Day.",
+        "Could you give me a quick hint for this tricky crossword clue?",
+        "Our class will give a short puppet performance for the kindergarteners."
+      ]
+    },
+    {
+      "word": "go",
+      "pos": "v.",
+      "enDef": "To travel or move from one place to another.",
+      "zh": "去；前往",
+      "sentence": "Our family plans to go hiking if the sun comes out.",
+      "sentences": [
+        "Our family plans to go hiking if the sun comes out.",
+        "Where does this winding wooden boardwalk go after the pond?",
+        "Wait for the green arrow to light up before you go across the lane."
+      ]
+    },
+    {
+      "word": "grow",
+      "pos": "v.",
+      "enDef": "To become taller or larger over time, or raise plants in soil.",
+      "zh": "成長；種植",
+      "sentence": "Sunflowers grow very quickly in warm spring sunshine.",
+      "sentences": [
+        "Sunflowers grow very quickly in warm spring sunshine.",
+        "Our neighbors grow sweet basil and mint in clay pots on their windowsill.",
+        "When I grow older, I would love to become a wildlife photographer."
+      ]
+    },
+    {
+      "word": "happen",
+      "pos": "v.",
+      "enDef": "To take place or occur at a certain time.",
+      "zh": "發生",
+      "sentence": "What time does the Taipei 101 firework show happen?",
+      "sentences": [
+        "What time does the Taipei 101 firework show happen?",
+        "What will happen if you mix baking soda and vinegar inside a paper volcano?",
+        "Accidents rarely happen when everyone walks calmly in the school corridor."
+      ]
+    }
+  ]
+}

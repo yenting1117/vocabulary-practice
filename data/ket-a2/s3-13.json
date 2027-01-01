@@ -1,0 +1,153 @@
+{
+  "id": "s3-13",
+  "badge": "3-13",
+  "title": "日常動作 10",
+  "bookId": "ket-a2",
+  "sectionId": "s3-verbs",
+  "words": [
+    {
+      "word": "record",
+      "pos": "v.",
+      "enDef": "To capture music, voice, or video so you can replay it later.",
+      "zh": "錄音；錄影；紀錄",
+      "sentence": "The band went into the studio to record a new song.",
+      "sentences": [
+        "The band went into the studio to record a new song.",
+        "Maya sprinted so fast that she set a brand-new school track record!",
+        "Every morning our science group must record the outdoor temperature in a chart."
+      ]
+    },
+    {
+      "word": "relax",
+      "pos": "v.",
+      "enDef": "To unwind calmly and take a peaceful break after working hard.",
+      "zh": "放鬆；休息",
+      "sentence": "Listen to gentle music to relax before going to sleep.",
+      "sentences": [
+        "Listen to gentle music to relax before going to sleep.",
+        "After a long mountain hike, soaking our feet in a warm spring helped us relax.",
+        "Take a slow breath and relax your shoulders before stepping onto the stage."
+      ]
+    },
+    {
+      "word": "rent",
+      "pos": "v.",
+      "enDef": "To pay money to use a bike, boat, or apartment for a period of time.",
+      "zh": "租借；租用",
+      "sentence": "We decided to rent two bicycles near Sun Moon Lake.",
+      "sentences": [
+        "We decided to rent two bicycles near Sun Moon Lake.",
+        "At the ice rink, beginners can rent snug skates right at the front counter.",
+        "My uncle plans to rent a sunny seaside cottage for our family reunion."
+      ]
+    },
+    {
+      "word": "repair",
+      "pos": "v.",
+      "enDef": "To carefully mend something damaged so it works like new.",
+      "zh": "修理；修補",
+      "sentence": "The shop can repair a flat bike tire in five minutes.",
+      "sentences": [
+        "The shop can repair a flat bike tire in five minutes.",
+        "Grandma knows how to repair a torn sleeve with tiny invisible stitches.",
+        "Workers closed the footbridge for two days to repair the loose wooden planks."
+      ]
+    },
+    {
+      "word": "return",
+      "pos": "v.",
+      "enDef": "To come back home from a trip, or hand a borrowed book back.",
+      "zh": "返回；歸還",
+      "sentence": "Remember to return your library books before Friday.",
+      "sentences": [
+        "Remember to return your library books before Friday.",
+        "What time will the sightseeing ferry return to the main harbor?",
+        "Keep the paper receipt in case you need to return those tight sneakers."
+      ]
+    },
+    {
+      "word": "roast",
+      "pos": "v.",
+      "enDef": "To cook chicken, potatoes, or nuts inside a hot oven until golden.",
+      "zh": "烘烤；烤",
+      "sentence": "Mom likes to roast sweet potatoes with a pinch of salt.",
+      "sentences": [
+        "Mom likes to roast sweet potatoes with a pinch of salt.",
+        "Around the autumn campfire, we got to roast puffy marshmallows on long sticks.",
+        "That little street stall uses hot black pebbles to roast fragrant chestnuts."
+      ]
+    },
+    {
+      "word": "run",
+      "pos": "v.",
+      "enDef": "To move rapidly on foot, faster than walking.",
+      "zh": "跑；經營",
+      "sentence": "Let's run two laps around the sunny school track.",
+      "sentences": [
+        "Let's run two laps around the sunny school track.",
+        "My aunt and uncle run a cheerful little noodle shop near the train station.",
+        "Turn off the tap while soaping your hands so clean water does not run to waste."
+      ]
+    },
+    {
+      "word": "sail",
+      "pos": "v.",
+      "enDef": "To travel smoothly across water in a boat powered by the wind.",
+      "zh": "航行；開帆船",
+      "sentence": "We watched the wooden boat sail past the lighthouse.",
+      "sentences": [
+        "We watched the wooden boat sail past the lighthouse.",
+        "A bright white sail caught the ocean wind and sped the yacht forward.",
+        "Paper boats can sail surprisingly far down a rain-filled garden stream!"
+      ]
+    },
+    {
+      "word": "save",
+      "pos": "v.",
+      "enDef": "To keep money, time, or computer files safely instead of wasting them.",
+      "zh": "存錢；節省；儲存；拯救",
+      "sentence": "Save your coins if you want to unlock the Taipei 101 room.",
+      "sentences": [
+        "Save your coins if you want to unlock the Taipei 101 room.",
+        "Always click the tiny disk button to save your project before shutting down.",
+        "Brave firefighters climbed the ladder to save a frightened kitten from the roof."
+      ]
+    },
+    {
+      "word": "sell",
+      "pos": "v.",
+      "enDef": "To hand goods to a shopper in exchange for money.",
+      "zh": "賣；出售",
+      "sentence": "That tiny bakery is famous because they sell warm egg tarts.",
+      "sentences": [
+        "That tiny bakery is famous because they sell warm egg tarts.",
+        "Farmers bring baskets of sweet mangoes to sell at the weekend market.",
+        "Our class baked lemon cookies to sell at the school charity fair."
+      ]
+    },
+    {
+      "word": "send",
+      "pos": "v.",
+      "enDef": "To mail a parcel or tap a button to deliver an email or message.",
+      "zh": "寄送；傳送",
+      "sentence": "Let's send a festive New Year message to our cousins.",
+      "sentences": [
+        "Let's send a festive New Year message to our cousins.",
+        "Stop by the post office to send this heavy box of pineapple cakes to London.",
+        "Tap the paper-airplane icon to send your finished photo to the group chat."
+      ]
+    },
+    {
+      "word": "serve",
+      "pos": "v.",
+      "enDef": "To bring cooked dishes and drinks to guests at a table.",
+      "zh": "上菜；服務",
+      "sentence": "They serve fresh hot waffles at this cozy cafe.",
+      "sentences": [
+        "They serve fresh hot waffles at this cozy cafe.",
+        "In table tennis, toss the orange ball straight up before you serve it.",
+        "Friendly school helpers serve steaming vegetable soup to every hungry student."
+      ]
+    }
+  ]
+}

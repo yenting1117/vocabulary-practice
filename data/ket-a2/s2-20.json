@@ -1,0 +1,158 @@
+{
+  "id": "s2-20",
+  "badge": "2-20",
+  "title": "電腦、手機與 3C 設備",
+  "bookId": "ket-a2",
+  "sectionId": "s2-tech",
+  "words": [
+    {
+      "word": "alarm clock",
+      "pos": "n.",
+      "enDef": "A bedside clock that rings loudly at a set time to wake you up.",
+      "zh": "鬧鐘",
+      "sentence": "My alarm clock rings every morning at seven o'clock.",
+      "sentences": [
+        "My alarm clock rings every morning at seven o'clock.",
+        "I set my travel alarm clock ten minutes early so I won't miss the school bus.",
+        "Even though my alarm clock buzzed loudly, our sleepy cat stayed curled on my pillow."
+      ]
+    },
+    {
+      "word": "app",
+      "pos": "n.",
+      "enDef": "A software program installed on a tablet or smartphone for learning or fun.",
+      "zh": "應用程式；App",
+      "sentence": "We use this vocabulary app on our iPad every evening.",
+      "sentences": [
+        "We use this vocabulary app on our iPad every evening.",
+        "This stargazing app names every bright constellation when you point it at the sky.",
+        "Ask a parent before downloading any new game app onto the family device."
+      ]
+    },
+    {
+      "word": "battery",
+      "pos": "n.",
+      "enDef": "A power pack inside a phone, toy, or flashlight that stores electricity.",
+      "zh": "電池",
+      "sentence": "Remember to charge the tablet when the battery is low.",
+      "sentences": [
+        "Remember to charge the tablet when the battery is low.",
+        "The flashlight grew dim because it needed a fresh AA battery.",
+        "Cold winter air can drain a phone battery much faster than warm weather."
+      ]
+    },
+    {
+      "word": "camera",
+      "pos": "n.",
+      "enDef": "A device used to capture still photos and videos.",
+      "zh": "相機",
+      "sentence": "Dad brought his digital camera to photograph the fireworks.",
+      "sentences": [
+        "Dad brought his digital camera to photograph the fireworks.",
+        "Wipe the small glass lens on the camera so our group photo won't look blurry.",
+        "She strapped a tiny action camera to her helmet before riding down the bike path."
+      ]
+    },
+    {
+      "word": "cell phone",
+      "pos": "n.",
+      "enDef": "An American English name for a portable wireless telephone you carry everywhere.",
+      "zh": "手機（美式）",
+      "sentence": "Please keep your cell phone silent during the movie.",
+      "ukNote": "英式常用：mobile phone",
+      "acceptedAnswers": [
+        "mobile phone",
+        "mobile"
+      ],
+      "sentences": [
+        "Please keep your cell phone silent during the movie.",
+        "My dad left his cell phone on the kitchen counter and had to turn back home.",
+        "Kids are asked to keep any cell phone switched off inside their backpacks at school."
+      ]
+    },
+    {
+      "word": "computer",
+      "pos": "n.",
+      "enDef": "An electronic machine with a screen and keyboard used for study and work.",
+      "zh": "電腦",
+      "sentence": "We practiced typing short stories on the school computer.",
+      "sentences": [
+        "We practiced typing short stories on the school computer.",
+        "Our library computer lets students search for adventure books by topic or author.",
+        "Restarting the computer fixed the frozen mouse pointer right away."
+      ]
+    },
+    {
+      "word": "digital",
+      "pos": "adj.",
+      "enDef": "Using modern electronic screen technology or stored as computer data.",
+      "zh": "數位的",
+      "sentence": "Our family keeps thousands of digital photos from trips.",
+      "sentences": [
+        "Our family keeps thousands of digital photos from trips.",
+        "A digital kitchen scale helped us measure exact grams of flour for cookies.",
+        "The museum created a digital map you can zoom into on your phone."
+      ]
+    },
+    {
+      "word": "headphones",
+      "pos": "n. pl.",
+      "enDef": "Padded ear speakers worn over your head so only you hear the sound.",
+      "zh": "耳罩式耳機",
+      "sentence": "Put on your headphones when listening to English audio.",
+      "sentences": [
+        "Put on your headphones when listening to English audio.",
+        "Noise-canceling headphones made the long airplane flight feel calm and quiet.",
+        "Fold your headphones neatly into their case so the cord does not tangle."
+      ]
+    },
+    {
+      "word": "laptop",
+      "pos": "n.",
+      "enDef": "A light folding portable computer you can carry in a backpack.",
+      "zh": "筆記型電腦",
+      "sentence": "Mom brings her laptop when working from a quiet cafe.",
+      "sentences": [
+        "Mom brings her laptop when working from a quiet cafe.",
+        "Close the lid of the laptop gently before slipping it into your padded bag.",
+        "My older sister takes notes on her lightweight laptop during university lectures."
+      ]
+    },
+    {
+      "word": "machine",
+      "pos": "n.",
+      "enDef": "A powered device with moving parts built to do a useful job.",
+      "zh": "機器",
+      "sentence": "The coin machine gave us two shiny tickets.",
+      "sentences": [
+        "The coin machine gave us two shiny tickets.",
+        "The washing machine beeped softly to tell us the soccer uniforms were clean.",
+        "We put two coins into the vending machine to buy a bottle of cold water."
+      ]
+    },
+    {
+      "word": "tablet",
+      "pos": "n.",
+      "enDef": "A flat touch-screen portable computer like an iPad.",
+      "zh": "平板電腦",
+      "sentence": "Victoria writes her English spelling answers on a tablet.",
+      "sentences": [
+        "Victoria writes her English spelling answers on a tablet.",
+        "Remember to chew one orange vitamin tablet after eating your breakfast.",
+        "He sketched a detailed comic dragon on his drawing tablet using a digital pen."
+      ]
+    },
+    {
+      "word": "technology",
+      "pos": "n.",
+      "enDef": "Modern scientific tools, computers, and inventions that make life easier.",
+      "zh": "科技（不可數）",
+      "sentence": "Modern technology lets us video chat with grandparents far away.",
+      "sentences": [
+        "Modern technology lets us video chat with grandparents far away.",
+        "Clean solar technology helps our school roof turn bright sunlight into electricity.",
+        "Even with helpful technology, nothing beats reading a real paper book in a treehouse."
+      ]
+    }
+  ]
+}

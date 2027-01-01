@@ -1,0 +1,153 @@
+{
+  "id": "s3-11",
+  "badge": "3-11",
+  "title": "日常動作 8",
+  "bookId": "ket-a2",
+  "sectionId": "s3-verbs",
+  "words": [
+    {
+      "word": "love",
+      "pos": "v.",
+      "enDef": "To care deeply for family, pets, or enjoy an activity very much.",
+      "zh": "愛；非常喜歡",
+      "sentence": "Both sisters love feeding snacks to their little pets.",
+      "sentences": [
+        "Both sisters love feeding snacks to their little pets.",
+        "I would love to try snorkeling in clear blue water next summer.",
+        "Every card Grandma sends ends with the warm words, 'With lots of love.'"
+      ]
+    },
+    {
+      "word": "make",
+      "pos": "v.",
+      "enDef": "To create, cook, or build something new.",
+      "zh": "製作；使成為",
+      "sentence": "Let's make fresh fruit smoothies after school.",
+      "sentences": [
+        "Let's make fresh fruit smoothies after school.",
+        "Everyone can make a spelling mistake now and then—just learn from it.",
+        "Soft fairy lights make our reading corner feel cozy on stormy nights."
+      ]
+    },
+    {
+      "word": "matter",
+      "pos": "v.",
+      "enDef": "To be important or make a real difference.",
+      "zh": "要緊；有關係",
+      "sentence": "It does not matter if you make a mistake—just try again!",
+      "sentences": [
+        "It does not matter if you make a mistake—just try again!",
+        "What is the matter with your bicycle chain—did it slip off the gear?",
+        "Small daily habits like drinking water and stretching really matter for your health."
+      ]
+    },
+    {
+      "word": "meet",
+      "pos": "v.",
+      "enDef": "To come together with a friend at a planned spot, or say hello for the first time.",
+      "zh": "見面；遇見；認識",
+      "sentence": "Let's meet outside the bookstore at three o'clock.",
+      "sentences": [
+        "Let's meet outside the bookstore at three o'clock.",
+        "It was wonderful to meet your friendly aunt when she visited from Singapore.",
+        "Our school choir members meet in the music room every Thursday afternoon."
+      ]
+    },
+    {
+      "word": "miss",
+      "pos": "v.",
+      "enDef": "To feel sad when someone is far away, or arrive too late for a bus.",
+      "zh": "想念；錯過",
+      "sentence": "I always miss my little dog when we travel abroad.",
+      "sentences": [
+        "I always miss my little dog when we travel abroad.",
+        "Walk briskly or we might miss the start of the planetarium star show!",
+        "Read both sides of the worksheet so you do not miss the bonus question."
+      ]
+    },
+    {
+      "word": "mix",
+      "pos": "v.",
+      "enDef": "To stir two or more ingredients or colors smoothly together.",
+      "zh": "混合；攪拌",
+      "sentence": "If you mix blue and yellow paint, you get bright green.",
+      "sentences": [
+        "If you mix blue and yellow paint, you get bright green.",
+        "Use a wooden spoon to mix the flour, eggs, and milk until completely smooth.",
+        "Do not mix dirty gym socks with your clean white school shirts in the bag."
+      ]
+    },
+    {
+      "word": "move",
+      "pos": "v.",
+      "enDef": "To change position, shift an object, or go live in a new home.",
+      "zh": "移動；搬家",
+      "sentence": "Please move your backpack off the walkway.",
+      "sentences": [
+        "Please move your backpack off the walkway.",
+        "Next autumn our cousins will move to a sunny new home in Kaohsiung.",
+        "Hold completely still and do not move a muscle while the butterfly lands!"
+      ]
+    },
+    {
+      "word": "need",
+      "pos": "v.",
+      "enDef": "To require something important that you cannot do without.",
+      "zh": "需要",
+      "sentence": "You need a valid passport before flying overseas.",
+      "sentences": [
+        "You need a valid passport before flying overseas.",
+        "Do we need any more eggs from the corner market to bake the sponge cake?",
+        "Take a deep breath whenever you need a calm minute to focus."
+      ]
+    },
+    {
+      "word": "open",
+      "pos": "v.",
+      "enDef": "To unlock or swing wide a door, gift box, or textbook.",
+      "zh": "打開；營業的",
+      "sentence": "Please open your storybook to chapter three.",
+      "sentences": [
+        "Please open your storybook to chapter three.",
+        "Is the neighborhood swimming pool open early on Sunday mornings?",
+        "Everyone gathered around the sofa to watch Leo open his surprise gift box."
+      ]
+    },
+    {
+      "word": "order",
+      "pos": "v.",
+      "enDef": "To ask a waiter for a meal or buy something online.",
+      "zh": "點餐；訂購；順序",
+      "sentence": "We decided to order corn soup and tomato pasta.",
+      "sentences": [
+        "We decided to order corn soup and tomato pasta.",
+        "Please arrange these ten vocabulary flashcards in neat alphabetical order.",
+        "Dad went online to order a replacement wheel for my kick scooter."
+      ]
+    },
+    {
+      "word": "pack",
+      "pos": "v.",
+      "enDef": "To neatly put clothes and books into a bag or suitcase before a trip.",
+      "zh": "打包；收拾行李",
+      "sentence": "Remember to pack extra socks before camping.",
+      "sentences": [
+        "Remember to pack extra socks before camping.",
+        "Every morning Mom helps me pack a warm bento and sliced guava for lunch.",
+        "A small pack of stray puppies trotted happily across the quiet country lane."
+      ]
+    },
+    {
+      "word": "paint",
+      "pos": "v.",
+      "enDef": "To color a picture or wall using brushes and liquid colors.",
+      "zh": "油漆；用顏料畫",
+      "sentence": "We will paint wooden birdhouses in Saturday's workshop.",
+      "sentences": [
+        "We will paint wooden birdhouses in Saturday's workshop.",
+        "Watch out for the wet green paint on the freshly finished park bench!",
+        "This weekend our family will paint the hallway walls a soft creamy yellow."
+      ]
+    }
+  ]
+}

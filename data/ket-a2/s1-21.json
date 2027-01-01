@@ -10,28 +10,48 @@
       "pos": "n. pl.",
       "enDef": "All the subjects and learning work a student does at school.",
       "zh": "學業；課業",
-      "sentence": "She always focuses carefully on her school studies."
+      "sentence": "She always focuses carefully on her school studies.",
+      "sentences": [
+        "She always focuses carefully on her school studies.",
+        "Even though Leo plays violin every day, he still keeps up with his studies.",
+        "In social studies this month, we are learning how local markets and farms work."
+      ]
     },
     {
       "word": "subject",
       "pos": "n.",
       "enDef": "An area of knowledge taught at school, such as English, music, or history.",
       "zh": "科目；主題",
-      "sentence": "English is my favorite school subject this term."
+      "sentence": "English is my favorite school subject this term.",
+      "sentences": [
+        "English is my favorite school subject this term.",
+        "Wild dolphins were the main subject of Mia's award-winning photo.",
+        "Let's change the subject to something cheerful—what flavor of cake should we bake?"
+      ]
     },
     {
       "word": "term",
       "pos": "n.",
       "enDef": "One of the main teaching periods in a school year, like fall or spring.",
       "zh": "學期（英式常用）",
-      "sentence": "We will have a music concert at the end of the term."
+      "sentence": "We will have a music concert at the end of the term.",
+      "sentences": [
+        "We will have a music concert at the end of the term.",
+        "Do you know what the weather term 'monsoon' means?",
+        "During the spring term, our class is planting tomatoes in the rooftop garden."
+      ]
     },
     {
       "word": "textbook",
       "pos": "n.",
       "enDef": "An official study book used in class to learn a subject.",
       "zh": "課本；教科書",
-      "sentence": "Remember to put your English textbook in your bag."
+      "sentence": "Remember to put your English textbook in your bag.",
+      "sentences": [
+        "Remember to put your English textbook in your bag.",
+        "Please keep your science textbook clean because another student will use it next year.",
+        "There is a colorful map of ancient trade routes on page forty of our history textbook."
+      ]
     },
     {
       "word": "timetable",
@@ -42,6 +62,11 @@
       "ukNote": "美式常用：schedule",
       "acceptedAnswers": [
         "schedule"
+      ],
+      "sentences": [
+        "Check the class timetable to see what we have tomorrow.",
+        "Dad checked the train timetable on the station wall to find the next express to Hualien.",
+        "According to our new timetable, music class moves from Tuesday to Thursday."
       ]
     },
     {
@@ -49,49 +74,84 @@
       "pos": "n.",
       "enDef": "The main theme or idea that people are talking or writing about.",
       "zh": "主題；話題",
-      "sentence": "Today's vocabulary topic is food and restaurants."
+      "sentence": "Today's vocabulary topic is food and restaurants.",
+      "sentences": [
+        "Today's vocabulary topic is food and restaurants.",
+        "Space travel was the hottest topic at the lunch table after we saw the rocket launch.",
+        "Choose an animal topic you truly love before starting your five-minute class presentation."
+      ]
     },
     {
       "word": "university",
       "pos": "n.",
       "enDef": "A large higher-education school where students earn degrees after high school.",
       "zh": "大學",
-      "sentence": "My aunt teaches science at a big university in Taipei."
+      "sentence": "My aunt teaches science at a big university in Taipei.",
+      "sentences": [
+        "My aunt teaches science at a big university in Taipei.",
+        "We rode our bikes along the tree-lined paths inside the university campus on Sunday.",
+        "My older cousin hopes to study architecture at a university near the ocean."
+      ]
     },
     {
       "word": "vocabulary",
       "pos": "n.",
       "enDef": "All the words that a person knows or is learning in a language.",
       "zh": "字彙；詞彙量",
-      "sentence": "Reading fun short stories grows your English vocabulary quickly."
+      "sentence": "Reading fun short stories grows your English vocabulary quickly.",
+      "sentences": [
+        "Reading fun short stories grows your English vocabulary quickly.",
+        "Drawing little cartoons next to each new word makes vocabulary review much more fun.",
+        "We played a lively guessing game to test our weather vocabulary before the quiz."
+      ]
     },
     {
       "word": "word",
       "pos": "n.",
       "enDef": "A single meaningful unit of spoken or written language.",
       "zh": "單字；話語",
-      "sentence": "Listen carefully and write the exact word you hear."
+      "sentence": "Listen carefully and write the exact word you hear.",
+      "sentences": [
+        "Listen carefully and write the exact word you hear.",
+        "You have my word that I will take great care of your comic book.",
+        "May I have a quick word with you in the hallway before music starts?"
+      ]
     },
     {
       "word": "writing",
       "pos": "n.",
       "enDef": "The skill or activity of putting words and stories down on paper.",
       "zh": "寫作；書寫",
-      "sentence": "Her neat handwriting makes her writing easy to read."
+      "sentence": "Her neat handwriting makes her writing easy to read.",
+      "sentences": [
+        "Her neat handwriting makes her writing easy to read.",
+        "Our creative writing club meets every Wednesday to share funny short stories.",
+        "I love writing postcards to my grandparents whenever our family visits a new town."
+      ]
     },
     {
       "word": "reading",
       "pos": "n.",
       "enDef": "The activity of looking at books or stories and understanding the words.",
       "zh": "閱讀",
-      "sentence": "I enjoy fifteen minutes of quiet reading before bed."
+      "sentence": "I enjoy fifteen minutes of quiet reading before bed.",
+      "sentences": [
+        "I enjoy fifteen minutes of quiet reading before bed.",
+        "Right now, Owen is reading an adventure book about a boy who builds a treehouse.",
+        "Check the temperature reading on the outdoor thermometer before choosing your jacket."
+      ]
     },
     {
       "word": "study",
       "pos": "v.",
       "enDef": "To spend focused time reading and practicing so you learn something well.",
       "zh": "研讀；讀書",
-      "sentence": "We study English together for twenty minutes every evening."
+      "sentence": "We study English together for twenty minutes every evening.",
+      "sentences": [
+        "We study English together for twenty minutes every evening.",
+        "Dad works quietly in the upstairs study while Mom practices piano downstairs.",
+        "Scientists study how honeybees dance to tell each other where sweet flowers grow."
+      ]
     }
   ]
 }

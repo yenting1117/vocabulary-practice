@@ -60,6 +60,8 @@ Guidelines for each field:
     - Prefer writing a sentence that uses the base form directly when natural.
     - Otherwise, add `"answerOverride"` (exact substring to blank & expect in Practice 2) and, when needed for sentence patterns, `"displaySentence"` (the exact sentence prompt with `______` and a short Traditional Chinese cue).
   - Optional `"acceptedAnswers"`: string array of alternate valid answers if applicable (e.g. `["favorite", "favourite"]`).
+  - Optional `"ukNote"`: short British/American usage note displayed on Study Cards (e.g. `"英式拼法：colour"`).
+  - Optional `"sentences"`: array of 2–3 distinct example sentences (strings or `{ "text": "...", "answerOverride": "..." }`) so Practice 3 (Sentence Fill-in-the-Blank) automatically rotates a different sentence on retries and Study Cards offer a "換例句" toggle. For polysemous words (e.g. `break`, `change`, `watch`, `play`), showcase different meanings across sentences! Every sentence in `sentences` must contain the exact target word (or its `answerOverride`) as a whole word.
 
 ### 4. Show Parent Verification Table First
 Before writing files (or right before finalizing a large multi-page batch), present a compact Markdown table listing each unit and its words (`# | Word | POS | 中文 | Notes/Uncertain`) so the parent can spot any photo misreads quickly.

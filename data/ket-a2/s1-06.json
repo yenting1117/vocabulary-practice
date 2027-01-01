@@ -10,35 +10,60 @@
       "pos": "n.",
       "enDef": "Food that comes from animals, such as beef, pork, or chicken.",
       "zh": "肉類",
-      "sentence": "Balance your dinner with both vegetables and meat."
+      "sentence": "Balance your dinner with both vegetables and meat.",
+      "sentences": [
+        "Balance your dinner with both vegetables and meat.",
+        "My cousin is a vegetarian, so she never eats any kind of meat.",
+        "The butcher sliced tender red meat for our winter hot pot."
+      ]
     },
     {
       "word": "melon",
       "pos": "n.",
       "enDef": "A large round sweet juicy fruit with thick skin and many seeds inside.",
       "zh": "瓜類；哈密瓜",
-      "sentence": "Chilled sweet melon is refreshing on a hot afternoon."
+      "sentence": "Chilled sweet melon is refreshing on a hot afternoon.",
+      "sentences": [
+        "Chilled sweet melon is refreshing on a hot afternoon.",
+        "We cut the bright green melon into neat cubes for the fruit salad.",
+        "The farmer let us taste a juicy slice of fresh summer melon."
+      ]
     },
     {
       "word": "mineral water",
       "pos": "n.",
       "enDef": "Natural clean spring drinking water sold in bottles.",
       "zh": "礦泉水",
-      "sentence": "Please bring a bottle of mineral water for the hike."
+      "sentence": "Please bring a bottle of mineral water for the hike.",
+      "sentences": [
+        "Please bring a bottle of mineral water for the hike.",
+        "Would you prefer still or sparkling mineral water with your lunch?",
+        "She keeps a cool bottle of mineral water beside her bed at night."
+      ]
     },
     {
       "word": "mushroom",
       "pos": "n.",
       "enDef": "A soft umbrella-shaped fungus eaten in soups, pizzas, and stir-fries.",
       "zh": "蘑菇；香菇",
-      "sentence": "I like creamy mushroom soup with warm bread."
+      "sentence": "I like creamy mushroom soup with warm bread.",
+      "sentences": [
+        "I like creamy mushroom soup with warm bread.",
+        "Never eat a wild mushroom you find growing in the forest.",
+        "We added sliced brown mushroom and spinach to our homemade pizza."
+      ]
     },
     {
       "word": "oil",
       "pos": "n.",
       "enDef": "A smooth liquid from plants used in a pan for frying food.",
       "zh": "油；食用油",
-      "sentence": "Heat a spoon of olive oil in the frying pan."
+      "sentence": "Heat a spoon of olive oil in the frying pan.",
+      "sentences": [
+        "Heat a spoon of olive oil in the frying pan.",
+        "Dad put a few drops of oil on my squeaky bicycle chain.",
+        "A little sesame oil gives these cold noodles a nutty aroma."
+      ]
     },
     {
       "word": "omelet",
@@ -49,6 +74,11 @@
       "ukNote": "英式拼法：omelette",
       "acceptedAnswers": [
         "omelette"
+      ],
+      "sentences": [
+        "Dad cooked a fluffy cheese omelet for breakfast.",
+        "She folded diced tomatoes and mushrooms inside a golden egg omelet.",
+        "Our camp leader taught us how to flip an omelet without breaking it."
       ]
     },
     {
@@ -56,42 +86,72 @@
       "pos": "n.",
       "enDef": "A round vegetable with thin dry skin and layers that can make your eyes water.",
       "zh": "洋蔥",
-      "sentence": "Cutting a fresh onion sometimes makes people cry."
+      "sentence": "Cutting a fresh onion sometimes makes people cry.",
+      "sentences": [
+        "Cutting a fresh onion sometimes makes people cry.",
+        "A sweet purple onion adds crunch and bright color to green salads.",
+        "Slowly cook the chopped onion until it turns soft and golden."
+      ]
     },
     {
       "word": "pasta",
       "pos": "n.",
       "enDef": "Italian noodles in shapes like spaghetti or macaroni, served with sauce.",
       "zh": "義大利麵",
-      "sentence": "Tomato meatball pasta is my sister's favorite dish."
+      "sentence": "Tomato meatball pasta is my sister's favorite dish.",
+      "sentences": [
+        "Tomato meatball pasta is my sister's favorite dish.",
+        "Drain the hot water carefully once the twisted pasta feels tender.",
+        "Italian chefs make fresh pasta using just flour, eggs, and water."
+      ]
     },
     {
       "word": "pepper",
       "pos": "n.",
       "enDef": "A spicy black or white powder sprinkled on food, or a crunchy bell vegetable.",
       "zh": "胡椒；甜椒",
-      "sentence": "Add just a pinch of salt and black pepper."
+      "sentence": "Add just a pinch of salt and black pepper.",
+      "sentences": [
+        "Add just a pinch of salt and black pepper.",
+        "Mom stuffed a bright red bell pepper with seasoned rice and corn.",
+        "A shake of freshly ground white pepper makes corn soup taste cozy."
+      ]
     },
     {
       "word": "picnic",
       "pos": "n.",
       "enDef": "A fun meal packed in a basket and eaten outdoors on the grass.",
       "zh": "野餐",
-      "sentence": "We packed sandwiches and fruit for a sunny picnic."
+      "sentence": "We packed sandwiches and fruit for a sunny picnic.",
+      "sentences": [
+        "We packed sandwiches and fruit for a sunny picnic.",
+        "Spread the checkered blanket under the big oak tree for our picnic.",
+        "Sudden raindrops forced us to finish our park picnic inside the car."
+      ]
     },
     {
       "word": "potato",
       "pos": "n.",
       "enDef": "A round starchy brown-skinned vegetable that grows underground.",
       "zh": "馬鈴薯",
-      "sentence": "You can bake, boil, or mash a potato for dinner."
+      "sentence": "You can bake, boil, or mash a potato for dinner.",
+      "sentences": [
+        "You can bake, boil, or mash a potato for dinner.",
+        "Wash the dirt off each brown potato before peeling its thin skin.",
+        "My favorite winter treat is a hot baked potato topped with butter."
+      ]
     },
     {
       "word": "salad",
       "pos": "n.",
       "enDef": "A cold healthy bowl of raw vegetables like lettuce, tomatoes, and cucumbers.",
       "zh": "沙拉",
-      "sentence": "She made a colorful green salad for lunch."
+      "sentence": "She made a colorful green salad for lunch.",
+      "sentences": [
+        "She made a colorful green salad for lunch.",
+        "Toss the crisp lettuce and cherry tomatoes together in the salad bowl.",
+        "We brought a cool fruit salad to share at the class party."
+      ]
     }
   ]
 }

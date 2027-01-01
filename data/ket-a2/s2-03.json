@@ -1,0 +1,168 @@
+{
+  "id": "s2-03",
+  "badge": "2-03",
+  "title": "道路、駕駛與交通號誌",
+  "bookId": "ket-a2",
+  "sectionId": "s2-travel",
+  "words": [
+    {
+      "word": "bridge",
+      "pos": "n.",
+      "enDef": "A strong structure built over a river or road so cars and people can cross.",
+      "zh": "橋樑",
+      "sentence": "We walked across the red bridge to watch the sunset.",
+      "sentences": [
+        "We walked across the red bridge to watch the sunset.",
+        "Under the old stone bridge, three white ducks were swimming in a neat line.",
+        "Our science team built a tiny bridge out of popsicle sticks that held five heavy books."
+      ]
+    },
+    {
+      "word": "crossing",
+      "pos": "n.",
+      "enDef": "A painted safe place on a street where walkers cross to the other side.",
+      "zh": "斑馬線；人行穿越道",
+      "sentence": "Always use the marked crossing to cross a busy road.",
+      "sentences": [
+        "Always use the marked crossing to cross a busy road.",
+        "The friendly guard stopped the cars at the school crossing so we could walk safely.",
+        "Our ferry crossing to the small island took forty minutes and felt super breezy."
+      ]
+    },
+    {
+      "word": "driver",
+      "pos": "n.",
+      "enDef": "The person steering a car, bus, taxi, or train.",
+      "zh": "駕駛；司機",
+      "sentence": "Say thank you to the polite bus driver when getting off.",
+      "sentences": [
+        "Say thank you to the polite bus driver when getting off.",
+        "The taxi driver knew a quiet back street that got us to the concert right on time.",
+        "Every race car driver wears a fireproof suit and a strong helmet during competitions."
+      ]
+    },
+    {
+      "word": "driving license",
+      "pos": "n.",
+      "enDef": "An official card proving an adult is legally allowed to drive a car.",
+      "zh": "駕駛執照",
+      "sentence": "My older cousin passed her test and got her driving license.",
+      "ukNote": "英式拼法：driving licence",
+      "acceptedAnswers": [
+        "driving licence",
+        "driver's license",
+        "driver's licence"
+      ],
+      "sentences": [
+        "My older cousin passed her test and got her driving license.",
+        "You must be at least eighteen years old to apply for a driving license here.",
+        "Dad always keeps his driving license safely tucked inside his leather wallet."
+      ]
+    },
+    {
+      "word": "engine",
+      "pos": "n.",
+      "enDef": "The strong machine inside a car or plane that creates power to move it.",
+      "zh": "引擎；發動機",
+      "sentence": "The mechanic checked the car engine before our long drive.",
+      "sentences": [
+        "The mechanic checked the car engine before our long drive.",
+        "The bright red fire engine raced down the street with its blue lights flashing.",
+        "As soon as Mom started the engine, our sleepy puppy jumped onto the back seat."
+      ]
+    },
+    {
+      "word": "gas station",
+      "pos": "n.",
+      "enDef": "A roadside place where drivers stop to fill their car with fuel.",
+      "zh": "加油站（美式）",
+      "sentence": "Dad stopped at the gas station before entering the highway.",
+      "ukNote": "英式常用：petrol station",
+      "acceptedAnswers": [
+        "petrol station"
+      ],
+      "sentences": [
+        "Dad stopped at the gas station before entering the highway.",
+        "We picked up cold bottled water and pretzels at the small shop inside the gas station.",
+        "Is there a gas station nearby? The fuel light on our dashboard just turned on."
+      ]
+    },
+    {
+      "word": "motorway",
+      "pos": "n.",
+      "enDef": "A British English word for a wide multi-lane fast highway between cities.",
+      "zh": "高速公路（英式）",
+      "sentence": "Traffic moved smoothly along the wide motorway.",
+      "ukNote": "美式常用：highway / freeway",
+      "acceptedAnswers": [
+        "highway",
+        "freeway"
+      ],
+      "sentences": [
+        "Traffic moved smoothly along the wide motorway.",
+        "Cars travel much faster on the motorway than on narrow village lanes.",
+        "We stopped at a rest area beside the motorway to stretch our legs and eat lunch."
+      ]
+    },
+    {
+      "word": "road",
+      "pos": "n.",
+      "enDef": "A hard paved surface built for cars, buses, and bikes to travel on.",
+      "zh": "馬路；道路",
+      "sentence": "The quiet country road winds through green tea farms.",
+      "sentences": [
+        "The quiet country road winds through green tea farms.",
+        "Look both ways twice before stepping onto the road to fetch a rolling ball.",
+        "After the autumn storm, bright orange leaves covered the whole road outside our house."
+      ]
+    },
+    {
+      "word": "roundabout",
+      "pos": "n.",
+      "enDef": "A circular road junction where cars drive around a central island.",
+      "zh": "圓環",
+      "sentence": "Turn left at the next roundabout to reach the museum.",
+      "sentences": [
+        "Turn left at the next roundabout to reach the museum.",
+        "Take the second exit at the roundabout, and you will see the library on your right.",
+        "There is a pretty flower garden blooming right in the middle of the town roundabout."
+      ]
+    },
+    {
+      "word": "station",
+      "pos": "n.",
+      "enDef": "A main stopping building where trains or subways pick up passengers.",
+      "zh": "車站",
+      "sentence": "Let's meet outside the main train station at nine.",
+      "sentences": [
+        "Let's meet outside the main train station at nine.",
+        "Our third-grade class visited the local fire station and climbed inside a shiny red truck.",
+        "Turn on the car radio—this station plays my favorite upbeat pop songs!"
+      ]
+    },
+    {
+      "word": "traffic",
+      "pos": "n.",
+      "enDef": "All the cars, buses, and scooters moving along roads at one time.",
+      "zh": "交通；車流（不可數）",
+      "sentence": "Morning traffic is always heavy near the city bridge.",
+      "sentences": [
+        "Morning traffic is always heavy near the city bridge.",
+        "Because of the holiday traffic, it took us almost two hours to reach Grandma's house.",
+        "On Sunday mornings, there is barely any traffic on our street, so we can hear the birds sing."
+      ]
+    },
+    {
+      "word": "traffic light",
+      "pos": "n.",
+      "enDef": "A tall street signal with red, yellow, and green lamps controlling cars.",
+      "zh": "紅綠燈",
+      "sentence": "Wait patiently until the traffic light turns bright green.",
+      "sentences": [
+        "Wait patiently until the traffic light turns bright green.",
+        "The bakery sits just past the second traffic light on the left side of Oak Street.",
+        "When the traffic light flashed yellow, the careful driver slowed down and stopped."
+      ]
+    }
+  ]
+}

@@ -10,63 +10,108 @@
       "pos": "n.",
       "enDef": "The first school day of the week, right after Sunday.",
       "zh": "星期一",
-      "sentence": "We have music class every Monday morning."
+      "sentence": "We have music class every Monday morning.",
+      "sentences": [
+        "We have music class every Monday morning.",
+        "After a relaxing weekend, waking up early on Monday always feels a bit tough.",
+        "The museum stays closed every Monday so workers can clean the exhibits."
+      ]
     },
     {
       "word": "Tuesday",
       "pos": "n.",
       "enDef": "The second school day of the week, after Monday.",
       "zh": "星期二",
-      "sentence": "Our basketball practice is on Tuesday afternoon."
+      "sentence": "Our basketball practice is on Tuesday afternoon.",
+      "sentences": [
+        "Our basketball practice is on Tuesday afternoon.",
+        "Library books borrowed last week must be returned by Tuesday noon.",
+        "Our science club builds model volcanoes every Tuesday after lunch."
+      ]
     },
     {
       "word": "Wednesday",
       "pos": "n.",
       "enDef": "The middle day of the school week, after Tuesday.",
       "zh": "星期三",
-      "sentence": "We finish school early every Wednesday."
+      "sentence": "We finish school early every Wednesday.",
+      "sentences": [
+        "We finish school early every Wednesday.",
+        "Wait—isn't the school talent show scheduled for next Wednesday night?",
+        "By Wednesday afternoon, we are already halfway through the school week."
+      ]
     },
     {
       "word": "Thursday",
       "pos": "n.",
       "enDef": "The day of the week that comes before Friday.",
       "zh": "星期四",
-      "sentence": "I visit the library on Thursday after class."
+      "sentence": "I visit the library on Thursday after class.",
+      "sentences": [
+        "I visit the library on Thursday after class.",
+        "Mom picks up fresh bread from the corner bakery every Thursday evening.",
+        "Let's meet at the community pool on Thursday to practice our backstroke."
+      ]
     },
     {
       "word": "Friday",
       "pos": "n.",
       "enDef": "The last school day of the week before the weekend.",
       "zh": "星期五",
-      "sentence": "Everyone feels excited on Friday afternoon."
+      "sentence": "Everyone feels excited on Friday afternoon.",
+      "sentences": [
+        "Everyone feels excited on Friday afternoon.",
+        "Friday night is pizza and board-game night in our apartment.",
+        "Please bring your signed field-trip form to class no later than Friday."
+      ]
     },
     {
       "word": "Saturday",
       "pos": "n.",
       "enDef": "The first day of the weekend, after Friday.",
       "zh": "星期六",
-      "sentence": "Our family likes to go hiking on Saturday."
+      "sentence": "Our family likes to go hiking on Saturday.",
+      "sentences": [
+        "Our family likes to go hiking on Saturday.",
+        "I love sleeping an extra hour on Saturday before helping make waffles.",
+        "The local farmers' market only opens on Saturday mornings near the park."
+      ]
     },
     {
       "word": "Sunday",
       "pos": "n.",
       "enDef": "The second day of the weekend, before Monday.",
       "zh": "星期日",
-      "sentence": "We have a big dinner at Grandma's house on Sunday."
+      "sentence": "We have a big dinner at Grandma's house on Sunday.",
+      "sentences": [
+        "We have a big dinner at Grandma's house on Sunday.",
+        "Before bedtime on Sunday, I always pack my backpack for the new week.",
+        "Quiet neighborhoods feel extra peaceful during a sunny Sunday morning walk."
+      ]
     },
     {
       "word": "spring",
       "pos": "n.",
       "enDef": "The warm season after winter when flowers start to grow.",
       "zh": "春天",
-      "sentence": "Many pink flowers bloom in spring."
+      "sentence": "Many pink flowers bloom in spring.",
+      "sentences": [
+        "Many pink flowers bloom in spring.",
+        "Warm breezes return in spring and wake up all the sleepy garden frogs.",
+        "An old metal spring inside the wind-up toy makes it hop across the desk."
+      ]
     },
     {
       "word": "summer",
       "pos": "n.",
       "enDef": "The hottest season of the year when schools have a long break.",
       "zh": "夏天",
-      "sentence": "We love swimming at the beach in summer."
+      "sentence": "We love swimming at the beach in summer.",
+      "sentences": [
+        "We love swimming at the beach in summer.",
+        "Fireflies glow along the grassy trail during warm summer evenings.",
+        "Our school gives students two full months of vacation every summer."
+      ]
     },
     {
       "word": "fall",
@@ -77,6 +122,11 @@
       "ukNote": "英式常用：autumn",
       "acceptedAnswers": [
         "autumn"
+      ],
+      "sentences": [
+        "The leaves turn red and orange in the fall.",
+        "Watch your step on the wet stone path so you do not fall.",
+        "Cooler breezes in the fall make it fun to fly kites on the hill."
       ]
     },
     {
@@ -84,7 +134,12 @@
       "pos": "n.",
       "enDef": "The coldest season of the year, between autumn and spring.",
       "zh": "冬天",
-      "sentence": "People wear thick coats and scarves in winter."
+      "sentence": "People wear thick coats and scarves in winter.",
+      "sentences": [
+        "People wear thick coats and scarves in winter.",
+        "Squirrels hide plenty of nuts before winter arrives and food becomes scarce.",
+        "Hot ginger soup tastes extra comforting on a windy winter night."
+      ]
     }
   ]
 }

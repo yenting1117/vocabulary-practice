@@ -1,0 +1,153 @@
+{
+  "id": "s4-01",
+  "badge": "4-01",
+  "title": "日常起居片語動詞",
+  "bookId": "ket-a2",
+  "sectionId": "s4-phrasal",
+  "words": [
+    {
+      "word": "get up",
+      "pos": "phr. v.",
+      "enDef": "To leave your warm bed and stand up in the morning.",
+      "zh": "起床",
+      "sentence": "I always get up at seven o'clock on school days.",
+      "sentences": [
+        "I always get up at seven o'clock on school days.",
+        "On chilly winter Sundays, I love to stay cozy and get up a little later.",
+        "Did you have to get up before sunrise to catch your early flight?"
+      ]
+    },
+    {
+      "word": "wake up",
+      "pos": "phr. v.",
+      "enDef": "To stop sleeping and become awake.",
+      "zh": "醒來；叫醒",
+      "sentence": "Please wake up early so we can catch the morning train.",
+      "sentences": [
+        "Please wake up early so we can catch the morning train.",
+        "Noisy sparrows singing outside my window wake up our whole family every spring.",
+        "I usually wake up feeling refreshed right before my alarm clock rings."
+      ]
+    },
+    {
+      "word": "get dressed",
+      "pos": "v. phr.",
+      "enDef": "To put on your school uniform or daytime clothes.",
+      "zh": "穿好衣服",
+      "sentence": "Hurry and get dressed—breakfast is already on the table!",
+      "sentences": [
+        "Hurry and get dressed—breakfast is already on the table!",
+        "My little brother can finally get dressed all by himself, buttons and all!",
+        "After swimming class, we towel off and get dressed in the locker room."
+      ]
+    },
+    {
+      "word": "put on",
+      "pos": "phr. v.",
+      "enDef": "To place a jacket, hat, or shoes onto your body.",
+      "zh": "穿上；戴上",
+      "sentence": "Put on your waterproof raincoat before walking outside.",
+      "sentences": [
+        "Put on your waterproof raincoat before walking outside.",
+        "Remember to put on plenty of sunscreen before playing on the sunny beach.",
+        "Our fourth-grade class is going to put on a funny puppet show for parents."
+      ]
+    },
+    {
+      "word": "take off",
+      "pos": "phr. v.",
+      "enDef": "To remove shoes or a coat, or for an airplane to rise into the sky.",
+      "zh": "脫下；起飛",
+      "sentence": "Please take off your muddy shoes at the front door.",
+      "sentences": [
+        "Please take off your muddy shoes at the front door.",
+        "Fasten your seatbelts because our silver jet is about to take off!",
+        "You can take off your thick wool scarf once we step inside the warm café."
+      ]
+    },
+    {
+      "word": "try on",
+      "pos": "phr. v.",
+      "enDef": "To wear a jacket or pair of sneakers in a shop to check the fit.",
+      "zh": "試穿",
+      "sentence": "May I try on these blue trainers in size 36?",
+      "sentences": [
+        "May I try on these blue trainers in size 36?",
+        "Let's try on our Halloween costumes tonight to check if the capes fit.",
+        "Always try on new hiking boots with thick socks before buying them."
+      ]
+    },
+    {
+      "word": "lie down",
+      "pos": "phr. v.",
+      "enDef": "To stretch out flat on a bed or sofa to rest.",
+      "zh": "躺下",
+      "sentence": "You should lie down and rest if you have a headache.",
+      "sentences": [
+        "You should lie down and rest if you have a headache.",
+        "Our tired golden retriever likes to lie down on the cool tile floor after walks.",
+        "Let's spread a blanket on the grass and lie down to watch the floating clouds."
+      ]
+    },
+    {
+      "word": "sit down",
+      "pos": "phr. v.",
+      "enDef": "To lower yourself onto a chair, bench, or floor cushion.",
+      "zh": "坐下",
+      "sentence": "Please sit down quietly so our reading lesson can begin.",
+      "sentences": [
+        "Please sit down quietly so our reading lesson can begin.",
+        "Come sit down at the kitchen island and taste this fresh mango smoothie.",
+        "After walking around the museum for three hours, I was so glad to sit down!"
+      ]
+    },
+    {
+      "word": "tidy up",
+      "pos": "phr. v.",
+      "enDef": "To neatly put away scattered books, pencils, and toys.",
+      "zh": "整理乾淨；收拾",
+      "sentence": "Let's tidy up our room before our cousins arrive.",
+      "sentences": [
+        "Let's tidy up our room before our cousins arrive.",
+        "Every Friday afternoon, all the students help tidy up the art shelves.",
+        "Could you tidy up those scattered Lego bricks before someone steps on them?"
+      ]
+    },
+    {
+      "word": "wash up",
+      "pos": "phr. v.",
+      "enDef": "To clean the dirty bowls, plates, and spoons after a meal.",
+      "zh": "洗碗（英式）；洗手",
+      "sentence": "After dinner, both sisters help Dad wash up in the kitchen.",
+      "sentences": [
+        "After dinner, both sisters help Dad wash up in the kitchen.",
+        "Go wash up before supper because your fingers are covered in blue chalk.",
+        "If you cook the tomato pasta tonight, I will gladly wash up all the bowls."
+      ]
+    },
+    {
+      "word": "go out",
+      "pos": "phr. v.",
+      "enDef": "To leave home for fun, dinner, or an outing with family or friends.",
+      "zh": "出門；外出遊玩",
+      "sentence": "Our family likes to go out for hot pot on chilly Fridays.",
+      "sentences": [
+        "Our family likes to go out for hot pot on chilly Fridays.",
+        "Keep the candle away from the open window so the little flame does not go out.",
+        "Shall we go out to the botanical garden for a walk this sunny afternoon?"
+      ]
+    },
+    {
+      "word": "grow up",
+      "pos": "phr. v.",
+      "enDef": "To change gradually from a child into an adult.",
+      "zh": "長大；成長",
+      "sentence": "What job do you want to try when you grow up?",
+      "sentences": [
+        "What job do you want to try when you grow up?",
+        "Tiny tadpoles slowly grow up into leaping green frogs over the summer.",
+        "Watching our little puppy grow up so quickly makes everyone in the house smile."
+      ]
+    }
+  ]
+}

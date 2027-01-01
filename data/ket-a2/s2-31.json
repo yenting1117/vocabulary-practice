@@ -1,0 +1,153 @@
+{
+  "id": "s2-31",
+  "badge": "2-31",
+  "title": "鳥類、海洋巨獸與生態",
+  "bookId": "ket-a2",
+  "sectionId": "s2-nature",
+  "words": [
+    {
+      "word": "parrot",
+      "pos": "n.",
+      "enDef": "A bright colorful tropical bird with a curved beak that can copy human words.",
+      "zh": "鸚鵡",
+      "sentence": "The clever green parrot said hello to every visitor.",
+      "sentences": [
+        "The clever green parrot said hello to every visitor.",
+        "My uncle's colorful parrot can whistle the whole happy birthday song!",
+        "High in the jungle canopy, a bright scarlet parrot cracked open hard nuts with its beak."
+      ]
+    },
+    {
+      "word": "penguin",
+      "pos": "n.",
+      "enDef": "A cute black-and-white swimming bird that waddles on icy shores.",
+      "zh": "企鵝",
+      "sentence": "The playful penguin slid smoothly on its belly across the ice.",
+      "sentences": [
+        "The playful penguin slid smoothly on its belly across the ice.",
+        "Although a penguin cannot fly in the air, it zooms like a rocket underwater.",
+        "The father emperor penguin balances one precious egg on top of his feet to keep it warm."
+      ]
+    },
+    {
+      "word": "polar bear",
+      "pos": "n.",
+      "enDef": "A huge thick-furred white bear that lives in the icy Arctic.",
+      "zh": "北極熊",
+      "sentence": "A polar bear has thick warm fur to stay cozy on sea ice.",
+      "sentences": [
+        "A polar bear has thick warm fur to stay cozy on sea ice.",
+        "A hungry polar bear can smell a seal from miles away across the frozen sea.",
+        "Underneath its white-looking coat, a polar bear actually has black skin to soak up warmth."
+      ]
+    },
+    {
+      "word": "shark",
+      "pos": "n.",
+      "enDef": "A large fast ocean fish with a tall top fin and rows of sharp teeth.",
+      "zh": "鯊魚",
+      "sentence": "We walked through the glass tunnel watching a gray shark swim overhead.",
+      "sentences": [
+        "We walked through the glass tunnel watching a gray shark swim overhead.",
+        "The gentle whale shark is the biggest fish in the sea, yet it eats only tiny plankton.",
+        "A sharp triangular fin sliced silently through the waves—it was a reef shark!"
+      ]
+    },
+    {
+      "word": "snail",
+      "pos": "n.",
+      "enDef": "A tiny slow garden creature that carries a spiral shell on its back.",
+      "zh": "蝸牛",
+      "sentence": "A little snail crawled slowly across the wet leaf after the rain.",
+      "sentences": [
+        "A little snail crawled slowly across the wet leaf after the rain.",
+        "Whenever you gently tap its shell, the shy snail pulls its tiny antennae inside.",
+        "A silver trail showed where a garden snail had crossed the wet stone step."
+      ]
+    },
+    {
+      "word": "snake",
+      "pos": "n.",
+      "enDef": "A long slender scaly reptile with no legs that glides smoothly along the ground.",
+      "zh": "蛇",
+      "sentence": "The green tree snake curled quietly around a high branch.",
+      "sentences": [
+        "The green tree snake curled quietly around a high branch.",
+        "A snake flicks its forked tongue in and out to smell the air around it.",
+        "Stay on the cleared trail in summer so you do not accidentally step near a resting snake."
+      ]
+    },
+    {
+      "word": "spider",
+      "pos": "n.",
+      "enDef": "A small eight-legged creature that spins delicate silky webs.",
+      "zh": "蜘蛛",
+      "sentence": "Morning dewdrops sparkled like jewels on the spider's web.",
+      "sentences": [
+        "Morning dewdrops sparkled like jewels on the spider's web.",
+        "Please do not squash that tiny house spider—it helps catch annoying mosquitoes!",
+        "In the corner of the porch, a patient spider spun a neat circular silk web."
+      ]
+    },
+    {
+      "word": "swan",
+      "pos": "n.",
+      "enDef": "A graceful large white water bird with a long curved neck.",
+      "zh": "天鵝",
+      "sentence": "A snowy white swan glided peacefully across the park lake.",
+      "sentences": [
+        "A snowy white swan glided peacefully across the park lake.",
+        "In the classic fairy tale, the shy ugly duckling grows up into a graceful swan.",
+        "The elegant black swan dipped its long curved neck under the water to look for plants."
+      ]
+    },
+    {
+      "word": "tortoise",
+      "pos": "n.",
+      "enDef": "A slow gentle land reptile with a hard dome shell that lives a very long life.",
+      "zh": "陸龜；烏龜",
+      "sentence": "The old giant tortoise munched slowly on crisp lettuce.",
+      "sentences": [
+        "The old giant tortoise munched slowly on crisp lettuce.",
+        "A giant island tortoise can live for more than one hundred and fifty years!",
+        "When startled, our pet tortoise tucks its head and legs safely inside its hard shell."
+      ]
+    },
+    {
+      "word": "whale",
+      "pos": "n.",
+      "enDef": "The largest gentle mammal in the ocean, which breathes air through a blowhole.",
+      "zh": "鯨魚",
+      "sentence": "We cheered when a huge whale lifted its tail out of the sea.",
+      "sentences": [
+        "We cheered when a huge whale lifted its tail out of the sea.",
+        "A humpback whale sings haunting underwater songs that travel for kilometers.",
+        "The blue whale is the largest animal ever known to have lived on Earth."
+      ]
+    },
+    {
+      "word": "wildlife",
+      "pos": "n.",
+      "enDef": "Wild animals, birds, and insects living freely in nature.",
+      "zh": "野生動植物（不可數）",
+      "sentence": "National parks protect Taiwan's wonderful mountain wildlife.",
+      "sentences": [
+        "National parks protect Taiwan's wonderful mountain wildlife.",
+        "Please take all your picnic trash home so it will not harm local wildlife.",
+        "My cousin is a wildlife photographer who waits quietly for hours to snap one photo."
+      ]
+    },
+    {
+      "word": "fur",
+      "pos": "n.",
+      "enDef": "The soft thick coat of hair covering mammals like cats, bears, and rabbits.",
+      "zh": "毛皮；軟毛",
+      "sentence": "Our little hamster has super soft golden fur.",
+      "sentences": [
+        "Our little hamster has super soft golden fur.",
+        "Brushing our fluffy cat's fur every evening keeps it smooth and shiny.",
+        "An arctic fox grows thick snow-white fur in winter to blend in with the ice."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "id": "s2-18",
+  "badge": "2-18",
+  "title": "攝影、繪畫與新聞",
+  "bookId": "ket-a2",
+  "sectionId": "s2-media",
+  "words": [
+    {
+      "word": "fan",
+      "pos": "n.",
+      "enDef": "Someone who strongly admires a singer, team, or book series.",
+      "zh": "粉絲；迷；電風扇",
+      "sentence": "My brother is a huge baseball fan.",
+      "sentences": [
+        "My brother is a huge baseball fan.",
+        "Please turn on the standing fan because the afternoon air feels really warm.",
+        "Ever since reading the first chapter, Ethan has been a loyal fan of mystery books."
+      ]
+    },
+    {
+      "word": "horror",
+      "pos": "adj.",
+      "enDef": "Describing scary ghost or monster stories meant to frighten viewers.",
+      "zh": "恐怖的；驚悚的",
+      "sentence": "I prefer funny cartoons rather than scary horror movies.",
+      "sentences": [
+        "I prefer funny cartoons rather than scary horror movies.",
+        "Even the spooky music in a horror story makes me hide under my blanket.",
+        "She skipped the horror shelf at the bookstore and picked a sunny travel guide."
+      ]
+    },
+    {
+      "word": "magazine",
+      "pos": "n.",
+      "enDef": "A glossy thin weekly or monthly book full of articles and photos.",
+      "zh": "雜誌",
+      "sentence": "She reads a colorful kids' English magazine every month.",
+      "sentences": [
+        "She reads a colorful kids' English magazine every month.",
+        "I borrowed a wildlife magazine from the waiting room table to read about koalas.",
+        "We cut colorful photos from an old travel magazine to make our collage."
+      ]
+    },
+    {
+      "word": "movie",
+      "pos": "n.",
+      "enDef": "An American English word for a full-length motion picture story.",
+      "zh": "電影（美式）",
+      "sentence": "We watched a heartwarming animated movie together.",
+      "ukNote": "英式常用：film",
+      "acceptedAnswers": [
+        "film"
+      ],
+      "sentences": [
+        "We watched a heartwarming animated movie together.",
+        "Make sure to silence your watch before the movie starts in the dark theater.",
+        "Our favorite outdoor park hosts a free summer movie night on the grass."
+      ]
+    },
+    {
+      "word": "news",
+      "pos": "n.",
+      "enDef": "Recent reports about important events happening around the world.",
+      "zh": "新聞；消息（不可數）",
+      "sentence": "Dad checks the weather news before our weekend hike.",
+      "sentences": [
+        "Dad checks the weather news before our weekend hike.",
+        "Guess what, I have exciting news: our neighbor's dog just had four tiny puppies!",
+        "My parents listen to the morning news on the kitchen radio while making toast."
+      ]
+    },
+    {
+      "word": "newspaper",
+      "pos": "n.",
+      "enDef": "Large folded printed sheets published daily with news stories and photos.",
+      "zh": "報紙",
+      "sentence": "Grandpa reads the morning newspaper with a cup of tea.",
+      "sentences": [
+        "Grandpa reads the morning newspaper with a cup of tea.",
+        "Spread old newspaper across the craft table before opening the green paint.",
+        "A local newspaper reporter interviewed our coach after the championship game."
+      ]
+    },
+    {
+      "word": "painter",
+      "pos": "n.",
+      "enDef": "An artist who creates pictures with brushes and colors.",
+      "zh": "畫家；油漆工",
+      "sentence": "The talented painter drew a portrait of our puppy.",
+      "sentences": [
+        "The talented painter drew a portrait of our puppy.",
+        "The house painter used a long roller to paint my bedroom ceiling snowy white.",
+        "We admired the swirling starry sky created by a famous Dutch painter."
+      ]
+    },
+    {
+      "word": "painting",
+      "pos": "n.",
+      "enDef": "A finished picture created with watercolor or oil paints on paper or canvas.",
+      "zh": "畫作；繪畫",
+      "sentence": "We hung Amelia's bright rainbow painting on the fridge.",
+      "sentences": [
+        "We hung Amelia's bright rainbow painting on the fridge.",
+        "Look closely at this oil painting to see the tiny boat hiding near the bridge.",
+        "Outdoor painting in the park is fun when the breeze stays gentle."
+      ]
+    },
+    {
+      "word": "photograph",
+      "pos": "n.",
+      "enDef": "A full formal word for a picture taken with a camera.",
+      "zh": "照片（全稱）",
+      "sentence": "We framed our favorite family photograph from the beach.",
+      "ukNote": "口語簡稱：photo",
+      "acceptedAnswers": [
+        "photo"
+      ],
+      "sentences": [
+        "We framed our favorite family photograph from the beach.",
+        "This faded black-and-white photograph shows my great-grandfather's wooden bicycle.",
+        "The wildlife magazine printed a sharp photograph of a snowy owl in flight."
+      ]
+    },
+    {
+      "word": "photographer",
+      "pos": "n.",
+      "enDef": "A person whose job or hobby is taking great pictures with a camera.",
+      "zh": "攝影師",
+      "sentence": "The smiling photographer asked our class to say cheese.",
+      "sentences": [
+        "The smiling photographer asked our class to say cheese.",
+        "A nature photographer must wait very quietly for hours to spot a shy fox.",
+        "The wedding photographer arranged all the cousins on the garden steps."
+      ]
+    },
+    {
+      "word": "photography",
+      "pos": "n.",
+      "enDef": "The art or skill of capturing clear and creative camera pictures.",
+      "zh": "攝影（不可數）",
+      "sentence": "Dad enjoys nature photography when we hike in the mountains.",
+      "sentences": [
+        "Dad enjoys nature photography when we hike in the mountains.",
+        "She joined the school photography club to learn how sunlight changes shadows.",
+        "Underwater photography requires a waterproof case to keep the camera dry."
+      ]
+    },
+    {
+      "word": "picture",
+      "pos": "n.",
+      "enDef": "A drawing, painting, or photo showing a person, place, or scene.",
+      "zh": "圖畫；圖片；照片",
+      "sentence": "Please draw a colorful picture of your favorite animal.",
+      "sentences": [
+        "Please draw a colorful picture of your favorite animal.",
+        "Hold still for one second so I can take a clear picture of your Lego tower!",
+        "This charming picture book uses bright watercolor illustrations on every page."
+      ]
+    }
+  ]
+}

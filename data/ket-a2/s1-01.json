@@ -10,84 +10,144 @@
       "pos": "n.",
       "enDef": "A fully grown man or woman, usually 18 years old or older.",
       "zh": "成年人；大人",
-      "sentence": "Every child must come to the pool with an adult."
+      "sentence": "Every child must come to the pool with an adult.",
+      "sentences": [
+        "Every child must come to the pool with an adult.",
+        "An adult ticket for the zoo costs more than a child ticket.",
+        "That tiny kitten grew into a big, strong adult cat in one year."
+      ]
     },
     {
       "word": "aunt",
       "pos": "n.",
       "enDef": "The sister of your mother or father, or your uncle's wife.",
       "zh": "阿姨；姑姑；伯母",
-      "sentence": "My aunt brought us delicious pineapple cakes."
+      "sentence": "My aunt brought us delicious pineapple cakes.",
+      "sentences": [
+        "My aunt brought us delicious pineapple cakes.",
+        "My favorite aunt works as a nurse at the city hospital.",
+        "Do you have an aunt who lives in another city?"
+      ]
     },
     {
       "word": "boyfriend",
       "pos": "n.",
       "enDef": "A boy or man that someone is dating.",
       "zh": "男朋友",
-      "sentence": "My older sister went to a concert with her boyfriend."
+      "sentence": "My older sister went to a concert with her boyfriend.",
+      "sentences": [
+        "My older sister went to a concert with her boyfriend.",
+        "Lisa introduced her boyfriend to the whole family at dinner.",
+        "Her boyfriend brought a big bunch of sunflowers for her graduation."
+      ]
     },
     {
       "word": "cousin",
       "pos": "n.",
       "enDef": "The son or daughter of your uncle or aunt.",
       "zh": "堂／表兄弟姊妹",
-      "sentence": "My cousin is the same age as me, so we play well together."
+      "sentence": "My cousin is the same age as me, so we play well together.",
+      "sentences": [
+        "My cousin is the same age as me, so we play well together.",
+        "My cousin from Tainan is coming to stay with us for summer break.",
+        "We built a huge Lego castle with my younger cousin on Sunday."
+      ]
     },
     {
       "word": "daughter",
       "pos": "n.",
       "enDef": "Someone's female child.",
       "zh": "女兒",
-      "sentence": "Mrs. Lin is very proud of her kind daughter."
+      "sentence": "Mrs. Lin is very proud of her kind daughter.",
+      "sentences": [
+        "Mrs. Lin is very proud of her kind daughter.",
+        "The music teacher taught his young daughter how to play the violin.",
+        "Their oldest daughter just started high school this September."
+      ]
     },
     {
       "word": "girlfriend",
       "pos": "n.",
       "enDef": "A girl or woman that someone is dating.",
       "zh": "女朋友",
-      "sentence": "Uncle Ben cooked dinner for his girlfriend."
+      "sentence": "Uncle Ben cooked dinner for his girlfriend.",
+      "sentences": [
+        "Uncle Ben cooked dinner for his girlfriend.",
+        "My big brother bought a cute birthday card for his girlfriend.",
+        "Tom and his girlfriend met while studying at the same college."
+      ]
     },
     {
       "word": "grandchild",
       "pos": "n.",
       "enDef": "The child of someone's son or daughter.",
       "zh": "孫子；孫女",
-      "sentence": "Grandma knitted a warm scarf for every grandchild."
+      "sentence": "Grandma knitted a warm scarf for every grandchild.",
+      "sentences": [
+        "Grandma knitted a warm scarf for every grandchild.",
+        "Grandpa keeps a framed photo of each grandchild on his desk.",
+        "Being the youngest grandchild means I always get the biggest hugs."
+      ]
     },
     {
       "word": "granddaughter",
       "pos": "n.",
       "enDef": "The daughter of someone's son or daughter.",
       "zh": "孫女；外孫女",
-      "sentence": "Grandpa taught his granddaughter how to play chess."
+      "sentence": "Grandpa taught his granddaughter how to play chess.",
+      "sentences": [
+        "Grandpa taught his granddaughter how to play chess.",
+        "Mrs. Wu loves baking apple pies with her ten-year-old granddaughter.",
+        "The old painter gave his favorite sketchbook to his granddaughter."
+      ]
     },
     {
       "word": "grandfather",
       "pos": "n.",
       "enDef": "A formal word for the father of your mother or father.",
       "zh": "祖父；外祖父",
-      "sentence": "My grandfather loves telling stories about his childhood."
+      "sentence": "My grandfather loves telling stories about his childhood.",
+      "sentences": [
+        "My grandfather loves telling stories about his childhood.",
+        "My grandfather built this wooden rocking chair fifty years ago.",
+        "Every morning, her grandfather walks slowly around the park lake."
+      ]
     },
     {
       "word": "grandma",
       "pos": "n.",
       "enDef": "An informal affectionate word for a grandmother.",
       "zh": "奶奶；外婆",
-      "sentence": "We visit Grandma every Sunday afternoon."
+      "sentence": "We visit Grandma every Sunday afternoon.",
+      "sentences": [
+        "We visit Grandma every Sunday afternoon.",
+        "Grandma always remembers to pack extra snacks for our road trips.",
+        "Can we call Grandma tonight to thank her for the sweater?"
+      ]
     },
     {
       "word": "grandmother",
       "pos": "n.",
       "enDef": "A formal word for the mother of your mother or father.",
       "zh": "祖母；外祖母",
-      "sentence": "Her grandmother grows fresh herbs on the balcony."
+      "sentence": "Her grandmother grows fresh herbs on the balcony.",
+      "sentences": [
+        "Her grandmother grows fresh herbs on the balcony.",
+        "My grandmother taught me how to fold paper cranes when I was seven.",
+        "We sent a box of sweet peaches to our grandmother in the countryside."
+      ]
     },
     {
       "word": "grandpa",
       "pos": "n.",
       "enDef": "An informal affectionate word for a grandfather.",
       "zh": "爺爺；外公",
-      "sentence": "Grandpa showed me how to fly a kite in the park."
+      "sentence": "Grandpa showed me how to fly a kite in the park.",
+      "sentences": [
+        "Grandpa showed me how to fly a kite in the park.",
+        "Grandpa fell asleep in his chair while watching the baseball game.",
+        "I love listening to Grandpa play old folk songs on his guitar."
+      ]
     }
   ]
 }

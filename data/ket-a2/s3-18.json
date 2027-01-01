@@ -1,0 +1,157 @@
+{
+  "id": "s3-18",
+  "badge": "3-18",
+  "title": "情緒與評價形容詞 2",
+  "bookId": "ket-a2",
+  "sectionId": "s3-adj",
+  "words": [
+    {
+      "word": "clever",
+      "pos": "adj.",
+      "enDef": "Quick to learn, smart, and great at solving puzzles.",
+      "zh": "聰明的；機靈的",
+      "sentence": "Dolphins are remarkably clever ocean animals.",
+      "sentences": [
+        "Dolphins are remarkably clever ocean animals.",
+        "A clever crow figured out how to lift the lid of our picnic basket.",
+        "That was a very clever way to fix the wobbly table leg with folded cardboard."
+      ]
+    },
+    {
+      "word": "cool",
+      "pos": "adj.",
+      "enDef": "Pleasantly chilly, or stylish and admirable.",
+      "zh": "涼爽的；酷的",
+      "sentence": "The cool autumn breeze feels wonderful for cycling.",
+      "sentences": [
+        "The cool autumn breeze feels wonderful for cycling.",
+        "Where did you get that cool backpack that glows in the dark?",
+        "Let's sit under the oak tree and enjoy a cool glass of watermelon juice."
+      ]
+    },
+    {
+      "word": "excellent",
+      "pos": "adj.",
+      "enDef": "Of the very highest quality; truly outstanding.",
+      "zh": "極好的；優秀的",
+      "sentence": "Victoria received an excellent score on her dictation quiz.",
+      "sentences": [
+        "Victoria received an excellent score on her dictation quiz.",
+        "The chef made an excellent soup with roasted pumpkins and fresh herbs.",
+        "Coach said our team showed excellent teamwork during the relay race."
+      ]
+    },
+    {
+      "word": "excited",
+      "pos": "adj.",
+      "enDef": "Feeling super eager and happy about something fun coming soon.",
+      "zh": "感到興奮的",
+      "sentence": "Both kids were excited about adopting their digital pets.",
+      "sentences": [
+        "Both kids were excited about adopting their digital pets.",
+        "The whole class was excited to visit the aquarium on Friday morning.",
+        "Our dog gets so excited when he hears the rattle of his leash."
+      ]
+    },
+    {
+      "word": "exciting",
+      "pos": "adj.",
+      "enDef": "Full of thrills and fun that makes your heart beat fast.",
+      "zh": "令人興奮的",
+      "sentence": "The final five minutes of the basketball match were so exciting.",
+      "sentences": [
+        "The final five minutes of the basketball match were so exciting.",
+        "Riding the wooden roller coaster for the first time was really exciting.",
+        "I just finished an exciting mystery novel about a missing museum crown."
+      ]
+    },
+    {
+      "word": "famous",
+      "pos": "adj.",
+      "enDef": "Known and recognized by lots of people around the country or world.",
+      "zh": "有名的；著名的",
+      "sentence": "Taiwan is famous for bubble tea and friendly night markets.",
+      "sentences": [
+        "Taiwan is famous for bubble tea and friendly night markets.",
+        "Paris is famous for the Eiffel Tower and its historic art museums.",
+        "One day, she hopes to become a famous wildlife photographer."
+      ]
+    },
+    {
+      "word": "fantastic",
+      "pos": "adj.",
+      "enDef": "Truly wonderful, joyful, and better than expected.",
+      "zh": "極棒的；太好了",
+      "sentence": "We had a fantastic family vacation by the sunny sea.",
+      "sentences": [
+        "We had a fantastic family vacation by the sunny sea.",
+        "You did a fantastic job painting the ocean mural on the classroom wall.",
+        "The school choir sounded fantastic during the winter holiday concert."
+      ]
+    },
+    {
+      "word": "favorite",
+      "pos": "adj.",
+      "enDef": "Liked more than all the other choices.",
+      "zh": "最喜愛的",
+      "sentence": "Strawberry pancakes are my favorite weekend breakfast.",
+      "ukNote": "英式拼法：favourite",
+      "acceptedAnswers": [
+        "favourite"
+      ],
+      "sentences": [
+        "Strawberry pancakes are my favorite weekend breakfast.",
+        "Which planet in our solar system is your favorite to read about?",
+        "My favorite part of summer camp is roasting marshmallows around the campfire."
+      ]
+    },
+    {
+      "word": "fine",
+      "pos": "adj.",
+      "enDef": "Good enough, feeling well, or clear and sunny for weather.",
+      "zh": "良好的；晴朗的；沒問題",
+      "sentence": "The weather looks fine for our afternoon park walk.",
+      "sentences": [
+        "The weather looks fine for our afternoon park walk.",
+        "Thank you for asking—my scraped knee feels completely fine now.",
+        "The beach is covered in soft, fine sand that feels wonderful between your toes."
+      ]
+    },
+    {
+      "word": "friendly",
+      "pos": "adj.",
+      "enDef": "Kind, warm, and welcoming toward other people.",
+      "zh": "友善的；親切的",
+      "sentence": "Our new classmate has a bright and friendly smile.",
+      "sentences": [
+        "Our new classmate has a bright and friendly smile.",
+        "The friendly librarian helped me find three great books about dinosaurs.",
+        "Our neighbor's golden retriever is so friendly that it greets every passerby."
+      ]
+    },
+    {
+      "word": "frightened",
+      "pos": "adj.",
+      "enDef": "Feeling scared and startled by a sudden noise or shadow.",
+      "zh": "受驚嚇的；害怕的",
+      "sentence": "The little kitten looked frightened during the thunderstorm.",
+      "sentences": [
+        "The little kitten looked frightened during the thunderstorm.",
+        "The deer looked frightened by the car headlights and bounded into the woods.",
+        "My little sister felt frightened when the lights flickered during the power cut."
+      ]
+    },
+    {
+      "word": "funny",
+      "pos": "adj.",
+      "enDef": "Amusing and comical, making people giggle or laugh.",
+      "zh": "好笑的；有趣的",
+      "sentence": "Grandpa told a very funny story about his childhood.",
+      "sentences": [
+        "Grandpa told a very funny story about his childhood.",
+        "The clown wore giant polka-dot shoes and made funny faces at the crowd.",
+        "Our parrot says hello in such a funny voice that everyone bursts out laughing."
+      ]
+    }
+  ]
+}

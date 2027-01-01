@@ -10,28 +10,48 @@
       "pos": "n.",
       "enDef": "A warm flavorful dish of meat or vegetables cooked in a spiced sauce with rice.",
       "zh": "咖哩",
-      "sentence": "Japanese chicken curry with potatoes is our favorite dinner."
+      "sentence": "Japanese chicken curry with potatoes is our favorite dinner.",
+      "sentences": [
+        "Japanese chicken curry with potatoes is our favorite dinner.",
+        "Spicy Indian curry smells wonderful when it simmers on the stove.",
+        "Scoop some warm golden curry right over your bowl of steamed rice."
+      ]
     },
     {
       "word": "dessert",
       "pos": "n.",
       "enDef": "A sweet dish such as cake, fruit, or pudding eaten at the end of a meal.",
       "zh": "甜點",
-      "sentence": "We had mango pudding for dessert after dinner."
+      "sentence": "We had mango pudding for dessert after dinner.",
+      "sentences": [
+        "We had mango pudding for dessert after dinner.",
+        "Save a little room in your tummy for our homemade apple pie dessert.",
+        "What sweet dessert did you order at the French restaurant?"
+      ]
     },
     {
       "word": "dish",
       "pos": "n.",
       "enDef": "A specific prepared recipe of food, or a shallow plate for serving it.",
       "zh": "一道菜；盤子",
-      "sentence": "Fried rice is a very popular dish in Taiwan."
+      "sentence": "Fried rice is a very popular dish in Taiwan.",
+      "sentences": [
+        "Fried rice is a very popular dish in Taiwan.",
+        "Carefully carry that heavy ceramic dish of steamed fish to the table.",
+        "Beef noodle soup is the first local dish I recommend to visitors."
+      ]
     },
     {
       "word": "fast food",
       "pos": "n.",
       "enDef": "Quickly prepared meals like burgers and fries sold at counter restaurants.",
       "zh": "速食",
-      "sentence": "We only eat fast food once in a while."
+      "sentence": "We only eat fast food once in a while.",
+      "sentences": [
+        "We only eat fast food once in a while.",
+        "The busy fast food counter near the station is always full at noon.",
+        "Cooking a fresh meal at home is usually healthier than ordering fast food."
+      ]
     },
     {
       "word": "French fries",
@@ -42,6 +62,11 @@
       "ukNote": "英式常用：chips",
       "acceptedAnswers": [
         "chips"
+      ],
+      "sentences": [
+        "She shared her hot French fries with her brother.",
+        "Golden French fries taste best when they are still hot and crispy.",
+        "Do you like dipping your French fries in ketchup or eating them plain?"
       ]
     },
     {
@@ -49,49 +74,84 @@
       "pos": "n.",
       "enDef": "A small white plant bulb with a strong smell used to flavor cooking.",
       "zh": "大蒜",
-      "sentence": "Mom added chopped garlic to the green vegetables."
+      "sentence": "Mom added chopped garlic to the green vegetables.",
+      "sentences": [
+        "Mom added chopped garlic to the green vegetables.",
+        "Warm garlic bread is the best side to eat with tomato soup.",
+        "Peel two cloves of fresh garlic before you start heating the pan."
+      ]
     },
     {
       "word": "honey",
       "pos": "n.",
       "enDef": "A thick sweet golden liquid made by bees.",
       "zh": "蜂蜜",
-      "sentence": "Warm lemon tea with honey helps a sore throat."
+      "sentence": "Warm lemon tea with honey helps a sore throat.",
+      "sentences": [
+        "Warm lemon tea with honey helps a sore throat.",
+        "Busy bees collect sweet nectar from flowers to make golden honey.",
+        "Drizzle a spoonful of natural honey over your fluffy morning pancakes."
+      ]
     },
     {
       "word": "jam",
       "pos": "n.",
       "enDef": "A thick sweet spread made by boiling fruit and sugar together.",
       "zh": "果醬",
-      "sentence": "I love strawberry jam on warm breakfast bread."
+      "sentence": "I love strawberry jam on warm breakfast bread.",
+      "sentences": [
+        "I love strawberry jam on warm breakfast bread.",
+        "Grandma made a jar of sweet peach jam from the fruit in her garden.",
+        "Spread a thin layer of raspberry jam between the two sponge cakes."
+      ]
     },
     {
       "word": "lemon",
       "pos": "n.",
       "enDef": "A bright yellow oval fruit with very sour juice.",
       "zh": "檸檬",
-      "sentence": "Squeeze a little fresh lemon onto the grilled fish."
+      "sentence": "Squeeze a little fresh lemon onto the grilled fish.",
+      "sentences": [
+        "Squeeze a little fresh lemon onto the grilled fish.",
+        "A sour yellow lemon makes my face scrunch up when I taste it.",
+        "Put a thin slice of lemon into the pitcher of cold water."
+      ]
     },
     {
       "word": "lemonade",
       "pos": "n.",
       "enDef": "A refreshing sweet-and-sour cold drink made from yellow citrus juice and water.",
       "zh": "檸檬汽水；檸檬汁",
-      "sentence": "A cold glass of lemonade tastes great in summer."
+      "sentence": "A cold glass of lemonade tastes great in summer.",
+      "sentences": [
+        "A cold glass of lemonade tastes great in summer.",
+        "The kids set up a cheerful pink lemonade stand at the school fair.",
+        "We made fresh homemade lemonade with sweet honey and sparkling water."
+      ]
     },
     {
       "word": "mango",
       "pos": "n.",
       "enDef": "A sweet juicy tropical fruit with bright orange flesh and a big flat seed.",
       "zh": "芒果",
-      "sentence": "Taiwanese summer mango shaved ice is super sweet."
+      "sentence": "Taiwanese summer mango shaved ice is super sweet.",
+      "sentences": [
+        "Taiwanese summer mango shaved ice is super sweet.",
+        "Cut the ripe yellow mango carefully around its big flat seed.",
+        "She blended cold milk and juicy mango into a thick breakfast drink."
+      ]
     },
     {
       "word": "meal",
       "pos": "n.",
       "enDef": "An occasion when people sit down to eat food, such as lunch or dinner.",
       "zh": "一餐；餐點",
-      "sentence": "Thank you for cooking such a wonderful meal."
+      "sentence": "Thank you for cooking such a wonderful meal.",
+      "sentences": [
+        "Thank you for cooking such a wonderful meal.",
+        "Breakfast is an important meal that gives your brain energy for school.",
+        "Everyone helped clear the table after our big holiday meal."
+      ]
     }
   ]
 }

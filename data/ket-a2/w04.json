@@ -10,84 +10,144 @@
       "pos": "n.",
       "enDef": "The first month of the calendar year.",
       "zh": "一月",
-      "sentence": "New Year's Day is on the first of January."
+      "sentence": "New Year's Day is on the first of January.",
+      "sentences": [
+        "New Year's Day is on the first of January.",
+        "Many families write down new goals and wishes at the start of January.",
+        "Cold mountain winds often blow through our valley in late January."
+      ]
     },
     {
       "word": "February",
       "pos": "n.",
       "enDef": "The second and shortest month of the year.",
       "zh": "二月",
-      "sentence": "February only has 28 or 29 days."
+      "sentence": "February only has 28 or 29 days.",
+      "sentences": [
+        "February only has 28 or 29 days.",
+        "Our town hangs glowing red lanterns down the main street in February.",
+        "Because February is the shortest month, it always seems to pass so fast."
+      ]
     },
     {
       "word": "March",
       "pos": "n.",
       "enDef": "The third month of the year, when spring begins.",
       "zh": "三月",
-      "sentence": "The weather gets warmer in March."
+      "sentence": "The weather gets warmer in March.",
+      "sentences": [
+        "The weather gets warmer in March.",
+        "Farmers begin planting young rice shoots in the wet fields during March.",
+        "Windy days in March are great for testing homemade kites at the riverfront."
+      ]
     },
     {
       "word": "April",
       "pos": "n.",
       "enDef": "The fourth month of the year, between March and May.",
       "zh": "四月",
-      "sentence": "It often rains lightly in April."
+      "sentence": "It often rains lightly in April.",
+      "sentences": [
+        "It often rains lightly in April.",
+        "Green buds burst open on nearly every tree branch by early April.",
+        "People play silly, harmless jokes on their friends on the first of April."
+      ]
     },
     {
       "word": "May",
       "pos": "n.",
       "enDef": "The fifth month of the year, right before June.",
       "zh": "五月",
-      "sentence": "Mother's Day is celebrated in May."
+      "sentence": "Mother's Day is celebrated in May.",
+      "sentences": [
+        "Mother's Day is celebrated in May.",
+        "Our school holds its annual swimming competition near the end of May.",
+        "Longer, brighter afternoons in May give us extra time to play outdoors."
+      ]
     },
     {
       "word": "June",
       "pos": "n.",
       "enDef": "The sixth month of the year, when summer starts.",
       "zh": "六月",
-      "sentence": "Our school term ends in late June."
+      "sentence": "Our school term ends in late June.",
+      "sentences": [
+        "Our school term ends in late June.",
+        "Sweet mangoes start filling the neighborhood fruit stalls every June.",
+        "Students prepare carefully for final exams during the middle of June."
+      ]
     },
     {
       "word": "July",
       "pos": "n.",
       "enDef": "The seventh month of the year, usually very hot.",
       "zh": "七月",
-      "sentence": "We are going to summer camp in July."
+      "sentence": "We are going to summer camp in July.",
+      "sentences": [
+        "We are going to summer camp in July.",
+        "Bright fireworks light up the night sky over the harbor in July.",
+        "We always pack sunscreen and hats when traveling to the coast in July."
+      ]
     },
     {
       "word": "August",
       "pos": "n.",
       "enDef": "The eighth month of the year, right before September.",
       "zh": "八月",
-      "sentence": "August is usually the hottest month here."
+      "sentence": "August is usually the hottest month here.",
+      "sentences": [
+        "August is usually the hottest month here.",
+        "Loud cicadas sing from the leafy treetops all afternoon in August.",
+        "My cousin visits from Kaohsiung for two whole weeks every August."
+      ]
     },
     {
       "word": "September",
       "pos": "n.",
       "enDef": "The ninth month of the year, when a new school year starts.",
       "zh": "九月",
-      "sentence": "My new school semester begins in September."
+      "sentence": "My new school semester begins in September.",
+      "sentences": [
+        "My new school semester begins in September.",
+        "Families share mooncakes under the bright full moon in September.",
+        "Brand-new textbooks and fresh pencils always smell great in September."
+      ]
     },
     {
       "word": "October",
       "pos": "n.",
       "enDef": "The tenth month of the year, when Halloween happens.",
       "zh": "十月",
-      "sentence": "The evenings feel cool and nice in October."
+      "sentence": "The evenings feel cool and nice in October.",
+      "sentences": [
+        "The evenings feel cool and nice in October.",
+        "Children carve funny faces into pumpkins near the end of October.",
+        "Crisp, clear skies in October make weekend mountain hikes wonderful."
+      ]
     },
     {
       "word": "November",
       "pos": "n.",
       "enDef": "The eleventh month of the year, before December.",
       "zh": "十一月",
-      "sentence": "My birthday party is in November."
+      "sentence": "My birthday party is in November.",
+      "sentences": [
+        "My birthday party is in November.",
+        "Maple leaves on the high hills turn bright crimson during November.",
+        "Our class puts on an autumn music concert on the last Friday of November."
+      ]
     },
     {
       "word": "December",
       "pos": "n.",
       "enDef": "The twelfth and final month of the year.",
       "zh": "十二月",
-      "sentence": "Christmas comes at the end of December."
+      "sentence": "Christmas comes at the end of December.",
+      "sentences": [
+        "Christmas comes at the end of December.",
+        "Shops hang twinkling fairy lights across their windows throughout December.",
+        "We count down the final ten seconds of December to welcome the new year."
+      ]
     }
   ]
 }

@@ -1,0 +1,153 @@
+{
+  "id": "s2-29",
+  "badge": "2-29",
+  "title": "方位、宇宙與野生動物 1",
+  "bookId": "ket-a2",
+  "sectionId": "s2-nature",
+  "words": [
+    {
+      "word": "east",
+      "pos": "n.",
+      "enDef": "The compass direction where the morning sun rises.",
+      "zh": "東方",
+      "sentence": "Hualien and Taitung are on the sunny east coast.",
+      "sentences": [
+        "Hualien and Taitung are on the sunny east coast.",
+        "Every morning, the bright sun rises in the east and wakes up the town.",
+        "Turn east at the post office and walk two blocks to reach the library."
+      ]
+    },
+    {
+      "word": "west",
+      "pos": "n.",
+      "enDef": "The compass direction where the evening sun sets.",
+      "zh": "西方",
+      "sentence": "Watch the golden sun sink slowly in the west.",
+      "sentences": [
+        "Watch the golden sun sink slowly in the west.",
+        "Our balcony faces west, so we get to watch pink sunsets almost every evening.",
+        "The express train heads west toward the busy harbor city."
+      ]
+    },
+    {
+      "word": "north",
+      "pos": "n.",
+      "enDef": "The compass direction pointing straight toward the top of most maps.",
+      "zh": "北方",
+      "sentence": "Taipei is located in the north of the island.",
+      "sentences": [
+        "Taipei is located in the north of the island.",
+        "A magnetic compass needle always points toward the north.",
+        "Winters in the north are much colder and snowier than in the southern valleys."
+      ]
+    },
+    {
+      "word": "south",
+      "pos": "n.",
+      "enDef": "The compass direction opposite north, pointing toward the bottom of maps.",
+      "zh": "南方",
+      "sentence": "Birds fly south to find warmer weather in winter.",
+      "sentences": [
+        "Birds fly south to find warmer weather in winter.",
+        "Our family drove south along the highway to visit our cousins for the holidays.",
+        "Sunny fruit orchards cover the warm hills in the south of the country."
+      ]
+    },
+    {
+      "word": "space",
+      "pos": "n.",
+      "enDef": "The vast dark universe beyond Earth where planets and stars float, or empty room.",
+      "zh": "太空；空間",
+      "sentence": "Astronauts float weightlessly inside a space station.",
+      "sentences": [
+        "Astronauts float weightlessly inside a space station.",
+        "Is there enough space in your suitcase for these extra wool socks?",
+        "My dream is to visit a science museum and touch a real space suit."
+      ]
+    },
+    {
+      "word": "tree",
+      "pos": "n.",
+      "enDef": "A tall woody plant with a thick trunk, branches, and green leaves.",
+      "zh": "樹；樹木",
+      "sentence": "We rested under the cool shade of an old banyan tree.",
+      "sentences": [
+        "We rested under the cool shade of an old banyan tree.",
+        "A busy red squirrel chased its friend straight up the tall oak tree.",
+        "Every December, we decorate our living room tree with handmade paper stars."
+      ]
+    },
+    {
+      "word": "view",
+      "pos": "n.",
+      "enDef": "The beautiful scenery you can see from a window, balcony, or hilltop.",
+      "zh": "風景；視野",
+      "sentence": "The observatory tower offers an amazing view of the whole city.",
+      "sentences": [
+        "The observatory tower offers an amazing view of the whole city.",
+        "In my view, learning how to cook simple meals is a super useful skill.",
+        "Our cabin window framed a peaceful view of snow-capped peaks and pine trees."
+      ]
+    },
+    {
+      "word": "world",
+      "pos": "n.",
+      "enDef": "Our entire planet Earth with all its countries, oceans, and people.",
+      "zh": "世界",
+      "sentence": "Reading books lets you explore wonders all over the world.",
+      "sentences": [
+        "Reading books lets you explore wonders all over the world.",
+        "The young swimmer broke the world record by half a second!",
+        "At the food festival, we tasted delicious snacks from all around the world."
+      ]
+    },
+    {
+      "word": "beetle",
+      "pos": "n.",
+      "enDef": "A small crawling or flying insect with a shiny hard shell over its wings.",
+      "zh": "甲蟲",
+      "sentence": "We spotted a shiny black beetle climbing the tree bark.",
+      "sentences": [
+        "We spotted a shiny black beetle climbing the tree bark.",
+        "A horned rhinoceros beetle rested quietly on the sweet mango slice.",
+        "We watched a tiny red-and-black beetle march along the windowsill."
+      ]
+    },
+    {
+      "word": "butterfly",
+      "pos": "n.",
+      "enDef": "A gentle flying insect with wide colorful patterned wings.",
+      "zh": "蝴蝶",
+      "sentence": "A bright blue butterfly fluttered across the sunny garden.",
+      "sentences": [
+        "A bright blue butterfly fluttered across the sunny garden.",
+        "In biology class, we learned how a hungry caterpillar turns into a butterfly.",
+        "Hold completely still, and that orange butterfly might land on your sleeve!"
+      ]
+    },
+    {
+      "word": "camel",
+      "pos": "n.",
+      "enDef": "A tall desert animal with one or two humps on its back.",
+      "zh": "駱駝",
+      "sentence": "The sturdy camel walked steadily across the golden sand.",
+      "sentences": [
+        "The sturdy camel walked steadily across the golden sand.",
+        "Did you know a camel can close its nostrils tightly to keep out blowing sand?",
+        "At the desert camp, a friendly camel knelt down so tourists could take a photo."
+      ]
+    },
+    {
+      "word": "creature",
+      "pos": "n.",
+      "enDef": "Any living animal, bird, fish, or insect on Earth.",
+      "zh": "生物；動物",
+      "sentence": "The glowing jellyfish is a fascinating sea creature.",
+      "sentences": [
+        "The glowing jellyfish is a fascinating sea creature.",
+        "Every forest creature—from tiny ants to shy deer—plays an important role in nature.",
+        "Leo invented a funny green three-eyed creature for his comic strip."
+      ]
+    }
+  ]
+}

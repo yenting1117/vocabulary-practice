@@ -10,42 +10,72 @@
       "pos": "n.",
       "enDef": "A planned set time to meet someone, such as a doctor or dentist.",
       "zh": "預約；約診",
-      "sentence": "I have a dentist appointment at four o'clock on Friday."
+      "sentence": "I have a dentist appointment at four o'clock on Friday.",
+      "sentences": [
+        "I have a dentist appointment at four o'clock on Friday.",
+        "Mom called the animal clinic to book an appointment for our puppy's checkup.",
+        "Please arrive ten minutes early for your haircut appointment so we do not lose our slot."
+      ]
     },
     {
       "word": "calendar",
       "pos": "n.",
       "enDef": "A wall chart or phone app showing all the months, weeks, and dates of a year.",
       "zh": "日曆；月曆",
-      "sentence": "Circle the exam date on the kitchen calendar."
+      "sentence": "Circle the exam date on the kitchen calendar.",
+      "sentences": [
+        "Circle the exam date on the kitchen calendar.",
+        "I put a gold star sticker on my wall calendar for every day I practice piano.",
+        "According to the lunar calendar, the Lantern Festival always falls on a full moon."
+      ]
     },
     {
       "word": "century",
       "pos": "n.",
       "enDef": "A very long period of one hundred years.",
       "zh": "一世紀；百年",
-      "sentence": "This old wooden train station is over a century old."
+      "sentence": "This old wooden train station is over a century old.",
+      "sentences": [
+        "This old wooden train station is over a century old.",
+        "Can you imagine how people traveled around cities a century ago without smartphones?",
+        "That giant banyan tree in the temple courtyard has shaded visitors for more than a century."
+      ]
     },
     {
       "word": "daily",
       "pos": "adj.",
       "enDef": "Happening every single day without missing.",
       "zh": "每日的；每天地",
-      "sentence": "Walking the dog is part of our daily routine."
+      "sentence": "Walking the dog is part of our daily routine.",
+      "sentences": [
+        "Walking the dog is part of our daily routine.",
+        "Grandpa reads the daily newspaper on the balcony while drinking warm green tea.",
+        "Watering the herbs daily keeps the mint leaves fresh and bright green."
+      ]
     },
     {
       "word": "date",
       "pos": "n.",
       "enDef": "A specific numbered day of a month, such as May 12th.",
       "zh": "日期",
-      "sentence": "What is today's date? Let's write it on the board."
+      "sentence": "What is today's date? Let's write it on the board.",
+      "sentences": [
+        "What is today's date? Let's write it on the board.",
+        "Would you like to taste a sweet dried date from the fruit basket?",
+        "Have your parents chosen a date for the autumn camping trip yet?"
+      ]
     },
     {
       "word": "diary",
       "pos": "n.",
       "enDef": "A personal notebook where you write about your day or upcoming plans.",
       "zh": "日記；記事本",
-      "sentence": "She writes a few sentences in her diary every night."
+      "sentence": "She writes a few sentences in her diary every night.",
+      "sentences": [
+        "She writes a few sentences in her diary every night.",
+        "Mom flipped open her pocket diary to check whether we were free next Tuesday.",
+        "I pasted a pressed maple leaf into my travel diary to remember our mountain hike."
+      ]
     },
     {
       "word": "holiday",
@@ -56,6 +86,11 @@
       "ukNote": "美式度假常用：vacation",
       "acceptedAnswers": [
         "vacation"
+      ],
+      "sentences": [
+        "We went to Kenting during our summer holiday.",
+        "Everyone gets a day off school on Monday because it is a national holiday.",
+        "Our neighbors asked us to water their plants while they are away on holiday."
       ]
     },
     {
@@ -63,35 +98,60 @@
       "pos": "n.",
       "enDef": "The time around noon when students stop class to eat.",
       "zh": "午餐時間",
-      "sentence": "Everyone washes their hands quickly at lunchtime."
+      "sentence": "Everyone washes their hands quickly at lunchtime.",
+      "sentences": [
+        "Everyone washes their hands quickly at lunchtime.",
+        "The cafeteria smells like warm curry rice right before lunchtime.",
+        "During lunchtime, our chess club gathers at the sunny tables under the corridor."
+      ]
     },
     {
       "word": "midday",
       "pos": "n.",
       "enDef": "Twelve o'clock right in the middle of the day.",
       "zh": "正午；中午十二點",
-      "sentence": "The sunshine is brightest around midday."
+      "sentence": "The sunshine is brightest around midday.",
+      "sentences": [
+        "The sunshine is brightest around midday.",
+        "Farmers in the village rest under the shady trees during the midday heat.",
+        "The ferry from the small island arrives at the harbor right at midday."
+      ]
     },
     {
       "word": "midnight",
       "pos": "n.",
       "enDef": "Twelve o'clock in the middle of the dark night.",
       "zh": "午夜；半夜十二點",
-      "sentence": "Colorful fireworks lit up Taipei 101 at midnight."
+      "sentence": "Colorful fireworks lit up Taipei 101 at midnight.",
+      "sentences": [
+        "Colorful fireworks lit up Taipei 101 at midnight.",
+        "We stayed awake until midnight on New Year's Eve to hear the temple bells ring.",
+        "In the fairy tale, the magic glass carriage turns back into a pumpkin at midnight."
+      ]
     },
     {
       "word": "minute",
       "pos": "n.",
       "enDef": "A short unit of time made up of 60 seconds.",
       "zh": "分鐘",
-      "sentence": "Please wait just one minute while I tie my shoes."
+      "sentence": "Please wait just one minute while I tie my shoes.",
+      "sentences": [
+        "Please wait just one minute while I tie my shoes.",
+        "Every minute counts when you are racing to catch the morning school bus.",
+        "Warm the cup of cocoa for just one minute so it is cozy and not too hot."
+      ]
     },
     {
       "word": "moment",
       "pos": "n.",
       "enDef": "A very brief tiny period of time.",
       "zh": "片刻；瞬間",
-      "sentence": "Just a moment, please! I am almost ready."
+      "sentence": "Just a moment, please! I am almost ready.",
+      "sentences": [
+        "Just a moment, please! I am almost ready.",
+        "Seeing a baby sea turtle crawl toward the waves was the happiest moment of my trip.",
+        "At the moment, my cousin is learning how to bake sourdough bread."
+      ]
     }
   ]
 }

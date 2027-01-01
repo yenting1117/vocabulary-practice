@@ -10,84 +10,144 @@
       "pos": "adj.",
       "enDef": "At a high, challenging level for learners who already know a lot.",
       "zh": "進階的；高級的",
-      "sentence": "After two years of practice, she joined the advanced swimming class."
+      "sentence": "After two years of practice, she joined the advanced swimming class.",
+      "sentences": [
+        "After two years of practice, she joined the advanced swimming class.",
+        "This puzzle box is for advanced builders because it has over two thousand tiny pieces.",
+        "Modern robots use advanced sensors to avoid bumping into tables and chairs."
+      ]
     },
     {
       "word": "art",
       "pos": "n.",
       "enDef": "A creative school subject where you draw, paint, and make crafts.",
       "zh": "美術；藝術",
-      "sentence": "We painted watercolor mountains in art class today."
+      "sentence": "We painted watercolor mountains in art class today.",
+      "sentences": [
+        "We painted watercolor mountains in art class today.",
+        "On Saturday morning, our family visited the modern art museum downtown.",
+        "Folding tiny paper cranes is a traditional Japanese art that takes lots of patience."
+      ]
     },
     {
       "word": "beginner",
       "pos": "n.",
       "enDef": "A person who has just started learning a new skill or hobby.",
       "zh": "初學者；新手",
-      "sentence": "This easy piano book is perfect for a beginner."
+      "sentence": "This easy piano book is perfect for a beginner.",
+      "sentences": [
+        "This easy piano book is perfect for a beginner.",
+        "Every champion skater started out as a wobbly beginner on the ice.",
+        "The ski instructor led our beginner group down the gentle green slope first."
+      ]
     },
     {
       "word": "biology",
       "pos": "n.",
       "enDef": "The school science subject that studies plants, animals, and living things.",
       "zh": "生物學",
-      "sentence": "We looked at green plant cells in biology class."
+      "sentence": "We looked at green plant cells in biology class.",
+      "sentences": [
+        "We looked at green plant cells in biology class.",
+        "Because Lena loves frogs and butterflies, she wants to study biology when she grows up.",
+        "Our biology teacher brought a real microscope so we could inspect pond water."
+      ]
     },
     {
       "word": "blackboard",
       "pos": "n.",
       "enDef": "A large dark board at the front of a classroom for writing with chalk.",
       "zh": "黑板",
-      "sentence": "The teacher wrote five new words on the blackboard."
+      "sentence": "The teacher wrote five new words on the blackboard.",
+      "sentences": [
+        "The teacher wrote five new words on the blackboard.",
+        "Two students stayed after school to wipe the chalk dust off the blackboard.",
+        "From the back row, I could still read the big math diagram on the blackboard."
+      ]
     },
     {
       "word": "board",
       "pos": "n.",
       "enDef": "A large flat wall panel in class that teachers write notes on.",
       "zh": "白板／黑板；板子",
-      "sentence": "Please copy the homework dates from the board."
+      "sentence": "Please copy the homework dates from the board.",
+      "sentences": [
+        "Please copy the homework dates from the board.",
+        "Let's set up the wooden chess board on the picnic blanket under the oak tree.",
+        "Passengers with young children may now board the airplane through gate nine."
+      ]
     },
     {
       "word": "chemistry",
       "pos": "n.",
       "enDef": "The science subject that studies what substances are made of and how they mix.",
       "zh": "化學",
-      "sentence": "Mixing baking soda and vinegar is a fun chemistry experiment."
+      "sentence": "Mixing baking soda and vinegar is a fun chemistry experiment.",
+      "sentences": [
+        "Mixing baking soda and vinegar is a fun chemistry experiment.",
+        "In science club, we learned how chemistry explains why cut apples turn brown in the air.",
+        "Always wear safety goggles when you mix liquids in the chemistry lab."
+      ]
     },
     {
       "word": "class",
       "pos": "n.",
       "enDef": "A group of students who learn together during one school lesson.",
       "zh": "班級；一堂課",
-      "sentence": "Our whole class cheered when we won the relay race."
+      "sentence": "Our whole class cheered when we won the relay race.",
+      "sentences": [
+        "Our whole class cheered when we won the relay race.",
+        "I take a fun pottery class at the neighborhood center every Saturday afternoon.",
+        "Please keep your desk tidy before the next class starts."
+      ]
     },
     {
       "word": "classmate",
       "pos": "n.",
       "enDef": "Another student who studies in the same school group as you.",
       "zh": "同班同學",
-      "sentence": "My classmate lent me a sharpener during the quiz."
+      "sentence": "My classmate lent me a sharpener during the quiz.",
+      "sentences": [
+        "My classmate lent me a sharpener during the quiz.",
+        "I sat next to a friendly new classmate who just moved here from Canada.",
+        "Every classmate signed the get-well card for Sam while he rested at home."
+      ]
     },
     {
       "word": "college",
       "pos": "n.",
       "enDef": "A place where older students continue studying after high school.",
       "zh": "學院；大學",
-      "sentence": "My older cousin studies music at a famous college."
+      "sentence": "My older cousin studies music at a famous college.",
+      "sentences": [
+        "My older cousin studies music at a famous college.",
+        "When my brother goes to college next autumn, he will live in a student dorm.",
+        "Our city science fair was held inside the big hall at the local college."
+      ]
     },
     {
       "word": "course",
       "pos": "n.",
       "enDef": "A series of organized lessons on one topic, such as English or coding.",
       "zh": "課程",
-      "sentence": "I signed up for a fun summer drawing course."
+      "sentence": "I signed up for a fun summer drawing course.",
+      "sentences": [
+        "I signed up for a fun summer drawing course.",
+        "For the main course at dinner, we ordered roasted chicken with sweet potatoes.",
+        "Our clever puppy dashed through the whole agility course without missing a jump."
+      ]
     },
     {
       "word": "dictionary",
       "pos": "n.",
       "enDef": "A reference book or app that explains the meanings and spellings of words.",
       "zh": "字典",
-      "sentence": "Look up any new word in your English dictionary."
+      "sentence": "Look up any new word in your English dictionary.",
+      "sentences": [
+        "Look up any new word in your English dictionary.",
+        "My pocket picture dictionary helps me remember the names of tropical fruits.",
+        "When I was unsure how to spell 'island,' I checked the thick dictionary on the shelf."
+      ]
     }
   ]
 }

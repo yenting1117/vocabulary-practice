@@ -1,0 +1,153 @@
+{
+  "id": "s2-27",
+  "badge": "2-27",
+  "title": "大自然與地形景觀",
+  "bookId": "ket-a2",
+  "sectionId": "s2-nature",
+  "words": [
+    {
+      "word": "beach",
+      "pos": "n.",
+      "enDef": "A sandy or pebbly strip of land right beside the ocean waves.",
+      "zh": "海灘；沙灘",
+      "sentence": "We built a giant sandcastle on the sunny beach.",
+      "sentences": [
+        "We built a giant sandcastle on the sunny beach.",
+        "Every morning, volunteers walk along the beach to pick up washed-up litter.",
+        "We collected smooth white shells and watched tiny crabs race across the beach."
+      ]
+    },
+    {
+      "word": "coast",
+      "pos": "n.",
+      "enDef": "The edge of land stretching right along the sea or ocean.",
+      "zh": "海岸；沿岸",
+      "sentence": "The east coast of Taiwan has breathtaking blue ocean views.",
+      "sentences": [
+        "The east coast of Taiwan has breathtaking blue ocean views.",
+        "Small fishing boats lined the quiet harbor along the southern coast.",
+        "A scenic railway hugs the rocky coast so passengers can admire the waves."
+      ]
+    },
+    {
+      "word": "desert",
+      "pos": "n.",
+      "enDef": "A huge dry sandy region where very little rain falls.",
+      "zh": "沙漠",
+      "sentence": "Camels can walk for days across the hot dry desert.",
+      "sentences": [
+        "Camels can walk for days across the hot dry desert.",
+        "Although the desert is scorching hot at noon, the air turns freezing cold at night.",
+        "A cactus stores rainwater inside its thick stem to survive in the desert."
+      ]
+    },
+    {
+      "word": "environment",
+      "pos": "n.",
+      "enDef": "The natural world of air, water, forests, and wildlife around us.",
+      "zh": "環境；自然環境",
+      "sentence": "Recycling bottles and saving water help protect the environment.",
+      "sentences": [
+        "Recycling bottles and saving water help protect the environment.",
+        "Bringing your own reusable bag to the store is an easy way to help the environment.",
+        "Our science club planted twenty young trees to make our neighborhood environment greener."
+      ]
+    },
+    {
+      "word": "field",
+      "pos": "n.",
+      "enDef": "A wide open flat piece of grassy land used for farming or sports.",
+      "zh": "田野；運動場",
+      "sentence": "Golden rice grew across the wide sunny field.",
+      "sentences": [
+        "Golden rice grew across the wide sunny field.",
+        "Both soccer teams ran onto the grassy field as the crowd started cheering.",
+        "Next Friday, our fourth-grade class is going on a field trip to the space museum."
+      ]
+    },
+    {
+      "word": "fire",
+      "pos": "n.",
+      "enDef": "Bright hot glowing flames that give warmth and light.",
+      "zh": "火；營火",
+      "sentence": "We roasted marshmallows carefully around the warm camp fire.",
+      "sentences": [
+        "We roasted marshmallows carefully around the warm camp fire.",
+        "Everyone walked calmly outside in a straight line when the fire alarm rang.",
+        "Grandpa lit a crackling fire in the stone fireplace to warm up the cabin."
+      ]
+    },
+    {
+      "word": "flower",
+      "pos": "n.",
+      "enDef": "The colorful sweet-smelling blossom growing on a plant.",
+      "zh": "花朵",
+      "sentence": "A yellow butterfly rested softly on the pink flower.",
+      "sentences": [
+        "A yellow butterfly rested softly on the pink flower.",
+        "The tall sunflower turns its bright yellow flower to follow the sunlight.",
+        "Mom pressed a purple dried flower inside her favorite poetry book."
+      ]
+    },
+    {
+      "word": "forest",
+      "pos": "n.",
+      "enDef": "A very large natural area thickly covered with tall trees.",
+      "zh": "森林",
+      "sentence": "Cool shade and singing birds filled the quiet forest.",
+      "sentences": [
+        "Cool shade and singing birds filled the quiet forest.",
+        "Rangers carefully watch the pine forest during dry months to prevent wildfires.",
+        "Tall ferns and mossy rocks lined the cool stream winding through the forest."
+      ]
+    },
+    {
+      "word": "grass",
+      "pos": "n.",
+      "enDef": "Short thin green plants covering parks, lawns, and hills.",
+      "zh": "草；草地（不可數）",
+      "sentence": "We spread our picnic blanket on the soft green grass.",
+      "sentences": [
+        "We spread our picnic blanket on the soft green grass.",
+        "Morning dew made the backyard grass sparkle like tiny diamonds.",
+        "Dad pushed the lawnmower back and forth to trim the overgrown grass."
+      ]
+    },
+    {
+      "word": "ground",
+      "pos": "n.",
+      "enDef": "The solid outdoor earth or surface beneath your feet.",
+      "zh": "地面；土地",
+      "sentence": "Colorful autumn leaves covered the park ground.",
+      "sentences": [
+        "Colorful autumn leaves covered the park ground.",
+        "The bookstore is on the ground floor, right next to the main entrance.",
+        "We knelt on the damp ground to watch a line of ants carry breadcrumbs."
+      ]
+    },
+    {
+      "word": "hill",
+      "pos": "n.",
+      "enDef": "A rounded raised piece of land smaller than a high mountain.",
+      "zh": "小山丘",
+      "sentence": "We hiked up the grassy hill to watch the city lights.",
+      "sentences": [
+        "We hiked up the grassy hill to watch the city lights.",
+        "Riding a bike up that steep hill made my legs tired, but coasting down was thrilling!",
+        "An old white lighthouse stands proudly at the top of the rocky coastal hill."
+      ]
+    },
+    {
+      "word": "island",
+      "pos": "n.",
+      "enDef": "A piece of land completely surrounded by water on every side.",
+      "zh": "島嶼",
+      "sentence": "Taiwan is a beautiful green island surrounded by the ocean.",
+      "sentences": [
+        "Taiwan is a beautiful green island surrounded by the ocean.",
+        "We took a forty-minute ferry to visit a peaceful little island with no cars.",
+        "In the adventure novel, the kids find a secret map to a hidden treasure island."
+      ]
+    }
+  ]
+}

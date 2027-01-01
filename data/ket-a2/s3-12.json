@@ -1,0 +1,153 @@
+{
+  "id": "s3-12",
+  "badge": "3-12",
+  "title": "日常動作 9",
+  "bookId": "ket-a2",
+  "sectionId": "s3-verbs",
+  "words": [
+    {
+      "word": "pass",
+      "pos": "v.",
+      "enDef": "To succeed on a test, hand something over, or walk right by a building.",
+      "zh": "通過（考試）；傳遞；經過",
+      "sentence": "With steady practice, she will pass the KET exam smoothly.",
+      "sentences": [
+        "With steady practice, she will pass the KET exam smoothly.",
+        "Could you please pass the bowl of cherry tomatoes down to this end?",
+        "Every morning on our walk to school, we pass a cozy red-brick bakery."
+      ]
+    },
+    {
+      "word": "pay",
+      "pos": "v.",
+      "enDef": "To hand over cash or tap a card to buy goods or tickets.",
+      "zh": "付款；支付",
+      "sentence": "You can pay by cash or card at the counter.",
+      "sentences": [
+        "You can pay by cash or card at the counter.",
+        "Always pay close attention when the science teacher demonstrates a lab step.",
+        "How much did you pay for that adorable frog-shaped coin purse?"
+      ]
+    },
+    {
+      "word": "plan",
+      "pos": "v.",
+      "enDef": "To think ahead and organize the steps for a trip or project.",
+      "zh": "計畫；規劃",
+      "sentence": "Let's plan a fun family hike for next Sunday.",
+      "sentences": [
+        "Let's plan a fun family hike for next Sunday.",
+        "Our backup plan is to visit the indoor aquarium if it starts pouring.",
+        "Good writers always plan their beginning, middle, and ending before drafting."
+      ]
+    },
+    {
+      "word": "point",
+      "pos": "v.",
+      "enDef": "To aim your finger toward something so others notice it.",
+      "zh": "指著；分數",
+      "sentence": "The tour guide used a stick to point at the ancient map.",
+      "sentences": [
+        "The tour guide used a stick to point at the ancient map.",
+        "Our volleyball team needed only one more point to win the final set!",
+        "Maya made a clever point about saving rainwater for the school garden."
+      ]
+    },
+    {
+      "word": "post",
+      "pos": "v.",
+      "enDef": "To mail a letter at a mailbox, or share a message online.",
+      "zh": "郵寄；張貼；發布",
+      "sentence": "Did you post the holiday card to Uncle Tom yet?",
+      "sentences": [
+        "Did you post the holiday card to Uncle Tom yet?",
+        "Our teacher will post the science fair photos on the class board tomorrow.",
+        "Tie the puppy's leash securely to the wooden post while you buy water."
+      ]
+    },
+    {
+      "word": "prepare",
+      "pos": "v.",
+      "enDef": "To get ready in advance for a meal, trip, or exam.",
+      "zh": "準備",
+      "sentence": "We have a whole year to prepare calmly for the test.",
+      "sentences": [
+        "We have a whole year to prepare calmly for the test.",
+        "Grandpa started early in the morning to prepare handmade dumpling wrappers.",
+        "Check the weather report so you can prepare the right clothes for camp."
+      ]
+    },
+    {
+      "word": "print",
+      "pos": "v.",
+      "enDef": "To put digital text or photos onto paper using a printer.",
+      "zh": "列印",
+      "sentence": "Could you print two copies of our reading worksheet?",
+      "sentences": [
+        "Could you print two copies of our reading worksheet?",
+        "Please print your full name in neat capital letters at the top of the ticket.",
+        "We spotted a tiny deer print pressed clearly into the damp forest mud."
+      ]
+    },
+    {
+      "word": "pull",
+      "pos": "v.",
+      "enDef": "To draw a door, wagon, or suitcase steadily toward yourself.",
+      "zh": "拉；拖",
+      "sentence": "Pull the handle gently to open the library door.",
+      "sentences": [
+        "Pull the handle gently to open the library door.",
+        "Never pull a cat's tail, even if you think it looks fluffy and cute.",
+        "Two strong oxen used to pull heavy wooden carts along the farm road."
+      ]
+    },
+    {
+      "word": "push",
+      "pos": "v.",
+      "enDef": "To press firmly against a door, swing, or cart to move it forward.",
+      "zh": "推",
+      "sentence": "Push the shopping cart carefully down the aisle.",
+      "sentences": [
+        "Push the shopping cart carefully down the aisle.",
+        "Could you push me higher on the playground swing, please?",
+        "Press and push the silver button beside the crosswalk to request a green light."
+      ]
+    },
+    {
+      "word": "put",
+      "pos": "v.",
+      "enDef": "To place an object gently down in a chosen spot.",
+      "zh": "放；放置",
+      "sentence": "Please put your finished books back on the shelf.",
+      "sentences": [
+        "Please put your finished books back on the shelf.",
+        "Remember to put sunscreen on your shoulders before jumping into the ocean.",
+        "Where did I put my shiny green pencil sharpener five minutes ago?"
+      ]
+    },
+    {
+      "word": "read",
+      "pos": "v.",
+      "enDef": "To look at written words in a book and understand the story.",
+      "zh": "閱讀；唸出",
+      "sentence": "I love to read funny English comics before bedtime.",
+      "sentences": [
+        "I love to read funny English comics before bedtime.",
+        "Can you read the tiny arrival time on that train screen across the hall?",
+        "Our teacher asked two volunteers to read the play's dialogue aloud."
+      ]
+    },
+    {
+      "word": "receive",
+      "pos": "v.",
+      "enDef": "To be given or delivered a gift, letter, or high score.",
+      "zh": "收到；獲得",
+      "sentence": "It is exciting to receive a postcard from a penfriend.",
+      "sentences": [
+        "It is exciting to receive a postcard from a penfriend.",
+        "Every runner who finishes the five-kilometer fun run will receive a shiny ribbon.",
+        "Wait by the porch if you expect to receive a flower delivery this afternoon."
+      ]
+    }
+  ]
+}

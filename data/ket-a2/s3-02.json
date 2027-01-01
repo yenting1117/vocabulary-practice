@@ -1,0 +1,153 @@
+{
+  "id": "s3-02",
+  "badge": "3-02",
+  "title": "思考與溝通動詞 2",
+  "bookId": "ket-a2",
+  "sectionId": "s3-verbs",
+  "words": [
+    {
+      "word": "explain",
+      "pos": "v.",
+      "enDef": "To make an idea or rule clear and easy for someone to understand.",
+      "zh": "解釋；說明",
+      "sentence": "Please explain how to solve this fraction step by step.",
+      "sentences": [
+        "Please explain how to solve this fraction step by step.",
+        "Can you explain the rules of this board game before we roll the dice?",
+        "The zookeeper stopped to explain why red pandas have such bushy tails."
+      ]
+    },
+    {
+      "word": "forget",
+      "pos": "v.",
+      "enDef": "To fail to remember a name, word, or item you needed to bring.",
+      "zh": "忘記",
+      "sentence": "Do not forget to pack your water bottle tomorrow.",
+      "sentences": [
+        "Do not forget to pack your water bottle tomorrow.",
+        "I will never forget the night we watched fireflies glow in the hills.",
+        "Write the dentist appointment on the calendar so we do not forget it."
+      ]
+    },
+    {
+      "word": "guess",
+      "pos": "v.",
+      "enDef": "To give your best idea when you are not completely sure of the answer.",
+      "zh": "猜測；猜想",
+      "sentence": "Can you guess how many jellybeans are in this jar?",
+      "sentences": [
+        "Can you guess how many jellybeans are in this jar?",
+        "Close your eyes and guess which fruit I just placed in your hand!",
+        "Looking at those dark clouds, I guess we will need our raincoats soon."
+      ]
+    },
+    {
+      "word": "hope",
+      "pos": "v.",
+      "enDef": "To wish warmly that something good will happen soon.",
+      "zh": "希望；期盼",
+      "sentence": "I really hope the weather stays sunny for our picnic.",
+      "sentences": [
+        "I really hope the weather stays sunny for our picnic.",
+        "We all hope our injured classmate feels better before the field trip.",
+        "Don't lose hope—sometimes the missing puzzle piece is hiding under the rug!"
+      ]
+    },
+    {
+      "word": "invite",
+      "pos": "v.",
+      "enDef": "To kindly ask someone to come to your party, home, or outing.",
+      "zh": "邀請",
+      "sentence": "We decided to invite our cousins over for dumplings.",
+      "sentences": [
+        "We decided to invite our cousins over for dumplings.",
+        "Should we invite the new kid from next door to join our bike ride?",
+        "Our school will invite a real astronaut to speak in the gym next Friday."
+      ]
+    },
+    {
+      "word": "know",
+      "pos": "v.",
+      "enDef": "To have facts, skills, or a friend clearly in your mind.",
+      "zh": "知道；認識",
+      "sentence": "Do you know the British spelling of color?",
+      "sentences": [
+        "Do you know the British spelling of color?",
+        "Do you know the friendly librarian who always wears owl earrings?",
+        "Most ten-year-olds know how to tie their shoelaces in a neat double knot."
+      ]
+    },
+    {
+      "word": "mean",
+      "pos": "v.",
+      "enDef": "To express a particular idea, or to intend something.",
+      "zh": "意思是；打算",
+      "sentence": "What does this new English phrase mean?",
+      "sentences": [
+        "What does this new English phrase mean?",
+        "I am so sorry—I did not mean to knock over your tower of blocks!",
+        "Getting a hand-drawn birthday card will mean so much to Uncle Ben."
+      ]
+    },
+    {
+      "word": "mind",
+      "pos": "v.",
+      "enDef": "To feel annoyed by something, or to watch out carefully.",
+      "zh": "介意；小心",
+      "sentence": "Do you mind if I open the window for fresh air?",
+      "sentences": [
+        "Do you mind if I open the window for fresh air?",
+        "Mind the slippery stone steps when you walk down to the river!",
+        "At the last minute, Leo changed his mind and ordered warm corn soup instead."
+      ]
+    },
+    {
+      "word": "offer",
+      "pos": "v.",
+      "enDef": "To kindly ask if someone would like help, food, or a seat.",
+      "zh": "主動提供；提議",
+      "sentence": "She was polite enough to offer her bus seat to Grandma.",
+      "sentences": [
+        "She was polite enough to offer her bus seat to Grandma.",
+        "Our friendly neighbors always offer us sweet loquats from their backyard tree.",
+        "Thank you for the kind offer, but I can carry this light backpack myself."
+      ]
+    },
+    {
+      "word": "prefer",
+      "pos": "v.",
+      "enDef": "To like one choice better than another.",
+      "zh": "較喜歡；偏愛",
+      "sentence": "I prefer sweet strawberries to sour lemons.",
+      "sentences": [
+        "I prefer sweet strawberries to sour lemons.",
+        "On rainy afternoons, I prefer playing chess indoors rather than watching TV.",
+        "Which do you prefer for breakfast—warm rice porridge or buttered toast?"
+      ]
+    },
+    {
+      "word": "remember",
+      "pos": "v.",
+      "enDef": "To keep a fact or memory in your mind and bring it back when needed.",
+      "zh": "記得；記住",
+      "sentence": "Reviewing words after one week helps you remember them.",
+      "sentences": [
+        "Reviewing words after one week helps you remember them.",
+        "Do you remember the funny monkey that stole a banana at the zoo?",
+        "Always remember to lock the back gate after letting the puppy outside."
+      ]
+    },
+    {
+      "word": "repeat",
+      "pos": "v.",
+      "enDef": "To say or do something one more time.",
+      "zh": "重複；再說一次",
+      "sentence": "Could you please repeat that sentence a little slower?",
+      "sentences": [
+        "Could you please repeat that sentence a little slower?",
+        "Listen to the piano melody once, then try to repeat the same four notes.",
+        "Please do not repeat that secret to anyone before the surprise party!"
+      ]
+    }
+  ]
+}

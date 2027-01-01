@@ -1,0 +1,153 @@
+{
+  "id": "s3-31",
+  "badge": "3-31",
+  "title": "材質、特徵與比較級",
+  "bookId": "ket-a2",
+  "sectionId": "s3-adj",
+  "words": [
+    {
+      "word": "metal",
+      "pos": "n.",
+      "enDef": "A hard shiny solid material like iron, steel, or aluminum.",
+      "zh": "金屬；金屬的",
+      "sentence": "Keys, coins, and spoons are usually made of metal.",
+      "sentences": [
+        "Keys, coins, and spoons are usually made of metal.",
+        "Fill your reusable metal water bottle before we leave for the hike.",
+        "A strong magnet sticks right onto the shiny metal door of the fridge."
+      ]
+    },
+    {
+      "word": "plastic",
+      "pos": "n.",
+      "enDef": "A light smooth man-made material used for bottles, rulers, and toys.",
+      "zh": "塑膠；塑膠的",
+      "sentence": "Please rinse and recycle empty plastic bottles.",
+      "sentences": [
+        "Please rinse and recycle empty plastic bottles.",
+        "We packed our sandwiches in a sturdy plastic lunchbox so they would not squish.",
+        "Many shops now use paper bags instead of thin plastic bags."
+      ]
+    },
+    {
+      "word": "leather",
+      "pos": "n.",
+      "enDef": "A strong flexible material used for making belts, boots, and wallets.",
+      "zh": "皮革；皮製的",
+      "sentence": "Dad wears sturdy brown leather shoes to work.",
+      "sentences": [
+        "Dad wears sturdy brown leather shoes to work.",
+        "My uncle gave me a soft leather baseball glove for my tenth birthday.",
+        "The old fairy tale book had a dark green leather cover with gold letters."
+      ]
+    },
+    {
+      "word": "wooden",
+      "pos": "adj.",
+      "enDef": "Made completely out of wood from trees.",
+      "zh": "木製的",
+      "sentence": "We walked across a charming old wooden bridge.",
+      "sentences": [
+        "We walked across a charming old wooden bridge.",
+        "Stir the bubbling tomato soup slowly with a long wooden spoon.",
+        "Grandpa carved a tiny wooden sailboat for us to float in the pond."
+      ]
+    },
+    {
+      "word": "striped",
+      "pos": "adj.",
+      "enDef": "Decorated with neat parallel bands of different shades.",
+      "zh": "有條紋的",
+      "sentence": "He wore a cheerful blue-and-white striped T-shirt.",
+      "sentences": [
+        "He wore a cheerful blue-and-white striped T-shirt.",
+        "A fuzzy yellow-and-black striped bumblebee buzzed around the lavender.",
+        "Our sleepy striped tabby cat loves napping in a patch of afternoon sun."
+      ]
+    },
+    {
+      "word": "wild",
+      "pos": "adj.",
+      "enDef": "Living freely in nature rather than kept as a home pet.",
+      "zh": "野生的",
+      "sentence": "We watched wild monkeys climbing in the mountain forest.",
+      "sentences": [
+        "We watched wild monkeys climbing in the mountain forest.",
+        "We discovered sweet wild blackberries growing beside the wooden fence.",
+        "The stadium crowd went wild when our team scored in the final second!"
+      ]
+    },
+    {
+      "word": "whole",
+      "pos": "adj.",
+      "enDef": "Complete and entire, with every single part included.",
+      "zh": "整個的；全部的",
+      "sentence": "Our whole family cheered when the countdown hit zero.",
+      "sentences": [
+        "Our whole family cheered when the countdown hit zero.",
+        "I read the whole adventure comic in one rainy afternoon.",
+        "Our hungry puppy gobbled up the whole bowl of kibble in thirty seconds."
+      ]
+    },
+    {
+      "word": "various",
+      "pos": "adj.",
+      "enDef": "Several different types or kinds.",
+      "zh": "各式各樣的",
+      "sentence": "The night market sells various sweet snacks and drinks.",
+      "sentences": [
+        "The night market sells various sweet snacks and drinks.",
+        "The botanical garden grows various tropical orchids from across Asia.",
+        "Students painted clay mugs in various bright colors during pottery club."
+      ]
+    },
+    {
+      "word": "wonderful",
+      "pos": "adj.",
+      "enDef": "Really delightful, marvelous, and bringing great happiness.",
+      "zh": "美好的；精彩的",
+      "sentence": "Thank you for a wonderful New Year's Day outing!",
+      "sentences": [
+        "Thank you for a wonderful New Year's Day outing!",
+        "The smell of fresh pine needles after the rain is truly wonderful.",
+        "My music teacher is a wonderful pianist who can play any song by ear."
+      ]
+    },
+    {
+      "word": "worried",
+      "pos": "adj.",
+      "enDef": "Feeling uneasy and anxious about what might happen.",
+      "zh": "擔心的；焦慮的",
+      "sentence": "Do not feel worried before the test—you practiced well.",
+      "sentences": [
+        "Do not feel worried before the test—you practiced well.",
+        "Mom looked worried when our cat did not come home for dinner.",
+        "There is no need to be worried—we packed plenty of bandages and snacks."
+      ]
+    },
+    {
+      "word": "worse",
+      "pos": "adj.",
+      "enDef": "More bad or less pleasant than before.",
+      "zh": "更糟的；更差的",
+      "sentence": "The rainy weather got even worse in the afternoon.",
+      "sentences": [
+        "The rainy weather got even worse in the afternoon.",
+        "My sore throat felt worse this morning, so I drank warm ginger tea.",
+        "Skipping breakfast made my headache feel even worse by lunchtime."
+      ]
+    },
+    {
+      "word": "worst",
+      "pos": "adj.",
+      "enDef": "The most bad or unpleasant of all.",
+      "zh": "最糟的；最差的",
+      "sentence": "Forgetting your umbrella in a typhoon is the worst feeling.",
+      "sentences": [
+        "Forgetting your umbrella in a typhoon is the worst feeling.",
+        "The worst part of camping is stepping into a puddle with your last dry socks.",
+        "That traffic jam on Sunday night was the worst delay of our entire road trip."
+      ]
+    }
+  ]
+}

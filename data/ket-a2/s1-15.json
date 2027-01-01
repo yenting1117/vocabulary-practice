@@ -11,28 +11,51 @@
       "enDef": "A warm covering for a hand with separate spaces for each finger.",
       "zh": "手套",
       "sentence": "Put on your wool gloves before building a snowman.",
-      "answerOverride": "gloves"
+      "answerOverride": "gloves",
+      "sentences": [
+        {
+          "text": "Put on your wool gloves before building a snowman.",
+          "answerOverride": "gloves"
+        },
+        "Leo caught the high baseball cleanly in his brown leather glove.",
+        "I dropped my right winter glove somewhere along the snowy path to school."
+      ]
     },
     {
       "word": "handbag",
       "pos": "n.",
       "enDef": "A small purse or bag carried by hand or over the shoulder for keys and money.",
       "zh": "手提包",
-      "sentence": "Mom kept her wallet and tissues inside her handbag."
+      "sentence": "Mom kept her wallet and tissues inside her handbag.",
+      "sentences": [
+        "Mom kept her wallet and tissues inside her handbag.",
+        "Aunt Sue pulled a folding umbrella out of her big leather handbag when it started to drizzle.",
+        "Please do not leave your handbag on the restaurant chair when you stand up."
+      ]
     },
     {
       "word": "hoodie",
       "pos": "n.",
       "enDef": "A cozy warm sweatshirt with an attached cloth cover for your head.",
       "zh": "連帽衫；帽T",
-      "sentence": "He loves wearing his soft gray hoodie on cool mornings."
+      "sentence": "He loves wearing his soft gray hoodie on cool mornings.",
+      "sentences": [
+        "He loves wearing his soft gray hoodie on cool mornings.",
+        "I pulled up the hood of my green hoodie when a chilly breeze blew across the field.",
+        "Our basketball team designed a cool navy hoodie with our mascot on the back."
+      ]
     },
     {
       "word": "jacket",
       "pos": "n.",
       "enDef": "A short light or warm outer coat reaching down to the waist.",
       "zh": "夾克；短外套",
-      "sentence": "Bring a light jacket because the classroom air is cool."
+      "sentence": "Bring a light jacket because the classroom air is cool.",
+      "sentences": [
+        "Bring a light jacket because the classroom air is cool.",
+        "Zip up your denim jacket before riding your scooter down the windy street.",
+        "Wait a second—you almost left your orange rain jacket on the school bus!"
+      ]
     },
     {
       "word": "jewelry",
@@ -43,6 +66,11 @@
       "ukNote": "英式拼法：jewellery",
       "acceptedAnswers": [
         "jewellery"
+      ],
+      "sentences": [
+        "Grandma keeps her old jewelry in a musical box.",
+        "During PE class, students must take off all jewelry so nobody gets hurt.",
+        "The history museum displays ancient royal jewelry made of gold and bright blue stones."
       ]
     },
     {
@@ -54,6 +82,11 @@
       "ukNote": "美式常用：sweater",
       "acceptedAnswers": [
         "sweater"
+      ],
+      "sentences": [
+        "Wear a thick red jumper when the weather turns cold.",
+        "My sister accidentally shrank her favorite wool jumper in the hot washing machine.",
+        "The crowd cheered loudly as the young high jumper leaped smoothly over the bar."
       ]
     },
     {
@@ -61,42 +94,72 @@
       "pos": "n.",
       "enDef": "A set of special clothes or tools needed for a sport or hobby.",
       "zh": "全套裝備；運動服",
-      "sentence": "Remember to bring your football kit for Saturday's match."
+      "sentence": "Remember to bring your football kit for Saturday's match.",
+      "sentences": [
+        "Remember to bring your football kit for Saturday's match.",
+        "Dad keeps a small first-aid kit with bandages inside our camping tent.",
+        "On rainy Sundays, I love building tiny wooden airplanes from a hobby kit."
+      ]
     },
     {
       "word": "make-up",
       "pos": "n.",
       "enDef": "Colored powders or creams put on the face for stage shows or dressing up.",
       "zh": "化妝品；彩妝",
-      "sentence": "The actors wore bright stage make-up for the school play."
+      "sentence": "The actors wore bright stage make-up for the school play.",
+      "sentences": [
+        "The actors wore bright stage make-up for the school play.",
+        "After the circus show, the clown washed all his colorful face make-up off with warm water.",
+        "My older sister keeps her lip gloss and make-up brushes in a neat pink pouch."
+      ]
     },
     {
       "word": "necklace",
       "pos": "n.",
       "enDef": "A string of beads, pearls, or metal worn around the neck.",
       "zh": "項鍊",
-      "sentence": "She gave her mother a pretty shell necklace from the beach."
+      "sentence": "She gave her mother a pretty shell necklace from the beach.",
+      "sentences": [
+        "She gave her mother a pretty shell necklace from the beach.",
+        "Look at the sparkling butterfly pendant hanging on that silver necklace.",
+        "At the night market, I bought a handmade wooden bead necklace for my aunt."
+      ]
     },
     {
       "word": "pocket",
       "pos": "n.",
       "enDef": "A small cloth pouch sewn into pants or a coat to hold coins or tissues.",
       "zh": "口袋",
-      "sentence": "Keep your bus card safely inside your jacket pocket."
+      "sentence": "Keep your bus card safely inside your jacket pocket.",
+      "sentences": [
+        "Keep your bus card safely inside your jacket pocket.",
+        "He reached into his jeans pocket and pulled out a smooth lucky pebble.",
+        "Tuck your train ticket into the front zippered pocket of your travel bag."
+      ]
     },
     {
       "word": "purse",
       "pos": "n.",
       "enDef": "A small pouch for holding coins and banknotes.",
       "zh": "零錢包；小錢包",
-      "sentence": "She put her lucky coins inside her pink purse."
+      "sentence": "She put her lucky coins inside her pink purse.",
+      "sentences": [
+        "She put her lucky coins inside her pink purse.",
+        "I counted the coins in my little coin purse to see if I could buy a comic book.",
+        "Grandma found an extra peppermint candy tucked inside her small floral purse."
+      ]
     },
     {
       "word": "wallet",
       "pos": "n.",
       "enDef": "A small flat folding case for carrying paper money and cards.",
       "zh": "皮夾；錢包",
-      "sentence": "Dad checked his wallet to make sure he had his ID card."
+      "sentence": "Dad checked his wallet to make sure he had his ID card.",
+      "sentences": [
+        "Dad checked his wallet to make sure he had his ID card.",
+        "A kind stranger found Uncle Ben's lost wallet on the park bench and turned it in.",
+        "I saved my birthday money neatly inside my brand-new blue canvas wallet."
+      ]
     }
   ]
 }

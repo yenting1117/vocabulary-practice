@@ -10,84 +10,144 @@
       "pos": "n.",
       "enDef": "The main cozy space in a home where the family relaxes and watches TV.",
       "zh": "客廳",
-      "sentence": "We played a board game together in the living room."
+      "sentence": "We played a board game together in the living room.",
+      "sentences": [
+        "We played a board game together in the living room.",
+        "Our cousins rolled out sleeping bags on the living room carpet for a sleepover.",
+        "A tall potted fern stands beside the sunny sofa in our living room."
+      ]
     },
     {
       "word": "room",
       "pos": "n.",
       "enDef": "A separate indoor space inside a building with walls and a door.",
       "zh": "房間；空間",
-      "sentence": "Please tidy your room before playing games."
+      "sentence": "Please tidy your room before playing games.",
+      "sentences": [
+        "Please tidy your room before playing games.",
+        "Scoot over a little so there is enough room on the bench for everyone.",
+        "We checked into a quiet hotel room overlooking the blue harbor."
+      ]
     },
     {
       "word": "table",
       "pos": "n.",
       "enDef": "A flat surface on legs where people eat meals or put things.",
       "zh": "桌子；餐桌",
-      "sentence": "Put the plates and bowls on the dining table."
+      "sentence": "Put the plates and bowls on the dining table.",
+      "sentences": [
+        "Put the plates and bowls on the dining table.",
+        "Study the weather table on page twelve to see which city gets the most rain.",
+        "We cleared the wooden table after dinner to finish our thousand-piece puzzle."
+      ]
     },
     {
       "word": "window",
       "pos": "n.",
       "enDef": "A glass opening in a wall that lets light and fresh air inside.",
       "zh": "窗戶",
-      "sentence": "I looked out the window to check the weather."
+      "sentence": "I looked out the window to check the weather.",
+      "sentences": [
+        "I looked out the window to check the weather.",
+        "Raindrops raced down the glass window during our long bus trip.",
+        "Open the kitchen window slightly to let cool evening air circulate inside."
+      ]
     },
     {
       "word": "book",
       "pos": "n.",
       "enDef": "Printed pages bound together for reading stories or studying.",
       "zh": "書本",
-      "sentence": "I borrowed an adventure book from the library."
+      "sentence": "I borrowed an adventure book from the library.",
+      "sentences": [
+        "I borrowed an adventure book from the library.",
+        "Dad called the noodle shop early to book a round table for eight people.",
+        "I tucked a colorful ribbon inside my mystery book to mark the page I finished."
+      ]
     },
     {
       "word": "classroom",
       "pos": "n.",
       "enDef": "The space at school where a teacher gives lessons to students.",
       "zh": "教室",
-      "sentence": "Our classroom is on the second floor."
+      "sentence": "Our classroom is on the second floor.",
+      "sentences": [
+        "Our classroom is on the second floor.",
+        "Colorful student paintings hung neatly across the back wall of our classroom.",
+        "Remember to straighten your desk and pick up scraps before leaving the classroom."
+      ]
     },
     {
       "word": "desk",
       "pos": "n.",
       "enDef": "A study table with drawers where you read and write.",
       "zh": "書桌；課桌",
-      "sentence": "Keep your pencils neat on top of your desk."
+      "sentence": "Keep your pencils neat on top of your desk.",
+      "sentences": [
+        "Keep your pencils neat on top of your desk.",
+        "The friendly librarian behind the front desk helped me locate a space atlas.",
+        "Adjust the height of your study desk so your elbows rest comfortably."
+      ]
     },
     {
       "word": "paper",
       "pos": "n.",
       "enDef": "Thin flat sheets made from wood used for writing and drawing.",
       "zh": "紙張",
-      "sentence": "Write your name at the top of the paper."
+      "sentence": "Write your name at the top of the paper.",
+      "sentences": [
+        "Write your name at the top of the paper.",
+        "Grandpa reads the morning paper while sipping his hot black coffee.",
+        "Fold a crisp sheet of origami paper diagonally to begin making a boat."
+      ]
     },
     {
       "word": "pen",
       "pos": "n.",
       "enDef": "A writing tool filled with ink.",
       "zh": "原子筆；鋼筆",
-      "sentence": "May I borrow your blue pen for a minute?"
+      "sentence": "May I borrow your blue pen for a minute?",
+      "sentences": [
+        "May I borrow your blue pen for a minute?",
+        "My black gel pen ran out of ink halfway through writing the postcard.",
+        "The farmer latched the wooden pen securely so the playful piglets stayed safe."
+      ]
     },
     {
       "word": "pencil",
       "pos": "n.",
       "enDef": "A wooden writing tool with dark graphite that you can erase.",
       "zh": "鉛筆",
-      "sentence": "Draw the map lightly with a sharp pencil."
+      "sentence": "Draw the map lightly with a sharp pencil.",
+      "sentences": [
+        "Draw the map lightly with a sharp pencil.",
+        "Always solve math problems in pencil first so you can erase mistakes cleanly.",
+        "Turn the crank on the classroom sharpener until your pencil tip is neat."
+      ]
     },
     {
       "word": "school",
       "pos": "n.",
       "enDef": "The place where children go every weekday to learn.",
       "zh": "學校",
-      "sentence": "We walk to school together every morning."
+      "sentence": "We walk to school together every morning.",
+      "sentences": [
+        "We walk to school together every morning.",
+        "Our school organized a lively charity fair with games and handmade crafts.",
+        "A shimmering school of tiny silver fish darted together past the coral reef."
+      ]
     },
     {
       "word": "student",
       "pos": "n.",
       "enDef": "A child or young person who studies at a school or college.",
       "zh": "學生",
-      "sentence": "Every student in Grade 4 brought a notebook."
+      "sentence": "Every student in Grade 4 brought a notebook.",
+      "sentences": [
+        "Every student in Grade 4 brought a notebook.",
+        "A polite exchange student from Canada joined our science class this month.",
+        "Every student received a reusable bamboo spoon for the school lunch program."
+      ]
     }
   ]
 }

@@ -1,0 +1,153 @@
+{
+  "id": "s3-16",
+  "badge": "3-16",
+  "title": "日常動作 13",
+  "bookId": "ket-a2",
+  "sectionId": "s3-verbs",
+  "words": [
+    {
+      "word": "wait",
+      "pos": "v.",
+      "enDef": "To stay patiently in one spot until someone arrives or it is your turn.",
+      "zh": "等待",
+      "sentence": "Please wait quietly by the library entrance for Mom.",
+      "sentences": [
+        "Please wait quietly by the library entrance for Mom.",
+        "I can hardly wait for Friday evening when our camping adventure begins!",
+        "After a short ten-minute wait, our sizzling dumplings arrived at the table."
+      ]
+    },
+    {
+      "word": "wake",
+      "pos": "v.",
+      "enDef": "To stop sleeping and open your eyes in the morning.",
+      "zh": "醒來；叫醒",
+      "sentence": "Soft morning sunshine helped me wake early today.",
+      "sentences": [
+        "Soft morning sunshine helped me wake early today.",
+        "Tiptoe softly past the nursery so you do not wake the sleeping baby.",
+        "What time do you usually wake up on school days compared to weekends?"
+      ]
+    },
+    {
+      "word": "walk",
+      "pos": "v.",
+      "enDef": "To move forward at a calm steady pace on foot.",
+      "zh": "走路；散步",
+      "sentence": "We walk together to elementary school every morning.",
+      "sentences": [
+        "We walk together to elementary school every morning.",
+        "After dinner, Grandpa takes our cheerful terrier for a brisk walk around the block.",
+        "Be careful where you walk on the beach because sharp shells hide in the sand."
+      ]
+    },
+    {
+      "word": "want",
+      "pos": "v.",
+      "enDef": "To wish to have or do something.",
+      "zh": "想要",
+      "sentence": "Which snack do you want to feed your hamster today?",
+      "sentences": [
+        "Which snack do you want to feed your hamster today?",
+        "Do you want extra boba pearls or coconut jelly in your milk tea?",
+        "I want to learn how to bake flaky croissant rolls with Mom this winter."
+      ]
+    },
+    {
+      "word": "wash",
+      "pos": "v.",
+      "enDef": "To clean hands, fruit, or clothes thoroughly with water and soap.",
+      "zh": "洗；清洗",
+      "sentence": "Always wash fresh strawberries gently before eating.",
+      "sentences": [
+        "Always wash fresh strawberries gently before eating.",
+        "Every Saturday morning, Dad and I wash the muddy car in the driveway.",
+        "Remember to wash your hands with warm soap after petting the farm goats."
+      ]
+    },
+    {
+      "word": "watch",
+      "pos": "v.",
+      "enDef": "To look attentively at a movie, match, or fireworks show.",
+      "zh": "觀看；注視；手錶",
+      "sentence": "We stayed up to watch the colorful New Year fireworks.",
+      "sentences": [
+        "We stayed up to watch the colorful New Year fireworks.",
+        "Grandpa gave me a waterproof digital watch so I am never late for piano.",
+        "Could you please watch my suitcase for a minute while I buy train tickets?"
+      ]
+    },
+    {
+      "word": "wear",
+      "pos": "v.",
+      "enDef": "To have clothes, shoes, glasses, or a hat on your body.",
+      "zh": "穿；戴",
+      "sentence": "Wear a cozy scarf when the winter wind blows.",
+      "sentences": [
+        "Wear a cozy scarf when the winter wind blows.",
+        "All cyclists must wear a buckled helmet before riding onto the river trail.",
+        "Which colorful costume will you wear for the school storybook parade?"
+      ]
+    },
+    {
+      "word": "win",
+      "pos": "v.",
+      "enDef": "To finish first in a game, race, or contest.",
+      "zh": "贏得；獲勝",
+      "sentence": "Good teamwork helped our class win the relay race.",
+      "sentences": [
+        "Good teamwork helped our class win the relay race.",
+        "You do not always have to win a board game to have a fantastic afternoon.",
+        "Her creative paper lantern went on to win first prize at the city festival."
+      ]
+    },
+    {
+      "word": "work",
+      "pos": "v.",
+      "enDef": "To do a job, study diligently, or function properly like a machine.",
+      "zh": "工作；運作；有效",
+      "sentence": "My parents work hard on weekdays and hike with us on weekends.",
+      "sentences": [
+        "My parents work hard on weekdays and hike with us on weekends.",
+        "Check the batteries if the remote control suddenly refuses to work.",
+        "Studying ten words daily will work far better than rushing the night before."
+      ]
+    },
+    {
+      "word": "write",
+      "pos": "v.",
+      "enDef": "To form letters and sentences with a pencil, pen, or keyboard.",
+      "zh": "寫；書寫",
+      "sentence": "Write each English word neatly inside the white box.",
+      "sentences": [
+        "Write each English word neatly inside the white box.",
+        "During summer camp, we promised to write two postcards home every week.",
+        "What kind of mystery adventure would you love to write for our class magazine?"
+      ]
+    },
+    {
+      "word": "smoke",
+      "pos": "v.",
+      "enDef": "To breathe in and puff out fumes from a cigarette, which harms health.",
+      "zh": "吸菸；冒煙",
+      "sentence": "Visitors are not allowed to smoke anywhere inside the park.",
+      "sentences": [
+        "Visitors are not allowed to smoke anywhere inside the park.",
+        "A thin curl of grey smoke drifted up from the cozy mountain cabin chimney.",
+        "Lower the stove heat right away whenever cooking oil begins to smoke."
+      ]
+    },
+    {
+      "word": "ride",
+      "pos": "v.",
+      "enDef": "To sit on and travel using a bike, horse, scooter, or roller coaster.",
+      "zh": "騎；搭乘",
+      "sentence": "She can ride her pink bicycle smoothly along the path.",
+      "sentences": [
+        "She can ride her pink bicycle smoothly along the path.",
+        "My brave cousin queued thirty minutes to ride the giant wooden roller coaster!",
+        "At the countryside ranch, young visitors can ride a calm brown pony around the ring."
+      ]
+    }
+  ]
+}

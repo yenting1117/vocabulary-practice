@@ -1,0 +1,153 @@
+{
+  "id": "s3-07",
+  "badge": "3-07",
+  "title": "日常動作 4",
+  "bookId": "ket-a2",
+  "sectionId": "s3-verbs",
+  "words": [
+    {
+      "word": "dive",
+      "pos": "v.",
+      "enDef": "To leap smoothly headfirst into water with your arms stretched out.",
+      "zh": "跳水；潛水",
+      "sentence": "She learned to dive neatly into the deep swimming pool.",
+      "sentences": [
+        "She learned to dive neatly into the deep swimming pool.",
+        "Hungry pelicans dive straight into the ocean waves to scoop up shiny fish.",
+        "With a snorkel and mask, we got to dive over colorful coral reefs."
+      ]
+    },
+    {
+      "word": "draw",
+      "pos": "v.",
+      "enDef": "To create a picture using pencils, crayons, or pens.",
+      "zh": "畫畫；繪製",
+      "sentence": "Let's draw a cute panda eating green bamboo.",
+      "sentences": [
+        "Let's draw a cute panda eating green bamboo.",
+        "Draw the bedroom curtains closed before we start the projector movie.",
+        "Our soccer game ended in a 2-2 draw after an exciting final minute."
+      ]
+    },
+    {
+      "word": "dream",
+      "pos": "v.",
+      "enDef": "To see imaginative pictures in your mind while asleep, or hope for a big goal.",
+      "zh": "做夢；夢想",
+      "sentence": "I often dream about flying over snowy mountains.",
+      "sentences": [
+        "I often dream about flying over snowy mountains.",
+        "Last night I had the silliest dream about riding a giant pancake to school.",
+        "Ever since visiting the aquarium, Toby's biggest dream is to study whales."
+      ]
+    },
+    {
+      "word": "drive",
+      "pos": "v.",
+      "enDef": "To control and steer a car, bus, or truck on the road.",
+      "zh": "開車；駕駛",
+      "sentence": "Dad will drive us to Yilan early Saturday morning.",
+      "sentences": [
+        "Dad will drive us to Yilan early Saturday morning.",
+        "It is only a twenty-minute drive from our town to the sandy beach.",
+        "You have to be eighteen years old before you can learn to drive a car."
+      ]
+    },
+    {
+      "word": "drop",
+      "pos": "v.",
+      "enDef": "To accidentally let something slip from your hands and fall down.",
+      "zh": "掉落；弄掉",
+      "sentence": "Hold your tray with both hands so you do not drop it.",
+      "sentences": [
+        "Hold your tray with both hands so you do not drop it.",
+        "Mountain temperatures can drop quickly once the afternoon fog rolls in.",
+        "Not a single drop of rain fell during our entire camping weekend!"
+      ]
+    },
+    {
+      "word": "dry",
+      "pos": "v.",
+      "enDef": "To wipe away water or hang wet items until no moisture remains.",
+      "zh": "擦乾；晾乾；乾的",
+      "sentence": "Dry your hands thoroughly with a clean towel.",
+      "sentences": [
+        "Dry your hands thoroughly with a clean towel.",
+        "Spread the painted clay bowls near the window so the glaze can dry overnight.",
+        "Keep your matches and extra socks in a dry plastic pouch while hiking."
+      ]
+    },
+    {
+      "word": "earn",
+      "pos": "v.",
+      "enDef": "To receive money, coins, or rewards by working hard.",
+      "zh": "賺取；贏得",
+      "sentence": "You can earn 200 pet coins by getting 100 on your first try.",
+      "sentences": [
+        "You can earn 200 pet coins by getting 100 on your first try.",
+        "My older sister walks our neighbor's beagle every weekend to earn pocket money.",
+        "Helping younger classmates clean the art tables will earn you a kindness star."
+      ]
+    },
+    {
+      "word": "eat",
+      "pos": "v.",
+      "enDef": "To chew and swallow meals or snacks to give your body energy.",
+      "zh": "吃",
+      "sentence": "Remember to eat plenty of colorful vegetables every day.",
+      "sentences": [
+        "Remember to eat plenty of colorful vegetables every day.",
+        "What time do pandas usually wake up to eat fresh bamboo shoots?",
+        "Never eat snow off the ground, even when it looks fluffy like shaved ice."
+      ]
+    },
+    {
+      "word": "end",
+      "pos": "v.",
+      "enDef": "To reach the final moment and stop.",
+      "zh": "結束；結尾",
+      "sentence": "What time does the afternoon music concert end?",
+      "sentences": [
+        "What time does the afternoon music concert end?",
+        "Wait until the very end of the story to find out who solved the mystery.",
+        "Turn left at the end of this tree-lined street to spot the post office."
+      ]
+    },
+    {
+      "word": "enter",
+      "pos": "v.",
+      "enDef": "To walk inside a room or building, or sign up for a contest.",
+      "zh": "進入；參加（比賽）",
+      "sentence": "Please enter the museum quietly through the main door.",
+      "sentences": [
+        "Please enter the museum quietly through the main door.",
+        "Hanna decided to enter her watercolor cat painting in the city art contest.",
+        "Type the four-digit code carefully to enter the building lobby."
+      ]
+    },
+    {
+      "word": "explore",
+      "pos": "v.",
+      "enDef": "To travel around a new town, park, or book to see what is there.",
+      "zh": "探索；探險",
+      "sentence": "We love to explore different neighborhoods during vacations.",
+      "sentences": [
+        "We love to explore different neighborhoods during vacations.",
+        "Bring a flashlight so we can explore the cool limestone cave safely.",
+        "Good encyclopedias let curious kids explore outer space right from their sofa."
+      ]
+    },
+    {
+      "word": "fail",
+      "pos": "v.",
+      "enDef": "To not succeed in passing a test or completing a challenge.",
+      "zh": "失敗；不及格",
+      "sentence": "If you review carefully every day, you will not fail the test.",
+      "sentences": [
+        "If you review carefully every day, you will not fail the test.",
+        "Even famous inventors fail dozens of times before their machine finally works.",
+        "Do not fail to pack a spare sweater because the ferry deck gets windy."
+      ]
+    }
+  ]
+}

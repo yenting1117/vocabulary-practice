@@ -1,0 +1,157 @@
+{
+  "id": "s3-15",
+  "badge": "3-15",
+  "title": "日常動作 12",
+  "bookId": "ket-a2",
+  "sectionId": "s3-verbs",
+  "words": [
+    {
+      "word": "stop",
+      "pos": "v.",
+      "enDef": "To come to a halt and quit moving or doing something.",
+      "zh": "停止；停下",
+      "sentence": "Cars must stop immediately when the red light glows.",
+      "sentences": [
+        "Cars must stop immediately when the red light glows.",
+        "Does the green shuttle bus stop right outside the Children's Amusement Park?",
+        "Our tour guide made a quick stop at the lookout point so everyone could take photos."
+      ]
+    },
+    {
+      "word": "surf",
+      "pos": "v.",
+      "enDef": "To ride ocean waves on a board, or browse websites online.",
+      "zh": "衝浪；瀏覽（網路）",
+      "sentence": "My cousin likes to surf at the beach every summer.",
+      "sentences": [
+        "My cousin likes to surf at the beach every summer.",
+        "Never click suspicious pop-up links when you surf the internet for homework facts.",
+        "Early morning waves along the east coast are calm enough for beginners to surf."
+      ]
+    },
+    {
+      "word": "swim",
+      "pos": "v.",
+      "enDef": "To move smoothly through pool or ocean water using arms and legs.",
+      "zh": "游泳",
+      "sentence": "Can you swim across the whole twenty-five-meter pool?",
+      "sentences": [
+        "Can you swim across the whole twenty-five-meter pool?",
+        "Baby sea turtles hatch on the sandy beach and immediately swim toward the ocean.",
+        "Always do a quick warm-up before you jump in for a morning swim."
+      ]
+    },
+    {
+      "word": "take",
+      "pos": "v.",
+      "enDef": "To carry along, board a bus, snap a photo, or require an amount of time.",
+      "zh": "拿；帶；搭乘；花費（時間）",
+      "sentence": "It takes about fifteen minutes to walk to school.",
+      "answerOverride": "takes",
+      "sentences": [
+        {
+          "text": "It takes about fifteen minutes to walk to school.",
+          "answerOverride": "takes"
+        },
+        "Let's take the red metro line straight to Tamsui to watch the sunset.",
+        "Do not forget to take a spare jacket—the cinema air conditioning is chilly."
+      ]
+    },
+    {
+      "word": "teach",
+      "pos": "v.",
+      "enDef": "To help someone learn a new subject, instrument, or sport.",
+      "zh": "教導；教授",
+      "sentence": "Dad promised to teach me how to play table tennis.",
+      "sentences": [
+        "Dad promised to teach me how to play table tennis.",
+        "Could you teach our parrot to whistle the first line of that cartoon song?",
+        "Older scouts patiently teach younger campers how to tie strong square knots."
+      ]
+    },
+    {
+      "word": "throw",
+      "pos": "v.",
+      "enDef": "To toss a ball through the air with your hand, or drop waste into a bin.",
+      "zh": "丟；投擲",
+      "sentence": "Throw the empty paper wrapper into the recycling bin.",
+      "sentences": [
+        "Throw the empty paper wrapper into the recycling bin.",
+        "Stand behind the chalk line and throw the beanbag into the red bucket.",
+        "With one strong throw from the outfield, Sam got the runner out at home plate."
+      ]
+    },
+    {
+      "word": "tidy",
+      "pos": "v.",
+      "enDef": "To put scattered toys, pencils, and books neatly back in place.",
+      "zh": "整理；整潔的",
+      "sentence": "Please tidy your desk before starting your English quiz.",
+      "sentences": [
+        "Please tidy your desk before starting your English quiz.",
+        "Keeping a tidy pencil case saves precious time during spelling tests.",
+        "Every Sunday afternoon, we work together to tidy up the living room bookshelf."
+      ]
+    },
+    {
+      "word": "travel",
+      "pos": "v.",
+      "enDef": "To go from one city or country to another on a trip.",
+      "zh": "旅行；移動",
+      "sentence": "Our family loves to travel by high-speed train.",
+      "sentences": [
+        "Our family loves to travel by high-speed train.",
+        "Sound waves travel through air much slower than bright flashes of lightning.",
+        "Packing light makes it so much easier to travel between busy train stations."
+      ]
+    },
+    {
+      "word": "try",
+      "pos": "v.",
+      "enDef": "To make a good effort to do something new or taste a dish.",
+      "zh": "嘗試；努力",
+      "sentence": "Always try your best even when a spelling word looks long.",
+      "sentences": [
+        "Always try your best even when a spelling word looks long.",
+        "Have you ever been brave enough to try stinky tofu at the night market?",
+        "Before buying those shiny rollerblades, try them on to check the heel fit."
+      ]
+    },
+    {
+      "word": "turn",
+      "pos": "v.",
+      "enDef": "To change direction left or right, or flip a page over.",
+      "zh": "轉彎；翻轉；輪流",
+      "sentence": "Turn right at the post office to find the bakery.",
+      "sentences": [
+        "Turn right at the post office to find the bakery.",
+        "Watch the autumn leaves turn golden orange along the mountain valley.",
+        "Roll the wooden dice when it is your turn to move across the board."
+      ]
+    },
+    {
+      "word": "use",
+      "pos": "v.",
+      "enDef": "To put a tool, word, or device to work for a purpose.",
+      "zh": "使用；利用",
+      "sentence": "You can use an Apple Pencil to write straight inside the box.",
+      "sentences": [
+        "You can use an Apple Pencil to write straight inside the box.",
+        "May I use the classroom scissors to trim the edges of my science poster?",
+        "A sturdy pocket compass is of great use when hiking in foggy woods."
+      ]
+    },
+    {
+      "word": "visit",
+      "pos": "v.",
+      "enDef": "To go spend happy time with relatives or explore a famous sight.",
+      "zh": "拜訪；參觀",
+      "sentence": "We plan to visit the Taipei Zoo this weekend.",
+      "sentences": [
+        "We plan to visit the Taipei Zoo this weekend.",
+        "Every summer we visit our grandparents' peach orchard in the mountains.",
+        "Thank you for the wonderful visit—please come back again next month!"
+      ]
+    }
+  ]
+}

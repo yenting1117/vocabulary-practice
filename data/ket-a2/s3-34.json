@@ -1,0 +1,153 @@
+{
+  "id": "s3-34",
+  "badge": "3-34",
+  "title": "語氣與邏輯副詞 1",
+  "bookId": "ket-a2",
+  "sectionId": "s3-adv-prep",
+  "words": [
+    {
+      "word": "anyway",
+      "pos": "adv.",
+      "enDef": "In any case, or used to smoothly move back to the main point.",
+      "zh": "無論如何；反正",
+      "sentence": "It was drizzling, but we enjoyed the zoo trip anyway.",
+      "sentences": [
+        "It was drizzling, but we enjoyed the zoo trip anyway.",
+        "I forgot my sketchbook at home, so I drew a comic on notebook paper anyway.",
+        "Thanks for inviting me to the skate park; I have a cold, but it was kind of you to ask anyway."
+      ]
+    },
+    {
+      "word": "carefully",
+      "pos": "adv.",
+      "enDef": "With close attention and patience to avoid mistakes.",
+      "zh": "仔細地；小心地",
+      "sentence": "Read each example sentence carefully before filling the blank.",
+      "sentences": [
+        "Read each example sentence carefully before filling the blank.",
+        "Carry the tray of hot soup carefully so you do not spill a drop.",
+        "Mia folded the colorful origami paper carefully to make a crisp paper crane."
+      ]
+    },
+    {
+      "word": "certainly",
+      "pos": "adv.",
+      "enDef": "Definitely and without a shadow of doubt.",
+      "zh": "當然；無疑地",
+      "sentence": "You may certainly borrow my green highlighter.",
+      "sentences": [
+        "You may certainly borrow my green highlighter.",
+        "That gigantic pumpkin will certainly win first prize at the autumn fair!",
+        "Could you help me carry these books? Yes, certainly—hand half of them to me."
+      ]
+    },
+    {
+      "word": "clearly",
+      "pos": "adv.",
+      "enDef": "In a crisp, easy-to-hear or easy-to-understand way.",
+      "zh": "清楚地",
+      "sentence": "Slow audio helps kids hear every phonics sound clearly.",
+      "sentences": [
+        "Slow audio helps kids hear every phonics sound clearly.",
+        "From the top of the Ferris wheel, we could see the whole harbor clearly.",
+        "Please write your locker number clearly on the front of your folder."
+      ]
+    },
+    {
+      "word": "easily",
+      "pos": "adv.",
+      "enDef": "Without trouble or heavy struggle.",
+      "zh": "輕鬆地；容易地",
+      "sentence": "She spelled all twelve words easily on the first try.",
+      "sentences": [
+        "She spelled all twelve words easily on the first try.",
+        "Our nimble cat jumped easily onto the top of the tall bookshelf.",
+        "With this bright flashlight, you can easily find the path in the dark."
+      ]
+    },
+    {
+      "word": "enough",
+      "pos": "adv.",
+      "enDef": "As much as is needed; sufficient.",
+      "zh": "足夠地；足夠的",
+      "sentence": "Do we have enough coins to buy a strawberry pancake?",
+      "sentences": [
+        "Do we have enough coins to buy a strawberry pancake?",
+        "Are there enough folding chairs for all the grandparents at the concert?",
+        "Wait a minute until the hot cocoa is cool enough for you to drink."
+      ]
+    },
+    {
+      "word": "especially",
+      "pos": "adv.",
+      "enDef": "More than all the rest; in particular.",
+      "zh": "特別地；尤其是",
+      "sentence": "I love all fruits, especially sweet summer mangoes.",
+      "sentences": [
+        "I love all fruits, especially sweet summer mangoes.",
+        "The puppy loves chasing toys, especially his squeaky yellow duck.",
+        "Be extra careful on the bike trail today, especially near the slippery bridge."
+      ]
+    },
+    {
+      "word": "exactly",
+      "pos": "adv.",
+      "enDef": "Precisely and accurately in every tiny detail.",
+      "zh": "精確地；正是如此",
+      "sentence": "Our morning train arrived at exactly nine o'clock.",
+      "sentences": [
+        "Our morning train arrived at exactly nine o'clock.",
+        "These two jigsaw pieces look alike, yet they are not exactly the same shape.",
+        "Tell me exactly where you left your goggles so we can go find them."
+      ]
+    },
+    {
+      "word": "however",
+      "pos": "adv.",
+      "enDef": "Used to introduce a contrasting point; nevertheless.",
+      "zh": "然而；不過",
+      "sentence": "It looked cloudy; however, it never rained all afternoon.",
+      "sentences": [
+        "It looked cloudy; however, it never rained all afternoon.",
+        "I wanted to buy the green kite; however, the shop had already sold the last one.",
+        "The mountain trail was steep. The view from the summit, however, was breathtaking."
+      ]
+    },
+    {
+      "word": "instead",
+      "pos": "adv.",
+      "enDef": "In place of another choice.",
+      "zh": "反而；作為替代",
+      "sentence": "We stayed indoors and played a board game instead.",
+      "sentences": [
+        "We stayed indoors and played a board game instead.",
+        "The ice cream shop was closed, so we walked to the bakery for waffles instead.",
+        "Do not throw away that empty jam jar—let's turn it into a pencil holder instead!"
+      ]
+    },
+    {
+      "word": "luckily",
+      "pos": "adv.",
+      "enDef": "By happy good fortune.",
+      "zh": "幸運地",
+      "sentence": "Luckily, I remembered to pack a raincoat in my bag.",
+      "sentences": [
+        "Luckily, I remembered to pack a raincoat in my bag.",
+        "My kite string snapped in the wind, but luckily the kite landed safely in the grass.",
+        "Luckily, the bus driver waited an extra ten seconds while we ran to the stop."
+      ]
+    },
+    {
+      "word": "maybe",
+      "pos": "adv.",
+      "enDef": "Possibly, when something might or might not happen.",
+      "zh": "也許；可能",
+      "sentence": "Maybe we can visit the science museum this Sunday.",
+      "sentences": [
+        "Maybe we can visit the science museum this Sunday.",
+        "Maybe the missing puzzle piece rolled underneath the dining table.",
+        "If we finish our chores early, maybe Mom will let us watch an animated movie."
+      ]
+    }
+  ]
+}

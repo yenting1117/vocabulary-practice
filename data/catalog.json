@@ -828,7 +828,7 @@
     {
       "id": "ket-a2",
       "title": "Cambridge A2 Key (KET)",
-      "subtitle": "2025 官方新版字庫 · 暖身區與階段一",
+      "subtitle": "2025 官方新版完整字庫 · 暖身區＋階段一至四",
       "semester": "KET 備考字庫",
       "for": [
         "victoria",
@@ -1156,6 +1156,650 @@
               "title": "長度、重量與溫度度量",
               "wordCount": 12,
               "file": "data/ket-a2/s1-24.json"
+            }
+          ]
+        },
+        {
+          "id": "s2-travel",
+          "title": "階段二｜交通與旅遊",
+          "units": [
+            {
+              "id": "s2-01",
+              "badge": "2-01",
+              "title": "機場與搭機旅遊",
+              "wordCount": 12,
+              "file": "data/ket-a2/s2-01.json"
+            },
+            {
+              "id": "s2-02",
+              "badge": "2-02",
+              "title": "火車與各式交通工具",
+              "wordCount": 12,
+              "file": "data/ket-a2/s2-02.json"
+            },
+            {
+              "id": "s2-03",
+              "badge": "2-03",
+              "title": "道路、駕駛與交通號誌",
+              "wordCount": 12,
+              "file": "data/ket-a2/s2-03.json"
+            },
+            {
+              "id": "s2-04",
+              "badge": "2-04",
+              "title": "觀光、導覽與交通設備",
+              "wordCount": 13,
+              "file": "data/ket-a2/s2-04.json"
+            }
+          ]
+        },
+        {
+          "id": "s2-places",
+          "title": "階段二｜城市地點與公共建築",
+          "units": [
+            {
+              "id": "s2-05",
+              "badge": "2-05",
+              "title": "城市建築與設施",
+              "wordCount": 12,
+              "file": "data/ket-a2/s2-05.json"
+            },
+            {
+              "id": "s2-06",
+              "badge": "2-06",
+              "title": "商店、住宿與公家機關",
+              "wordCount": 12,
+              "file": "data/ket-a2/s2-06.json"
+            },
+            {
+              "id": "s2-07",
+              "badge": "2-07",
+              "title": "文化場館、社區與村鎮",
+              "wordCount": 12,
+              "file": "data/ket-a2/s2-07.json"
+            }
+          ]
+        },
+        {
+          "id": "s2-shopping",
+          "title": "階段二｜購物、金錢與消費",
+          "units": [
+            {
+              "id": "s2-08",
+              "badge": "2-08",
+              "title": "貨幣、帳單與付款",
+              "wordCount": 12,
+              "file": "data/ket-a2/s2-08.json"
+            },
+            {
+              "id": "s2-09",
+              "badge": "2-09",
+              "title": "賣場、特價與消費",
+              "wordCount": 12,
+              "file": "data/ket-a2/s2-09.json"
+            }
+          ]
+        },
+        {
+          "id": "s2-sport",
+          "title": "階段二｜運動、嗜好與休閒",
+          "units": [
+            {
+              "id": "s2-10",
+              "badge": "2-10",
+              "title": "球類運動",
+              "wordCount": 12,
+              "file": "data/ket-a2/s2-10.json"
+            },
+            {
+              "id": "s2-11",
+              "badge": "2-11",
+              "title": "水上、冬季與戶外運動",
+              "wordCount": 12,
+              "file": "data/ket-a2/s2-11.json"
+            },
+            {
+              "id": "s2-12",
+              "badge": "2-12",
+              "title": "比賽、場地與裝備",
+              "wordCount": 12,
+              "file": "data/ket-a2/s2-12.json"
+            },
+            {
+              "id": "s2-13",
+              "badge": "2-13",
+              "title": "球類進階與團隊運動",
+              "wordCount": 12,
+              "file": "data/ket-a2/s2-13.json"
+            },
+            {
+              "id": "s2-14",
+              "badge": "2-14",
+              "title": "休閒、露營與桌遊",
+              "wordCount": 12,
+              "file": "data/ket-a2/s2-14.json"
+            }
+          ]
+        },
+        {
+          "id": "s2-media",
+          "title": "階段二｜娛樂、藝術與媒體",
+          "units": [
+            {
+              "id": "s2-15",
+              "badge": "2-15",
+              "title": "音樂、樂團與樂器",
+              "wordCount": 12,
+              "file": "data/ket-a2/s2-15.json"
+            },
+            {
+              "id": "s2-16",
+              "badge": "2-16",
+              "title": "表演、舞台與音樂人",
+              "wordCount": 12,
+              "file": "data/ket-a2/s2-16.json"
+            },
+            {
+              "id": "s2-17",
+              "badge": "2-17",
+              "title": "電影、展覽與書報",
+              "wordCount": 12,
+              "file": "data/ket-a2/s2-17.json"
+            },
+            {
+              "id": "s2-18",
+              "badge": "2-18",
+              "title": "攝影、繪畫與新聞",
+              "wordCount": 12,
+              "file": "data/ket-a2/s2-18.json"
+            },
+            {
+              "id": "s2-19",
+              "badge": "2-19",
+              "title": "戲劇、歌曲與節目",
+              "wordCount": 12,
+              "file": "data/ket-a2/s2-19.json"
+            }
+          ]
+        },
+        {
+          "id": "s2-tech",
+          "title": "階段二｜科技、網路與通訊（含 2025 新詞）",
+          "units": [
+            {
+              "id": "s2-20",
+              "badge": "2-20",
+              "title": "電腦、手機與 3C 設備",
+              "wordCount": 12,
+              "file": "data/ket-a2/s2-20.json"
+            },
+            {
+              "id": "s2-21",
+              "badge": "2-21",
+              "title": "網路、檔案與數位工具",
+              "wordCount": 12,
+              "file": "data/ket-a2/s2-21.json"
+            },
+            {
+              "id": "s2-22",
+              "badge": "2-22",
+              "title": "社群、螢幕與影音媒體",
+              "wordCount": 12,
+              "file": "data/ket-a2/s2-22.json"
+            },
+            {
+              "id": "s2-23",
+              "badge": "2-23",
+              "title": "通訊、信件與郵政",
+              "wordCount": 13,
+              "file": "data/ket-a2/s2-23.json"
+            }
+          ]
+        },
+        {
+          "id": "s2-health",
+          "title": "階段二｜健康、醫療與照護",
+          "units": [
+            {
+              "id": "s2-24",
+              "badge": "2-24",
+              "title": "看診、醫院與醫療",
+              "wordCount": 12,
+              "file": "data/ket-a2/s2-24.json"
+            },
+            {
+              "id": "s2-25",
+              "badge": "2-25",
+              "title": "身體照護與日常保健",
+              "wordCount": 13,
+              "file": "data/ket-a2/s2-25.json"
+            }
+          ]
+        },
+        {
+          "id": "s2-nature",
+          "title": "階段二｜自然、天氣與野生動物",
+          "units": [
+            {
+              "id": "s2-26",
+              "badge": "2-26",
+              "title": "天氣與氣候變化",
+              "wordCount": 12,
+              "file": "data/ket-a2/s2-26.json"
+            },
+            {
+              "id": "s2-27",
+              "badge": "2-27",
+              "title": "大自然與地形景觀",
+              "wordCount": 12,
+              "file": "data/ket-a2/s2-27.json"
+            },
+            {
+              "id": "s2-28",
+              "badge": "2-28",
+              "title": "海洋、星辰與方位",
+              "wordCount": 12,
+              "file": "data/ket-a2/s2-28.json"
+            },
+            {
+              "id": "s2-29",
+              "badge": "2-29",
+              "title": "方位、宇宙與野生動物 1",
+              "wordCount": 12,
+              "file": "data/ket-a2/s2-29.json"
+            },
+            {
+              "id": "s2-30",
+              "badge": "2-30",
+              "title": "野生、海洋動物與自然材質",
+              "wordCount": 12,
+              "file": "data/ket-a2/s2-30.json"
+            },
+            {
+              "id": "s2-31",
+              "badge": "2-31",
+              "title": "鳥類、海洋巨獸與生態",
+              "wordCount": 12,
+              "file": "data/ket-a2/s2-31.json"
+            }
+          ]
+        },
+        {
+          "id": "s2-work",
+          "title": "階段二｜工作、職業與職場",
+          "units": [
+            {
+              "id": "s2-32",
+              "badge": "2-32",
+              "title": "職場、公司與商業",
+              "wordCount": 12,
+              "file": "data/ket-a2/s2-32.json"
+            },
+            {
+              "id": "s2-33",
+              "badge": "2-33",
+              "title": "各行各業 1",
+              "wordCount": 12,
+              "file": "data/ket-a2/s2-33.json"
+            },
+            {
+              "id": "s2-34",
+              "badge": "2-34",
+              "title": "各行各業 2 與自然細節",
+              "wordCount": 12,
+              "file": "data/ket-a2/s2-34.json"
+            }
+          ]
+        },
+        {
+          "id": "s3-verbs",
+          "title": "階段三｜高頻核心動詞",
+          "units": [
+            {
+              "id": "s3-01",
+              "badge": "3-01",
+              "title": "思考與溝通動詞 1",
+              "wordCount": 12,
+              "file": "data/ket-a2/s3-01.json"
+            },
+            {
+              "id": "s3-02",
+              "badge": "3-02",
+              "title": "思考與溝通動詞 2",
+              "wordCount": 12,
+              "file": "data/ket-a2/s3-02.json"
+            },
+            {
+              "id": "s3-03",
+              "badge": "3-03",
+              "title": "表達、感官與互動動詞",
+              "wordCount": 12,
+              "file": "data/ket-a2/s3-03.json"
+            },
+            {
+              "id": "s3-04",
+              "badge": "3-04",
+              "title": "思考、感受與日常動作 1",
+              "wordCount": 12,
+              "file": "data/ket-a2/s3-04.json"
+            },
+            {
+              "id": "s3-05",
+              "badge": "3-05",
+              "title": "日常動作 2",
+              "wordCount": 12,
+              "file": "data/ket-a2/s3-05.json"
+            },
+            {
+              "id": "s3-06",
+              "badge": "3-06",
+              "title": "日常動作 3",
+              "wordCount": 12,
+              "file": "data/ket-a2/s3-06.json"
+            },
+            {
+              "id": "s3-07",
+              "badge": "3-07",
+              "title": "日常動作 4",
+              "wordCount": 12,
+              "file": "data/ket-a2/s3-07.json"
+            },
+            {
+              "id": "s3-08",
+              "badge": "3-08",
+              "title": "日常動作 5",
+              "wordCount": 12,
+              "file": "data/ket-a2/s3-08.json"
+            },
+            {
+              "id": "s3-09",
+              "badge": "3-09",
+              "title": "日常動作 6",
+              "wordCount": 12,
+              "file": "data/ket-a2/s3-09.json"
+            },
+            {
+              "id": "s3-10",
+              "badge": "3-10",
+              "title": "日常動作 7",
+              "wordCount": 12,
+              "file": "data/ket-a2/s3-10.json"
+            },
+            {
+              "id": "s3-11",
+              "badge": "3-11",
+              "title": "日常動作 8",
+              "wordCount": 12,
+              "file": "data/ket-a2/s3-11.json"
+            },
+            {
+              "id": "s3-12",
+              "badge": "3-12",
+              "title": "日常動作 9",
+              "wordCount": 12,
+              "file": "data/ket-a2/s3-12.json"
+            },
+            {
+              "id": "s3-13",
+              "badge": "3-13",
+              "title": "日常動作 10",
+              "wordCount": 12,
+              "file": "data/ket-a2/s3-13.json"
+            },
+            {
+              "id": "s3-14",
+              "badge": "3-14",
+              "title": "日常動作 11",
+              "wordCount": 12,
+              "file": "data/ket-a2/s3-14.json"
+            },
+            {
+              "id": "s3-15",
+              "badge": "3-15",
+              "title": "日常動作 12",
+              "wordCount": 12,
+              "file": "data/ket-a2/s3-15.json"
+            },
+            {
+              "id": "s3-16",
+              "badge": "3-16",
+              "title": "日常動作 13",
+              "wordCount": 12,
+              "file": "data/ket-a2/s3-16.json"
+            }
+          ]
+        },
+        {
+          "id": "s3-adj",
+          "title": "階段三｜高頻核心形容詞",
+          "units": [
+            {
+              "id": "s3-17",
+              "badge": "3-17",
+              "title": "情緒與評價形容詞 1",
+              "wordCount": 12,
+              "file": "data/ket-a2/s3-17.json"
+            },
+            {
+              "id": "s3-18",
+              "badge": "3-18",
+              "title": "情緒與評價形容詞 2",
+              "wordCount": 12,
+              "file": "data/ket-a2/s3-18.json"
+            },
+            {
+              "id": "s3-19",
+              "badge": "3-19",
+              "title": "情緒與個性形容詞 3",
+              "wordCount": 12,
+              "file": "data/ket-a2/s3-19.json"
+            },
+            {
+              "id": "s3-20",
+              "badge": "3-20",
+              "title": "情緒與個性形容詞 4",
+              "wordCount": 12,
+              "file": "data/ket-a2/s3-20.json"
+            },
+            {
+              "id": "s3-21",
+              "badge": "3-21",
+              "title": "情緒、感受與特質 5",
+              "wordCount": 12,
+              "file": "data/ket-a2/s3-21.json"
+            },
+            {
+              "id": "s3-22",
+              "badge": "3-22",
+              "title": "狀態、外觀與比較 1",
+              "wordCount": 12,
+              "file": "data/ket-a2/s3-22.json"
+            },
+            {
+              "id": "s3-23",
+              "badge": "3-23",
+              "title": "狀態、外觀與特質 2",
+              "wordCount": 12,
+              "file": "data/ket-a2/s3-23.json"
+            },
+            {
+              "id": "s3-24",
+              "badge": "3-24",
+              "title": "狀態、外觀與特質 3",
+              "wordCount": 12,
+              "file": "data/ket-a2/s3-24.json"
+            },
+            {
+              "id": "s3-25",
+              "badge": "3-25",
+              "title": "狀態、外觀與特質 4",
+              "wordCount": 12,
+              "file": "data/ket-a2/s3-25.json"
+            },
+            {
+              "id": "s3-26",
+              "badge": "3-26",
+              "title": "狀態、外觀與特質 5",
+              "wordCount": 12,
+              "file": "data/ket-a2/s3-26.json"
+            },
+            {
+              "id": "s3-27",
+              "badge": "3-27",
+              "title": "狀態、外觀與特質 6",
+              "wordCount": 12,
+              "file": "data/ket-a2/s3-27.json"
+            },
+            {
+              "id": "s3-28",
+              "badge": "3-28",
+              "title": "狀態、外觀與特質 7",
+              "wordCount": 12,
+              "file": "data/ket-a2/s3-28.json"
+            },
+            {
+              "id": "s3-29",
+              "badge": "3-29",
+              "title": "狀態、外觀與特質 8",
+              "wordCount": 12,
+              "file": "data/ket-a2/s3-29.json"
+            },
+            {
+              "id": "s3-30",
+              "badge": "3-30",
+              "title": "狀態、外觀與材質 9",
+              "wordCount": 13,
+              "file": "data/ket-a2/s3-30.json"
+            },
+            {
+              "id": "s3-31",
+              "badge": "3-31",
+              "title": "材質、特徵與比較級",
+              "wordCount": 12,
+              "file": "data/ket-a2/s3-31.json"
+            }
+          ]
+        },
+        {
+          "id": "s3-adv-prep",
+          "title": "階段三｜高頻副詞、介系詞與連接詞",
+          "units": [
+            {
+              "id": "s3-32",
+              "badge": "3-32",
+              "title": "時間與頻率副詞",
+              "wordCount": 12,
+              "file": "data/ket-a2/s3-32.json"
+            },
+            {
+              "id": "s3-33",
+              "badge": "3-33",
+              "title": "頻率、順序與程度副詞",
+              "wordCount": 12,
+              "file": "data/ket-a2/s3-33.json"
+            },
+            {
+              "id": "s3-34",
+              "badge": "3-34",
+              "title": "語氣與邏輯副詞 1",
+              "wordCount": 12,
+              "file": "data/ket-a2/s3-34.json"
+            },
+            {
+              "id": "s3-35",
+              "badge": "3-35",
+              "title": "語氣與方式副詞 2",
+              "wordCount": 12,
+              "file": "data/ket-a2/s3-35.json"
+            },
+            {
+              "id": "s3-36",
+              "badge": "3-36",
+              "title": "空間與方向介系詞",
+              "wordCount": 12,
+              "file": "data/ket-a2/s3-36.json"
+            },
+            {
+              "id": "s3-37",
+              "badge": "3-37",
+              "title": "時間、邏輯介系詞與連接詞",
+              "wordCount": 13,
+              "file": "data/ket-a2/s3-37.json"
+            },
+            {
+              "id": "s3-38",
+              "badge": "3-38",
+              "title": "核心抽象名詞 1",
+              "wordCount": 12,
+              "file": "data/ket-a2/s3-38.json"
+            },
+            {
+              "id": "s3-39",
+              "badge": "3-39",
+              "title": "核心抽象名詞 2",
+              "wordCount": 13,
+              "file": "data/ket-a2/s3-39.json"
+            }
+          ]
+        },
+        {
+          "id": "s4-phrasal",
+          "title": "階段四｜KET 必考片語動詞與固定搭配",
+          "units": [
+            {
+              "id": "s4-01",
+              "badge": "4-01",
+              "title": "日常起居片語動詞",
+              "wordCount": 12,
+              "file": "data/ket-a2/s4-01.json"
+            },
+            {
+              "id": "s4-02",
+              "badge": "4-02",
+              "title": "交通、尋找與歸還片語",
+              "wordCount": 12,
+              "file": "data/ket-a2/s4-02.json"
+            },
+            {
+              "id": "s4-03",
+              "badge": "4-03",
+              "title": "學習、開關與運動片語",
+              "wordCount": 12,
+              "file": "data/ket-a2/s4-03.json"
+            },
+            {
+              "id": "s4-04",
+              "badge": "4-04",
+              "title": "KET 高頻固定搭配 1",
+              "wordCount": 12,
+              "file": "data/ket-a2/s4-04.json"
+            },
+            {
+              "id": "s4-05",
+              "badge": "4-05",
+              "title": "KET 高頻固定搭配 2",
+              "wordCount": 12,
+              "file": "data/ket-a2/s4-05.json"
+            }
+          ]
+        },
+        {
+          "id": "s4-uk-us",
+          "title": "階段四｜KET 劍橋英式常考詞特訓",
+          "units": [
+            {
+              "id": "s4-06",
+              "badge": "4-06",
+              "title": "劍橋英式生活與交通詞 1",
+              "wordCount": 12,
+              "file": "data/ket-a2/s4-06.json"
+            },
+            {
+              "id": "s4-07",
+              "badge": "4-07",
+              "title": "劍橋英式與美式對照詞 2",
+              "wordCount": 12,
+              "file": "data/ket-a2/s4-07.json"
             }
           ]
         }

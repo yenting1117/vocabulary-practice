@@ -10,84 +10,144 @@
       "pos": "n.",
       "enDef": "The room in a home with a sink, toilet, and shower or tub.",
       "zh": "浴室；洗手間",
-      "sentence": "Please turn off the light when you leave the bathroom."
+      "sentence": "Please turn off the light when you leave the bathroom.",
+      "sentences": [
+        "Please turn off the light when you leave the bathroom.",
+        "Hang your damp towel neatly on the hook inside the bathroom after showering.",
+        "Excuse me, could you tell me where the nearest public bathroom is?"
+      ]
     },
     {
       "word": "bed",
       "pos": "n.",
       "enDef": "The soft piece of furniture you lie on to sleep at night.",
       "zh": "床",
-      "sentence": "I make my bed every morning after waking up."
+      "sentence": "I make my bed every morning after waking up.",
+      "sentences": [
+        "I make my bed every morning after waking up.",
+        "Plump up the soft pillows and tuck the blanket neatly around your bed.",
+        "Grandma planted rows of bright marigolds along the sunny flower bed."
+      ]
     },
     {
       "word": "bedroom",
       "pos": "n.",
       "enDef": "The room in a house where you sleep and keep your clothes.",
       "zh": "臥室",
-      "sentence": "My bedroom has a desk near the bright window."
+      "sentence": "My bedroom has a desk near the bright window.",
+      "sentences": [
+        "My bedroom has a desk near the bright window.",
+        "We painted glowing stars on the ceiling of my bedroom so they shine at night.",
+        "Keep the bedroom curtains open during the morning to let fresh sunlight in."
+      ]
     },
     {
       "word": "chair",
       "pos": "n.",
       "enDef": "A seat for one person with four legs and a back.",
       "zh": "椅子",
-      "sentence": "Please push your chair under the table neatly."
+      "sentence": "Please push your chair under the table neatly.",
+      "sentences": [
+        "Please push your chair under the table neatly.",
+        "Pull up an extra folding chair so Grandpa can sit comfortably by the table.",
+        "The dentist tilted the soft chair backward before checking my teeth."
+      ]
     },
     {
       "word": "clock",
       "pos": "n.",
       "enDef": "A device on a wall or desk that tells you the time.",
       "zh": "時鐘",
-      "sentence": "The classroom clock shows it is ten o'clock."
+      "sentence": "The classroom clock shows it is ten o'clock.",
+      "sentences": [
+        "The classroom clock shows it is ten o'clock.",
+        "Set the alarm clock for six-thirty so we do not miss the early train.",
+        "The tall wooden clock in the hallway chimes softly every hour."
+      ]
     },
     {
       "word": "door",
       "pos": "n.",
       "enDef": "The flat wooden or metal panel you open to enter a room.",
       "zh": "門",
-      "sentence": "Please close the front door gently."
+      "sentence": "Please close the front door gently.",
+      "sentences": [
+        "Please close the front door gently.",
+        "Always knock politely on a closed door before stepping into someone's office.",
+        "A brass bell jingles above the bakery door whenever a customer walks in."
+      ]
     },
     {
       "word": "floor",
       "pos": "n.",
       "enDef": "The flat surface inside a building that you walk on.",
       "zh": "地板；樓層",
-      "sentence": "Do not leave your toys all over the floor."
+      "sentence": "Do not leave your toys all over the floor.",
+      "sentences": [
+        "Do not leave your toys all over the floor.",
+        "Our favorite comic books are kept on the fourth floor of the city library.",
+        "Walk carefully across the freshly mopped floor until it dries completely."
+      ]
     },
     {
       "word": "garden",
       "pos": "n.",
       "enDef": "An outdoor area beside a house where flowers or vegetables grow.",
       "zh": "花園；院子",
-      "sentence": "Grandma grows roses and tomatoes in her garden."
+      "sentence": "Grandma grows roses and tomatoes in her garden.",
+      "sentences": [
+        "Grandma grows roses and tomatoes in her garden.",
+        "Butterflies fluttered around the blooming sunflowers in the school garden.",
+        "We pulled tiny weeds from the vegetable garden after the morning rain."
+      ]
     },
     {
       "word": "home",
       "pos": "n.",
       "enDef": "The warm place where you and your family live.",
       "zh": "家",
-      "sentence": "It feels wonderful to come home after a long trip."
+      "sentence": "It feels wonderful to come home after a long trip.",
+      "sentences": [
+        "It feels wonderful to come home after a long trip.",
+        "Text Mom as soon as you arrive home safely from piano practice.",
+        "A cozy hollow tree trunk makes a great home for a family of squirrels."
+      ]
     },
     {
       "word": "house",
       "pos": "n.",
       "enDef": "A building built for a family to live in.",
       "zh": "房子",
-      "sentence": "Their house has a small red roof."
+      "sentence": "Their house has a small red roof.",
+      "sentences": [
+        "Their house has a small red roof.",
+        "Our neighbors painted their wooden house pale yellow with white shutters.",
+        "We built a miniature gingerbread house covered in icing and gumdrops."
+      ]
     },
     {
       "word": "kitchen",
       "pos": "n.",
       "enDef": "The room in a home where meals are cooked and prepared.",
       "zh": "廚房",
-      "sentence": "Something delicious is baking in the kitchen."
+      "sentence": "Something delicious is baking in the kitchen.",
+      "sentences": [
+        "Something delicious is baking in the kitchen.",
+        "The warm aroma of cinnamon rolls drifted out of the kitchen.",
+        "Wash your hands at the kitchen sink before helping roll the dumpling wrappers."
+      ]
     },
     {
       "word": "lamp",
       "pos": "n.",
       "enDef": "An electric light you put on a desk or next to your bed.",
       "zh": "檯燈；燈",
-      "sentence": "Turn on your desk lamp when reading at night."
+      "sentence": "Turn on your desk lamp when reading at night.",
+      "sentences": [
+        "Turn on your desk lamp when reading at night.",
+        "The antique brass lamp cast a warm, cozy glow across the reading corner.",
+        "Switch off the bedside lamp once you finish the last page of your chapter."
+      ]
     }
   ]
 }

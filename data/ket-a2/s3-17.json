@@ -1,0 +1,153 @@
+{
+  "id": "s3-17",
+  "badge": "3-17",
+  "title": "情緒與評價形容詞 1",
+  "bookId": "ket-a2",
+  "sectionId": "s3-adj",
+  "words": [
+    {
+      "word": "afraid",
+      "pos": "adj.",
+      "enDef": "Feeling frightened or nervous that something scary might happen.",
+      "zh": "害怕的；擔心的",
+      "sentence": "Our puppy is slightly afraid of loud summer thunder.",
+      "sentences": [
+        "Our puppy is slightly afraid of loud summer thunder.",
+        "I used to be afraid of the dark, so I kept a star nightlight on.",
+        "Do not be afraid to raise your hand if you have a question in class."
+      ]
+    },
+    {
+      "word": "amazed",
+      "pos": "adj.",
+      "enDef": "Feeling wonderfully surprised by something astonishing.",
+      "zh": "感到驚奇的",
+      "sentence": "Everyone was amazed by the bright fireworks over Taipei 101.",
+      "sentences": [
+        "Everyone was amazed by the bright fireworks over Taipei 101.",
+        "The children were amazed when the magician pulled a silk scarf from an empty hat.",
+        "I was amazed at how fast our bean seeds sprouted on the sunny windowsill."
+      ]
+    },
+    {
+      "word": "amazing",
+      "pos": "adj.",
+      "enDef": "So impressive and wonderful that it makes people say wow.",
+      "zh": "令人驚嘆的；超棒的",
+      "sentence": "You did an amazing job getting 100 on your first try!",
+      "sentences": [
+        "You did an amazing job getting 100 on your first try!",
+        "From the top of the lighthouse, we had an amazing view of the blue bay.",
+        "My grandma bakes the most amazing cinnamon rolls on Sunday mornings."
+      ]
+    },
+    {
+      "word": "angry",
+      "pos": "adj.",
+      "enDef": "Feeling upset and mad when something unfair happens.",
+      "zh": "生氣的；憤怒的",
+      "sentence": "Take three deep breaths to calm down when you feel angry.",
+      "sentences": [
+        "Take three deep breaths to calm down when you feel angry.",
+        "Our neighbor was angry because a stray soccer ball knocked over his flowerpot.",
+        "The cat looked angry after we gave it a warm bath in the sink."
+      ]
+    },
+    {
+      "word": "attractive",
+      "pos": "adj.",
+      "enDef": "Pleasant, neat, and very nice to look at.",
+      "zh": "迷人的；有吸引力的",
+      "sentence": "The bakery has an attractive window display of fruit tarts.",
+      "sentences": [
+        "The bakery has an attractive window display of fruit tarts.",
+        "Bright red tulips make the town square look very attractive in April.",
+        "She designed an attractive poster with colorful drawings for the school book fair."
+      ]
+    },
+    {
+      "word": "awesome",
+      "pos": "adj.",
+      "enDef": "Really cool, exciting, and super impressive.",
+      "zh": "超讚的；了不起的",
+      "sentence": "That new snow-night pet room looks totally awesome!",
+      "sentences": [
+        "That new snow-night pet room looks totally awesome!",
+        "We saw an awesome robot that could fold paper airplanes at the science fair.",
+        "My older brother taught me an awesome new trick on my skateboard."
+      ]
+    },
+    {
+      "word": "awful",
+      "pos": "adj.",
+      "enDef": "Very unpleasant, terrible, or really bad.",
+      "zh": "糟糕的；極壞的",
+      "sentence": "We canceled the beach picnic because of the awful storm.",
+      "sentences": [
+        "We canceled the beach picnic because of the awful storm.",
+        "The burnt toast filled the whole kitchen with an awful smell.",
+        "I had an awful toothache last night, so Mom took me to the dentist."
+      ]
+    },
+    {
+      "word": "bad",
+      "pos": "adj.",
+      "enDef": "Not good, harmful, or unpleasant.",
+      "zh": "壞的；糟糕的；有害的",
+      "sentence": "Eating too much sugary candy is bad for your teeth.",
+      "sentences": [
+        "Eating too much sugary candy is bad for your teeth.",
+        "That carton of milk smells bad, so please do not pour it on your cereal.",
+        "I am pretty bad at bowling, yet I still have a lot of fun playing."
+      ]
+    },
+    {
+      "word": "bored",
+      "pos": "adj.",
+      "enDef": "Feeling tired and restless because you have nothing fun to do.",
+      "zh": "感到無聊的",
+      "sentence": "Pick up a fun comic book whenever you feel bored.",
+      "sentences": [
+        "Pick up a fun comic book whenever you feel bored.",
+        "We got bored during the three-hour car ride and started playing I Spy.",
+        "My dog gets bored when it rains all day and starts chewing on old slippers."
+      ]
+    },
+    {
+      "word": "boring",
+      "pos": "adj.",
+      "enDef": "Dull and uninteresting, making you want to yawn.",
+      "zh": "無聊的；枯燥的",
+      "sentence": "Turning vocabulary into a pet game makes practice never boring.",
+      "sentences": [
+        "Turning vocabulary into a pet game makes practice never boring.",
+        "Waiting at the airport for a delayed flight can feel really boring.",
+        "I thought the history documentary would be boring, but the castle stories hooked me."
+      ]
+    },
+    {
+      "word": "brave",
+      "pos": "adj.",
+      "enDef": "Showing courage and staying calm even when facing something scary.",
+      "zh": "勇敢的",
+      "sentence": "She was very brave during her dentist checkup today.",
+      "sentences": [
+        "She was very brave during her dentist checkup today.",
+        "The brave firefighter climbed the tall ladder to rescue a trapped kitten.",
+        "It was brave of Leo to sing a solo in front of the entire school."
+      ]
+    },
+    {
+      "word": "brilliant",
+      "pos": "adj.",
+      "enDef": "Extremely clever, bright, or wonderfully enjoyable.",
+      "zh": "極出色的；聰明的",
+      "sentence": "Adding spaced repetition to the mistake notebook is a brilliant idea.",
+      "sentences": [
+        "Adding spaced repetition to the mistake notebook is a brilliant idea.",
+        "The brilliant morning sunshine made the fresh snow sparkle like diamonds.",
+        "Everyone clapped loudly after the young violinist gave a brilliant performance."
+      ]
+    }
+  ]
+}

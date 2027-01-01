@@ -10,84 +10,144 @@
       "pos": "n.",
       "enDef": "Tiny white crystals added to dishes to make them taste savory.",
       "zh": "鹽",
-      "sentence": "Too much salt is not good for your health."
+      "sentence": "Too much salt is not good for your health.",
+      "sentences": [
+        "Too much salt is not good for your health.",
+        "Ocean water tastes so strong because it is full of natural salt.",
+        "Could you please pass the little jar of sea salt?"
+      ]
     },
     {
       "word": "sandwich",
       "pos": "n.",
       "enDef": "Two slices of bread with fillings like egg, ham, or lettuce between them.",
       "zh": "三明治",
-      "sentence": "I packed a tuna sandwich for our school trip."
+      "sentence": "I packed a tuna sandwich for our school trip.",
+      "sentences": [
+        "I packed a tuna sandwich for our school trip.",
+        "Cut the toasted egg sandwich diagonally into two neat triangles.",
+        "A warm grilled cheese sandwich pairs wonderfully with tomato soup."
+      ]
     },
     {
       "word": "sauce",
       "pos": "n.",
       "enDef": "A thick liquid poured over food to add extra flavor.",
       "zh": "醬汁；沾醬",
-      "sentence": "This spaghetti has a rich red tomato sauce."
+      "sentence": "This spaghetti has a rich red tomato sauce.",
+      "sentences": [
+        "This spaghetti has a rich red tomato sauce.",
+        "Pour a little warm caramel sauce over the vanilla ice cream.",
+        "Mom simmered fresh basil and garlic to make a green pasta sauce."
+      ]
     },
     {
       "word": "sausage",
       "pos": "n.",
       "enDef": "Seasoned chopped meat packed inside a long thin tube and cooked.",
       "zh": "香腸",
-      "sentence": "We grilled a juicy sausage at the night market."
+      "sentence": "We grilled a juicy sausage at the night market.",
+      "sentences": [
+        "We grilled a juicy sausage at the night market.",
+        "His big British breakfast came with toast, beans, eggs, and a sausage.",
+        "We sliced smoky pork sausage to cook with our fried rice."
+      ]
     },
     {
       "word": "slice",
       "pos": "n.",
       "enDef": "A thin flat piece cut off from bread, pizza, or cake.",
       "zh": "一片；薄片",
-      "sentence": "Would you like another slice of watermelon?"
+      "sentence": "Would you like another slice of watermelon?",
+      "sentences": [
+        "Would you like another slice of watermelon?",
+        "Use the bread knife carefully to slice the crusty loaf.",
+        "Ben ate the very last slice of pepperoni pizza from the box."
+      ]
     },
     {
       "word": "snack",
       "pos": "n.",
       "enDef": "A small light bite of food eaten between regular meals.",
       "zh": "點心；零食",
-      "sentence": "Fresh fruit and nuts make a healthy afternoon snack."
+      "sentence": "Fresh fruit and nuts make a healthy afternoon snack.",
+      "sentences": [
+        "Fresh fruit and nuts make a healthy afternoon snack.",
+        "Pack a light snack in your backpack in case you get hungry on the train.",
+        "Roasted seaweed is my favorite crunchy snack to eat while reading."
+      ]
     },
     {
       "word": "soup",
       "pos": "n.",
       "enDef": "A hot liquid dish made by boiling vegetables, meat, or corn in water.",
       "zh": "湯",
-      "sentence": "Hot corn soup warmed us up after the rain."
+      "sentence": "Hot corn soup warmed us up after the rain.",
+      "sentences": [
+        "Hot corn soup warmed us up after the rain.",
+        "Blow gently on your spoon so the hot pumpkin soup doesn't burn you.",
+        "Grandma always makes homemade chicken soup whenever someone has a cold."
+      ]
     },
     {
       "word": "steak",
       "pos": "n.",
       "enDef": "A thick flat cut of beef or fish grilled or pan-fried.",
       "zh": "牛排；厚肉排",
-      "sentence": "Dad grilled a tender steak for Sunday dinner."
+      "sentence": "Dad grilled a tender steak for Sunday dinner.",
+      "sentences": [
+        "Dad grilled a tender steak for Sunday dinner.",
+        "The chef seasoned the thick salmon steak with herbs and lemon.",
+        "He used a sharp knife to cut his juicy beef steak into bites."
+      ]
     },
     {
       "word": "strawberry",
       "pos": "n.",
       "enDef": "A small sweet heart-shaped red berry with tiny seeds on the outside.",
       "zh": "草莓",
-      "sentence": "Each cake had a bright red strawberry on top."
+      "sentence": "Each cake had a bright red strawberry on top.",
+      "sentences": [
+        "Each cake had a bright red strawberry on top.",
+        "I picked the biggest, ripest strawberry straight from the green plant.",
+        "She ordered a cold pink strawberry milkshake after swimming class."
+      ]
     },
     {
       "word": "sugar",
       "pos": "n.",
       "enDef": "Sweet white grains used to flavor cakes, tea, and desserts.",
       "zh": "糖",
-      "sentence": "Please make my iced green tea with less sugar."
+      "sentence": "Please make my iced green tea with less sugar.",
+      "sentences": [
+        "Please make my iced green tea with less sugar.",
+        "Be careful not to mix up the white salt and the white sugar!",
+        "The baker dusted sweet powdered sugar lightly over the warm waffles."
+      ]
     },
     {
       "word": "supper",
       "pos": "n.",
       "enDef": "A light evening meal eaten later in the evening at home.",
       "zh": "晚餐；宵夜",
-      "sentence": "We ate a simple bowl of noodles for supper."
+      "sentence": "We ate a simple bowl of noodles for supper.",
+      "sentences": [
+        "We ate a simple bowl of noodles for supper.",
+        "After evening violin practice, I had warm toast and milk for supper.",
+        "Wash your hands quickly because supper is almost ready on the table."
+      ]
     },
     {
       "word": "sweet",
       "pos": "adj.",
       "enDef": "Tasting pleasantly sugary like ripe fruit, honey, or cake.",
       "zh": "甜的；（英式複數）糖果",
-      "sentence": "These red summer grapes are super sweet."
+      "sentence": "These red summer grapes are super sweet.",
+      "sentences": [
+        "These red summer grapes are super sweet.",
+        "Grandpa reached into his pocket and handed me a peppermint sweet.",
+        "Our neighbor's tiny golden puppy has such a gentle, sweet personality."
+      ]
     }
   ]
 }

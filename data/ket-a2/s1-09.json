@@ -10,84 +10,144 @@
       "pos": "v.",
       "enDef": "To cook bread, cookies, or cakes inside a hot oven.",
       "zh": "烘焙；烤",
-      "sentence": "Victoria and Amelia love to bake cookies on weekends."
+      "sentence": "Victoria and Amelia love to bake cookies on weekends.",
+      "sentences": [
+        "Victoria and Amelia love to bake cookies on weekends.",
+        "Let's bake a banana cake together using these ripe bananas.",
+        "The golden muffins need to bake in the hot oven for twenty minutes."
+      ]
     },
     {
       "word": "boil",
       "pos": "v.",
       "enDef": "To heat water or soup until it bubbles strongly.",
       "zh": "煮沸；水煮",
-      "sentence": "Boil the water first before adding the noodles."
+      "sentence": "Boil the water first before adding the noodles.",
+      "sentences": [
+        "Boil the water first before adding the noodles.",
+        "Watch the kettle closely and turn it off once the water starts to boil.",
+        "You can boil fresh sweet corn on the stove in just ten minutes."
+      ]
     },
     {
       "word": "boiled",
       "pos": "adj.",
       "enDef": "Cooked inside bubbling hot water.",
       "zh": "水煮的",
-      "sentence": "A soft boiled egg is quick and healthy."
+      "sentence": "A soft boiled egg is quick and healthy.",
+      "sentences": [
+        "A soft boiled egg is quick and healthy.",
+        "We packed peeled boiled eggs and apples for our morning mountain hike.",
+        "Dad prefers steamed or boiled dumplings over greasy snacks."
+      ]
     },
     {
       "word": "bottle",
       "pos": "n.",
       "enDef": "A tall narrow glass or plastic container with a cap for holding liquids.",
       "zh": "瓶子；水壺",
-      "sentence": "Fill your water bottle before gym class."
+      "sentence": "Fill your water bottle before gym class.",
+      "sentences": [
+        "Fill your water bottle before gym class.",
+        "Don't forget to screw the cap tightly onto your sports bottle.",
+        "The chef poured olive oil slowly from a tall green glass bottle."
+      ]
     },
     {
       "word": "bowl",
       "pos": "n.",
       "enDef": "A deep round dish used for soup, rice, noodles, or cereal.",
       "zh": "碗",
-      "sentence": "He finished a whole bowl of hot beef noodles."
+      "sentence": "He finished a whole bowl of hot beef noodles.",
+      "sentences": [
+        "He finished a whole bowl of hot beef noodles.",
+        "Whisk the eggs and flour together inside a large mixing bowl.",
+        "Our cat ran straight to her blue food bowl when she heard the scoop."
+      ]
     },
     {
       "word": "can",
       "pos": "n.",
       "enDef": "A sealed metal cylinder that holds soda, soup, or tuna.",
       "zh": "罐頭；易開罐",
-      "sentence": "Recycle the empty metal can in the blue bin."
+      "sentence": "Recycle the empty metal can in the blue bin.",
+      "sentences": [
+        "Recycle the empty metal can in the blue bin.",
+        "Open a small can of sweet corn to mix into the tuna salad.",
+        "He popped open a frosty can of peach sparkling water after practice."
+      ]
     },
     {
       "word": "cook",
       "pos": "v.",
       "enDef": "To prepare food for eating by heating it in a pot, pan, or oven.",
       "zh": "烹飪；煮飯",
-      "sentence": "Dad taught me how to cook scrambled eggs."
+      "sentence": "Dad taught me how to cook scrambled eggs.",
+      "sentences": [
+        "Dad taught me how to cook scrambled eggs.",
+        "Everyone in our family agrees that Grandma is the best cook in town.",
+        "It takes about fifteen minutes to cook a pot of fluffy white rice."
+      ]
     },
     {
       "word": "fried",
       "pos": "adj.",
       "enDef": "Cooked in hot oil inside a pan until crispy or golden.",
       "zh": "油炸的；炒的",
-      "sentence": "My brother loves egg fried rice with green onions."
+      "sentence": "My brother loves egg fried rice with green onions.",
+      "sentences": [
+        "My brother loves egg fried rice with green onions.",
+        "Golden fried tofu tastes crispy on the outside and soft inside.",
+        "The street stall sells freshly fried sweet potato balls every evening."
+      ]
     },
     {
       "word": "grilled",
       "pos": "adj.",
       "enDef": "Cooked directly over open heat or on metal bars.",
       "zh": "炙烤的；燒烤的",
-      "sentence": "We shared a plate of grilled chicken wings."
+      "sentence": "We shared a plate of grilled chicken wings.",
+      "sentences": [
+        "We shared a plate of grilled chicken wings.",
+        "Smoky grilled corn brushed with butter smells irresistible at the fair.",
+        "She ordered a warm grilled cheese panini with tomato soup."
+      ]
     },
     {
       "word": "ingredient",
       "pos": "n.",
       "enDef": "One of the separate foods mixed together to make a dish.",
       "zh": "食材；原料",
-      "sentence": "Fresh flour is the first ingredient in this cake."
+      "sentence": "Fresh flour is the first ingredient in this cake.",
+      "sentences": [
+        "Fresh flour is the first ingredient in this cake.",
+        "Check the recipe twice to make sure we didn't miss a single ingredient.",
+        "Cinnamon is the secret ingredient that makes this apple pie smell so cozy."
+      ]
     },
     {
       "word": "piece",
       "pos": "n.",
       "enDef": "A separate part or portion cut or broken from a larger thing.",
       "zh": "一塊；一片",
-      "sentence": "May I have a small piece of chocolate cake?"
+      "sentence": "May I have a small piece of chocolate cake?",
+      "sentences": [
+        "May I have a small piece of chocolate cake?",
+        "We finally found the last missing piece of the thousand-part jigsaw puzzle.",
+        "Fold a square piece of colored paper to start making an origami frog."
+      ]
     },
     {
       "word": "plate",
       "pos": "n.",
       "enDef": "A flat round dish that you put your food on to eat.",
       "zh": "盤子",
-      "sentence": "Please carry your empty plate to the kitchen sink."
+      "sentence": "Please carry your empty plate to the kitchen sink.",
+      "sentences": [
+        "Please carry your empty plate to the kitchen sink.",
+        "Arrange the colorful fruit slices neatly around the white serving plate.",
+        "At the outdoor picnic, everyone ate sandwiches from a sturdy paper plate."
+      ]
     }
   ]
 }

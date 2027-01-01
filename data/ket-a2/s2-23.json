@@ -1,0 +1,169 @@
+{
+  "id": "s2-23",
+  "badge": "2-23",
+  "title": "通訊、信件與郵政",
+  "bookId": "ket-a2",
+  "sectionId": "s2-tech",
+  "words": [
+    {
+      "word": "chat",
+      "pos": "n.",
+      "enDef": "A relaxed friendly talk with someone in person or by messaging.",
+      "zh": "聊天；閒聊",
+      "sentence": "I had a nice chat with my classmate before the bell rang.",
+      "sentences": [
+        "I had a nice chat with my classmate before the bell rang.",
+        "We stayed on the park bench to chat about our favorite superhero movies.",
+        "Aunt Grace called for a quick Sunday chat while baking blueberry muffins."
+      ]
+    },
+    {
+      "word": "contact",
+      "pos": "v.",
+      "enDef": "To phone, email, or message someone to share information.",
+      "zh": "聯絡；聯繫",
+      "sentence": "Please contact the school office if your child is sick.",
+      "sentences": [
+        "Please contact the school office if your child is sick.",
+        "Write your mom's phone number on the emergency contact line of the camp sheet.",
+        "How can I contact the art teacher to ask about extra watercolor paper?"
+      ]
+    },
+    {
+      "word": "conversation",
+      "pos": "n.",
+      "enDef": "A two-way spoken talk between two or more people.",
+      "zh": "對話；交談",
+      "sentence": "We practiced a polite restaurant conversation in English class.",
+      "sentences": [
+        "We practiced a polite restaurant conversation in English class.",
+        "Listening carefully is just as important as speaking in a friendly conversation.",
+        "Our dinner conversation turned into a lively debate about whether penguins can fly."
+      ]
+    },
+    {
+      "word": "document",
+      "pos": "n.",
+      "enDef": "An important written or printed paper giving official facts or details.",
+      "zh": "文件；公文",
+      "sentence": "Keep your travel document safely inside a clear folder.",
+      "sentences": [
+        "Keep your travel document safely inside a clear folder.",
+        "Remember to name your homework document clearly before turning it in.",
+        "The museum displays a 300-year-old map document behind thick protective glass."
+      ]
+    },
+    {
+      "word": "email",
+      "pos": "n.",
+      "enDef": "An electronic letter sent quickly over the internet from one address to another.",
+      "zh": "電子郵件",
+      "sentence": "Write a short friendly email inviting your friend to the park.",
+      "sentences": [
+        "Write a short friendly email inviting your friend to the park.",
+        "Please email your finished book review to Mr. Chen before Friday afternoon.",
+        "I jumped with joy when an email arrived saying our team won first place."
+      ]
+    },
+    {
+      "word": "envelope",
+      "pos": "n.",
+      "enDef": "A folded flat paper pocket used to seal and mail a card or letter.",
+      "zh": "信封",
+      "sentence": "She slipped the birthday card inside a red envelope.",
+      "sentences": [
+        "She slipped the birthday card inside a red envelope.",
+        "Write the postal code neatly on the front of the white envelope.",
+        "Grandma hid a lucky gold coin inside a tiny paper envelope for Lunar New Year."
+      ]
+    },
+    {
+      "word": "form",
+      "pos": "n.",
+      "enDef": "A printed or online sheet with blank spaces where you fill in your details.",
+      "zh": "表格；申請表",
+      "sentence": "Fill in this simple form to join the summer art camp.",
+      "sentences": [
+        "Fill in this simple form to join the summer art camp.",
+        "In science class, we learned that steam is the gas form of heated water.",
+        "Ask a parent to sign this permission form before our zoo field trip on Thursday."
+      ]
+    },
+    {
+      "word": "letter",
+      "pos": "n.",
+      "enDef": "A written message mailed in an envelope, or a single symbol from A to Z.",
+      "zh": "信件；字母",
+      "sentence": "I wrote a cheerful thank-you letter to my penfriend.",
+      "sentences": [
+        "I wrote a cheerful thank-you letter to my penfriend.",
+        "What silent letter appears at the very beginning of the word knight?",
+        "My penfriend in Japan mailed me a handwritten letter decorated with tiny origami cranes."
+      ]
+    },
+    {
+      "word": "mail",
+      "pos": "n.",
+      "enDef": "Letters and packages delivered to your home mailbox, or electronic messages.",
+      "zh": "郵件；信件",
+      "sentence": "Has today's mail arrived in the lobby box yet?",
+      "sentences": [
+        "Has today's mail arrived in the lobby box yet?",
+        "Let's walk to the post office after lunch to mail Grandpa's knitted scarf.",
+        "Every afternoon, our playful puppy barks when the delivery van brings the mail."
+      ]
+    },
+    {
+      "word": "message",
+      "pos": "n.",
+      "enDef": "A short written or spoken note left for someone.",
+      "zh": "訊息；留言",
+      "sentence": "Mom sent a quick message saying she will pick us up at five.",
+      "sentences": [
+        "Mom sent a quick message saying she will pick us up at five.",
+        "Leave a short voice message if Aunt Clara does not answer the phone.",
+        "I slipped a cheerful good-luck message inside my sister's lunchbox before her recital."
+      ]
+    },
+    {
+      "word": "postcard",
+      "pos": "n.",
+      "enDef": "A rectangular souvenir picture card mailed from a vacation without an envelope.",
+      "zh": "明信片",
+      "sentence": "We sent a sunny beach postcard to our grandparents.",
+      "sentences": [
+        "We sent a sunny beach postcard to our grandparents.",
+        "Every time Uncle Leo visits a new mountain town, he sends us a colorful postcard.",
+        "Stick this sunny harbor postcard on the fridge with a red magnet."
+      ]
+    },
+    {
+      "word": "stamp",
+      "pos": "n.",
+      "enDef": "A small sticky printed square you pay for and stick on a mailed letter.",
+      "zh": "郵票",
+      "sentence": "Remember to stick a stamp in the top right corner of the envelope.",
+      "sentences": [
+        "Remember to stick a stamp in the top right corner of the envelope.",
+        "When I finish all my math problems neatly, Miss Lin gives me a shiny star stamp.",
+        "The whole crowd began to stamp their feet in rhythm with the marching band."
+      ]
+    },
+    {
+      "word": "telephone",
+      "pos": "n.",
+      "enDef": "A formal word for a device used to speak with people far away.",
+      "zh": "電話（全稱）",
+      "sentence": "Please answer the home telephone politely.",
+      "ukNote": "口語簡稱：phone",
+      "acceptedAnswers": [
+        "phone"
+      ],
+      "sentences": [
+        "Please answer the home telephone politely.",
+        "Alexander Graham Bell invented an early version of the telephone over a century ago.",
+        "When the kitchen telephone rang during dinner, Dad answered it in a cheerful voice."
+      ]
+    }
+  ]
+}

@@ -10,84 +10,144 @@
       "pos": "n.",
       "enDef": "A large heavy wild animal with thick fur and strong claws.",
       "zh": "熊",
-      "sentence": "A big brown bear caught a fish in the river."
+      "sentence": "A big brown bear caught a fish in the river.",
+      "sentences": [
+        "A big brown bear caught a fish in the river.",
+        "A polar bear has thick white fur that keeps it cozy on Arctic ice.",
+        "I still keep my favorite worn-out teddy bear sitting on my bookshelf."
+      ]
     },
     {
       "word": "bee",
       "pos": "n.",
       "enDef": "A small yellow-and-black flying insect that makes honey.",
       "zh": "蜜蜂",
-      "sentence": "A busy bee landed on the yellow flower."
+      "sentence": "A busy bee landed on the yellow flower.",
+      "sentences": [
+        "A busy bee landed on the yellow flower.",
+        "Stay calm and still if a buzzing bee flies close to your lemonade.",
+        "Each worker bee helps carry sweet nectar back to the hive to make honey."
+      ]
     },
     {
       "word": "elephant",
       "pos": "n.",
       "enDef": "A huge gray land animal with big ears and a long trunk.",
       "zh": "大象",
-      "sentence": "The elephant sprayed cool water with its trunk."
+      "sentence": "The elephant sprayed cool water with its trunk.",
+      "sentences": [
+        "The elephant sprayed cool water with its trunk.",
+        "An African elephant flaps its huge ears to cool down in the heat.",
+        "We watched a baby elephant walk safely between its mother's front legs."
+      ]
     },
     {
       "word": "frog",
       "pos": "n.",
       "enDef": "A small green jumping animal that lives near water.",
       "zh": "青蛙",
-      "sentence": "A little frog jumped onto the green leaf."
+      "sentence": "A little frog jumped onto the green leaf.",
+      "sentences": [
+        "A little frog jumped onto the green leaf.",
+        "A loud green frog croaked near the garden pond right after the shower.",
+        "Every frog starts its life as a tiny swimming tadpole in the water."
+      ]
     },
     {
       "word": "goat",
       "pos": "n.",
       "enDef": "A farm animal with short horns that likes climbing hills.",
       "zh": "山羊",
-      "sentence": "We fed the friendly white goat at the farm."
+      "sentence": "We fed the friendly white goat at the farm.",
+      "sentences": [
+        "We fed the friendly white goat at the farm.",
+        "The sure-footed mountain goat climbed effortlessly up the steep rocky slope.",
+        "Grandma bought creamy cheese made from fresh goat milk at the market."
+      ]
     },
     {
       "word": "mouse",
       "pos": "n.",
       "enDef": "A tiny furry animal with a long thin tail, or a tool used with a computer.",
       "zh": "老鼠；滑鼠",
-      "sentence": "The tiny mouse hid quickly behind the box."
+      "sentence": "The tiny mouse hid quickly behind the box.",
+      "sentences": [
+        "The tiny mouse hid quickly behind the box.",
+        "Move the computer mouse to the corner of the screen and click Save.",
+        "A tiny brown mouse nibbled on a fallen sunflower seed near the shed."
+      ]
     },
     {
       "word": "puppy",
       "pos": "n.",
       "enDef": "A very young baby dog.",
       "zh": "小狗；幼犬",
-      "sentence": "Our new puppy loves chasing tennis balls."
+      "sentence": "Our new puppy loves chasing tennis balls.",
+      "sentences": [
+        "Our new puppy loves chasing tennis balls.",
+        "The excited puppy chewed on my shoelace while I tried to tie my sneakers.",
+        "Training a young puppy to sit and stay takes patience and tasty treats."
+      ]
     },
     {
       "word": "kitten",
       "pos": "n.",
       "enDef": "A very young baby cat.",
       "zh": "小貓；幼貓",
-      "sentence": "The tiny kitten curled up in the basket."
+      "sentence": "The tiny kitten curled up in the basket.",
+      "sentences": [
+        "The tiny kitten curled up in the basket.",
+        "A fluffy gray kitten chased a rolling ball of red yarn across the rug.",
+        "Hold the tiny kitten gently with both hands so it feels safe."
+      ]
     },
     {
       "word": "rabbit",
       "pos": "n.",
       "enDef": "A small soft animal with long ears and a fluffy short tail.",
       "zh": "兔子",
-      "sentence": "The white rabbit nibbled on a fresh carrot."
+      "sentence": "The white rabbit nibbled on a fresh carrot.",
+      "sentences": [
+        "The white rabbit nibbled on a fresh carrot.",
+        "The startled rabbit thumped its hind foot and dashed into its burrow.",
+        "A magician pulled a soft white rabbit out of his tall black hat."
+      ]
     },
     {
       "word": "sheep",
       "pos": "n.",
       "enDef": "A gentle farm animal covered in thick white wool.",
       "zh": "綿羊",
-      "sentence": "Many white sheep were eating on the green hill."
+      "sentence": "Many white sheep were eating on the green hill.",
+      "sentences": [
+        "Many white sheep were eating on the green hill.",
+        "A clever herding dog guided the stray sheep back toward the wooden gate.",
+        "Soft wool from a sheep is spun into warm yarn for winter sweaters."
+      ]
     },
     {
       "word": "tiger",
       "pos": "n.",
       "enDef": "A large wild orange cat with dark black stripes.",
       "zh": "老虎",
-      "sentence": "The tiger walked quietly through the tall grass."
+      "sentence": "The tiger walked quietly through the tall grass.",
+      "sentences": [
+        "The tiger walked quietly through the tall grass.",
+        "No two wild cats share the exact same stripe pattern as this tiger.",
+        "A tiger is actually a strong swimmer that enjoys cooling off in rivers."
+      ]
     },
     {
       "word": "zebra",
       "pos": "n.",
       "enDef": "A wild African animal like a horse with black and white stripes.",
       "zh": "斑馬",
-      "sentence": "Each zebra has its own special stripe pattern."
+      "sentence": "Each zebra has its own special stripe pattern.",
+      "sentences": [
+        "Each zebra has its own special stripe pattern.",
+        "Standing close together in a herd helps each zebra confuse hungry lions.",
+        "Cross the busy avenue carefully using the black-and-white zebra stripes."
+      ]
     }
   ]
 }

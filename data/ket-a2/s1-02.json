@@ -10,56 +10,96 @@
       "pos": "n.",
       "enDef": "The mother or father of one of your parents.",
       "zh": "祖父母之一",
-      "sentence": "Each grandparent received a handmade card on New Year's Day."
+      "sentence": "Each grandparent received a handmade card on New Year's Day.",
+      "sentences": [
+        "Each grandparent received a handmade card on New Year's Day.",
+        "Many schools invite a grandparent to read stories to the class.",
+        "Living close to a grandparent makes family holidays even warmer."
+      ]
     },
     {
       "word": "grandson",
       "pos": "n.",
       "enDef": "The son of someone's son or daughter.",
       "zh": "孫子；外孫",
-      "sentence": "He took his young grandson fishing by the lake."
+      "sentence": "He took his young grandson fishing by the lake.",
+      "sentences": [
+        "He took his young grandson fishing by the lake.",
+        "Grandma cheered loudly as her grandson scored the winning goal.",
+        "Mr. Lee showed his grandson how to plant tiny tomato seeds."
+      ]
     },
     {
       "word": "group",
       "pos": "n.",
       "enDef": "Several people or things gathered together in one place.",
       "zh": "團體；一群",
-      "sentence": "Our group finished the science poster early."
+      "sentence": "Our group finished the science poster early.",
+      "sentences": [
+        "Our group finished the science poster early.",
+        "A cheerful group of tourists stopped to take photos by the bridge.",
+        "She joined a local music group that practices every Friday evening."
+      ]
     },
     {
       "word": "guest",
       "pos": "n.",
       "enDef": "A person invited to visit your home, party, or stay at a hotel.",
       "zh": "客人；訪客",
-      "sentence": "Every guest at the party received a small gift bag."
+      "sentence": "Every guest at the party received a small gift bag.",
+      "sentences": [
+        "Every guest at the party received a small gift bag.",
+        "We prepared clean slippers and a fresh towel for our weekend guest.",
+        "A famous children's author was the special guest at our school assembly."
+      ]
     },
     {
       "word": "guy",
       "pos": "n.",
       "enDef": "An informal everyday word for a boy or man.",
       "zh": "傢伙；男生（口語）",
-      "sentence": "Our new soccer coach is a really friendly guy."
+      "sentence": "Our new soccer coach is a really friendly guy.",
+      "sentences": [
+        "Our new soccer coach is a really friendly guy.",
+        "The tall guy at the ticket counter helped us find our seats.",
+        "Everyone likes Uncle Leo because he is such a funny guy."
+      ]
     },
     {
       "word": "husband",
       "pos": "n.",
       "enDef": "The man that a woman is married to.",
       "zh": "丈夫",
-      "sentence": "Aunt May and her husband live in Kaohsiung."
+      "sentence": "Aunt May and her husband live in Kaohsiung.",
+      "sentences": [
+        "Aunt May and her husband live in Kaohsiung.",
+        "Mrs. Chen and her husband run a cozy bakery on the corner.",
+        "She smiled when her husband surprised her with tickets to the show."
+      ]
     },
     {
       "word": "kid",
       "pos": "n.",
       "enDef": "An informal everyday word for a child or young person.",
       "zh": "小孩（口語）",
-      "sentence": "Every kid in the neighborhood loves riding scooters."
+      "sentence": "Every kid in the neighborhood loves riding scooters.",
+      "sentences": [
+        "Every kid in the neighborhood loves riding scooters.",
+        "When Dad was a kid, he collected shiny marbles in a glass jar.",
+        "That clever kid solved the tricky math puzzle in two minutes."
+      ]
     },
     {
       "word": "man",
       "pos": "n.",
       "enDef": "An adult male human being.",
       "zh": "男人；男士",
-      "sentence": "A polite man held the elevator door open for us."
+      "sentence": "A polite man held the elevator door open for us.",
+      "sentences": [
+        "A polite man held the elevator door open for us.",
+        "An elderly man sat on the bench feeding breadcrumbs to the pigeons.",
+        "The man wearing the yellow raincoat is our crossing guard."
+      ]
     },
     {
       "word": "neighbor",
@@ -70,6 +110,11 @@
       "ukNote": "英式拼法：neighbour",
       "acceptedAnswers": [
         "neighbour"
+      ],
+      "sentences": [
+        "Our kind neighbor gave us fresh mangoes from her tree.",
+        "Our upstairs neighbor plays the piano beautifully every Saturday morning.",
+        "We watered the plants for our neighbor while she was away on holiday."
       ]
     },
     {
@@ -77,21 +122,36 @@
       "pos": "n.",
       "enDef": "A mother or father of a child.",
       "zh": "父親或母親；家長",
-      "sentence": "Please ask a parent to sign your field trip form."
+      "sentence": "Please ask a parent to sign your field trip form.",
+      "sentences": [
+        "Please ask a parent to sign your field trip form.",
+        "At least one parent should attend the school meeting on Thursday night.",
+        "Being a good parent takes patience, kindness, and lots of listening."
+      ]
     },
     {
       "word": "partner",
       "pos": "n.",
       "enDef": "A person who works, dances, or plays on the same side with you.",
       "zh": "夥伴；搭檔",
-      "sentence": "Choose a partner to practice the English dialogue."
+      "sentence": "Choose a partner to practice the English dialogue.",
+      "sentences": [
+        "Choose a partner to practice the English dialogue.",
+        "Maya is my tennis partner, and we train together after school.",
+        "Work with your lab partner to measure the water temperature carefully."
+      ]
     },
     {
       "word": "penfriend",
       "pos": "n.",
       "enDef": "A friend in another city or country whom you write letters or emails to.",
       "zh": "筆友",
-      "sentence": "I have a penfriend from London who loves drawing."
+      "sentence": "I have a penfriend from London who loves drawing.",
+      "sentences": [
+        "I have a penfriend from London who loves drawing.",
+        "I wrote a long postcard to my penfriend in Canada about our festival.",
+        "Sending letters to a penfriend is a fun way to learn about another country."
+      ]
     }
   ]
 }

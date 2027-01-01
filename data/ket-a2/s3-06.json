@@ -1,0 +1,153 @@
+{
+  "id": "s3-06",
+  "badge": "3-06",
+  "title": "日常動作 3",
+  "bookId": "ket-a2",
+  "sectionId": "s3-verbs",
+  "words": [
+    {
+      "word": "continue",
+      "pos": "v.",
+      "enDef": "To keep going with an activity without stopping.",
+      "zh": "繼續",
+      "sentence": "After a short water break, let's continue reading.",
+      "sentences": [
+        "After a short water break, let's continue reading.",
+        "Walk past the fountain and continue straight until you see the red bridge.",
+        "Even after the light drizzle started, the players chose to continue the match."
+      ]
+    },
+    {
+      "word": "copy",
+      "pos": "v.",
+      "enDef": "To write down or make an exact match of words, notes, or a drawing.",
+      "zh": "抄寫；複製",
+      "sentence": "Please copy the new homework schedule into your diary.",
+      "sentences": [
+        "Please copy the new homework schedule into your diary.",
+        "Little parrots love to copy the silly whistle sounds their owners make.",
+        "May I borrow your extra copy of the adventure comic for the train ride?"
+      ]
+    },
+    {
+      "word": "cover",
+      "pos": "v.",
+      "enDef": "To place something over an object to protect or hide it.",
+      "zh": "覆蓋；遮住；封面",
+      "sentence": "Cover the warm soup bowl with a lid so it stays hot.",
+      "sentences": [
+        "Cover the warm soup bowl with a lid so it stays hot.",
+        "Bright golden maple leaves cover the quiet hiking trail every November.",
+        "Look at the funny purple dragon painted on this notebook cover!"
+      ]
+    },
+    {
+      "word": "cross",
+      "pos": "v.",
+      "enDef": "To walk or go from one side of a street, bridge, or river to the other.",
+      "zh": "穿越；橫過",
+      "sentence": "Hold hands and look left and right before you cross the street.",
+      "sentences": [
+        "Hold hands and look left and right before you cross the street.",
+        "A wooden suspension bridge lets hikers safely cross the rushing river.",
+        "Remember to cross out any wrong numbers neatly instead of scribbling."
+      ]
+    },
+    {
+      "word": "cry",
+      "pos": "v.",
+      "enDef": "To shed tears from your eyes when hurt, sad, or cutting onions.",
+      "zh": "哭泣",
+      "sentence": "The little toddler began to cry when her balloon flew away.",
+      "sentences": [
+        "The little toddler began to cry when her balloon flew away.",
+        "Chopping raw onions in the kitchen always makes my eyes sting and cry.",
+        "Suddenly we heard a seagull's sharp cry high above the harbor."
+      ]
+    },
+    {
+      "word": "cut",
+      "pos": "v.",
+      "enDef": "To divide paper, fruit, or cake cleanly using scissors or a knife.",
+      "zh": "剪；切；割",
+      "sentence": "Use safety scissors to cut out the paper stars.",
+      "sentences": [
+        "Use safety scissors to cut out the paper stars.",
+        "Mom asked me to cut the warm banana bread into eight thick slices.",
+        "Wash a small paper cut right away with cool water and put on a bandage."
+      ]
+    },
+    {
+      "word": "cycle",
+      "pos": "v.",
+      "enDef": "To ride a bicycle for fun, exercise, or travel.",
+      "zh": "騎腳踏車",
+      "sentence": "Our family loves to cycle along the riverside path.",
+      "sentences": [
+        "Our family loves to cycle along the riverside path.",
+        "In science class today, we drew a colorful diagram of the butterfly life cycle.",
+        "On cool autumn mornings, many students cycle to school wearing bright helmets."
+      ]
+    },
+    {
+      "word": "dance",
+      "pos": "v.",
+      "enDef": "To move your feet and arms joyfully in rhythm with music.",
+      "zh": "跳舞",
+      "sentence": "All the kids laughed and began to dance at the party.",
+      "sentences": [
+        "All the kids laughed and began to dance at the party.",
+        "Watch the colorful paper lanterns dance gently in the evening breeze.",
+        "Our class practiced a lively folk dance for the spring festival stage."
+      ]
+    },
+    {
+      "word": "deliver",
+      "pos": "v.",
+      "enDef": "To bring letters, parcels, or hot meals directly to someone's door.",
+      "zh": "運送；遞送",
+      "sentence": "The postal truck will deliver our new storybooks today.",
+      "sentences": [
+        "The postal truck will deliver our new storybooks today.",
+        "A friendly cyclist rode up to deliver warm sesame noodles to our door.",
+        "Our student council helped deliver donated blankets to the animal shelter."
+      ]
+    },
+    {
+      "word": "design",
+      "pos": "v.",
+      "enDef": "To plan and sketch how a building, dress, or app should look and work.",
+      "zh": "設計；規劃",
+      "sentence": "We got to design our own colorful class T-shirt.",
+      "sentences": [
+        "We got to design our own colorful class T-shirt.",
+        "Every snowflake has a tiny six-sided design that looks completely unique.",
+        "Young engineers used recycled cardboard to design a bridge that held six bricks."
+      ]
+    },
+    {
+      "word": "die",
+      "pos": "v.",
+      "enDef": "To stop living, as old plants do without water or sunlight.",
+      "zh": "死亡；枯萎",
+      "sentence": "House plants will die if nobody waters them for weeks.",
+      "sentences": [
+        "House plants will die if nobody waters them for weeks.",
+        "Charge the tablet tonight so the battery does not die during our road trip.",
+        "Goldfish can get sick and die if their tank water is not kept fresh."
+      ]
+    },
+    {
+      "word": "discover",
+      "pos": "v.",
+      "enDef": "To find out a surprising fact or spot a new place for the first time.",
+      "zh": "發現；發掘",
+      "sentence": "We walked down a quiet lane to discover a hidden bakery.",
+      "sentences": [
+        "We walked down a quiet lane to discover a hidden bakery.",
+        "Astronomers use giant telescopes to discover distant planets far beyond Mars.",
+        "Lift up that flat garden stone and you might discover tiny pill bugs curled underneath."
+      ]
+    }
+  ]
+}

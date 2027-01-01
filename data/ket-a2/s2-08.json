@@ -1,0 +1,173 @@
+{
+  "id": "s2-08",
+  "badge": "2-08",
+  "title": "貨幣、帳單與付款",
+  "bookId": "ket-a2",
+  "sectionId": "s2-shopping",
+  "words": [
+    {
+      "word": "bill",
+      "pos": "n.",
+      "enDef": "A piece of paper showing how much money you must pay after a meal.",
+      "zh": "帳單",
+      "sentence": "Excuse me, may we have our restaurant bill, please?",
+      "sentences": [
+        "Excuse me, may we have our restaurant bill, please?",
+        "Look at the bright orange bill on that funny duck waddling near the pond!",
+        "I folded a crisp ten-dollar bill neatly into my red envelope for Lunar New Year."
+      ]
+    },
+    {
+      "word": "cash",
+      "pos": "n.",
+      "enDef": "Real paper banknotes and metal coins rather than a bank card.",
+      "zh": "現金",
+      "sentence": "The small night market stall only accepts cash.",
+      "sentences": [
+        "The small night market stall only accepts cash.",
+        "Let's check if we have enough cash in our pockets to buy two cones of mango ice cream.",
+        "Grandpa went to the bank machine to take out some cash before the weekend flea market."
+      ]
+    },
+    {
+      "word": "cent",
+      "pos": "n.",
+      "enDef": "A tiny coin worth one hundredth of a dollar or euro.",
+      "zh": "分（美分／歐分）",
+      "sentence": "One hundred cents make one US dollar.",
+      "answerOverride": "cents",
+      "sentences": [
+        {
+          "text": "One hundred cents make one US dollar.",
+          "answerOverride": "cents"
+        },
+        "Wait a second—I found a shiny fifty-cent coin hiding underneath the sofa cushion!",
+        "After buying stickers and a comic book, Toby did not have a single cent left in his jar."
+      ]
+    },
+    {
+      "word": "cheque",
+      "pos": "n.",
+      "enDef": "A printed bank paper signed to pay someone an amount of money.",
+      "zh": "支票（英式）",
+      "sentence": "Grandpa wrote a cheque to pay the repair company.",
+      "ukNote": "美式拼法：check",
+      "acceptedAnswers": [
+        "check"
+      ],
+      "sentences": [
+        "Grandpa wrote a cheque to pay the repair company.",
+        "The charity club handed over a giant cardboard cheque at the school assembly to celebrate our fundraiser.",
+        "Mom signed a cheque carefully in blue ink and sealed it inside an envelope."
+      ]
+    },
+    {
+      "word": "cost",
+      "pos": "n.",
+      "enDef": "The exact amount of money needed to buy something.",
+      "zh": "費用；花費",
+      "sentence": "What is the total cost of two movie tickets?",
+      "sentences": [
+        "What is the total cost of two movie tickets?",
+        "How much did that cute panda pencil case cost at the stationery shop?",
+        "Sharing a large pizza helped us split the cost evenly among all four friends."
+      ]
+    },
+    {
+      "word": "credit card",
+      "pos": "n.",
+      "enDef": "A small plastic bank card tapped at shops to pay without cash.",
+      "zh": "信用卡",
+      "sentence": "Mom paid for our groceries with her credit card.",
+      "sentences": [
+        "Mom paid for our groceries with her credit card.",
+        "Dad tapped his credit card on the reader, and the coffee machine printed our receipt in a second.",
+        "Never share a parent's credit card number on an unknown game website."
+      ]
+    },
+    {
+      "word": "dollar",
+      "pos": "n.",
+      "enDef": "The main unit of money used in Taiwan, the US, Canada, and Australia.",
+      "zh": "元；美元",
+      "sentence": "This cute pencil eraser costs only one dollar.",
+      "sentences": [
+        "This cute pencil eraser costs only one dollar.",
+        "Every lemonade cup at our sidewalk stand is just one dollar, and all profits go to the animal shelter.",
+        "Could you break this five-dollar note into five single coins for the arcade?"
+      ]
+    },
+    {
+      "word": "euro",
+      "pos": "n.",
+      "enDef": "The shared currency used across many European countries like France and Italy.",
+      "zh": "歐元",
+      "sentence": "A scoop of Italian gelato cost three euros.",
+      "answerOverride": "euros",
+      "sentences": [
+        {
+          "text": "A scoop of Italian gelato cost three euros.",
+          "answerOverride": "euros"
+        },
+        "My uncle brought me a shiny one-euro coin with an owl picture on the back from Greece.",
+        "Each warm pretzel at the tiny train-station stand costs only one euro."
+      ]
+    },
+    {
+      "word": "money",
+      "pos": "n.",
+      "enDef": "Coins and bills used to pay for food, clothes, and services.",
+      "zh": "金錢；錢（不可數）",
+      "sentence": "I saved my pocket money to buy a new comic book.",
+      "sentences": [
+        "I saved my pocket money to buy a new comic book.",
+        "Count your money carefully before stepping up to the ice cream truck.",
+        "Doing extra chores like watering the balcony plants helped me earn money for a new soccer ball."
+      ]
+    },
+    {
+      "word": "penny",
+      "pos": "n.",
+      "enDef": "A small bronze coin worth one cent or one hundredth of a British pound.",
+      "zh": "便士；一分錢",
+      "sentence": "I found a shiny lucky penny on the floor.",
+      "ukNote": "英式複數：pence",
+      "acceptedAnswers": [
+        "pence"
+      ],
+      "sentences": [
+        "I found a shiny lucky penny on the floor.",
+        "Toss a copper penny into the garden fountain and make a secret birthday wish!",
+        "She saved every single penny from her allowance until she could buy a watercolor paint set."
+      ]
+    },
+    {
+      "word": "pound",
+      "pos": "n.",
+      "enDef": "The main unit of money used in the United Kingdom (£).",
+      "zh": "英鎊；磅",
+      "sentence": "The London souvenir keychain cost five pounds.",
+      "answerOverride": "pounds",
+      "sentences": [
+        {
+          "text": "The London souvenir keychain cost five pounds.",
+          "answerOverride": "pounds"
+        },
+        "Mom weighed a pound of sweet red cherries on the green scale at the fruit stand.",
+        "I kept a gold-colored one-pound coin in my travel box to remember our trip to England."
+      ]
+    },
+    {
+      "word": "price",
+      "pos": "n.",
+      "enDef": "The amount of money printed on a tag showing what an item sells for.",
+      "zh": "價格；價錢",
+      "sentence": "Always check the price tag before buying a toy.",
+      "sentences": [
+        "Always check the price tag before buying a toy.",
+        "The price of fresh strawberries drops in spring when farms harvest so many of them.",
+        "That secondhand bicycle is in great shape and comes at a very fair price."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "id": "s3-09",
+  "badge": "3-09",
+  "title": "日常動作 6",
+  "bookId": "ket-a2",
+  "sectionId": "s3-verbs",
+  "words": [
+    {
+      "word": "hate",
+      "pos": "v.",
+      "enDef": "To strongly dislike something unpleasant.",
+      "zh": "討厭；厭惡",
+      "sentence": "Our cat seems to hate getting its paws wet in the rain.",
+      "sentences": [
+        "Our cat seems to hate getting its paws wet in the rain.",
+        "I hate waking up early on freezing Monday mornings in January.",
+        "Most kids hate waiting in a long slow line when they are hungry."
+      ]
+    },
+    {
+      "word": "hear",
+      "pos": "v.",
+      "enDef": "To notice voices, music, or birdsong with your ears.",
+      "zh": "聽見；聽到",
+      "sentence": "Can you hear the cheerful birds singing outside?",
+      "sentences": [
+        "Can you hear the cheerful birds singing outside?",
+        "Speak a little louder—it is hard to hear you over the roaring train.",
+        "I was so happy to hear that your family adopted a fluffy orange kitten!"
+      ]
+    },
+    {
+      "word": "help",
+      "pos": "v.",
+      "enDef": "To make a job easier for someone by lending a hand.",
+      "zh": "幫助；幫忙",
+      "sentence": "Victoria loves to help her little sister practice phonics.",
+      "sentences": [
+        "Victoria loves to help her little sister practice phonics.",
+        "Shout for help immediately if you ever feel unsafe in the water.",
+        "Drinking cool water and resting in the shade will help you recover quickly."
+      ]
+    },
+    {
+      "word": "hit",
+      "pos": "v.",
+      "enDef": "To strike a ball firmly with a racket, bat, or hand.",
+      "zh": "擊中；打；撞到",
+      "sentence": "Watch the shuttlecock closely and hit it over the net.",
+      "sentences": [
+        "Watch the shuttlecock closely and hit it over the net.",
+        "Duck your head when stepping into the tent so you do not hit the top pole.",
+        "That cheerful animated penguin film was a huge hit with everyone in our grade."
+      ]
+    },
+    {
+      "word": "hold",
+      "pos": "v.",
+      "enDef": "To keep something safely in your hands or arms.",
+      "zh": "握住；拿著；舉辦",
+      "sentence": "Please hold the railing carefully when walking downstairs.",
+      "sentences": [
+        "Please hold the railing carefully when walking downstairs.",
+        "Our town library will hold a fun book-swap festival next Saturday morning.",
+        "This insulated lunch bag can hold two bento boxes and a juice carton."
+      ]
+    },
+    {
+      "word": "hurry",
+      "pos": "v.",
+      "enDef": "To move or act quickly because you do not want to be late.",
+      "zh": "趕快；匆忙",
+      "sentence": "Hurry up, or we will miss the school bus!",
+      "sentences": [
+        "Hurry up, or we will miss the school bus!",
+        "There is no hurry today—the puppet museum stays open until five.",
+        "When you hurry too fast through math problems, tiny mistakes sneak in."
+      ]
+    },
+    {
+      "word": "hurt",
+      "pos": "v.",
+      "enDef": "To cause physical pain or feel sore after a bump or fall.",
+      "zh": "受傷；感到疼痛",
+      "sentence": "Be careful on the slippery floor so you do not hurt your knee.",
+      "sentences": [
+        "Be careful on the slippery floor so you do not hurt your knee.",
+        "My shoulders hurt a little after carrying camping gear up the trail.",
+        "Mean words can hurt a classmate's feelings far more than you realize."
+      ]
+    },
+    {
+      "word": "improve",
+      "pos": "v.",
+      "enDef": "To get steadily better at a skill through regular practice.",
+      "zh": "進步；改善",
+      "sentence": "Reading aloud every day will quickly improve your pronunciation.",
+      "sentences": [
+        "Reading aloud every day will quickly improve your pronunciation.",
+        "Adding more benches and shade trees will improve the neighborhood playground.",
+        "Practicing free throws for ten minutes after school helped improve his basketball aim."
+      ]
+    },
+    {
+      "word": "include",
+      "pos": "v.",
+      "enDef": "To contain something as part of a whole group or list.",
+      "zh": "包含；包括",
+      "sentence": "Does the museum ticket include the special dinosaur hall?",
+      "sentences": [
+        "Does the museum ticket include the special dinosaur hall?",
+        "Remember to include your full address and postal code on the envelope.",
+        "Our picnic basket will include tuna sandwiches, grapes, and iced barley tea."
+      ]
+    },
+    {
+      "word": "invent",
+      "pos": "v.",
+      "enDef": "To create a brand-new useful machine, game, or idea for the first time.",
+      "zh": "發明",
+      "sentence": "I want to invent a friendly robot that tidies bedrooms.",
+      "sentences": [
+        "I want to invent a friendly robot that tidies bedrooms.",
+        "Which ancient country was the first to invent the paper kite?",
+        "On rainy days, my cousins and I love to invent our own silly card games."
+      ]
+    },
+    {
+      "word": "join",
+      "pos": "v.",
+      "enDef": "To become a member of a club, team, or fun group activity.",
+      "zh": "加入；參加",
+      "sentence": "Would you like to join our after-school badminton club?",
+      "sentences": [
+        "Would you like to join our after-school badminton club?",
+        "Use strong wood glue to join the two pieces of the model airplane wing.",
+        "Pull up a stool and join us for a bowl of warm red-bean soup!"
+      ]
+    },
+    {
+      "word": "jump",
+      "pos": "v.",
+      "enDef": "To push off the ground with both feet into the air.",
+      "zh": "跳躍",
+      "sentence": "Kangaroos can jump amazingly far in a single leap.",
+      "sentences": [
+        "Kangaroos can jump amazingly far in a single leap.",
+        "Never jump into shallow pool water where you cannot see the bottom.",
+        "The sudden clap of thunder made our sleepy cat jump off the sofa!"
+      ]
+    }
+  ]
+}

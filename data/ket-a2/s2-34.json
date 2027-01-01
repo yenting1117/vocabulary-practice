@@ -1,0 +1,153 @@
+{
+  "id": "s2-34",
+  "badge": "2-34",
+  "title": "各行各業 2 與自然細節",
+  "bookId": "ket-a2",
+  "sectionId": "s2-work",
+  "words": [
+    {
+      "word": "king",
+      "pos": "n.",
+      "enDef": "A male royal ruler who wears a crown in a kingdom or fairy tale.",
+      "zh": "國王",
+      "sentence": "The wise king built a grand library for all his people.",
+      "sentences": [
+        "The wise king built a grand library for all his people.",
+        "People often call the majestic lion the king of the African savanna.",
+        "In chess, you win the game when your opponent's king cannot escape capture."
+      ]
+    },
+    {
+      "word": "queen",
+      "pos": "n.",
+      "enDef": "A female royal ruler who wears a crown in a kingdom or chess game.",
+      "zh": "皇后；女王",
+      "sentence": "The queen piece is the strongest piece on a chess board.",
+      "sentences": [
+        "The queen piece is the strongest piece on a chess board.",
+        "Inside a busy beehive, there is only one queen bee who lays all the eggs.",
+        "Thousands of people cheered as the royal queen rode past in a golden carriage."
+      ]
+    },
+    {
+      "word": "receptionist",
+      "pos": "n.",
+      "enDef": "The front-desk worker who welcomes guests at a hotel, clinic, or office.",
+      "zh": "櫃檯接待員",
+      "sentence": "The smiling hotel receptionist handed us our room key card.",
+      "sentences": [
+        "The smiling hotel receptionist handed us our room key card.",
+        "Please check in with the dentist's receptionist when you arrive for your appointment.",
+        "The polite receptionist answered the phone and gave us clear directions to the office."
+      ]
+    },
+    {
+      "word": "runner",
+      "pos": "n.",
+      "enDef": "An athlete who trains for track races or marathons.",
+      "zh": "跑者；賽跑選手",
+      "sentence": "Every runner stretched carefully before the starting whistle.",
+      "sentences": [
+        "Every runner stretched carefully before the starting whistle.",
+        "The fastest runner in fifth grade crossed the finish tape with a huge grin.",
+        "A marathon runner drinks small sips of water at stations along the long road."
+      ]
+    },
+    {
+      "word": "scientist",
+      "pos": "n.",
+      "enDef": "An expert who studies nature and runs experiments to discover new facts.",
+      "zh": "科學家",
+      "sentence": "The marine scientist studied coral reefs near Kenting.",
+      "sentences": [
+        "The marine scientist studied coral reefs near Kenting.",
+        "Wearing safety goggles, the scientist mixed two clear liquids and watched them turn bright blue.",
+        "Marie Curie was a brilliant scientist who won two Nobel Prizes."
+      ]
+    },
+    {
+      "word": "secretary",
+      "pos": "n.",
+      "enDef": "An office assistant who types emails, answers calls, and schedules meetings.",
+      "zh": "秘書",
+      "sentence": "The organized secretary reminded everyone about Tuesday's meeting.",
+      "sentences": [
+        "The organized secretary reminded everyone about Tuesday's meeting.",
+        "Our school secretary answers phone calls and helps late students sign in at the front desk.",
+        "The club secretary wrote down everyone's ideas neatly in the meeting notebook."
+      ]
+    },
+    {
+      "word": "writer",
+      "pos": "n.",
+      "enDef": "An author whose job is writing storybooks, novels, or articles.",
+      "zh": "作家",
+      "sentence": "My favorite children's writer visited our school library.",
+      "sentences": [
+        "My favorite children's writer visited our school library.",
+        "Every great writer starts by reading lots of stories and keeping a small idea journal.",
+        "My sister won first prize as a young writer for her funny mystery short story."
+      ]
+    },
+    {
+      "word": "nest",
+      "pos": "n.",
+      "enDef": "A cozy round home built of twigs and leaves by birds for their eggs.",
+      "zh": "鳥巢；窩",
+      "sentence": "Two tiny blue eggs rested safely inside the bird's nest.",
+      "sentences": [
+        "Two tiny blue eggs rested safely inside the bird's nest.",
+        "We watched two swallows carry tiny bits of mud and dry grass to build a nest under the roof.",
+        "Do not disturb the squirrel's cozy leaf nest hidden high in the oak branches."
+      ]
+    },
+    {
+      "word": "tail",
+      "pos": "n.",
+      "enDef": "The flexible back part sticking out behind a dog, cat, or monkey.",
+      "zh": "尾巴",
+      "sentence": "Our puppy wags its fluffy tail whenever we come home.",
+      "sentences": [
+        "Our puppy wags its fluffy tail whenever we come home.",
+        "Long colorful ribbons fluttered from the tail of our diamond kite in the breeze.",
+        "A bright comet streaks across the dark night sky with a glowing icy tail."
+      ]
+    },
+    {
+      "word": "wing",
+      "pos": "n.",
+      "enDef": "One of the feathered or flat side parts that birds and planes use to fly.",
+      "zh": "翅膀；機翼",
+      "sentence": "The baby bird flapped each little wing to practice flying.",
+      "sentences": [
+        "The baby bird flapped each little wing to practice flying.",
+        "From my airplane window seat, I could see the silver wing dipping above fluffy white clouds.",
+        "The new science wing of our museum has an awesome planetarium dome."
+      ]
+    },
+    {
+      "word": "wood",
+      "pos": "n.",
+      "enDef": "The hard natural material from tree trunks used to build furniture, or a small forest.",
+      "zh": "木頭；樹林",
+      "sentence": "This sturdy study desk is made of smooth natural wood.",
+      "sentences": [
+        "This sturdy study desk is made of smooth natural wood.",
+        "We listened to an owl hooting softly from the shadows of the quiet dark wood.",
+        "Grandpa gathered dry logs of wood so we could cook soup over the campfire."
+      ]
+    },
+    {
+      "word": "wool",
+      "pos": "n.",
+      "enDef": "Soft warm yarn spun from sheep's fleece for knitting scarves and sweaters.",
+      "zh": "羊毛",
+      "sentence": "Grandma knitted a cozy winter hat from soft white wool.",
+      "sentences": [
+        "Grandma knitted a cozy winter hat from soft white wool.",
+        "Farmers shear sheep every spring to collect soft, warm wool for sweaters and blankets.",
+        "This thick wool scarf kept my chin toasty during the snowy train trip."
+      ]
+    }
+  ]
+}

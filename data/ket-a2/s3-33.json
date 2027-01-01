@@ -1,0 +1,153 @@
+{
+  "id": "s3-33",
+  "badge": "3-33",
+  "title": "頻率、順序與程度副詞",
+  "bookId": "ket-a2",
+  "sectionId": "s3-adv-prep",
+  "words": [
+    {
+      "word": "once",
+      "pos": "adv.",
+      "enDef": "One single time, or in the past long ago.",
+      "zh": "一次；曾經",
+      "sentence": "You can claim the daily review reward once a day.",
+      "sentences": [
+        "You can claim the daily review reward once a day.",
+        "My grandfather once lived in a tiny fishing village right beside the sea.",
+        "I have only tried ice skating once, and I giggled every time I wobbled!"
+      ]
+    },
+    {
+      "word": "recently",
+      "pos": "adv.",
+      "enDef": "Not long ago; in the past few days or weeks.",
+      "zh": "最近；近來",
+      "sentence": "We recently added the 2025 Cambridge KET wordbank.",
+      "sentences": [
+        "We recently added the 2025 Cambridge KET wordbank.",
+        "Have you read any exciting detective stories recently?",
+        "A friendly new family with two golden retrievers moved in next door recently."
+      ]
+    },
+    {
+      "word": "sometimes",
+      "pos": "adv.",
+      "enDef": "Now and then, on certain occasions but not always.",
+      "zh": "有時候",
+      "sentence": "Sometimes we bake warm butter cookies on rainy Sundays.",
+      "sentences": [
+        "Sometimes we bake warm butter cookies on rainy Sundays.",
+        "Even brave hikers sometimes feel a bit nervous crossing a high suspension bridge.",
+        "My dad sometimes lets me flip the fluffy pancakes on Saturday mornings."
+      ]
+    },
+    {
+      "word": "soon",
+      "pos": "adv.",
+      "enDef": "In a very short time from now.",
+      "zh": "很快；不久",
+      "sentence": "Summer break will be here very soon!",
+      "sentences": [
+        "Summer break will be here very soon!",
+        "Look at the bright gap in the clouds—the rain will stop very soon.",
+        "As soon as the afternoon bell rings, everyone dashes out to the playground."
+      ]
+    },
+    {
+      "word": "still",
+      "pos": "adv.",
+      "enDef": "Continuing right up to now without stopping.",
+      "zh": "仍然；還是",
+      "sentence": "Even after a whole month, I still remember this spelling.",
+      "sentences": [
+        "Even after a whole month, I still remember this spelling.",
+        "Is your sleepy little brother still in bed at nine o'clock in the morning?",
+        "Please sit still for one second so I can draw your portrait clearly."
+      ]
+    },
+    {
+      "word": "suddenly",
+      "pos": "adv.",
+      "enDef": "Quickly and unexpectedly without any warning.",
+      "zh": "突然地",
+      "sentence": "Dark clouds gathered and it suddenly began to pour.",
+      "sentences": [
+        "Dark clouds gathered and it suddenly began to pour.",
+        "We were walking quietly along the forest path when a squirrel suddenly leaped overhead.",
+        "The whole living room went dark because the power suddenly went out."
+      ]
+    },
+    {
+      "word": "twice",
+      "pos": "adv.",
+      "enDef": "Two separate times.",
+      "zh": "兩次",
+      "sentence": "Listen to each dictation word twice before writing.",
+      "sentences": [
+        "Listen to each dictation word twice before writing.",
+        "I checked my backpack twice to be sure I did not forget my flute.",
+        "Our school choir practices twice a week, on Tuesdays and Thursdays."
+      ]
+    },
+    {
+      "word": "usually",
+      "pos": "adv.",
+      "enDef": "Most of the time as a regular habit.",
+      "zh": "通常",
+      "sentence": "I usually practice English right after finishing dinner.",
+      "sentences": [
+        "I usually practice English right after finishing dinner.",
+        "What do you usually eat for breakfast on busy weekday mornings?",
+        "Our ginger cat usually curls up at the foot of my bed on chilly nights."
+      ]
+    },
+    {
+      "word": "yet",
+      "pos": "adv.",
+      "enDef": "Up until now, used in questions and negative sentences.",
+      "zh": "還沒；已經（疑問句）",
+      "sentence": "Have you unlocked the Taipei 101 room theme yet?",
+      "sentences": [
+        "Have you unlocked the Taipei 101 room theme yet?",
+        "I have not finished painting my clay dinosaur model yet.",
+        "Has the mail carrier dropped off Aunt Lily's birthday parcel yet?"
+      ]
+    },
+    {
+      "word": "actually",
+      "pos": "adv.",
+      "enDef": "In real fact, often used to politely share the truth.",
+      "zh": "其實；事實上",
+      "sentence": "That long word is actually very easy to sound out.",
+      "sentences": [
+        "That long word is actually very easy to sound out.",
+        "I thought the museum tour would be boring, but it was actually super fun!",
+        "Many kids think strawberries are berries, yet bananas are actually true berries!"
+      ]
+    },
+    {
+      "word": "almost",
+      "pos": "adv.",
+      "enDef": "Very nearly, just a tiny bit shy of completely.",
+      "zh": "幾乎；差點",
+      "sentence": "We are almost finished with today's ten questions!",
+      "sentences": [
+        "We are almost finished with today's ten questions!",
+        "Oh no, I almost missed the morning school bus because my shoelace snapped!",
+        "Almost everyone on our street came outside to watch the lunar eclipse."
+      ]
+    },
+    {
+      "word": "also",
+      "pos": "adv.",
+      "enDef": "In addition; too.",
+      "zh": "也；而且",
+      "sentence": "Victoria likes drawing, and she also enjoys playing piano.",
+      "sentences": [
+        "Victoria likes drawing, and she also enjoys playing piano.",
+        "Leo plays the drums in the band, and he can also juggle three oranges.",
+        "Remember to pack a warm jacket, and also bring an extra pair of dry socks."
+      ]
+    }
+  ]
+}

@@ -10,63 +10,108 @@
       "pos": "n.",
       "enDef": "A very young child who cannot walk or talk yet.",
       "zh": "嬰兒；寶寶",
-      "sentence": "The baby smiled when she saw the colorful toy."
+      "sentence": "The baby smiled when she saw the colorful toy.",
+      "sentences": [
+        "The baby smiled when she saw the colorful toy.",
+        "Speak softly because the baby finally fell asleep in the stroller.",
+        "Look at that adorable baby duckling paddling right behind its mother!"
+      ]
     },
     {
       "word": "boy",
       "pos": "n.",
       "enDef": "A young male child or teenager.",
       "zh": "男孩",
-      "sentence": "The boy kicked the soccer ball into the goal."
+      "sentence": "The boy kicked the soccer ball into the goal.",
+      "sentences": [
+        "The boy kicked the soccer ball into the goal.",
+        "A tall boy from Grade 5 helped me reach the book on the top shelf.",
+        "That cheerful boy always shares his extra crayons with new classmates."
+      ]
     },
     {
       "word": "brother",
       "pos": "n.",
       "enDef": "A boy or man who has the same parents as you.",
       "zh": "兄弟；哥哥／弟弟",
-      "sentence": "My older brother helps me with math."
+      "sentence": "My older brother helps me with math.",
+      "sentences": [
+        "My older brother helps me with math.",
+        "Even though my younger brother borrows my comics, he always puts them back.",
+        "Do you have a brother or sister who goes to the same school?"
+      ]
     },
     {
       "word": "child",
       "pos": "n.",
       "enDef": "A young boy or girl who is not an adult yet.",
       "zh": "小孩；兒童",
-      "sentence": "Every child in the class got a gold star."
+      "sentence": "Every child in the class got a gold star.",
+      "sentences": [
+        "Every child in the class got a gold star.",
+        "Every child under twelve gets a free ticket to the science museum on Sundays.",
+        "When Dad was a young child, he loved catching crickets in the rice fields."
+      ]
     },
     {
       "word": "dad",
       "pos": "n.",
       "enDef": "An informal affectionate word for a male parent.",
       "zh": "爸爸",
-      "sentence": "My dad cooks delicious noodles on weekends."
+      "sentence": "My dad cooks delicious noodles on weekends.",
+      "sentences": [
+        "My dad cooks delicious noodles on weekends.",
+        "My dad taught me how to fix a loose chain on my bicycle.",
+        "I made a funny handmade card for my dad on Father's Day."
+      ]
     },
     {
       "word": "family",
       "pos": "n.",
       "enDef": "Parents, children, and close relatives living or belonging together.",
       "zh": "家庭；家人",
-      "sentence": "Our whole family went on a trip to the beach."
+      "sentence": "Our whole family went on a trip to the beach.",
+      "sentences": [
+        "Our whole family went on a trip to the beach.",
+        "Spending quiet evenings playing cards brings our family even closer together.",
+        "A new family just moved into the apartment right across the hall."
+      ]
     },
     {
       "word": "father",
       "pos": "n.",
       "enDef": "A formal word for a male parent.",
       "zh": "父親",
-      "sentence": "Her father works as a doctor at the hospital."
+      "sentence": "Her father works as a doctor at the hospital.",
+      "sentences": [
+        "Her father works as a doctor at the hospital.",
+        "Her father cheered proudly from the front row during her violin solo.",
+        "The boy looks just like his father, with the same bright smile."
+      ]
     },
     {
       "word": "friend",
       "pos": "n.",
       "enDef": "Someone you like very much and enjoy spending time with.",
       "zh": "朋友",
-      "sentence": "Lily is my best friend at school."
+      "sentence": "Lily is my best friend at school.",
+      "sentences": [
+        "Lily is my best friend at school.",
+        "A true friend listens carefully and cheers you up when you feel down.",
+        "I wrote a postcard to my pen friend who lives in Japan."
+      ]
     },
     {
       "word": "girl",
       "pos": "n.",
       "enDef": "A young female child or teenager.",
       "zh": "女孩",
-      "sentence": "The girl drew a lovely picture of her pet."
+      "sentence": "The girl drew a lovely picture of her pet.",
+      "sentences": [
+        "The girl drew a lovely picture of her pet.",
+        "The brave girl stepped onto the stage and delivered her speech clearly.",
+        "A friendly girl lent me her spare eraser during the math quiz."
+      ]
     },
     {
       "word": "mom",
@@ -77,6 +122,11 @@
       "ukNote": "英式常用：mum",
       "acceptedAnswers": [
         "mum"
+      ],
+      "sentences": [
+        "My mom reads stories with us before bed.",
+        "My mom always packs a surprise fruit slice inside my lunch box.",
+        "Let's wash the dishes together so mom can sit down and rest."
       ]
     },
     {
@@ -84,14 +134,24 @@
       "pos": "n.",
       "enDef": "A formal word for a female parent.",
       "zh": "母親",
-      "sentence": "His mother teaches piano to young kids."
+      "sentence": "His mother teaches piano to young kids.",
+      "sentences": [
+        "His mother teaches piano to young kids.",
+        "A mother penguin keeps her precious egg warm on top of her feet.",
+        "His mother speaks three languages and translates stories for children."
+      ]
     },
     {
       "word": "sister",
       "pos": "n.",
       "enDef": "A girl or woman who has the same parents as you.",
       "zh": "姊妹；姊姊／妹妹",
-      "sentence": "My little sister likes coloring pictures."
+      "sentence": "My little sister likes coloring pictures.",
+      "sentences": [
+        "My little sister likes coloring pictures.",
+        "My older sister taught me how to braid yarn into friendship bracelets.",
+        "I love baking blueberry muffins with my sister on rainy weekends."
+      ]
     }
   ]
 }

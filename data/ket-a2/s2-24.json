@@ -1,0 +1,153 @@
+{
+  "id": "s2-24",
+  "badge": "2-24",
+  "title": "看診、醫院與醫療",
+  "bookId": "ket-a2",
+  "sectionId": "s2-health",
+  "words": [
+    {
+      "word": "accident",
+      "pos": "n.",
+      "enDef": "An unexpected unlucky event that causes damage or someone to get hurt.",
+      "zh": "意外；事故",
+      "sentence": "Wear a helmet so you stay safe in case of an accident.",
+      "sentences": [
+        "Wear a helmet so you stay safe in case of an accident.",
+        "I dropped my bowl of noodles by accident and splashed sauce on my shoes.",
+        "Traffic moved very slowly after a minor bicycle accident near the park gate."
+      ]
+    },
+    {
+      "word": "ambulance",
+      "pos": "n.",
+      "enDef": "A white emergency van with flashing lights that rushes sick people to hospital.",
+      "zh": "救護車",
+      "sentence": "All cars moved aside to let the ambulance pass quickly.",
+      "sentences": [
+        "All cars moved aside to let the ambulance pass quickly.",
+        "When we heard the loud siren, we saw a white ambulance racing down Main Street.",
+        "Paramedics inside the ambulance checked the injured runner before driving away."
+      ]
+    },
+    {
+      "word": "blood",
+      "pos": "n.",
+      "enDef": "The red liquid flowing inside your body that carries oxygen.",
+      "zh": "血液",
+      "sentence": "Your strong heart pumps blood smoothly all day long.",
+      "sentences": [
+        "Your strong heart pumps blood smoothly all day long.",
+        "A tiny drop of blood appeared on my finger after I got a paper cut.",
+        "In science class, we learned how red blood cells carry oxygen around the body."
+      ]
+    },
+    {
+      "word": "brain",
+      "pos": "n.",
+      "enDef": "The clever organ inside your head that controls thinking, memory, and movement.",
+      "zh": "大腦",
+      "sentence": "Getting enough sleep every night helps your brain remember words.",
+      "sentences": [
+        "Getting enough sleep every night helps your brain remember words.",
+        "Solving puzzles and learning new languages are fun ways to keep your brain sharp.",
+        "Did you know that an octopus has a very clever brain and can open jars?"
+      ]
+    },
+    {
+      "word": "danger",
+      "pos": "n.",
+      "enDef": "The risk that someone could get hurt or something bad might happen.",
+      "zh": "危險",
+      "sentence": "Stay back from the deep river edge to keep out of danger.",
+      "sentences": [
+        "Stay back from the deep river edge to keep out of danger.",
+        "Many sea turtles are in danger because of plastic bags floating in the ocean.",
+        "The warning sign warned hikers about the danger of falling rocks on the trail."
+      ]
+    },
+    {
+      "word": "dentist",
+      "pos": "n.",
+      "enDef": "A trained doctor who checks, cleans, and fixes your teeth.",
+      "zh": "牙醫",
+      "sentence": "We visit the gentle dentist twice a year for a checkup.",
+      "sentences": [
+        "We visit the gentle dentist twice a year for a checkup.",
+        "My dentist showed me how to brush my back teeth in small circles.",
+        "Leo felt nervous at first, but the dentist only took five minutes to clean his teeth."
+      ]
+    },
+    {
+      "word": "doctor",
+      "pos": "n.",
+      "enDef": "A medical expert who examines sick people and helps them get well.",
+      "zh": "醫生",
+      "sentence": "The friendly doctor listened to my heartbeat and gave me advice.",
+      "sentences": [
+        "The friendly doctor listened to my heartbeat and gave me advice.",
+        "Mom called the doctor when my little brother woke up with a high fever.",
+        "When Mia grows up, she wants to be a doctor who helps children feel better."
+      ]
+    },
+    {
+      "word": "headache",
+      "pos": "n.",
+      "enDef": "A dull or throbbing pain inside your head.",
+      "zh": "頭痛",
+      "sentence": "Drinking warm water and resting helped my headache go away.",
+      "sentences": [
+        "Drinking warm water and resting helped my headache go away.",
+        "Too much loud music and bright screen light gave me a terrible headache.",
+        "Could you please speak a bit more quietly? Grandpa has a bad headache today."
+      ]
+    },
+    {
+      "word": "health",
+      "pos": "n.",
+      "enDef": "The overall state of how strong and well your body and mind feel.",
+      "zh": "健康（不可數）",
+      "sentence": "Fresh fruit, exercise, and good sleep are great for your health.",
+      "sentences": [
+        "Fresh fruit, exercise, and good sleep are great for your health.",
+        "Washing your hands before every meal is a simple habit that protects your health.",
+        "Our teacher invited a coach to talk about sports and good health."
+      ]
+    },
+    {
+      "word": "heart",
+      "pos": "n.",
+      "enDef": "The strong muscle inside your chest that beats steadily to keep you alive.",
+      "zh": "心臟；愛心",
+      "sentence": "After running fast, I could feel my heart beating quickly.",
+      "sentences": [
+        "After running fast, I could feel my heart beating quickly.",
+        "She drew a bright red heart on the birthday card she made for her grandmother.",
+        "After practicing every evening, I finally knew the whole piano song by heart."
+      ]
+    },
+    {
+      "word": "hospital",
+      "pos": "n.",
+      "enDef": "A large medical building where doctors and nurses care for sick or injured people.",
+      "zh": "醫院",
+      "sentence": "We brought bright yellow flowers to visit Grandpa at the hospital.",
+      "sentences": [
+        "We brought bright yellow flowers to visit Grandpa at the hospital.",
+        "My aunt works the night shift at the new children's hospital downtown.",
+        "After breaking his wrist on the skateboard, Tom went to the hospital for an X-ray."
+      ]
+    },
+    {
+      "word": "medicine",
+      "pos": "n.",
+      "enDef": "Pills or sweet syrup prescribed by a doctor to help cure an illness.",
+      "zh": "藥；藥物",
+      "sentence": "Take this spoon of cough medicine right after dinner.",
+      "sentences": [
+        "Take this spoon of cough medicine right after dinner.",
+        "The bitter herbal medicine tasted much better after I ate a spoonful of honey.",
+        "My cousin is studying medicine at university because she loves helping people."
+      ]
+    }
+  ]
+}

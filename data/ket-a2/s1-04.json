@@ -14,6 +14,11 @@
       "ukNote": "亦常見拼法：barbeque",
       "acceptedAnswers": [
         "barbeque"
+      ],
+      "sentences": [
+        "Our family loves having a barbecue during Moon Festival.",
+        "We invited our neighbors over for a sunny backyard barbecue on Sunday.",
+        "These crispy chicken wings are brushed with smoky barbecue sauce."
       ]
     },
     {
@@ -22,42 +27,75 @@
       "enDef": "A small edible seed that grows inside a green pod.",
       "zh": "豆子",
       "sentence": "Green beans are tasty when cooked with a little garlic.",
-      "answerOverride": "beans"
+      "answerOverride": "beans",
+      "sentences": [
+        {
+          "text": "Green beans are tasty when cooked with a little garlic.",
+          "answerOverride": "beans"
+        },
+        "We planted a single bean in wet cotton to watch it sprout in class.",
+        "This warm red bean pastry from the bakery smells amazing."
+      ]
     },
     {
       "word": "burger",
       "pos": "n.",
       "enDef": "A cooked round meat patty served inside a soft bun.",
       "zh": "漢堡",
-      "sentence": "He ordered a chicken burger with lettuce and cheese."
+      "sentence": "He ordered a chicken burger with lettuce and cheese.",
+      "sentences": [
+        "He ordered a chicken burger with lettuce and cheese.",
+        "Would you like a juicy beef burger or a veggie wrap for lunch?",
+        "The restaurant makes a giant homemade burger stacked with crispy onions."
+      ]
     },
     {
       "word": "butter",
       "pos": "n.",
       "enDef": "A soft yellow dairy spread made from cream, used on toast or in baking.",
       "zh": "奶油",
-      "sentence": "She spread warm butter and honey on her toast."
+      "sentence": "She spread warm butter and honey on her toast.",
+      "sentences": [
+        "She spread warm butter and honey on her toast.",
+        "Melt a small spoon of butter in the pan before cooking the pancakes.",
+        "Popcorn tastes even better with a tiny bit of salty butter."
+      ]
     },
     {
       "word": "carrot",
       "pos": "n.",
       "enDef": "A long crunchy orange vegetable that grows underground.",
       "zh": "紅蘿蔔",
-      "sentence": "Put some sliced carrot into the vegetable soup."
+      "sentence": "Put some sliced carrot into the vegetable soup.",
+      "sentences": [
+        "Put some sliced carrot into the vegetable soup.",
+        "The fluffy white rabbit happily munched on a crunchy orange carrot.",
+        "We used a fresh carrot to make the snowman's bright nose."
+      ]
     },
     {
       "word": "cereal",
       "pos": "n.",
       "enDef": "A crunchy breakfast food made from grain, usually eaten in a bowl with milk.",
       "zh": "穀片；麥片",
-      "sentence": "I eat a bowl of cereal before leaving for school."
+      "sentence": "I eat a bowl of cereal before leaving for school.",
+      "sentences": [
+        "I eat a bowl of cereal before leaving for school.",
+        "Leo pours cold milk and sliced bananas over his breakfast cereal.",
+        "Which box of crunchy oat cereal should we buy at the supermarket?"
+      ]
     },
     {
       "word": "cheese",
       "pos": "n.",
       "enDef": "A solid yellow or white food made from milk, often melted on pizza.",
       "zh": "起司；乳酪",
-      "sentence": "Melted cheese makes this warm sandwich taste amazing."
+      "sentence": "Melted cheese makes this warm sandwich taste amazing.",
+      "sentences": [
+        "Melted cheese makes this warm sandwich taste amazing.",
+        "Sprinkle some grated cheese on top of the hot pasta.",
+        "She packed crisp crackers and mild yellow cheese for the picnic."
+      ]
     },
     {
       "word": "chili",
@@ -68,6 +106,11 @@
       "ukNote": "英式拼法：chilli",
       "acceptedAnswers": [
         "chilli"
+      ],
+      "sentences": [
+        "Do not add too much chili if you dislike spicy food.",
+        "One tiny red chili is enough to make the whole pot of soup spicy.",
+        "Dad likes dipping his dumplings into soy sauce with chopped chili."
       ]
     },
     {
@@ -75,28 +118,48 @@
       "pos": "n.",
       "enDef": "A rich sweet brown treat made from roasted cocoa beans.",
       "zh": "巧克力",
-      "sentence": "We drank hot chocolate on a cold winter night."
+      "sentence": "We drank hot chocolate on a cold winter night.",
+      "sentences": [
+        "We drank hot chocolate on a cold winter night.",
+        "Grandma hid a small bar of dark chocolate inside my lunchbox.",
+        "Mint chocolate chip is my sister's favorite ice cream flavor."
+      ]
     },
     {
       "word": "coffee",
       "pos": "n.",
       "enDef": "A dark warm drink made from roasted beans, popular with adults.",
       "zh": "咖啡",
-      "sentence": "Dad drinks a cup of black coffee every morning."
+      "sentence": "Dad drinks a cup of black coffee every morning.",
+      "sentences": [
+        "Dad drinks a cup of black coffee every morning.",
+        "The sweet smell of freshly roasted coffee filled the little street.",
+        "Mom ordered an iced coffee while I got a mango smoothie."
+      ]
     },
     {
       "word": "cola",
       "pos": "n.",
       "enDef": "A dark sweet fizzy soft drink with lots of bubbles.",
       "zh": "可樂",
-      "sentence": "Water is much healthier than sweet cola."
+      "sentence": "Water is much healthier than sweet cola.",
+      "sentences": [
+        "Water is much healthier than sweet cola.",
+        "The cold cola fizzed loudly when he poured it over the ice cubes.",
+        "We shared a bottle of cola with our pizza at the movie night."
+      ]
     },
     {
       "word": "cream",
       "pos": "n.",
       "enDef": "The thick rich white top layer of milk, often whipped on desserts.",
       "zh": "鮮奶油；乳霜",
-      "sentence": "The strawberry cake was topped with fresh white cream."
+      "sentence": "The strawberry cake was topped with fresh white cream.",
+      "sentences": [
+        "The strawberry cake was topped with fresh white cream.",
+        "Put some soothing hand cream on your dry skin after washing up.",
+        "The baker piped swirls of sweet whipped cream onto each cupcake."
+      ]
     }
   ]
 }

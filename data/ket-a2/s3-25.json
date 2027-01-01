@@ -1,0 +1,153 @@
+{
+  "id": "s3-25",
+  "badge": "3-25",
+  "title": "狀態、外觀與特質 4",
+  "bookId": "ket-a2",
+  "sectionId": "s3-adj",
+  "words": [
+    {
+      "word": "fit",
+      "pos": "adj.",
+      "enDef": "Strong, active, and healthy because you exercise regularly.",
+      "zh": "健康的；體格強健的",
+      "sentence": "Swimming and cycling keep both kids active and fit.",
+      "sentences": [
+        "Swimming and cycling keep both kids active and fit.",
+        "Do these blue rain boots still fit you, or have your feet grown?",
+        "Grandma stays fit by taking brisk morning walks through the bamboo park."
+      ]
+    },
+    {
+      "word": "foreign",
+      "pos": "adj.",
+      "enDef": "Coming from or belonging to a country other than your own.",
+      "zh": "外國的",
+      "sentence": "Learning a foreign language lets you make friends worldwide.",
+      "sentences": [
+        "Learning a foreign language lets you make friends worldwide.",
+        "My grandfather collects colorful foreign stamps from letters around the world.",
+        "Tasting traditional dishes is my favorite part of visiting a foreign country."
+      ]
+    },
+    {
+      "word": "free",
+      "pos": "adj.",
+      "enDef": "Costing zero money, or having spare open time.",
+      "zh": "免費的；有空的；自由的",
+      "sentence": "Petting your little hamster for happiness is completely free!",
+      "sentences": [
+        "Petting your little hamster for happiness is completely free!",
+        "Are you free this Saturday afternoon to build Lego castles with me?",
+        "We opened the glass jar gently and let the green grasshopper hop free."
+      ]
+    },
+    {
+      "word": "fresh",
+      "pos": "adj.",
+      "enDef": "Newly picked, newly baked, or cool and clean like outdoor air.",
+      "zh": "新鮮的；清新的",
+      "sentence": "We bought crisp fresh apples at the weekend market.",
+      "sentences": [
+        "We bought crisp fresh apples at the weekend market.",
+        "Open the bedroom window to let some fresh morning air inside.",
+        "The bakery just pulled a tray of fresh croissants out of the oven."
+      ]
+    },
+    {
+      "word": "full",
+      "pos": "adj.",
+      "enDef": "Packed completely with no empty space left, or no longer hungry.",
+      "zh": "滿的；吃飽的",
+      "sentence": "After two bowls of warm noodles, I feel completely full.",
+      "sentences": [
+        "After two bowls of warm noodles, I feel completely full.",
+        "Look up at the bright full moon shining over the quiet harbor.",
+        "Our laundry basket is completely full of towels after our beach trip."
+      ]
+    },
+    {
+      "word": "fun",
+      "pos": "adj.",
+      "enDef": "Enjoyable, playful, and bringing lots of smiles.",
+      "zh": "好玩的；樂趣",
+      "sentence": "Reading short phonics stories together is really fun.",
+      "sentences": [
+        "Reading short phonics stories together is really fun.",
+        "Playing hide-and-seek in the backyard with all our cousins was so much fun.",
+        "My uncle always tells fun riddles around the holiday dinner table."
+      ]
+    },
+    {
+      "word": "good",
+      "pos": "adj.",
+      "enDef": "Pleasant, skilled, kind, or of high quality.",
+      "zh": "好的；擅長的",
+      "sentence": "Victoria is very good at remembering tricky spelling patterns.",
+      "sentences": [
+        "Victoria is very good at remembering tricky spelling patterns.",
+        "Eating leafy green vegetables is really good for growing bodies.",
+        "We had a really good time kayaking down the calm river."
+      ]
+    },
+    {
+      "word": "hard",
+      "pos": "adj.",
+      "enDef": "Solid and firm to touch, challenging to solve, or with great effort.",
+      "zh": "堅硬的；困難的；努力地",
+      "sentence": "She studied hard all week and earned four shiny stars.",
+      "sentences": [
+        "She studied hard all week and earned four shiny stars.",
+        "This unripe avocado is still too hard to mash into guacamole.",
+        "The final bonus question on the math worksheet was surprisingly hard."
+      ]
+    },
+    {
+      "word": "healthy",
+      "pos": "adj.",
+      "enDef": "Good for your body, or feeling strong and free from illness.",
+      "zh": "健康的",
+      "sentence": "Carrots, spinach, and yogurt make a healthy lunch.",
+      "sentences": [
+        "Carrots, spinach, and yogurt make a healthy lunch.",
+        "Getting nine hours of sleep every night helps keep children healthy.",
+        "Our vet said the new kitten looks super strong and healthy."
+      ]
+    },
+    {
+      "word": "heavy",
+      "pos": "adj.",
+      "enDef": "Weighing a lot and hard to lift, or pouring strongly like rain.",
+      "zh": "重的；大雨的",
+      "sentence": "This thick encyclopedia is quite heavy to carry.",
+      "sentences": [
+        "This thick encyclopedia is quite heavy to carry.",
+        "Heavy rain drummed against the tent roof all night while we camped.",
+        "Two movers carried the heavy oak wardrobe up the narrow staircase."
+      ]
+    },
+    {
+      "word": "high",
+      "pos": "adj.",
+      "enDef": "Tall or far up above the ground.",
+      "zh": "高的",
+      "sentence": "Our colorful dragon kite soared high into the sky.",
+      "sentences": [
+        "Our colorful dragon kite soared high into the sky.",
+        "The nurse checked his forehead because he had a high fever last night.",
+        "The library shelves are so high that I need a step stool to reach the top."
+      ]
+    },
+    {
+      "word": "hot",
+      "pos": "adj.",
+      "enDef": "Having a very warm temperature, or spicy to taste.",
+      "zh": "熱的；辣的",
+      "sentence": "Be careful—the freshly baked apple pie is still hot.",
+      "sentences": [
+        "Be careful—the freshly baked apple pie is still hot.",
+        "This chili dipping sauce is way too hot for me—pass the water, please!",
+        "We cooled off in the neighborhood pool on the hot August afternoon."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "id": "s3-03",
+  "badge": "3-03",
+  "title": "表達、感官與互動動詞",
+  "bookId": "ket-a2",
+  "sectionId": "s3-verbs",
+  "words": [
+    {
+      "word": "say",
+      "pos": "v.",
+      "enDef": "To speak words aloud to express a greeting or thought.",
+      "zh": "說；講",
+      "sentence": "Always say please and thank you to helpers.",
+      "sentences": [
+        "Always say please and thank you to helpers.",
+        "What does the wooden sign say at the entrance to the botanical garden?",
+        "We waved from the train window to say goodbye to our grandparents."
+      ]
+    },
+    {
+      "word": "see",
+      "pos": "v.",
+      "enDef": "To notice someone or something with your eyes, or to understand.",
+      "zh": "看見；明白",
+      "sentence": "Can you see the bright rainbow over the mountains?",
+      "sentences": [
+        "Can you see the bright rainbow over the mountains?",
+        "Oh, now I see why we need to add a zero at the end!",
+        "Tomorrow afternoon I have to see the eye doctor for a quick checkup."
+      ]
+    },
+    {
+      "word": "seem",
+      "pos": "v.",
+      "enDef": "To give the impression of being happy, tired, or true.",
+      "zh": "似乎；看起來像",
+      "sentence": "Our puppy seems very excited to go to the park.",
+      "answerOverride": "seems",
+      "sentences": [
+        {
+          "text": "Our puppy seems very excited to go to the park.",
+          "answerOverride": "seems"
+        },
+        "Those math riddles seem tricky at first, yet they are fun once you start.",
+        "Why do long winter afternoons always seem to get dark so quickly?"
+      ]
+    },
+    {
+      "word": "shout",
+      "pos": "v.",
+      "enDef": "To call out in a very loud voice so people far away can hear.",
+      "zh": "大喊；叫喊",
+      "sentence": "Please do not shout inside the quiet reading library.",
+      "sentences": [
+        "Please do not shout inside the quiet reading library.",
+        "Fans began to shout with joy when our striker scored the winning goal.",
+        "Stand on this side of the canyon and shout to hear your own echo!"
+      ]
+    },
+    {
+      "word": "show",
+      "pos": "v.",
+      "enDef": "To let someone see a picture, skill, or the way to go.",
+      "zh": "展示；給……看",
+      "sentence": "Show me the cute hamster drawing you made today.",
+      "sentences": [
+        "Show me the cute hamster drawing you made today.",
+        "Tickets for Saturday's magic show are already sitting on the fridge.",
+        "Could you show the new student where the cafeteria and art room are?"
+      ]
+    },
+    {
+      "word": "sound",
+      "pos": "v.",
+      "enDef": "To seem a certain way when you hear about an idea or voice.",
+      "zh": "聽起來；聲音",
+      "sentence": "Going cycling by the river sounds like a great plan!",
+      "answerOverride": "sounds",
+      "sentences": [
+        {
+          "text": "Going cycling by the river sounds like a great plan!",
+          "answerOverride": "sounds"
+        },
+        "Did you hear a strange scratching sound behind the garden shed?",
+        "Your flute notes sound much smoother after a week of daily practice."
+      ]
+    },
+    {
+      "word": "speak",
+      "pos": "v.",
+      "enDef": "To talk using a language or give a talk to listeners.",
+      "zh": "說話；講（語言）",
+      "sentence": "Practice helps you speak English clearly and confidently.",
+      "sentences": [
+        "Practice helps you speak English clearly and confidently.",
+        "May I speak to Mr. Lin about our class field trip permission slip?",
+        "My cousin grew up in Canada and can speak both English and French."
+      ]
+    },
+    {
+      "word": "spell",
+      "pos": "v.",
+      "enDef": "To write or say the exact letters of a word in order.",
+      "zh": "拼寫；拼字",
+      "sentence": "How do you spell the word Wednesday?",
+      "sentences": [
+        "How do you spell the word Wednesday?",
+        "Wait a second—did I spell your last name right on the invitation card?",
+        "In the fantasy story, the young wizard cast a silly spell that made frogs sing."
+      ]
+    },
+    {
+      "word": "suggest",
+      "pos": "v.",
+      "enDef": "To put forward a helpful idea or plan for others to consider.",
+      "zh": "建議；提議",
+      "sentence": "I suggest taking the early train so we arrive on time.",
+      "sentences": [
+        "I suggest taking the early train so we arrive on time.",
+        "Can you suggest a good adventure novel for our summer reading list?",
+        "Our PE teacher likes to suggest gentle stretches before any long run."
+      ]
+    },
+    {
+      "word": "suppose",
+      "pos": "v.",
+      "enDef": "To think something is likely true even without full proof.",
+      "zh": "猜想；假定",
+      "sentence": "I suppose the bakery is still open until eight.",
+      "sentences": [
+        "I suppose the bakery is still open until eight.",
+        "I suppose we could build a pillow fort if the rain cancels our picnic.",
+        "Since nobody answered the bell, I suppose our neighbors went out for lunch."
+      ]
+    },
+    {
+      "word": "talk",
+      "pos": "v.",
+      "enDef": "To share thoughts and stories aloud with friends or family.",
+      "zh": "交談；聊天",
+      "sentence": "We love to talk about our day at the dinner table.",
+      "sentences": [
+        "We love to talk about our day at the dinner table.",
+        "The marine biologist gave an exciting talk about sea turtles at our school.",
+        "Please do not talk during the movie so everyone can hear the actors."
+      ]
+    },
+    {
+      "word": "tell",
+      "pos": "v.",
+      "enDef": "To share a story, secret, or useful information with someone.",
+      "zh": "告訴；講述",
+      "sentence": "Grandpa likes to tell funny jokes after dinner.",
+      "sentences": [
+        "Grandpa likes to tell funny jokes after dinner.",
+        "Can you tell the difference between these two identical twin kittens?",
+        "Remember to tell the coach right away if your ankle starts feeling sore."
+      ]
+    }
+  ]
+}

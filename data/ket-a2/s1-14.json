@@ -14,6 +14,11 @@
       "ukNote": "英式亦常用：rucksack",
       "acceptedAnswers": [
         "rucksack"
+      ],
+      "sentences": [
+        "Pack your textbook and water bottle into your backpack.",
+        "My purple backpack felt really heavy after I borrowed four library books.",
+        "Before our zoo trip, Dad checked that every snack fit inside my backpack."
       ]
     },
     {
@@ -26,6 +31,11 @@
       "acceptedAnswers": [
         "swimming costume",
         "swimsuit"
+      ],
+      "sentences": [
+        "Do not forget your bathing suit and goggles for pool class.",
+        "I picked a bright blue bathing suit with tiny starfish patterns for our beach trip.",
+        "After swimming in the ocean, rinse the salt out of your bathing suit with clean water."
       ]
     },
     {
@@ -33,14 +43,24 @@
       "pos": "n.",
       "enDef": "A long narrow strip of leather or cloth worn around the waist.",
       "zh": "皮帶；腰帶",
-      "sentence": "He wore a brown leather belt with his trousers."
+      "sentence": "He wore a brown leather belt with his trousers.",
+      "sentences": [
+        "He wore a brown leather belt with his trousers.",
+        "Please fasten your seat belt as soon as you sit down in the car.",
+        "My jeans were a little loose, so I borrowed my sister's woven belt."
+      ]
     },
     {
       "word": "blouse",
       "pos": "n.",
       "enDef": "A light dressy button-up top worn by girls or women.",
       "zh": "女式襯衫",
-      "sentence": "She wore a neat white blouse for the school concert."
+      "sentence": "She wore a neat white blouse for the school concert.",
+      "sentences": [
+        "She wore a neat white blouse for the school concert.",
+        "Mom ironed her light pink silk blouse before heading to the office.",
+        "A tiny button fell off my yellow blouse while I was reaching for a storybook."
+      ]
     },
     {
       "word": "boot",
@@ -48,35 +68,63 @@
       "enDef": "A strong tall shoe that covers your foot and ankle.",
       "zh": "靴子",
       "sentence": "Wear waterproof rain boots when jumping in puddles.",
-      "answerOverride": "boots"
+      "answerOverride": "boots",
+      "sentences": [
+        {
+          "text": "Wear waterproof rain boots when jumping in puddles.",
+          "answerOverride": "boots"
+        },
+        "I found my left hiking boot under the sofa, but the right one is still missing.",
+        "Dad loaded our picnic basket and folding chairs into the boot of the car."
+      ]
     },
     {
       "word": "bracelet",
       "pos": "n.",
       "enDef": "A pretty band or chain worn as jewelry around the wrist.",
       "zh": "手鍊；手環",
-      "sentence": "My best friend made me a colorful bead bracelet."
+      "sentence": "My best friend made me a colorful bead bracelet.",
+      "sentences": [
+        "My best friend made me a colorful bead bracelet.",
+        "Maya wore a shiny silver charm bracelet that jingled softly when she waved.",
+        "At summer camp, we learned how to braid yarn into a colorful friendship bracelet."
+      ]
     },
     {
       "word": "chain",
       "pos": "n.",
       "enDef": "Connected metal rings used as a necklace or to turn a bicycle wheel.",
       "zh": "鍊條；項鍊",
-      "sentence": "She wore a tiny silver chain around her neck."
+      "sentence": "She wore a tiny silver chain around her neck.",
+      "sentences": [
+        "She wore a tiny silver chain around her neck.",
+        "My bicycle chain slipped off while I was pedaling up the steep park hill.",
+        "Our class taped rings of colored paper together to make a long party chain."
+      ]
     },
     {
       "word": "coat",
       "pos": "n.",
       "enDef": "A warm outer piece of clothing with long sleeves worn over other clothes.",
       "zh": "大衣；外套",
-      "sentence": "Button up your warm coat before stepping into the wind."
+      "sentence": "Button up your warm coat before stepping into the wind.",
+      "sentences": [
+        "Button up your warm coat before stepping into the wind.",
+        "Our golden puppy has a thick, fluffy coat that keeps him cozy in winter.",
+        "The wooden garden bench needs one fresh coat of green paint before spring."
+      ]
     },
     {
       "word": "costume",
       "pos": "n.",
       "enDef": "Special fun clothes worn for a school play, festival, or Halloween.",
       "zh": "戲服；裝扮服裝",
-      "sentence": "He dressed up in a clever dinosaur costume for the play."
+      "sentence": "He dressed up in a clever dinosaur costume for the play.",
+      "sentences": [
+        "He dressed up in a clever dinosaur costume for the play.",
+        "Grandma helped me sew sparkly stars onto my wizard costume for Halloween.",
+        "Every dancer on stage wore a bright traditional costume with red ribbons."
+      ]
     },
     {
       "word": "earring",
@@ -84,21 +132,39 @@
       "enDef": "A small piece of jewelry clipped or worn on the ear.",
       "zh": "耳環",
       "sentence": "Mom wore a pair of small pearl earrings to the wedding.",
-      "answerOverride": "earrings"
+      "answerOverride": "earrings",
+      "sentences": [
+        {
+          "text": "Mom wore a pair of small pearl earrings to the wedding.",
+          "answerOverride": "earrings"
+        },
+        "Aunt Lin dropped a tiny gold earring on the rug and used a flashlight to find it.",
+        "I spotted a cute strawberry-shaped earring sparkling in the gift shop window."
+      ]
     },
     {
       "word": "fashion",
       "pos": "n.",
       "enDef": "Popular current styles of clothing, shoes, and hairstyles.",
       "zh": "時尚；流行",
-      "sentence": "She loves sketching bright dresses in her fashion notebook."
+      "sentence": "She loves sketching bright dresses in her fashion notebook.",
+      "sentences": [
+        "She loves sketching bright dresses in her fashion notebook.",
+        "Wide sunhats and striped shirts are really in fashion at the beach this summer.",
+        "My older cousin wants to study fashion design and create outfits for movies."
+      ]
     },
     {
       "word": "glasses",
       "pos": "n. pl.",
       "enDef": "Two clear lenses held in a frame worn over the eyes to help you see clearly.",
       "zh": "眼鏡",
-      "sentence": "I put on my glasses so I can read the whiteboard clearly."
+      "sentence": "I put on my glasses so I can read the whiteboard clearly.",
+      "sentences": [
+        "I put on my glasses so I can read the whiteboard clearly.",
+        "Grandpa kept searching for his reading glasses until he felt them on his head.",
+        "Could you bring two tall glasses of cold lemonade to the garden table?"
+      ]
     }
   ]
 }

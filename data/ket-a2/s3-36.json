@@ -1,0 +1,153 @@
+{
+  "id": "s3-36",
+  "badge": "3-36",
+  "title": "空間與方向介系詞",
+  "bookId": "ket-a2",
+  "sectionId": "s3-adv-prep",
+  "words": [
+    {
+      "word": "above",
+      "pos": "prep.",
+      "enDef": "In a higher position directly over something.",
+      "zh": "在……上方",
+      "sentence": "Colorful fireworks burst high above the tall tower.",
+      "sentences": [
+        "Colorful fireworks burst high above the tall tower.",
+        "A flock of white seagulls glided smoothly above the rocky cliffs.",
+        "Please hang the shiny star poster right above your study desk."
+      ]
+    },
+    {
+      "word": "across",
+      "pos": "prep.",
+      "enDef": "From one side to the opposite side.",
+      "zh": "橫越；在對面",
+      "sentence": "The cozy bookstore is right across the street.",
+      "sentences": [
+        "The cozy bookstore is right across the street.",
+        "Look both ways before walking across the busy crosswalk near school.",
+        "A small wooden ferry carried our bicycles across the calm blue river."
+      ]
+    },
+    {
+      "word": "along",
+      "pos": "prep.",
+      "enDef": "Following the length of a path, road, or river.",
+      "zh": "沿著",
+      "sentence": "We love biking along the peaceful riverside trail.",
+      "sentences": [
+        "We love biking along the peaceful riverside trail.",
+        "Colorful cherry trees bloom every spring along the quiet canal.",
+        "We collected smooth gray pebbles while strolling along the sandy shore."
+      ]
+    },
+    {
+      "word": "among",
+      "pos": "prep.",
+      "enDef": "Surrounded by or in the middle of three or more people or things.",
+      "zh": "在……之中（三者以上）",
+      "sentence": "A tiny red cabin stood quietly among the tall pine trees.",
+      "sentences": [
+        "A tiny red cabin stood quietly among the tall pine trees.",
+        "Bright yellow daffodils popped up among the green blades of grass.",
+        "The teacher shared the box of sweet tangerines fairly among the whole team."
+      ]
+    },
+    {
+      "word": "around",
+      "pos": "prep.",
+      "enDef": "Surrounding in a circle, or roughly near a number.",
+      "zh": "圍繞；大約；在周圍",
+      "sentence": "Everyone gathered around the table to share the cake.",
+      "sentences": [
+        "Everyone gathered around the table to share the cake.",
+        "The neighborhood ice cream truck usually arrives around four o'clock.",
+        "We spent the whole afternoon wandering around the lively craft market."
+      ]
+    },
+    {
+      "word": "behind",
+      "pos": "prep.",
+      "enDef": "At the back of someone or something.",
+      "zh": "在……後面",
+      "sentence": "The shy kitten hid quietly behind the living room curtain.",
+      "sentences": [
+        "The shy kitten hid quietly behind the living room curtain.",
+        "There is a small vegetable garden right behind our grandparents' house.",
+        "The golden sun sank slowly behind the distant purple hills."
+      ]
+    },
+    {
+      "word": "below",
+      "pos": "prep.",
+      "enDef": "In a lower position underneath something.",
+      "zh": "在……下方；低於",
+      "sentence": "The mountain temperature dropped below five degrees.",
+      "sentences": [
+        "The mountain temperature dropped below five degrees.",
+        "From the airplane window, the houses far below looked like tiny toy blocks.",
+        "Write your full name on the dotted line right below the cartoon."
+      ]
+    },
+    {
+      "word": "beside",
+      "pos": "prep.",
+      "enDef": "Right next to and at the side of something.",
+      "zh": "在……旁邊",
+      "sentence": "Put your water bottle neatly beside your study desk.",
+      "sentences": [
+        "Put your water bottle neatly beside your study desk.",
+        "Our sleepy dog loves lying beside the warm fireplace in winter.",
+        "Come sit beside me on the wooden bench so we can share this storybook."
+      ]
+    },
+    {
+      "word": "between",
+      "pos": "prep.",
+      "enDef": "In the middle space separating two people, places, or times.",
+      "zh": "在……之間（兩者）",
+      "sentence": "The bakery is right between the bank and the post office.",
+      "sentences": [
+        "The bakery is right between the bank and the post office.",
+        "The soccer match will start sometime between two and three o'clock.",
+        "A friendly squirrel built its cozy nest between two thick oak branches."
+      ]
+    },
+    {
+      "word": "inside",
+      "pos": "prep.",
+      "enDef": "Within the inner space of a box, room, or building.",
+      "zh": "在……裡面",
+      "sentence": "Keep your bus card safely inside your backpack pocket.",
+      "sentences": [
+        "Keep your bus card safely inside your backpack pocket.",
+        "What a surprise—there was a shiny silver sticker hidden inside the cereal box!",
+        "Let's hurry inside the warm cabin before the snowstorm gets heavier."
+      ]
+    },
+    {
+      "word": "opposite",
+      "pos": "prep.",
+      "enDef": "Directly facing across from something on the other side.",
+      "zh": "在……對面；相反的",
+      "sentence": "Our elementary school is directly opposite the sunny park.",
+      "sentences": [
+        "Our elementary school is directly opposite the sunny park.",
+        "My best friend Maya sits opposite me at the school lunch table.",
+        "Loud and quiet have the exact opposite meaning, don't they?"
+      ]
+    },
+    {
+      "word": "outside",
+      "pos": "prep.",
+      "enDef": "Out in the open air beyond the walls of a building.",
+      "zh": "在……外面；戶外",
+      "sentence": "Let's wait outside the main entrance by the fountain.",
+      "sentences": [
+        "Let's wait outside the main entrance by the fountain.",
+        "Listen to the gentle rain tapping on the glass outside our classroom window.",
+        "After finishing our homework, we played badminton outside in the cool breeze."
+      ]
+    }
+  ]
+}

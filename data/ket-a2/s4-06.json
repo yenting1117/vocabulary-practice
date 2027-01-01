@@ -1,0 +1,203 @@
+{
+  "id": "s4-06",
+  "badge": "4-06",
+  "title": "劍橋英式生活與交通詞 1",
+  "bookId": "ket-a2",
+  "sectionId": "s4-uk-us",
+  "words": [
+    {
+      "word": "autumn",
+      "pos": "n.",
+      "enDef": "The British English word for the crisp cool season between summer and winter.",
+      "zh": "秋天（英式）",
+      "sentence": "Maple leaves turn bright red during autumn.",
+      "ukNote": "美式常用：fall",
+      "acceptedAnswers": [
+        "fall"
+      ],
+      "sentences": [
+        "Maple leaves turn bright red during autumn.",
+        "Squirrels stay busy gathering acorns throughout crisp autumn mornings.",
+        "In autumn, the evenings get cool enough for warm sweaters and hot soup."
+      ]
+    },
+    {
+      "word": "biscuit",
+      "pos": "n.",
+      "enDef": "The British English word for a crunchy sweet baked treat eaten with tea.",
+      "zh": "餅乾（英式）",
+      "sentence": "Grandma offered each guest a warm butter biscuit.",
+      "ukNote": "美式常用：cookie",
+      "acceptedAnswers": [
+        "cookie"
+      ],
+      "sentences": [
+        "Grandma offered each guest a warm butter biscuit.",
+        "Would you like a crunchy ginger biscuit to dip into your warm milk?",
+        "Our dog sat politely and waited for a tiny peanut biscuit as a treat."
+      ]
+    },
+    {
+      "word": "bookshop",
+      "pos": "n.",
+      "enDef": "The British English word for a store selling storybooks and novels.",
+      "zh": "書店（英式）",
+      "sentence": "We bought a funny English comic at the corner bookshop.",
+      "ukNote": "美式常用：bookstore",
+      "acceptedAnswers": [
+        "bookstore"
+      ],
+      "sentences": [
+        "We bought a funny English comic at the corner bookshop.",
+        "The cozy old bookshop downtown has a friendly cat sleeping near the window.",
+        "Let's browse the mystery shelf at the bookshop after lunch on Saturday."
+      ]
+    },
+    {
+      "word": "car park",
+      "pos": "n.",
+      "enDef": "The British English term for an open or indoor space where drivers park cars.",
+      "zh": "停車場（英式）",
+      "sentence": "Dad found a shady space in the museum car park.",
+      "ukNote": "美式常用：parking lot",
+      "acceptedAnswers": [
+        "parking lot"
+      ],
+      "sentences": [
+        "Dad found a shady space in the museum car park.",
+        "Remember the green pillar number so we can find our van in the car park.",
+        "The beach car park fills up fast on sunny weekends, so let's arrive early."
+      ]
+    },
+    {
+      "word": "chemist",
+      "pos": "n.",
+      "enDef": "A British English shop where you buy medicine, bandages, and toothpaste.",
+      "zh": "藥局（英式）",
+      "sentence": "Mom stopped by the local chemist to pick up cold medicine.",
+      "ukNote": "美式常用：drugstore / pharmacy",
+      "acceptedAnswers": [
+        "drugstore",
+        "pharmacy"
+      ],
+      "sentences": [
+        "Mom stopped by the local chemist to pick up cold medicine.",
+        "Is the corner chemist still open? We need a fresh box of sticking plasters.",
+        "My clever cousin works as a chemist in a laboratory testing natural plant dyes."
+      ]
+    },
+    {
+      "word": "chips",
+      "pos": "n. pl.",
+      "enDef": "The British English word for hot fried potato strips served with fish or burgers.",
+      "zh": "薯條（英式）",
+      "sentence": "Fish and chips is a famous classic meal in London.",
+      "ukNote": "美式稱：French fries",
+      "acceptedAnswers": [
+        "french fries"
+      ],
+      "sentences": [
+        "Fish and chips is a famous classic meal in London.",
+        "Would you like a squeeze of lemon or ketchup on your plate of hot chips?",
+        "We packed juicy grapes and a bag of crunchy potato chips for our picnic."
+      ]
+    },
+    {
+      "word": "flat",
+      "pos": "n.",
+      "enDef": "The British English word for a home on one floor of a larger building.",
+      "zh": "公寓（英式）",
+      "sentence": "My penfriend lives in a cozy sunny flat near a London park.",
+      "ukNote": "美式常用：apartment",
+      "acceptedAnswers": [
+        "apartment"
+      ],
+      "sentences": [
+        "My penfriend lives in a cozy sunny flat near a London park.",
+        "My uncle just painted his third-floor flat with cheerful pale yellow walls.",
+        "Oh no, my bicycle has a flat tire, so we need the air pump before we ride!"
+      ]
+    },
+    {
+      "word": "lift",
+      "pos": "n.",
+      "enDef": "The British English word for a moving cabin carrying people up and down floors.",
+      "zh": "電梯（英式）；搭便車",
+      "sentence": "Take the lift straight up to the observatory deck.",
+      "ukNote": "美式常用：elevator",
+      "acceptedAnswers": [
+        "elevator"
+      ],
+      "sentences": [
+        "Take the lift straight up to the observatory deck.",
+        "Uncle Ben kindly gave us a lift to the train station in the pouring rain.",
+        "Press the down arrow to call the lift to the hotel's sixth floor."
+      ]
+    },
+    {
+      "word": "petrol",
+      "pos": "n.",
+      "enDef": "The British English word for the liquid fuel poured into car engines.",
+      "zh": "汽油（英式）",
+      "sentence": "The car gauge showed we needed more petrol soon.",
+      "ukNote": "美式常用：gas",
+      "acceptedAnswers": [
+        "gas"
+      ],
+      "sentences": [
+        "The car gauge showed we needed more petrol soon.",
+        "Electric scooters are much quieter because they do not run on petrol.",
+        "Before driving up the mountain road, Mom checked that we had enough petrol."
+      ]
+    },
+    {
+      "word": "petrol station",
+      "pos": "n.",
+      "enDef": "The British English name for a roadside stop where cars refill fuel.",
+      "zh": "加油站（英式）",
+      "sentence": "There is a bright petrol station right beside the roundabout.",
+      "ukNote": "美式常用：gas station",
+      "acceptedAnswers": [
+        "gas station"
+      ],
+      "sentences": [
+        "There is a bright petrol station right beside the roundabout.",
+        "We stopped at the highway petrol station to refill the tank and buy cold water.",
+        "The kind worker at the petrol station helped Dad check our tire pressure."
+      ]
+    },
+    {
+      "word": "rubber",
+      "pos": "n.",
+      "enDef": "The British English word for a small soft tool that wipes away pencil marks.",
+      "zh": "橡皮擦（英式）",
+      "sentence": "Pass me your white rubber so I can fix this letter.",
+      "ukNote": "美式常用：eraser",
+      "acceptedAnswers": [
+        "eraser"
+      ],
+      "sentences": [
+        "Pass me your white rubber so I can fix this letter.",
+        "I drew the giraffe's neck slightly crooked, so I used my pink rubber to fix it.",
+        "Bright yellow rain boots are made of thick rubber to keep your socks dry."
+      ]
+    },
+    {
+      "word": "swimming costume",
+      "pos": "n.",
+      "enDef": "The British English term for clothing worn at a swimming pool or beach.",
+      "zh": "泳衣（英式）",
+      "sentence": "Do not forget to pack your swimming costume and towel.",
+      "ukNote": "美式常用：bathing suit / swimsuit",
+      "acceptedAnswers": [
+        "bathing suit",
+        "swimsuit"
+      ],
+      "sentences": [
+        "Do not forget to pack your swimming costume and towel.",
+        "Hang your wet swimming costume on the sunny balcony rail to dry.",
+        "Mia picked out a bright turquoise swimming costume with smiling starfish on it."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "id": "s3-28",
+  "badge": "3-28",
+  "title": "狀態、外觀與特質 7",
+  "bookId": "ket-a2",
+  "sectionId": "s3-adj",
+  "words": [
+    {
+      "word": "old",
+      "pos": "adj.",
+      "enDef": "Having lived or existed for many years; not young or new.",
+      "zh": "老的；舊的；……歲的",
+      "sentence": "We toured a 300-year-old stone castle on our trip.",
+      "sentences": [
+        "We toured a 300-year-old stone castle on our trip.",
+        "My pet tortoise is already twelve years old and loves eating lettuce.",
+        "We donated our old board games and storybooks to the community center."
+      ]
+    },
+    {
+      "word": "outdoor",
+      "pos": "adj.",
+      "enDef": "Happening outside in the fresh open air.",
+      "zh": "戶外的",
+      "sentence": "Cycling and hiking are our favorite outdoor activities.",
+      "sentences": [
+        "Cycling and hiking are our favorite outdoor activities.",
+        "Our town sets up an outdoor movie screen in the park every July.",
+        "The cafe has a cozy outdoor patio decorated with twinkling string lights."
+      ]
+    },
+    {
+      "word": "own",
+      "pos": "adj.",
+      "enDef": "Belonging personally to yourself and nobody else.",
+      "zh": "自己的",
+      "sentence": "Each sister takes care of her own virtual pet.",
+      "sentences": [
+        "Each sister takes care of her own virtual pet.",
+        "I grew these bright cherry tomatoes in my own little balcony pot.",
+        "Now that he is ten, Leo can tie his own shoelaces in seconds."
+      ]
+    },
+    {
+      "word": "pale",
+      "pos": "adj.",
+      "enDef": "Very light and soft in shade, or looking whitish when tired.",
+      "zh": "淺淡的；蒼白的",
+      "sentence": "She painted the sky a soft pale blue.",
+      "sentences": [
+        "She painted the sky a soft pale blue.",
+        "You look a little pale today—are you feeling dizzy or tired?",
+        "Delicate pale pink blossoms covered the peach trees along the creek."
+      ]
+    },
+    {
+      "word": "perfect",
+      "pos": "adj.",
+      "enDef": "Completely spotless with zero mistakes; ideal.",
+      "zh": "完美的；滿分的",
+      "sentence": "Getting every word right earns a perfect 100 score!",
+      "sentences": [
+        "Getting every word right earns a perfect 100 score!",
+        "A cool breeze and clear skies made it the perfect afternoon for sailing.",
+        "I found a smooth, round pebble that was the perfect size for skipping."
+      ]
+    },
+    {
+      "word": "possible",
+      "pos": "adj.",
+      "enDef": "Able to be done or able to happen.",
+      "zh": "可能的",
+      "sentence": "Please reply as soon as possible so we can book tickets.",
+      "sentences": [
+        "Please reply as soon as possible so we can book tickets.",
+        "Is it possible to see the lighthouse from the top of this hill?",
+        "We tried every possible key on the ring before the garden shed unlocked."
+      ]
+    },
+    {
+      "word": "quick",
+      "pos": "adj.",
+      "enDef": "Fast and taking only a very short amount of time.",
+      "zh": "快速的；敏捷的",
+      "sentence": "Let's do a quick five-minute phonics review before dinner.",
+      "sentences": [
+        "Let's do a quick five-minute phonics review before dinner.",
+        "Let's grab a quick bite to eat before the puppet show begins.",
+        "The squirrel made a quick dash across the fence with an acorn in its mouth."
+      ]
+    },
+    {
+      "word": "ready",
+      "pos": "adj.",
+      "enDef": "Fully prepared and set to start right now.",
+      "zh": "準備好的",
+      "sentence": "Grab your Apple Pencil—are you ready for dictation?",
+      "sentences": [
+        "Grab your Apple Pencil—are you ready for dictation?",
+        "Put on your sneakers because dinner is almost ready on the table.",
+        "Our packed backpacks are standing ready by the front door for camp."
+      ]
+    },
+    {
+      "word": "real",
+      "pos": "adj.",
+      "enDef": "Actually existing in life, not pretend or toy.",
+      "zh": "真實的；真正的",
+      "sentence": "Seeing a real giant panda at the zoo was unforgettable.",
+      "sentences": [
+        "Seeing a real giant panda at the zoo was unforgettable.",
+        "At first I thought the plastic grapes were real fruit!",
+        "That adventure storybook is inspired by a real explorer from Norway."
+      ]
+    },
+    {
+      "word": "rich",
+      "pos": "adj.",
+      "enDef": "Having plenty of money, or full of deep creamy flavor.",
+      "zh": "富有的；濃郁的；豐富的",
+      "sentence": "This warm cocoa tastes super smooth and rich.",
+      "sentences": [
+        "This warm cocoa tastes super smooth and rich.",
+        "In the fairy tale, a rich merchant sailed across the sea in a tall ship.",
+        "Spinach and broccoli are rich in iron and vitamins that help you grow."
+      ]
+    },
+    {
+      "word": "right",
+      "pos": "adj.",
+      "enDef": "Correct, or on the side opposite left.",
+      "zh": "正確的；右邊的",
+      "sentence": "You chose the exact right phonics chunk!",
+      "sentences": [
+        "You chose the exact right phonics chunk!",
+        "Write today's date in the top right corner of your notebook page.",
+        "Please hang your wet raincoat right by the back door so it dries."
+      ]
+    },
+    {
+      "word": "safe",
+      "pos": "adj.",
+      "enDef": "Protected from harm, injury, or danger.",
+      "zh": "安全的",
+      "sentence": "Wearing a bicycle helmet keeps your head safe.",
+      "sentences": [
+        "Wearing a bicycle helmet keeps your head safe.",
+        "Wait for the green walk light until it is safe to cross the avenue.",
+        "Keep your train ticket in a safe pocket so it does not fall out."
+      ]
+    }
+  ]
+}

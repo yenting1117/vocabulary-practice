@@ -1,0 +1,153 @@
+{
+  "id": "s2-21",
+  "badge": "2-21",
+  "title": "網路、檔案與數位工具",
+  "bookId": "ket-a2",
+  "sectionId": "s2-tech",
+  "words": [
+    {
+      "word": "blog",
+      "pos": "n.",
+      "enDef": "A personal website where someone regularly posts stories, recipes, or travel diaries.",
+      "zh": "部落格",
+      "sentence": "My aunt writes a fun baking blog with step-by-step photos.",
+      "sentences": [
+        "My aunt writes a fun baking blog with step-by-step photos.",
+        "Our class keeps a weekly garden blog showing how tall our sunflowers have grown.",
+        "I found a clever paper-airplane tutorial on a kid-friendly science blog."
+      ]
+    },
+    {
+      "word": "click",
+      "pos": "v.",
+      "enDef": "To press a computer mouse button once to open a link or menu.",
+      "zh": "點擊（滑鼠）",
+      "sentence": "Click the blue speaker button to hear the pronunciation.",
+      "sentences": [
+        "Click the blue speaker button to hear the pronunciation.",
+        "Wait until you hear the seatbelt click tightly before the car starts moving.",
+        "Do not click on strange pop-up windows that promise free prizes."
+      ]
+    },
+    {
+      "word": "download",
+      "pos": "v.",
+      "enDef": "To copy a file, song, or app from the internet onto your device.",
+      "zh": "下載",
+      "sentence": "You can download the free Cambridge wordlist from the website.",
+      "sentences": [
+        "You can download the free Cambridge wordlist from the website.",
+        "We can download three audiobooks onto the iPad before our long flight.",
+        "The huge map file took almost five minutes to download over the slow connection."
+      ]
+    },
+    {
+      "word": "file",
+      "pos": "n.",
+      "enDef": "A saved document, photo, or song stored on a computer.",
+      "zh": "檔案",
+      "sentence": "Save your school project file before closing the laptop.",
+      "sentences": [
+        "Save your school project file before closing the laptop.",
+        "The students walked in a neat single file along the museum corridor.",
+        "Attach the audio file to your homework message before pressing send."
+      ]
+    },
+    {
+      "word": "folder",
+      "pos": "n.",
+      "enDef": "A paper cover or digital icon used to keep related documents neatly together.",
+      "zh": "資料夾",
+      "sentence": "Keep all your English worksheets inside the blue folder.",
+      "sentences": [
+        "Keep all your English worksheets inside the blue folder.",
+        "Create a new desktop folder named Science Fair so your photos stay organized.",
+        "She tucked her permission slip into a green plastic folder so it would not wrinkle."
+      ]
+    },
+    {
+      "word": "internet",
+      "pos": "n.",
+      "enDef": "The worldwide network connecting computers and smartphones everywhere.",
+      "zh": "網際網路",
+      "sentence": "We searched the internet to learn how butterflies grow.",
+      "sentences": [
+        "We searched the internet to learn how butterflies grow.",
+        "When the storm knocked out the internet, our family played card games by candlelight.",
+        "Always check two reliable sources when researching facts on the internet."
+      ]
+    },
+    {
+      "word": "link",
+      "pos": "n.",
+      "enDef": "Highlighted text or a button on a web page that jumps to another page when clicked.",
+      "zh": "連結；超連結",
+      "sentence": "Tap the link to open today's English reading story.",
+      "sentences": [
+        "Tap the link to open today's English reading story.",
+        "One rusty link in the swing set chain needed to be replaced by the park worker.",
+        "Mom texted the recipe link so Dad could pick up fresh basil on his way home."
+      ]
+    },
+    {
+      "word": "memory",
+      "pos": "n.",
+      "enDef": "A computer's storage space, or your mind's ability to remember things.",
+      "zh": "記憶體；記憶力",
+      "sentence": "Spaced review builds a strong long-term memory for words.",
+      "sentences": [
+        "Spaced review builds a strong long-term memory for words.",
+        "My phone warned me that its storage memory was almost completely full.",
+        "Watching fireflies at Grandpa's farm is my happiest childhood memory."
+      ]
+    },
+    {
+      "word": "online",
+      "pos": "adv.",
+      "enDef": "Connected to the internet so you can browse, learn, or send messages.",
+      "zh": "在線上；上網",
+      "sentence": "We checked the museum opening hours online before leaving.",
+      "sentences": [
+        "We checked the museum opening hours online before leaving.",
+        "Our librarian showed us how to reserve popular comic books online from home.",
+        "Be just as kind and respectful online as you are when talking face to face."
+      ]
+    },
+    {
+      "word": "password",
+      "pos": "n.",
+      "enDef": "A secret mix of letters and numbers used to safely unlock an account.",
+      "zh": "密碼",
+      "sentence": "Never share your secret account password with strangers.",
+      "sentences": [
+        "Never share your secret account password with strangers.",
+        "A strong password mixes uppercase letters, lowercase letters, and a few numbers.",
+        "Dad forgot his bakery loyalty password and had to reset it by email."
+      ]
+    },
+    {
+      "word": "software",
+      "pos": "n.",
+      "enDef": "Computer programs and apps that tell a device what tasks to do.",
+      "zh": "軟體（不可數）",
+      "sentence": "She used drawing software to design a cute birthday card.",
+      "sentences": [
+        "She used drawing software to design a cute birthday card.",
+        "Updating the antivirus software keeps our family computer safe from harmful files.",
+        "Our music teacher used simple recording software to mix the choir's song."
+      ]
+    },
+    {
+      "word": "upload",
+      "pos": "v.",
+      "enDef": "To send a photo, video, or homework file from your device onto the internet.",
+      "zh": "上傳",
+      "sentence": "Students upload their science slides to the class website.",
+      "sentences": [
+        "Students upload their science slides to the class website.",
+        "Wait for the green checkmark to appear so you know your video finished its upload.",
+        "After the field trip, I will upload our best penguin photos to the shared album."
+      ]
+    }
+  ]
+}

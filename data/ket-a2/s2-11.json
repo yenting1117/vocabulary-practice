@@ -1,0 +1,153 @@
+{
+  "id": "s2-11",
+  "badge": "2-11",
+  "title": "水上、冬季與戶外運動",
+  "bookId": "ket-a2",
+  "sectionId": "s2-sport",
+  "words": [
+    {
+      "word": "climbing",
+      "pos": "n.",
+      "enDef": "The active sport of going up steep rocks or indoor colorful walls.",
+      "zh": "攀岩；登山",
+      "sentence": "Indoor rock climbing builds strong arms and focus.",
+      "sentences": [
+        "Indoor rock climbing builds strong arms and focus.",
+        "Look at that orange kitten climbing all the way up to the top shelf of the bookcase!",
+        "We wore safety harnesses and chalked our hands before trying the colorful climbing wall."
+      ]
+    },
+    {
+      "word": "cycling",
+      "pos": "n.",
+      "enDef": "The sport or hobby of riding a bicycle along paths or roads.",
+      "zh": "騎自行車運動",
+      "sentence": "Family cycling by the riverside is fun on sunny weekends.",
+      "sentences": [
+        "Family cycling by the riverside is fun on sunny weekends.",
+        "Always switch on your bright front bicycle lamp when cycling home near sunset.",
+        "The new smooth cycling path around the lake makes it safe for younger kids to pedal along."
+      ]
+    },
+    {
+      "word": "diving",
+      "pos": "n.",
+      "enDef": "Jumping headfirst into deep pool water or exploring underwater with a mask.",
+      "zh": "跳水；潛水",
+      "sentence": "We watched amazing diving contests during the summer Olympics.",
+      "sentences": [
+        "We watched amazing diving contests during the summer Olympics.",
+        "While scuba diving near Green Island, Uncle Sam swam beside a giant gentle sea turtle.",
+        "A sleek kingfisher was diving straight into the sparkling stream to catch a silver minnow."
+      ]
+    },
+    {
+      "word": "fishing",
+      "pos": "n.",
+      "enDef": "The peaceful outdoor hobby of using a rod and line to catch fish.",
+      "zh": "釣魚",
+      "sentence": "Grandpa and I spent a quiet morning fishing by the pond.",
+      "sentences": [
+        "Grandpa and I spent a quiet morning fishing by the pond.",
+        "Remember to speak softly when we go fishing so we do not scare the fish away from our hooks.",
+        "Even though we did not catch anything, fishing on the wooden dock with Dad was super relaxing."
+      ]
+    },
+    {
+      "word": "ice skating",
+      "pos": "n.",
+      "enDef": "Gliding smoothly across a frozen rink wearing shoes with thin metal blades.",
+      "zh": "溜冰；滑冰",
+      "sentence": "It was my first time trying ice skating at Taipei Arena.",
+      "sentences": [
+        "It was my first time trying ice skating at Taipei Arena.",
+        "Hold onto the rink railing for a few laps until you feel steady during ice skating.",
+        "Wearing thick cozy mittens kept my fingers warm throughout our afternoon of ice skating."
+      ]
+    },
+    {
+      "word": "riding",
+      "pos": "n.",
+      "enDef": "The sport of sitting on and guiding a horse or bicycle.",
+      "zh": "騎馬；騎車",
+      "sentence": "She takes horse riding lessons at a ranch every Saturday.",
+      "sentences": [
+        "She takes horse riding lessons at a ranch every Saturday.",
+        "My little sister is so proud because she is finally riding her two-wheeler without training wheels!",
+        "Riding the glass-bottom cable car over the green forest felt like floating in the clouds."
+      ]
+    },
+    {
+      "word": "sailing",
+      "pos": "n.",
+      "enDef": "Traveling across lakes or the sea in a wind-powered boat with large sails.",
+      "zh": "帆船運動；航行",
+      "sentence": "We watched white triangles of boats go sailing across the bay.",
+      "sentences": [
+        "We watched white triangles of boats go sailing across the bay.",
+        "Before going sailing, our instructor showed us how to tie a strong knot and read the wind.",
+        "My paper boat went sailing smoothly down the rainwater stream beside the sidewalk."
+      ]
+    },
+    {
+      "word": "skateboard",
+      "pos": "n.",
+      "enDef": "A narrow wooden board with four small wheels that you stand and roll on.",
+      "zh": "滑板",
+      "sentence": "He practiced balancing safely on his new skateboard.",
+      "sentences": [
+        "He practiced balancing safely on his new skateboard.",
+        "I decorated the bottom of my wooden skateboard with glowing star and dinosaur stickers.",
+        "Always snap on your helmet and knee pads before rolling down the ramp on a skateboard."
+      ]
+    },
+    {
+      "word": "skiing",
+      "pos": "n.",
+      "enDef": "Gliding down snowy mountain slopes on two long narrow boards.",
+      "zh": "滑雪（雙板）",
+      "sentence": "Many families fly to Japan in winter for skiing.",
+      "sentences": [
+        "Many families fly to Japan in winter for skiing.",
+        "At first I tumbled into the fluffy snow ten times, but by afternoon I was skiing down the beginner hill!",
+        "Pack waterproof gloves and bright goggles so the white snow glare does not bother you while skiing."
+      ]
+    },
+    {
+      "word": "snowboard",
+      "pos": "n.",
+      "enDef": "A single wide board strapped to both boots for sliding down snow hills.",
+      "zh": "滑雪板（單板）",
+      "sentence": "My older brother learned to turn smoothly on a snowboard.",
+      "sentences": [
+        "My older brother learned to turn smoothly on a snowboard.",
+        "Unlike skis, both of your boots strap onto one wide board when you ride a snowboard.",
+        "Hannah painted a smiling penguin on the front tip of her bright blue snowboard."
+      ]
+    },
+    {
+      "word": "surfing",
+      "pos": "n.",
+      "enDef": "Standing on a long board and riding ocean waves toward the beach.",
+      "zh": "衝浪",
+      "sentence": "Yilan beaches are very popular for summer surfing.",
+      "sentences": [
+        "Yilan beaches are very popular for summer surfing.",
+        "Standing up on the foam board for three whole seconds was my favorite moment of surfing camp!",
+        "Before paddling out for surfing, lifeguards always check how high the ocean waves are."
+      ]
+    },
+    {
+      "word": "windsurfing",
+      "pos": "n.",
+      "enDef": "A water sport combining a standing board with a tall wind sail.",
+      "zh": "風浪板運動",
+      "sentence": "Strong seaside breezes make windsurfing fast and exciting.",
+      "sentences": [
+        "Strong seaside breezes make windsurfing fast and exciting.",
+        "In windsurfing, you hold onto a colorful sail and lean back to catch the ocean breeze.",
+        "We sat on the sandy beach cheering for the bright sails gliding past during the windsurfing show."
+      ]
+    }
+  ]
+}

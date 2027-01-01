@@ -10,28 +10,48 @@
       "pos": "n.",
       "enDef": "A waterproof outer jacket worn to keep dry in wet weather.",
       "zh": "雨衣",
-      "sentence": "Put on your yellow raincoat before walking in the rain."
+      "sentence": "Put on your yellow raincoat before walking in the rain.",
+      "sentences": [
+        "Put on your yellow raincoat before walking in the rain.",
+        "Shake the water off your raincoat outside the front door so the floor stays dry.",
+        "I packed a thin folding raincoat in my bag because dark clouds were gathering."
+      ]
     },
     {
       "word": "ring",
       "pos": "n.",
       "enDef": "A small circular band of metal worn around a finger.",
       "zh": "戒指",
-      "sentence": "The queen wore a shiny gold ring on her finger."
+      "sentence": "The queen wore a shiny gold ring on her finger.",
+      "sentences": [
+        "The queen wore a shiny gold ring on her finger.",
+        "Did you hear the school bell ring five minutes early for the fire drill?",
+        "The scouts sat in a wide ring around the warm campfire to roast marshmallows."
+      ]
     },
     {
       "word": "scarf",
       "pos": "n.",
       "enDef": "A long strip of warm cloth wrapped around your neck in winter.",
       "zh": "圍巾",
-      "sentence": "Wrap this soft striped scarf around your neck."
+      "sentence": "Wrap this soft striped scarf around your neck.",
+      "sentences": [
+        "Wrap this soft striped scarf around your neck.",
+        "We tied a bright orange scarf around our snowman so he looked extra cheerful.",
+        "When the cold mountain wind picked up, Mom shared her warm cashmere scarf with me."
+      ]
     },
     {
       "word": "shorts",
       "pos": "n. pl.",
       "enDef": "Short pants that end at or above the knees, worn in warm weather.",
       "zh": "短褲",
-      "sentence": "We wear sports shorts for PE class in summer."
+      "sentence": "We wear sports shorts for PE class in summer.",
+      "sentences": [
+        "We wear sports shorts for PE class in summer.",
+        "Pack at least three pairs of cotton shorts for our sunny beach vacation.",
+        "The baby giraffe looked funny standing next to the zookeeper in his khaki shorts."
+      ]
     },
     {
       "word": "sock",
@@ -39,21 +59,39 @@
       "enDef": "A soft knitted covering worn on your foot inside a shoe.",
       "zh": "襪子",
       "sentence": "One of my white socks is missing from the laundry.",
-      "answerOverride": "socks"
+      "answerOverride": "socks",
+      "sentences": [
+        {
+          "text": "One of my white socks is missing from the laundry.",
+          "answerOverride": "socks"
+        },
+        "Our playful puppy ran across the living room with Dad's striped sock in his mouth.",
+        "I turned my wool sock inside out to shake out the tiny beach pebbles."
+      ]
     },
     {
       "word": "suit",
       "pos": "n.",
       "enDef": "A formal matching jacket and pants or skirt worn for special events.",
       "zh": "西裝；套裝",
-      "sentence": "Uncle David wore a dark blue suit to the wedding."
+      "sentence": "Uncle David wore a dark blue suit to the wedding.",
+      "sentences": [
+        "Uncle David wore a dark blue suit to the wedding.",
+        "That bright yellow sunhat really does suit you!",
+        "Does Sunday afternoon suit your family for our bicycle picnic by the river?"
+      ]
     },
     {
       "word": "sunglasses",
       "pos": "n. pl.",
       "enDef": "Dark tinted eyewear that protects your eyes from bright sunshine.",
       "zh": "太陽眼鏡",
-      "sentence": "Wear sunglasses at the beach when the sun is very bright."
+      "sentence": "Wear sunglasses at the beach when the sun is very bright.",
+      "sentences": [
+        "Wear sunglasses at the beach when the sun is very bright.",
+        "Dad put on his dark sunglasses before driving west toward the afternoon sun.",
+        "Keep your sunglasses in a hard case so the lenses do not get scratched."
+      ]
     },
     {
       "word": "sweater",
@@ -64,6 +102,11 @@
       "ukNote": "英式常用：jumper",
       "acceptedAnswers": [
         "jumper"
+      ],
+      "sentences": [
+        "My grandmother knitted a cozy blue sweater for me.",
+        "It is chilly in the movie theater, so bring an extra sweater just in case.",
+        "I spilled a drop of hot chocolate on the sleeve of my cream sweater."
       ]
     },
     {
@@ -71,14 +114,24 @@
       "pos": "n.",
       "enDef": "A one-piece or two-piece outfit worn for swimming.",
       "zh": "泳衣",
-      "sentence": "Hang your wet swimsuit out to dry after swimming."
+      "sentence": "Hang your wet swimsuit out to dry after swimming.",
+      "sentences": [
+        "Hang your wet swimsuit out to dry after swimming.",
+        "Do you prefer a striped swimsuit or a polka-dot one for water park day?",
+        "Remember to pack a dry towel and a spare swimsuit in your pool bag."
+      ]
     },
     {
       "word": "tie",
       "pos": "n.",
       "enDef": "A long narrow piece of cloth knotted around a shirt collar.",
       "zh": "領帶",
-      "sentence": "Dad chose a striped blue tie for his office meeting."
+      "sentence": "Dad chose a striped blue tie for his office meeting.",
+      "sentences": [
+        "Dad chose a striped blue tie for his office meeting.",
+        "Can you show my little brother how to tie his shoelaces into a neat bow?",
+        "Both soccer teams scored three goals, so the exciting match ended in a tie."
+      ]
     },
     {
       "word": "trainers",
@@ -89,6 +142,11 @@
       "ukNote": "美式常用：sneakers",
       "acceptedAnswers": [
         "sneakers"
+      ],
+      "sentences": [
+        "Put on your new trainers before running on the track.",
+        "My muddy trainers stayed on the porch after our hike through the forest.",
+        "Good running trainers protect your feet when you jump and sprint in the gym."
       ]
     },
     {
@@ -100,6 +158,11 @@
       "ukNote": "美式常用：pants",
       "acceptedAnswers": [
         "pants"
+      ],
+      "sentences": [
+        "His school uniform includes neat gray trousers.",
+        "These corduroy trousers have deep pockets that easily hold my compass and map.",
+        "I rolled up the bottom of my trousers before wading into the shallow stream."
       ]
     },
     {
@@ -107,7 +170,12 @@
       "pos": "n.",
       "enDef": "The matching set of clothes all students at a school or workers wear.",
       "zh": "制服",
-      "sentence": "We wear our clean school uniform on Monday mornings."
+      "sentence": "We wear our clean school uniform on Monday mornings.",
+      "sentences": [
+        "We wear our clean school uniform on Monday mornings.",
+        "The airline pilot looked very smart in his crisp navy uniform and cap.",
+        "Every player on the baseball team wore a freshly washed uniform for the team photo."
+      ]
     }
   ]
 }

@@ -1,0 +1,153 @@
+{
+  "id": "s4-02",
+  "badge": "4-02",
+  "title": "交通、尋找與歸還片語",
+  "bookId": "ket-a2",
+  "sectionId": "s4-phrasal",
+  "words": [
+    {
+      "word": "get on",
+      "pos": "phr. v.",
+      "enDef": "To step aboard a bus, train, tram, or airplane.",
+      "zh": "上車；登機",
+      "sentence": "Wait for passengers to exit before you get on the MRT.",
+      "sentences": [
+        "Wait for passengers to exit before you get on the MRT.",
+        "Hurry to the platform or we will not get on the express bus in time!",
+        "My twin cousins get on wonderfully and love sharing their comic books."
+      ]
+    },
+    {
+      "word": "get off",
+      "pos": "phr. v.",
+      "enDef": "To step down and leave a bus, train, or bicycle.",
+      "zh": "下車",
+      "sentence": "We need to get off at the next station for the zoo.",
+      "sentences": [
+        "We need to get off at the next station for the zoo.",
+        "Please get off your scooter and push it carefully across the busy street.",
+        "Press the red stop button now so we can get off right near the bakery."
+      ]
+    },
+    {
+      "word": "get back",
+      "pos": "phr. v.",
+      "enDef": "To return home or reach your starting place again.",
+      "zh": "回來；返回",
+      "sentence": "What time will we get back from the science museum?",
+      "sentences": [
+        "What time will we get back from the science museum?",
+        "We promised to get back home before sunset so we can walk the dog.",
+        "I hope you get back your lost scarf from the school lost-and-found box."
+      ]
+    },
+    {
+      "word": "come back",
+      "pos": "phr. v.",
+      "enDef": "To arrive again at the place where someone is waiting.",
+      "zh": "回來",
+      "sentence": "We will come back to visit Grandma next Sunday.",
+      "sentences": [
+        "We will come back to visit Grandma next Sunday.",
+        "Every spring, swallows come back to build mud nests under our porch roof.",
+        "Do not forget your umbrella—you do not want to come back soaking wet!"
+      ]
+    },
+    {
+      "word": "bring back",
+      "pos": "phr. v.",
+      "enDef": "To carry a souvenir or borrowed item with you when returning.",
+      "zh": "帶回來",
+      "sentence": "Please bring back some yummy matcha cookies from Kyoto!",
+      "sentences": [
+        "Please bring back some yummy matcha cookies from Kyoto!",
+        "Remember to bring back your borrowed library books before Friday afternoon.",
+        "The sweet smell of roasting chestnuts always helps bring back happy winter memories."
+      ]
+    },
+    {
+      "word": "give back",
+      "pos": "phr. v.",
+      "enDef": "To hand something you borrowed safely back to its owner.",
+      "zh": "歸還",
+      "sentence": "I will give back your storybook tomorrow morning.",
+      "sentences": [
+        "I will give back your storybook tomorrow morning.",
+        "Did you remember to give back Tom's colored markers after art class?",
+        "Planting trees in the neighborhood park is a wonderful way to give back to nature."
+      ]
+    },
+    {
+      "word": "break down",
+      "pos": "phr. v.",
+      "enDef": "When a car, bus, or machine suddenly stops working properly.",
+      "zh": "拋錨；故障",
+      "sentence": "The old tour bus might break down if nobody checks the engine.",
+      "sentences": [
+        "The old tour bus might break down if nobody checks the engine.",
+        "I hope our old washing machine does not break down with all our soccer jerseys inside!",
+        "Let's break down this big history poster into four easy tasks."
+      ]
+    },
+    {
+      "word": "fall over",
+      "pos": "phr. v.",
+      "enDef": "To accidentally lose balance and tumble down onto the ground.",
+      "zh": "跌倒；摔倒",
+      "sentence": "Walk slowly on the wet tile floor so you do not fall over.",
+      "sentences": [
+        "Walk slowly on the wet tile floor so you do not fall over.",
+        "Hold the tall stack of cardboard boxes tightly so they do not fall over.",
+        "When I first tried rollerblading, I kept wobbling and thought I would fall over!"
+      ]
+    },
+    {
+      "word": "look after",
+      "pos": "phr. v.",
+      "enDef": "To feed, protect, and care kindly for a pet or younger child.",
+      "zh": "照顧；照料",
+      "sentence": "Both kids love to look after their digital pets every day.",
+      "sentences": [
+        "Both kids love to look after their digital pets every day.",
+        "Our kind neighbor offered to look after our goldfish while we are on vacation.",
+        "Take a few minutes each week to look after your potted herbs on the balcony."
+      ]
+    },
+    {
+      "word": "look at",
+      "pos": "phr. v.",
+      "enDef": "To turn your eyes carefully onto a picture, board, or map.",
+      "zh": "看著；看一看",
+      "sentence": "Look at the colorful fireworks sparkling behind Taipei 101!",
+      "sentences": [
+        "Look at the colorful fireworks sparkling behind Taipei 101!",
+        "Let's look at the map together to choose the best trail through the park.",
+        "Look at that tiny chameleon changing colors on the green branch!"
+      ]
+    },
+    {
+      "word": "look for",
+      "pos": "phr. v.",
+      "enDef": "To search carefully around a place to find something missing.",
+      "zh": "尋找",
+      "sentence": "Can you help me look for my missing green eraser?",
+      "sentences": [
+        "Can you help me look for my missing green eraser?",
+        "At low tide, we love to look for striped seashells along the wet sand.",
+        "Let's check the bookstore shelf to look for the newest fantasy adventure novel."
+      ]
+    },
+    {
+      "word": "look out",
+      "pos": "phr. v.",
+      "enDef": "A quick warning shouted to tell someone to watch for danger.",
+      "zh": "小心！當心！",
+      "sentence": "Look out—there is a bicycle coming around the corner!",
+      "sentences": [
+        "Look out—there is a bicycle coming around the corner!",
+        "Look out for the wet green paint on that newly fixed park bench!",
+        "I love to look out of the train window and count the fluffy white sheep."
+      ]
+    }
+  ]
+}

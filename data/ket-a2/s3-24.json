@@ -1,0 +1,153 @@
+{
+  "id": "s3-24",
+  "badge": "3-24",
+  "title": "狀態、外觀與特質 3",
+  "bookId": "ket-a2",
+  "sectionId": "s3-adj",
+  "words": [
+    {
+      "word": "dirty",
+      "pos": "adj.",
+      "enDef": "Covered with mud, dust, or food stains; needing a wash.",
+      "zh": "髒的",
+      "sentence": "Put your dirty gym clothes straight into the washing machine.",
+      "sentences": [
+        "Put your dirty gym clothes straight into the washing machine.",
+        "Please wash your dirty hands with soap before setting the dinner table.",
+        "The puppy ran through the garden and left dirty paw prints on the porch."
+      ]
+    },
+    {
+      "word": "double",
+      "pos": "adj.",
+      "enDef": "Twice as large, twice the amount, or a hotel room for two.",
+      "zh": "雙倍的；雙人的",
+      "sentence": "Getting 100 on your first try earns double coins!",
+      "sentences": [
+        "Getting 100 on your first try earns double coins!",
+        "We booked a double room with two beds at the cozy mountain inn.",
+        "Dad treated me to a double scoop of mint chocolate chip ice cream."
+      ]
+    },
+    {
+      "word": "early",
+      "pos": "adj.",
+      "enDef": "Happening near the start of the day or before the scheduled time.",
+      "zh": "早的；提早地",
+      "sentence": "We arrived ten minutes early so we got front seats.",
+      "sentences": [
+        "We arrived ten minutes early so we got front seats.",
+        "The farmer wakes up early every morning to feed the chickens.",
+        "Cherry trees begin to bloom in early spring as the days grow warmer."
+      ]
+    },
+    {
+      "word": "easy",
+      "pos": "adj.",
+      "enDef": "Simple to do without needing much struggle.",
+      "zh": "簡單的；容易的",
+      "sentence": "The warm-up level feels super easy and builds confidence.",
+      "sentences": [
+        "The warm-up level feels super easy and builds confidence.",
+        "This recipe is so easy that even a beginner can bake banana bread.",
+        "Using a sharp pencil makes it easy to draw tiny details on the map."
+      ]
+    },
+    {
+      "word": "electric",
+      "pos": "adj.",
+      "enDef": "Powered by electricity rather than gas or hand power.",
+      "zh": "電動的；用電的",
+      "sentence": "More quiet electric buses are running on city streets now.",
+      "sentences": [
+        "More quiet electric buses are running on city streets now.",
+        "My uncle plays an electric guitar in a weekend neighborhood band.",
+        "Mom uses an electric kettle to boil water for morning tea in two minutes."
+      ]
+    },
+    {
+      "word": "empty",
+      "pos": "adj.",
+      "enDef": "Holding nothing inside at all.",
+      "zh": "空的",
+      "sentence": "My water bottle is completely empty—let's refill it.",
+      "sentences": [
+        "My water bottle is completely empty—let's refill it.",
+        "The playground looked totally empty right after the sudden rainstorm.",
+        "We turned an empty cereal box into a miniature dollhouse for art class."
+      ]
+    },
+    {
+      "word": "expensive",
+      "pos": "adj.",
+      "enDef": "Costing a large amount of money.",
+      "zh": "昂貴的",
+      "sentence": "Airport souvenirs are often more expensive than downtown shops.",
+      "sentences": [
+        "Airport souvenirs are often more expensive than downtown shops.",
+        "That handmade wooden violin is too expensive, so we rented one instead.",
+        "Fresh cherries are usually more expensive in winter than in summer."
+      ]
+    },
+    {
+      "word": "extinct",
+      "pos": "adj.",
+      "enDef": "Describing an animal species that no longer lives anywhere on Earth.",
+      "zh": "滅絕的；絕種的",
+      "sentence": "Dinosaurs became extinct millions of years ago.",
+      "sentences": [
+        "Dinosaurs became extinct millions of years ago.",
+        "The dodo was a flightless island bird that became extinct centuries ago.",
+        "Scientists work hard to protect giant pandas so they never go extinct."
+      ]
+    },
+    {
+      "word": "extra",
+      "pos": "adj.",
+      "enDef": "Additional beyond the usual amount.",
+      "zh": "額外的；多出來的",
+      "sentence": "Pack an extra pair of dry socks in your backpack.",
+      "sentences": [
+        "Pack an extra pair of dry socks in your backpack.",
+        "Could I please have an extra napkin for my messy taco?",
+        "We arrived early and had ten extra minutes to browse the gift shop."
+      ]
+    },
+    {
+      "word": "fair",
+      "pos": "adj.",
+      "enDef": "Treating everyone equally, or light blond in hair shade.",
+      "zh": "公平的；淺色的（頭髮）",
+      "sentence": "Taking turns on the slide is fair for every child.",
+      "sentences": [
+        "Taking turns on the slide is fair for every child.",
+        "The baby in the stroller had soft fair hair and rosy cheeks.",
+        "The bookstore offered a fair price for my box of used comic books."
+      ]
+    },
+    {
+      "word": "fast",
+      "pos": "adj.",
+      "enDef": "Moving or happening at very high speed.",
+      "zh": "快的；快速地",
+      "sentence": "The high-speed rail is a super fast way to reach Kaohsiung.",
+      "sentences": [
+        "The high-speed rail is a super fast way to reach Kaohsiung.",
+        "My wristwatch is five minutes fast, so we still have plenty of time.",
+        "Greyhounds are fast runners that love sprinting across open fields."
+      ]
+    },
+    {
+      "word": "final",
+      "pos": "adj.",
+      "enDef": "Coming at the very end; the last one in a series.",
+      "zh": "最後的；最終的",
+      "sentence": "Check your answers one final time before tapping submit.",
+      "sentences": [
+        "Check your answers one final time before tapping submit.",
+        "The crowd cheered loudly during the final lap of the bicycle race.",
+        "We packed our toothbrushes as the final step before zipping up our suitcases."
+      ]
+    }
+  ]
+}

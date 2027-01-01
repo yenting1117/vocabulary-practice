@@ -1,0 +1,153 @@
+{
+  "id": "s4-04",
+  "badge": "4-04",
+  "title": "KET 高頻固定搭配 1",
+  "bookId": "ket-a2",
+  "sectionId": "s4-phrasal",
+  "words": [
+    {
+      "word": "a few",
+      "pos": "phr.",
+      "enDef": "A small countable number, around two, three, or four.",
+      "zh": "幾個；少數（接可數）",
+      "sentence": "I invited a few close friends over for strawberry cake.",
+      "sentences": [
+        "I invited a few close friends over for strawberry cake.",
+        "Only a few crisp autumn leaves were still hanging on the tall maple tree.",
+        "Wait just a few minutes while the fresh muffins cool down on the rack."
+      ]
+    },
+    {
+      "word": "a lot",
+      "pos": "phr.",
+      "enDef": "A large amount, or very much.",
+      "zh": "許多；非常",
+      "sentence": "Reading fun decodable stories helps a lot with fluency.",
+      "sentences": [
+        "Reading fun decodable stories helps a lot with fluency.",
+        "Thank you a lot for helping me carry my heavy cello up the stairs!",
+        "Our cheerful puppy barks a lot whenever the mail carrier rings the bell."
+      ]
+    },
+    {
+      "word": "all kinds of",
+      "pos": "phr.",
+      "enDef": "Many different varieties and types of things.",
+      "zh": "各式各樣的",
+      "sentence": "The night market sells all kinds of tasty fruit juices.",
+      "sentences": [
+        "The night market sells all kinds of tasty fruit juices.",
+        "The coral reef is home to all kinds of bright fish and shy sea turtles.",
+        "Grandpa's wooden toolbox holds all kinds of shiny hammers, nails, and wrenches."
+      ]
+    },
+    {
+      "word": "all sorts of",
+      "pos": "phr.",
+      "enDef": "A wide mix of many different styles or categories.",
+      "zh": "各種各樣的",
+      "sentence": "Our museum displays all sorts of ancient dinosaur fossils.",
+      "sentences": [
+        "Our museum displays all sorts of ancient dinosaur fossils.",
+        "We spotted all sorts of colorful butterflies fluttering around the lavender bushes.",
+        "The craft store sells all sorts of sparkly stickers, ribbons, and colored yarn."
+      ]
+    },
+    {
+      "word": "all the time",
+      "pos": "phr.",
+      "enDef": "Constantly, repeatedly, or almost every moment.",
+      "zh": "總是；一直",
+      "sentence": "Our happy puppy wags its tail all the time.",
+      "sentences": [
+        "Our happy puppy wags its tail all the time.",
+        "My creative cousin carries a pocket sketchbook and draws cartoons all the time.",
+        "Even experienced cyclists wear helmets all the time to keep their heads safe."
+      ]
+    },
+    {
+      "word": "as soon as possible",
+      "pos": "phr.",
+      "enDef": "At the very earliest moment you can manage.",
+      "zh": "儘快",
+      "sentence": "Please return the signed permission slip as soon as possible.",
+      "sentences": [
+        "Please return the signed permission slip as soon as possible.",
+        "If you spot a lost kitten in the alley, tell an adult as soon as possible.",
+        "Let's fix that wobbly bicycle wheel as soon as possible before Saturday's ride."
+      ]
+    },
+    {
+      "word": "as well",
+      "pos": "adv.",
+      "enDef": "In addition; too (usually placed at the end of a sentence).",
+      "zh": "也；同樣地",
+      "sentence": "Victoria likes pancakes, and Amelia loves them as well.",
+      "sentences": [
+        "Victoria likes pancakes, and Amelia loves them as well.",
+        "We packed crispy apples for the hike, and Mom added roasted almonds as well.",
+        "If you are heading to the library today, could I tag along as well?"
+      ]
+    },
+    {
+      "word": "as well as",
+      "pos": "prep.",
+      "enDef": "In addition to another person or item.",
+      "zh": "以及；除了……之外還有",
+      "sentence": "This app practices phonics as well as KET vocabulary.",
+      "sentences": [
+        "This app practices phonics as well as KET vocabulary.",
+        "Our garden grows sweet cherry tomatoes as well as fragrant green basil.",
+        "Ben plays the violin as well as the piano during our school talent show."
+      ]
+    },
+    {
+      "word": "at all",
+      "pos": "prep. phr.",
+      "enDef": "Used to strongly emphasize a negative sentence or polite question.",
+      "zh": "一點也（不）；究竟",
+      "sentence": "That tricky spelling word is not hard at all once you practice!",
+      "sentences": [
+        "That tricky spelling word is not hard at all once you practice!",
+        "Do you mind at all if I open the window to let in some cool air?",
+        "My brave little sister was not scared at all on the glass skywalk!"
+      ]
+    },
+    {
+      "word": "at least",
+      "pos": "phr.",
+      "enDef": "Not less than a minimum number or amount.",
+      "zh": "至少",
+      "sentence": "Practice English for at least fifteen minutes every day.",
+      "sentences": [
+        "Practice English for at least fifteen minutes every day.",
+        "Try to drink at least six glasses of fresh water on hot summer days.",
+        "The rainy picnic was canceled, but at least we still had yummy sandwiches at home!"
+      ]
+    },
+    {
+      "word": "be able to",
+      "pos": "phr.",
+      "enDef": "To have the skill or freedom to do something (like can).",
+      "zh": "能夠",
+      "sentence": "Soon you will be able to read chapter books smoothly.",
+      "sentences": [
+        "Soon you will be able to read chapter books smoothly.",
+        "With a bit more practice, Leo will be able to swim across the whole pool.",
+        "Will you be able to join our kite-flying afternoon at the riverside park?"
+      ]
+    },
+    {
+      "word": "because of",
+      "pos": "prep. phr.",
+      "enDef": "As a direct result of a noun or event.",
+      "zh": "因為；由於（接名詞）",
+      "sentence": "The picnic moved indoors because of the sudden rain.",
+      "sentences": [
+        "The picnic moved indoors because of the sudden rain.",
+        "We could see hundreds of bright stars because of the clear mountain sky.",
+        "Our ferry arrived twenty minutes late because of the choppy afternoon waves."
+      ]
+    }
+  ]
+}

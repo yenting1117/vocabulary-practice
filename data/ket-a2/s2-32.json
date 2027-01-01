@@ -1,0 +1,153 @@
+{
+  "id": "s2-32",
+  "badge": "2-32",
+  "title": "職場、公司與商業",
+  "bookId": "ket-a2",
+  "sectionId": "s2-work",
+  "words": [
+    {
+      "word": "boss",
+      "pos": "n.",
+      "enDef": "The leader in charge of workers at a company or office.",
+      "zh": "老闆；上司",
+      "sentence": "Dad's kind boss thanked the team for their great work.",
+      "sentences": [
+        "Dad's kind boss thanked the team for their great work.",
+        "We worked together to defeat the giant dragon boss at the final level of the video game!",
+        "My mom is the boss of a small design studio with six creative people."
+      ]
+    },
+    {
+      "word": "business",
+      "pos": "n.",
+      "enDef": "The activity of making, buying, or selling goods and services.",
+      "zh": "商業；生意；企業",
+      "sentence": "My uncle runs a small family bakery business.",
+      "sentences": [
+        "My uncle runs a small family bakery business.",
+        "Aunt Grace flew to Osaka on business for three days and brought back green tea snacks.",
+        "During summer break, the twins started a small dog-walking business in their neighborhood."
+      ]
+    },
+    {
+      "word": "businessman",
+      "pos": "n.",
+      "enDef": "A man who works in commerce or manages a company.",
+      "zh": "男商人；企業人士",
+      "sentence": "The busy businessman flew to Singapore for a conference.",
+      "sentences": [
+        "The busy businessman flew to Singapore for a conference.",
+        "The tired businessman checked his watch while waiting for the evening express train.",
+        "That polite businessman donated twenty new laptops to our elementary school library."
+      ]
+    },
+    {
+      "word": "businesswoman",
+      "pos": "n.",
+      "enDef": "A woman who works in commerce or leads a company.",
+      "zh": "女商人；女企業家",
+      "sentence": "She grew up to become a successful businesswoman.",
+      "sentences": [
+        "She grew up to become a successful businesswoman.",
+        "The inspiring businesswoman spoke to our class about turning a hobby into a shop.",
+        "Carrying her leather briefcase, the businesswoman greeted clients with a confident smile."
+      ]
+    },
+    {
+      "word": "career",
+      "pos": "n.",
+      "enDef": "A chosen profession or line of work that someone follows for many years.",
+      "zh": "職業生涯；事業",
+      "sentence": "She hopes to build an exciting career as a scientist.",
+      "sentences": [
+        "She hopes to build an exciting career as a scientist.",
+        "My grandfather enjoyed a long, happy career as a music teacher before retiring.",
+        "Choosing a career you truly care about makes going to work much more exciting."
+      ]
+    },
+    {
+      "word": "colleague",
+      "pos": "n.",
+      "enDef": "A person who works together with you at the same company or school.",
+      "zh": "同事",
+      "sentence": "Mom shared homemade cookies with every office colleague.",
+      "sentences": [
+        "Mom shared homemade cookies with every office colleague.",
+        "Dad called a helpful colleague to double-check the time of Friday's presentation.",
+        "When my aunt broke her ankle, every colleague signed a huge bouquet card for her."
+      ]
+    },
+    {
+      "word": "company",
+      "pos": "n.",
+      "enDef": "An organized business where people work together to make or sell things.",
+      "zh": "公司",
+      "sentence": "This technology company designs helpful learning tablets.",
+      "sentences": [
+        "This technology company designs helpful learning tablets.",
+        "Thank you for keeping me company while I waited at the rainy bus stop!",
+        "That local toy company uses recycled wood to make colorful train sets."
+      ]
+    },
+    {
+      "word": "manager",
+      "pos": "n.",
+      "enDef": "A person responsible for organizing a shop, hotel, team, or department.",
+      "zh": "經理；主管",
+      "sentence": "The friendly hotel manager upgraded our room for free.",
+      "sentences": [
+        "The friendly hotel manager upgraded our room for free.",
+        "If there is a mistake on the receipt, politely ask to speak with the store manager.",
+        "Our soccer team manager keeps track of every player's jersey and water bottle."
+      ]
+    },
+    {
+      "word": "meeting",
+      "pos": "n.",
+      "enDef": "An arranged gathering where people discuss plans and share ideas.",
+      "zh": "會議",
+      "sentence": "Mom has an online team meeting at ten o'clock.",
+      "sentences": [
+        "Mom has an online team meeting at ten o'clock.",
+        "The school science club holds its weekly meeting every Wednesday afternoon in Room 204.",
+        "Teachers held a brief meeting with parents to plan next month's camping trip."
+      ]
+    },
+    {
+      "word": "occupation",
+      "pos": "n.",
+      "enDef": "A formal word for a person's regular paid job or profession.",
+      "zh": "職業（正式）",
+      "sentence": "Write your parent's occupation on the registration form.",
+      "sentences": [
+        "Write your parent's occupation on the registration form.",
+        "Could you guess my uncle's occupation if I tell you he wears a tall white hat and bakes bread?",
+        "In social studies, we interviewed three neighbors about their daily occupation."
+      ]
+    },
+    {
+      "word": "staff",
+      "pos": "n.",
+      "enDef": "All the people employed to work at a school, hotel, or store.",
+      "zh": "全體員工；職員",
+      "sentence": "The museum staff kindly showed us where the gift shop was.",
+      "sentences": [
+        "The museum staff kindly showed us where the gift shop was.",
+        "The library staff decorated the reading corner with paper lanterns for the holiday.",
+        "Every member of the café staff greeted customers with a warm smile."
+      ]
+    },
+    {
+      "word": "worker",
+      "pos": "n.",
+      "enDef": "Someone who does a job in a factory, office, farm, or store.",
+      "zh": "工人；工作者",
+      "sentence": "Every hardworking farm worker woke up early to pick fruit.",
+      "sentences": [
+        "Every hardworking farm worker woke up early to pick fruit.",
+        "A single worker bee visits hundreds of bright flowers every sunny afternoon.",
+        "The friendly postal worker waved as she delivered a package to our mailbox."
+      ]
+    }
+  ]
+}

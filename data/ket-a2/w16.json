@@ -10,49 +10,84 @@
       "pos": "n.",
       "enDef": "A two-wheeled vehicle you move forward by pushing pedals with your feet.",
       "zh": "腳踏車（口語）",
-      "sentence": "I ride my bike along the river path on Sundays."
+      "sentence": "I ride my bike along the river path on Sundays.",
+      "sentences": [
+        "I ride my bike along the river path on Sundays.",
+        "Check the air in each bike tire before heading out on a long weekend ride.",
+        "Lock your shiny blue bike tightly to the metal rack outside the bookstore."
+      ]
     },
     {
       "word": "boat",
       "pos": "n.",
       "enDef": "A small vehicle built to float and travel across water.",
       "zh": "小船",
-      "sentence": "We rented a small boat on the quiet lake."
+      "sentence": "We rented a small boat on the quiet lake.",
+      "sentences": [
+        "We rented a small boat on the quiet lake.",
+        "A bright red fishing boat bobbed gently on the calm waves near the pier.",
+        "Everyone put on an orange life jacket before climbing aboard the wooden boat."
+      ]
     },
     {
       "word": "bus",
       "pos": "n.",
       "enDef": "A large road vehicle with many seats that carries passengers around town.",
       "zh": "公車；巴士",
-      "sentence": "The city bus stops right outside the library."
+      "sentence": "The city bus stops right outside the library.",
+      "sentences": [
+        "The city bus stops right outside the library.",
+        "Tap your smart card when stepping onto the shuttle bus to the museum.",
+        "If we hurry down the block, we can still catch the eight o'clock bus."
+      ]
     },
     {
       "word": "car",
       "pos": "n.",
       "enDef": "A road vehicle with four wheels driven by a family.",
       "zh": "汽車",
-      "sentence": "Dad parked our blue car in the garage."
+      "sentence": "Dad parked our blue car in the garage.",
+      "sentences": [
+        "Dad parked our blue car in the garage.",
+        "Always fasten your seat belt in the back seat before the car starts moving.",
+        "We washed soap bubbles off the family car together on a sunny afternoon."
+      ]
     },
     {
       "word": "plane",
       "pos": "n.",
       "enDef": "A flying machine with wings and engines that travels through the sky.",
       "zh": "飛機",
-      "sentence": "The plane took off smoothly into the clouds."
+      "sentence": "The plane took off smoothly into the clouds.",
+      "sentences": [
+        "The plane took off smoothly into the clouds.",
+        "Look up—a tiny silver plane is leaving a long white trail across the blue sky!",
+        "Buckle your belt and fold up the tray table before the plane begins to land."
+      ]
     },
     {
       "word": "train",
       "pos": "n.",
       "enDef": "Connected railway cars that carry many passengers along metal tracks.",
       "zh": "火車",
-      "sentence": "We took a fast train to visit our grandparents."
+      "sentence": "We took a fast train to visit our grandparents.",
+      "sentences": [
+        "We took a fast train to visit our grandparents.",
+        "Swimmers train every morning in the chilly pool to beat their personal records.",
+        "Stand safely behind the yellow line while waiting for the express train."
+      ]
     },
     {
       "word": "park",
       "pos": "n.",
       "enDef": "A public green outdoor area with grass, trees, and paths for playing.",
       "zh": "公園",
-      "sentence": "Children love running and flying kites in the park."
+      "sentence": "Children love running and flying kites in the park.",
+      "sentences": [
+        "Children love running and flying kites in the park.",
+        "It was hard to park our van near the night market on Saturday evening.",
+        "A wooden suspension bridge stretches across the pond inside the national park."
+      ]
     },
     {
       "word": "shop",
@@ -63,6 +98,11 @@
       "ukNote": "美式亦常用：store",
       "acceptedAnswers": [
         "store"
+      ],
+      "sentences": [
+        "There is a nice bakery shop near our house.",
+        "Let's shop for colorful wrapping paper and tape before wrapping Maya's gift.",
+        "The tiny bicycle repair shop on the corner fixed my flat tire in ten minutes."
       ]
     },
     {
@@ -70,28 +110,48 @@
       "pos": "n.",
       "enDef": "A road inside a town or city with buildings along the sides.",
       "zh": "街道",
-      "sentence": "Look both ways before crossing the busy street."
+      "sentence": "Look both ways before crossing the busy street.",
+      "sentences": [
+        "Look both ways before crossing the busy street.",
+        "Bright paper lanterns swayed gently above the narrow street during the festival.",
+        "Hold your little sister's hand tightly while walking along the crowded street."
+      ]
     },
     {
       "word": "zoo",
       "pos": "n.",
       "enDef": "A large park where visitors can safely see wild animals from around the world.",
       "zh": "動物園",
-      "sentence": "Our class is going on a field trip to the zoo."
+      "sentence": "Our class is going on a field trip to the zoo.",
+      "sentences": [
+        "Our class is going on a field trip to the zoo.",
+        "Keepers at the city zoo prepare fresh fruit baskets for the monkeys every morning.",
+        "Which habitat at the zoo did you enjoy exploring the most last weekend?"
+      ]
     },
     {
       "word": "rain",
       "pos": "n.",
       "enDef": "Drops of water that fall down from dark clouds in the sky.",
       "zh": "雨；下雨",
-      "sentence": "The soft rain made the garden look fresh and green."
+      "sentence": "The soft rain made the garden look fresh and green.",
+      "sentences": [
+        "The soft rain made the garden look fresh and green.",
+        "The dark clouds look heavy, so it will probably rain before we walk home.",
+        "Steady summer rain tapped a relaxing rhythm against the tin roof."
+      ]
     },
     {
       "word": "sun",
       "pos": "n.",
       "enDef": "The bright hot star in the sky that gives Earth light and warmth.",
       "zh": "太陽",
-      "sentence": "The bright sun shines warmly every summer morning."
+      "sentence": "The bright sun shines warmly every summer morning.",
+      "sentences": [
+        "The bright sun shines warmly every summer morning.",
+        "Our sleepy cat stretched out happily in a warm patch of afternoon sun.",
+        "Never look straight at the bright sun without proper protective glasses."
+      ]
     }
   ]
 }

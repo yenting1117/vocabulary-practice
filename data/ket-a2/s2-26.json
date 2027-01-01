@@ -1,0 +1,153 @@
+{
+  "id": "s2-26",
+  "badge": "2-26",
+  "title": "天氣與氣候變化",
+  "bookId": "ket-a2",
+  "sectionId": "s2-nature",
+  "words": [
+    {
+      "word": "air",
+      "pos": "n.",
+      "enDef": "The invisible fresh gas all around Earth that living things breathe.",
+      "zh": "空氣；空中",
+      "sentence": "The crisp mountain air felt cool and refreshing.",
+      "sentences": [
+        "The crisp mountain air felt cool and refreshing.",
+        "Open the classroom window so some fresh air can come in.",
+        "Sending a birthday parcel by air takes only three days instead of three weeks."
+      ]
+    },
+    {
+      "word": "cloud",
+      "pos": "n.",
+      "enDef": "A fluffy white or gray mass floating high up in the sky.",
+      "zh": "雲；雲朵",
+      "sentence": "Look up! That fluffy white cloud looks just like a bunny.",
+      "sentences": [
+        "Look up! That fluffy white cloud looks just like a bunny.",
+        "A giant gray cloud covered the sun and made the whole playground turn shady.",
+        "The speeding truck kicked up a thick cloud of dust along the dirt road."
+      ]
+    },
+    {
+      "word": "cloudy",
+      "pos": "adj.",
+      "enDef": "When the sky is covered with many gray or white clouds.",
+      "zh": "多雲的；陰天的",
+      "sentence": "It is a cool cloudy morning, perfect for running outside.",
+      "sentences": [
+        "It is a cool cloudy morning, perfect for running outside.",
+        "We could not see the stars last night because the sky was completely cloudy.",
+        "Even on a cloudy afternoon, you should still wear sunscreen at the beach."
+      ]
+    },
+    {
+      "word": "fog",
+      "pos": "n.",
+      "enDef": "Thick low mist near the ground that makes it hard to see far ahead.",
+      "zh": "霧",
+      "sentence": "Soft white fog floated gently across the mountain road.",
+      "sentences": [
+        "Soft white fog floated gently across the mountain road.",
+        "Heavy morning fog hid the top half of the bridge from our window.",
+        "The ferry waited at the harbor until the thick sea fog finally lifted."
+      ]
+    },
+    {
+      "word": "foggy",
+      "pos": "adj.",
+      "enDef": "Filled with thick low mist so distant things look blurry.",
+      "zh": "起霧的；有霧的",
+      "sentence": "Drive slowly and turn on the lights on a foggy morning.",
+      "sentences": [
+        "Drive slowly and turn on the lights on a foggy morning.",
+        "The mountain trail looked mysterious and quiet on that chilly foggy day.",
+        "Flights were delayed for an hour because the runway was too foggy to land."
+      ]
+    },
+    {
+      "word": "snow",
+      "pos": "n.",
+      "enDef": "Soft cold white ice flakes falling gently from winter clouds.",
+      "zh": "雪；下雪",
+      "sentence": "Children built a cheerful snowman in the fresh white snow.",
+      "sentences": [
+        "Children built a cheerful snowman in the fresh white snow.",
+        "Does it ever snow on the highest mountains in winter?",
+        "Fresh powder snow crunched softly beneath our boots as we walked."
+      ]
+    },
+    {
+      "word": "storm",
+      "pos": "n.",
+      "enDef": "Very strong wind together with heavy pouring rain or thunder.",
+      "zh": "暴風雨",
+      "sentence": "Everyone stayed safely indoors during the summer storm.",
+      "sentences": [
+        "Everyone stayed safely indoors during the summer storm.",
+        "Tall waves crashed against the stone wall during the fierce winter storm.",
+        "Several tree branches fell across the sidewalk after last night's storm."
+      ]
+    },
+    {
+      "word": "sunny",
+      "pos": "adj.",
+      "enDef": "Bright and cheerful with clear blue skies and warm sunshine.",
+      "zh": "晴朗的；陽光普照的",
+      "sentence": "Let's have a park picnic on this lovely sunny Saturday.",
+      "sentences": [
+        "Let's have a park picnic on this lovely sunny Saturday.",
+        "Our sleepy cat always finds the one sunny spot on the living room carpet.",
+        "The weather forecast promises a warm and sunny weekend for our school fair."
+      ]
+    },
+    {
+      "word": "thunderstorm",
+      "pos": "n.",
+      "enDef": "A loud rainstorm accompanied by bright flashes of lightning and booming thunder.",
+      "zh": "雷雨；雷陣雨",
+      "sentence": "A sudden afternoon thunderstorm cooled down the hot city.",
+      "sentences": [
+        "A sudden afternoon thunderstorm cooled down the hot city.",
+        "Our puppy hid under the sofa whenever a loud thunderstorm rumbled outside.",
+        "The coach canceled outdoor baseball practice because a thunderstorm was approaching."
+      ]
+    },
+    {
+      "word": "weather",
+      "pos": "n.",
+      "enDef": "The daily outdoor conditions such as sunshine, wind, rain, or cold.",
+      "zh": "天氣（不可數）",
+      "sentence": "What is the weather like in Taipei today?",
+      "sentences": [
+        "What is the weather like in Taipei today?",
+        "Check the weather report tonight so you know whether to pack a raincoat.",
+        "Cool autumn weather makes walking to school much more comfortable."
+      ]
+    },
+    {
+      "word": "wind",
+      "pos": "n.",
+      "enDef": "Moving outdoor air that blows leaves and makes kites fly high.",
+      "zh": "風",
+      "sentence": "A steady seaside wind lifted our colorful kite into the sky.",
+      "sentences": [
+        "A steady seaside wind lifted our colorful kite into the sky.",
+        "The cold north wind rattled our bedroom windows all night long.",
+        "Listen to the silver wind chimes ringing softly on the balcony."
+      ]
+    },
+    {
+      "word": "windy",
+      "pos": "adj.",
+      "enDef": "With strong blowing breezes outdoors.",
+      "zh": "多風的；風大的",
+      "sentence": "Hold onto your cap because it is very windy today.",
+      "sentences": [
+        "Hold onto your cap because it is very windy today.",
+        "It was so windy at the hilltop that our umbrellas nearly turned inside out!",
+        "A breezy, windy afternoon is the best time to sail toy boats on the pond."
+      ]
+    }
+  ]
+}

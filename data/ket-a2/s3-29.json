@@ -1,0 +1,153 @@
+{
+  "id": "s3-29",
+  "badge": "3-29",
+  "title": "狀態、外觀與特質 8",
+  "bookId": "ket-a2",
+  "sectionId": "s3-adj",
+  "words": [
+    {
+      "word": "same",
+      "pos": "adj.",
+      "enDef": "Exactly alike with no difference.",
+      "zh": "相同的；一樣的",
+      "sentence": "The twins wore the exact same striped sweaters.",
+      "sentences": [
+        "The twins wore the exact same striped sweaters.",
+        "Both of my cousins were born in the exact same month of October.",
+        "We always sit at the same corner booth when we visit the noodle shop."
+      ]
+    },
+    {
+      "word": "short",
+      "pos": "adj.",
+      "enDef": "Not tall, not long, or lasting only a brief time.",
+      "zh": "短的；矮的",
+      "sentence": "Read one short phonics story together every night.",
+      "sentences": [
+        "Read one short phonics story together every night.",
+        "My little brother is still too short to ride the giant Ferris wheel alone.",
+        "We stopped for a short water break halfway up the forest hill."
+      ]
+    },
+    {
+      "word": "sick",
+      "pos": "adj.",
+      "enDef": "Feeling unwell with a cold, fever, or upset tummy.",
+      "zh": "生病的；不舒服的",
+      "sentence": "Drink lots of warm water and rest when you feel sick.",
+      "sentences": [
+        "Drink lots of warm water and rest when you feel sick.",
+        "Reading a comic book in a moving car always makes me feel sick.",
+        "We visited the animal hospital to pick up medicine for our sick puppy."
+      ]
+    },
+    {
+      "word": "similar",
+      "pos": "adj.",
+      "enDef": "Almost alike, sharing many of the same features.",
+      "zh": "相似的；類似的",
+      "sentence": "American cookie and British biscuit have a similar meaning.",
+      "sentences": [
+        "American cookie and British biscuit have a similar meaning.",
+        "Our two kittens look so similar that only their white paws tell them apart.",
+        "My friend and I have similar tastes in adventure movies and board games."
+      ]
+    },
+    {
+      "word": "simple",
+      "pos": "adj.",
+      "enDef": "Plain, clear, and easy to understand or do.",
+      "zh": "簡單的；樸素的",
+      "sentence": "Follow these three simple steps to bake butter cookies.",
+      "sentences": [
+        "Follow these three simple steps to bake butter cookies.",
+        "Sometimes a simple cheese sandwich tastes better than a fancy meal.",
+        "The instructions for building the wooden birdhouse were clear and simple."
+      ]
+    },
+    {
+      "word": "single",
+      "pos": "adj.",
+      "enDef": "Just one alone, or a one-way travel ticket.",
+      "zh": "單一的；單程的",
+      "sentence": "Not a single cloud floated in the bright blue sky.",
+      "sentences": [
+        "Not a single cloud floated in the bright blue sky.",
+        "My bedroom fits a cozy single bed and a small wooden desk.",
+        "Mom bought a single bus ticket because Dad is picking us up after school."
+      ]
+    },
+    {
+      "word": "slow",
+      "pos": "adj.",
+      "enDef": "Moving unhurriedly and taking more time than usual.",
+      "zh": "慢的；緩慢的",
+      "sentence": "Switch to slow audio if a tricky word sounds unclear.",
+      "sentences": [
+        "Switch to slow audio if a tricky word sounds unclear.",
+        "The giant garden snail moved at a very slow pace across the wet brick.",
+        "Our classroom computer is running really slow today, so let's restart it."
+      ]
+    },
+    {
+      "word": "small",
+      "pos": "adj.",
+      "enDef": "Little in size or amount.",
+      "zh": "小的",
+      "sentence": "A small brown hamster curled up in its cozy bed.",
+      "sentences": [
+        "A small brown hamster curled up in its cozy bed.",
+        "A small wooden sailboat bobbed gently on the calm bay.",
+        "These soccer cleats feel a little too small for my toes now."
+      ]
+    },
+    {
+      "word": "soft",
+      "pos": "adj.",
+      "enDef": "Gentle and fluffy to touch, or quiet in sound.",
+      "zh": "柔軟的；輕柔的",
+      "sentence": "The bunny has amazingly soft fluffy white ears.",
+      "sentences": [
+        "The bunny has amazingly soft fluffy white ears.",
+        "The violinist played a soft melody that made the audience lean in.",
+        "These freshly baked pretzels are golden outside and soft inside."
+      ]
+    },
+    {
+      "word": "spare",
+      "pos": "adj.",
+      "enDef": "Extra kept ready if needed, or free time not spent working.",
+      "zh": "備用的；空閒的",
+      "sentence": "I love drawing cute comics in my spare time.",
+      "sentences": [
+        "I love drawing cute comics in my spare time.",
+        "Dad keeps a spare tire in the trunk in case we ever get a flat.",
+        "Our aunt sleeps in the spare bedroom whenever she visits for the holidays."
+      ]
+    },
+    {
+      "word": "straight",
+      "pos": "adj.",
+      "enDef": "Without any curves or bends; directly ahead.",
+      "zh": "直的；筆直地",
+      "sentence": "Walk straight ahead for two blocks to reach the park.",
+      "sentences": [
+        "Walk straight ahead for two blocks to reach the park.",
+        "Use a clear ruler to draw a neat straight line under the title.",
+        "Come straight inside when you hear the thunder rumble across the hills."
+      ]
+    },
+    {
+      "word": "strong",
+      "pos": "adj.",
+      "enDef": "Having great physical power, sturdy, or blowing forcefully.",
+      "zh": "強壯的；堅固的；強烈的",
+      "sentence": "Drinking milk and exercising help build strong bones.",
+      "sentences": [
+        "Drinking milk and exercising help build strong bones.",
+        "A strong gust of wind rattled the shutters and blew leaves everywhere.",
+        "This peppermint tea has a very strong smell that clears your nose."
+      ]
+    }
+  ]
+}

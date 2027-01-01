@@ -1,0 +1,153 @@
+{
+  "id": "s3-23",
+  "badge": "3-23",
+  "title": "狀態、外觀與特質 2",
+  "bookId": "ket-a2",
+  "sectionId": "s3-adj",
+  "words": [
+    {
+      "word": "cheap",
+      "pos": "adj.",
+      "enDef": "Costing very little money; not expensive.",
+      "zh": "便宜的",
+      "sentence": "Fresh seasonal fruit at the morning market is tasty and cheap.",
+      "sentences": [
+        "Fresh seasonal fruit at the morning market is tasty and cheap.",
+        "I bought a cheap plastic whistle at the dollar store for our backyard games.",
+        "Taking the city bus is a cheap and easy way to visit the museum."
+      ]
+    },
+    {
+      "word": "closed",
+      "pos": "adj.",
+      "enDef": "Shut and not open for visitors or shoppers right now.",
+      "zh": "關門的；關閉的",
+      "sentence": "Most public museums are closed on Mondays.",
+      "sentences": [
+        "Most public museums are closed on Mondays.",
+        "Keep the screen door closed so mosquitoes do not fly into the house.",
+        "We reached the bakery at nine o'clock, but the shop was already closed."
+      ]
+    },
+    {
+      "word": "cold",
+      "pos": "adj.",
+      "enDef": "Having a very low temperature, or a common sniffly illness.",
+      "zh": "冷的；感冒",
+      "sentence": "Put on your thick hoodie because the wind feels cold.",
+      "sentences": [
+        "Put on your thick hoodie because the wind feels cold.",
+        "Nothing tastes better than a cold glass of lemonade after mowing the lawn.",
+        "My fingers felt freezing cold after building a fort in the snow."
+      ]
+    },
+    {
+      "word": "comfortable",
+      "pos": "adj.",
+      "enDef": "Soft, cozy, and making your body feel relaxed.",
+      "zh": "舒適的；舒服的",
+      "sentence": "These new cushioned sneakers feel super comfortable for hiking.",
+      "sentences": [
+        "These new cushioned sneakers feel super comfortable for hiking.",
+        "Our cat always curls up on the most comfortable armchair in the living room.",
+        "Make sure you wear comfortable cotton clothes for the long airplane flight."
+      ]
+    },
+    {
+      "word": "correct",
+      "pos": "adj.",
+      "enDef": "Completely right with zero errors.",
+      "zh": "正確的",
+      "sentence": "Both color and colour are counted as correct answers.",
+      "sentences": [
+        "Both color and colour are counted as correct answers.",
+        "Did you enter the correct password to unlock the classroom tablet?",
+        "Please put each recycled item into the correct bin before leaving."
+      ]
+    },
+    {
+      "word": "crowded",
+      "pos": "adj.",
+      "enDef": "Packed tightly with very many people in one space.",
+      "zh": "擁擠的",
+      "sentence": "The MRT train gets crowded during morning rush hour.",
+      "sentences": [
+        "The MRT train gets crowded during morning rush hour.",
+        "The beach gets super crowded on sunny holiday afternoons.",
+        "My desk drawer is so crowded with crayons that it barely closes."
+      ]
+    },
+    {
+      "word": "dangerous",
+      "pos": "adj.",
+      "enDef": "Likely to cause harm, injury, or trouble.",
+      "zh": "危險的",
+      "sentence": "Running on a wet pool deck is very dangerous.",
+      "sentences": [
+        "Running on a wet pool deck is very dangerous.",
+        "Swimming in a fast river after heavy rain can be very dangerous.",
+        "Keep sharp scissors away from toddlers because they are dangerous toys."
+      ]
+    },
+    {
+      "word": "dead",
+      "pos": "adj.",
+      "enDef": "No longer alive, or out of battery power.",
+      "zh": "死亡的；沒電的",
+      "sentence": "My tablet screen went black because the battery was dead.",
+      "sentences": [
+        "My tablet screen went black because the battery was dead.",
+        "We raked up all the dry dead leaves covering the front lawn in November.",
+        "The old potted fern looked dead until Grandma gave it water and sunlight."
+      ]
+    },
+    {
+      "word": "deep",
+      "pos": "adj.",
+      "enDef": "Going a long way down from the top surface to the bottom.",
+      "zh": "深的",
+      "sentence": "Stay in the shallow lane until you can swim in deep water.",
+      "sentences": [
+        "Stay in the shallow lane until you can swim in deep water.",
+        "Take a deep breath and blow out all ten candles on your birthday cake!",
+        "The winter snow was so deep that it reached the top of our rubber boots."
+      ]
+    },
+    {
+      "word": "delicious",
+      "pos": "adj.",
+      "enDef": "Tasting wonderful and mouth-watering.",
+      "zh": "美味的；好吃的",
+      "sentence": "Grandma's homemade pork dumplings are always delicious.",
+      "sentences": [
+        "Grandma's homemade pork dumplings are always delicious.",
+        "The air in the kitchen smelled delicious while the apple muffins were baking.",
+        "We picked ripe blueberries from the bush and ate them for a delicious snack."
+      ]
+    },
+    {
+      "word": "different",
+      "pos": "adj.",
+      "enDef": "Not the same; having distinct features.",
+      "zh": "不同的",
+      "sentence": "British and American English sometimes use different words.",
+      "sentences": [
+        "British and American English sometimes use different words.",
+        "Every snowflake under a microscope has a completely different pattern.",
+        "Let's take a different path through the woods on our way back to camp."
+      ]
+    },
+    {
+      "word": "difficult",
+      "pos": "adj.",
+      "enDef": "Hard to do or requiring extra effort and concentration.",
+      "zh": "困難的",
+      "sentence": "Long words become easier instead of difficult once you chunk them.",
+      "sentences": [
+        "Long words become easier instead of difficult once you chunk them.",
+        "Balancing on a unicycle looks easy, yet it is actually very difficult.",
+        "The final jigsaw puzzle had a thousand blue sky pieces and was really difficult."
+      ]
+    }
+  ]
+}

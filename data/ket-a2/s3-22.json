@@ -1,0 +1,157 @@
+{
+  "id": "s3-22",
+  "badge": "3-22",
+  "title": "狀態、外觀與比較 1",
+  "bookId": "ket-a2",
+  "sectionId": "s3-adj",
+  "words": [
+    {
+      "word": "able",
+      "pos": "adj.",
+      "enDef": "Having the skill, time, or strength to do something.",
+      "zh": "能夠的；有能力的",
+      "sentence": "With phonics practice, kids are able to read unfamiliar words.",
+      "sentences": [
+        "With phonics practice, kids are able to read unfamiliar words.",
+        "Will you be able to join our picnic at the park this Sunday?",
+        "After two weeks of lessons, Sam was able to swim across the whole pool."
+      ]
+    },
+    {
+      "word": "alone",
+      "pos": "adj.",
+      "enDef": "By yourself with no other people nearby.",
+      "zh": "獨自的；單獨地",
+      "sentence": "Young children should never cross a busy highway alone.",
+      "sentences": [
+        "Young children should never cross a busy highway alone.",
+        "Sometimes I like sitting alone in my treehouse to sketch in my notebook.",
+        "The big cardboard box was too heavy to lift alone, so we carried it together."
+      ]
+    },
+    {
+      "word": "available",
+      "pos": "adj.",
+      "enDef": "Free, ready to use, or in stock for someone to buy or borrow.",
+      "zh": "可用的；有空的；買得到的",
+      "sentence": "Is that popular mystery storybook available at the library?",
+      "sentences": [
+        "Is that popular mystery storybook available at the library?",
+        "Are there any window seats still available on the morning train?",
+        "Fresh peach smoothies are only available at this cafe during July and August."
+      ]
+    },
+    {
+      "word": "better",
+      "pos": "adj.",
+      "enDef": "More skilled, healthier, or of higher quality than before.",
+      "zh": "更好的；較佳的",
+      "sentence": "Her English spelling gets better every single week.",
+      "sentences": [
+        "Her English spelling gets better every single week.",
+        "Take some rest and warm soup, and you will feel much better by tomorrow.",
+        "Taking the subway is better than driving when the downtown streets are jammed."
+      ]
+    },
+    {
+      "word": "best",
+      "pos": "adj.",
+      "enDef": "Of the very highest quality compared to all others.",
+      "zh": "最好的",
+      "sentence": "Checking your work carefully is the best way to get 100.",
+      "sentences": [
+        "Checking your work carefully is the best way to get 100.",
+        "Emma is my best friend because we always laugh at the same silly jokes.",
+        "Spring is the best season to visit the botanical garden when the roses bloom."
+      ]
+    },
+    {
+      "word": "big",
+      "pos": "adj.",
+      "enDef": "Large in size, height, or importance.",
+      "zh": "大的",
+      "sentence": "We shared a big bowl of shaved mango ice together.",
+      "sentences": [
+        "We shared a big bowl of shaved mango ice together.",
+        "A big yellow school bus stopped right in front of our apartment gate.",
+        "Turning ten years old felt like a really big moment for my cousin."
+      ]
+    },
+    {
+      "word": "blond",
+      "pos": "adj.",
+      "enDef": "Having pale golden-yellow hair.",
+      "zh": "金髮的",
+      "sentence": "The storybook princess had long wavy blond hair.",
+      "ukNote": "亦常見拼法：blonde",
+      "acceptedAnswers": [
+        "blonde"
+      ],
+      "sentences": [
+        "The storybook princess had long wavy blond hair.",
+        "The toddler with curly blond hair chased soap bubbles across the lawn.",
+        "My Swedish pen pal has bright blue eyes and short blond hair."
+      ]
+    },
+    {
+      "word": "bright",
+      "pos": "adj.",
+      "enDef": "Shining strongly with light, vivid in shade, or quick-minded.",
+      "zh": "明亮的；鮮豔的；聰穎的",
+      "sentence": "Wear a bright yellow raincoat so drivers see you clearly.",
+      "sentences": [
+        "Wear a bright yellow raincoat so drivers see you clearly.",
+        "The morning sun was so bright that we had to squint on the balcony.",
+        "Nora is a bright student who loves solving tricky math riddles."
+      ]
+    },
+    {
+      "word": "broken",
+      "pos": "adj.",
+      "enDef": "Cracked, snapped, or no longer working properly.",
+      "zh": "壞掉的；破碎的",
+      "sentence": "Do not sit on that wooden chair because one leg is broken.",
+      "sentences": [
+        "Do not sit on that wooden chair because one leg is broken.",
+        "Sweep up the broken glass carefully so nobody steps on a sharp piece.",
+        "We had to take the stairs because the mall elevator was broken."
+      ]
+    },
+    {
+      "word": "busy",
+      "pos": "adj.",
+      "enDef": "Having lots to do, or crowded with many cars and shoppers.",
+      "zh": "忙碌的；熱鬧擁擠的",
+      "sentence": "The night market is always lively and busy on Saturdays.",
+      "sentences": [
+        "The night market is always lively and busy on Saturdays.",
+        "Sorry I cannot talk right now—I am busy finishing my science poster.",
+        "Look both ways before stepping across that busy downtown street."
+      ]
+    },
+    {
+      "word": "careful",
+      "pos": "adj.",
+      "enDef": "Paying close attention so you avoid mistakes or accidents.",
+      "zh": "小心的；仔細的",
+      "sentence": "Be careful when carrying hot soup to the table.",
+      "sentences": [
+        "Be careful when carrying hot soup to the table.",
+        "Be careful with the baby chicks because they are tiny and delicate.",
+        "She painted each tiny model airplane wing with slow, careful brushstrokes."
+      ]
+    },
+    {
+      "word": "clear",
+      "pos": "adj.",
+      "enDef": "Easy to see through, easy to understand, or cloudless.",
+      "zh": "清楚的；清澈的；晴朗的",
+      "sentence": "The teacher gave clear instructions before the quiz began.",
+      "sentences": [
+        "The teacher gave clear instructions before the quiz began.",
+        "The mountain lake was so clear that we could count the pebbles on the bottom.",
+        "On a clear winter night, you can spot dozens of sparkling constellations."
+      ]
+    }
+  ]
+}

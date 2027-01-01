@@ -1,0 +1,153 @@
+{
+  "id": "s2-16",
+  "badge": "2-16",
+  "title": "表演、舞台與音樂人",
+  "bookId": "ket-a2",
+  "sectionId": "s2-media",
+  "words": [
+    {
+      "word": "act",
+      "pos": "v.",
+      "enDef": "To play a character's role in a school play, film, or drama.",
+      "zh": "表演；扮演",
+      "sentence": "She was excited to act as the clever detective on stage.",
+      "sentences": [
+        "She was excited to act as the clever detective on stage.",
+        "Try to act calm and polite even when a game gets really exciting.",
+        "The funniest part of the circus was a clever dog act that jumped through hoops."
+      ]
+    },
+    {
+      "word": "actor",
+      "pos": "n.",
+      "enDef": "A performer who plays characters in movies, TV shows, or stage plays.",
+      "zh": "演員",
+      "sentence": "Every young actor remembered all their lines perfectly.",
+      "sentences": [
+        "Every young actor remembered all their lines perfectly.",
+        "The lead actor wore a velvet cape and spoke in a booming voice.",
+        "Becoming a movie actor takes hours of practice and careful listening."
+      ]
+    },
+    {
+      "word": "dancer",
+      "pos": "n.",
+      "enDef": "Someone who performs graceful or energetic moves to music.",
+      "zh": "舞者",
+      "sentence": "The ballet dancer spun gracefully across the bright stage.",
+      "sentences": [
+        "The ballet dancer spun gracefully across the bright stage.",
+        "Every tap dancer wore special shoes that clicked rhythmically on the wooden floor.",
+        "She stretched for fifteen minutes like a real dancer before class began."
+      ]
+    },
+    {
+      "word": "dancing",
+      "pos": "n.",
+      "enDef": "Moving your body happily in rhythm with a song.",
+      "zh": "跳舞；舞蹈",
+      "sentence": "Amelia loves dancing whenever happy music comes on.",
+      "sentences": [
+        "Amelia loves dancing whenever happy music comes on.",
+        "Traditional folk dancing is one of the highlights of our spring fair.",
+        "Everyone started dancing in the kitchen while pancakes cooked on the stove."
+      ]
+    },
+    {
+      "word": "microphone",
+      "pos": "n.",
+      "enDef": "A handheld or stand device that makes a speaker's or singer's voice louder.",
+      "zh": "麥克風",
+      "sentence": "Hold the microphone close so the whole hall can hear you.",
+      "sentences": [
+        "Hold the microphone close so the whole hall can hear you.",
+        "Before the assembly started, the teacher tapped the microphone to test the sound.",
+        "Speak clearly into the microphone when you record your English book report."
+      ]
+    },
+    {
+      "word": "musician",
+      "pos": "n.",
+      "enDef": "A skilled person who plays an instrument or writes music.",
+      "zh": "音樂家；樂手",
+      "sentence": "The street musician played a lovely violin tune in the park.",
+      "sentences": [
+        "The street musician played a lovely violin tune in the park.",
+        "A patient musician at the museum let kids try strumming an ancient harp.",
+        "She practices two hours daily because she hopes to become a symphony musician."
+      ]
+    },
+    {
+      "word": "opera",
+      "pos": "n.",
+      "enDef": "A grand stage drama where every part of the story is sung with an orchestra.",
+      "zh": "歌劇",
+      "sentence": "We watched a colorful children's opera at the theater.",
+      "sentences": [
+        "We watched a colorful children's opera at the theater.",
+        "The singers in the grand opera did not even need microphones to fill the hall.",
+        "We took a guided tour of the famous white opera house by the harbor."
+      ]
+    },
+    {
+      "word": "perform",
+      "pos": "v.",
+      "enDef": "To sing, dance, act, or play music in front of an audience.",
+      "zh": "演出；表演",
+      "sentence": "Our choir will perform two English songs on Friday.",
+      "sentences": [
+        "Our choir will perform two English songs on Friday.",
+        "Our science teacher will perform a glowing volcano experiment for the class.",
+        "Nervous at first, Ben smiled brightly as soon as he began to perform his solo."
+      ]
+    },
+    {
+      "word": "performance",
+      "pos": "n.",
+      "enDef": "A live show of music, dance, or acting presented to an audience.",
+      "zh": "演出；表演場次",
+      "sentence": "The audience clapped loudly after the magic performance.",
+      "sentences": [
+        "The audience clapped loudly after the magic performance.",
+        "Her confident violin performance earned a standing ovation from the crowd.",
+        "Don't miss the afternoon puppet performance near the library garden at three."
+      ]
+    },
+    {
+      "word": "piano",
+      "pos": "n.",
+      "enDef": "A large musical instrument with black and white keys pressed by your fingers.",
+      "zh": "鋼琴",
+      "sentence": "Victoria practices her favorite song on the piano every day.",
+      "sentences": [
+        "Victoria practices her favorite song on the piano every day.",
+        "Two movers carefully carried the heavy grand piano onto the concert stage.",
+        "A duet lets two friends sit side by side and play the same piano together."
+      ]
+    },
+    {
+      "word": "pop",
+      "pos": "n.",
+      "enDef": "Catchy, upbeat modern songs that are very popular on radio and apps.",
+      "zh": "流行音樂",
+      "sentence": "We sang along to cheerful English pop songs in the car.",
+      "sentences": [
+        "We sang along to cheerful English pop songs in the car.",
+        "Don't squeeze the party balloon too hard, or it will pop with a loud bang!",
+        "A catchy new pop song has been stuck in my head since breakfast."
+      ]
+    },
+    {
+      "word": "rap",
+      "pos": "n.",
+      "enDef": "A rhythmic music style where words are spoken fast in rhyme to a beat.",
+      "zh": "饒舌音樂",
+      "sentence": "He wrote a clever little rap to help remember spelling rules.",
+      "sentences": [
+        "He wrote a clever little rap to help remember spelling rules.",
+        "The students clapped a steady beat while Maya performed a funny rap about recycling.",
+        "I heard a quick rap on the wooden door and ran to greet my aunt."
+      ]
+    }
+  ]
+}

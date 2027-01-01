@@ -1,0 +1,161 @@
+{
+  "id": "s2-19",
+  "badge": "2-19",
+  "title": "戲劇、歌曲與節目",
+  "bookId": "ket-a2",
+  "sectionId": "s2-media",
+  "words": [
+    {
+      "word": "play",
+      "pos": "n.",
+      "enDef": "A live story performed by actors on a theater stage.",
+      "zh": "舞台劇；戲劇",
+      "sentence": "Our class put on a charming English play for parents.",
+      "sentences": [
+        "Our class put on a charming English play for parents.",
+        "Can we go outside and play hide-and-seek before it gets dark?",
+        "Our drama teacher chose a funny fairy-tale play with roles for twenty kids."
+      ]
+    },
+    {
+      "word": "poster",
+      "pos": "n.",
+      "enDef": "A large colorful printed picture hung on a wall to decorate or announce an event.",
+      "zh": "海報",
+      "sentence": "She put a cute space poster above her study desk.",
+      "sentences": [
+        "She put a cute space poster above her study desk.",
+        "We painted a bright recycling poster to hang beside the school cafeteria bins.",
+        "A giant movie poster outside the cinema showed a friendly blue robot."
+      ]
+    },
+    {
+      "word": "program",
+      "pos": "n.",
+      "enDef": "A TV show, concert guide, or software instructions running on a computer.",
+      "zh": "節目；程式（美式）",
+      "sentence": "We watched an educational wildlife program on TV.",
+      "ukNote": "英式節目拼法：programme",
+      "acceptedAnswers": [
+        "programme"
+      ],
+      "sentences": [
+        "We watched an educational wildlife program on TV.",
+        "In coding club, I wrote a simple program that asks trivia questions and keeps score.",
+        "Every guest received a folded concert program listing all ten pieces of music."
+      ]
+    },
+    {
+      "word": "radio",
+      "pos": "n.",
+      "enDef": "A sound device that broadcasts music, news, and talk shows over the air.",
+      "zh": "收音機；廣播",
+      "sentence": "We listen to cheerful English songs on the car radio.",
+      "sentences": [
+        "We listen to cheerful English songs on the car radio.",
+        "Emergency kits should include a battery-powered radio in case the electricity goes out.",
+        "A cheerful voice on the morning radio announced a sunny forecast for the weekend."
+      ]
+    },
+    {
+      "word": "review",
+      "pos": "n.",
+      "enDef": "A short written opinion telling others how good a book, movie, or cafe is.",
+      "zh": "評論；複習",
+      "sentence": "She wrote a five-star review of her favorite mystery novel.",
+      "sentences": [
+        "She wrote a five-star review of her favorite mystery novel.",
+        "Let's do a ten-minute review of irregular verbs before tomorrow's spelling test.",
+        "Dad read a glowing restaurant review before booking a table for Mom's birthday."
+      ]
+    },
+    {
+      "word": "rock",
+      "pos": "n.",
+      "enDef": "Energetic electric-guitar music, or a large hard natural stone.",
+      "zh": "搖滾樂；岩石",
+      "sentence": "The lively rock band played at the outdoor summer festival.",
+      "sentences": [
+        "The lively rock band played at the outdoor summer festival.",
+        "We painted a smooth flat rock from the creek to look like a tiny sleeping ladybug.",
+        "My uncle plays electric bass in a classic rock group on Friday nights."
+      ]
+    },
+    {
+      "word": "singer",
+      "pos": "n.",
+      "enDef": "A person who performs songs with their voice.",
+      "zh": "歌手",
+      "sentence": "The young singer had a clear and gentle voice.",
+      "sentences": [
+        "The young singer had a clear and gentle voice.",
+        "The folk singer strummed her guitar and invited the audience to hum along.",
+        "Drinking warm water with honey helps a singer protect their throat before a show."
+      ]
+    },
+    {
+      "word": "song",
+      "pos": "n.",
+      "enDef": "A short piece of music with words that people sing.",
+      "zh": "歌曲",
+      "sentence": "We learned a cheerful English song in music class.",
+      "sentences": [
+        "We learned a cheerful English song in music class.",
+        "Grandpa whistles the same happy song every morning while watering his roses.",
+        "Can you guess the name of this song from just the first five piano notes?"
+      ]
+    },
+    {
+      "word": "stage",
+      "pos": "n.",
+      "enDef": "The raised front platform in a hall where actors and musicians perform.",
+      "zh": "舞台；階段",
+      "sentence": "She stepped bravely onto the bright stage to play piano.",
+      "sentences": [
+        "She stepped bravely onto the bright stage to play piano.",
+        "The caterpillar stage is when a future butterfly eats leaves almost nonstop.",
+        "Bright spotlights shone down on the wooden stage as the red curtains opened."
+      ]
+    },
+    {
+      "word": "story",
+      "pos": "n.",
+      "enDef": "An imaginative or real tale told in a book or movie.",
+      "zh": "故事",
+      "sentence": "Mom reads us a bedtime story before we fall asleep.",
+      "sentences": [
+        "Mom reads us a bedtime story before we fall asleep.",
+        "Tell us the funny story about how your dog stole a whole loaf of bread!",
+        "Our family lives on the third story of an apartment building near the park."
+      ]
+    },
+    {
+      "word": "theater",
+      "pos": "n.",
+      "enDef": "A grand hall with rows of seats where plays, musicals, or films are shown.",
+      "zh": "劇院；戲院（美式）",
+      "sentence": "We sat near the front row at the puppet theater.",
+      "ukNote": "英式拼法：theatre",
+      "acceptedAnswers": [
+        "theatre"
+      ],
+      "sentences": [
+        "We sat near the front row at the puppet theater.",
+        "The historic theater downtown has red velvet seats and a painted starry ceiling.",
+        "We arrived ten minutes early at the theater to buy warm popcorn."
+      ]
+    },
+    {
+      "word": "violin",
+      "pos": "n.",
+      "enDef": "A small wooden four-string instrument rested under your chin and played with a bow.",
+      "zh": "小提琴",
+      "sentence": "My classmate plays the violin beautifully in the orchestra.",
+      "sentences": [
+        "My classmate plays the violin beautifully in the orchestra.",
+        "Hold the wooden bow gently when you draw it across a violin string.",
+        "My neighbor practices the violin every afternoon, and her tone is getting so sweet."
+      ]
+    }
+  ]
+}

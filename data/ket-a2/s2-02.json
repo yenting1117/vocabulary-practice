@@ -1,0 +1,157 @@
+{
+  "id": "s2-02",
+  "badge": "2-02",
+  "title": "火車與各式交通工具",
+  "bookId": "ket-a2",
+  "sectionId": "s2-travel",
+  "words": [
+    {
+      "word": "bicycle",
+      "pos": "n.",
+      "enDef": "A formal word for a two-wheeled pedal vehicle you ride.",
+      "zh": "腳踏車；自行車",
+      "sentence": "He learned to ride a bicycle when he was seven.",
+      "sentences": [
+        "He learned to ride a bicycle when he was seven.",
+        "Can you help me lock my bicycle to the metal rack outside the library?",
+        "Mia rings the little silver bell on her bicycle whenever she rides past the park pond."
+      ]
+    },
+    {
+      "word": "bus station",
+      "pos": "n.",
+      "enDef": "A large building where many city and highway coaches start and end.",
+      "zh": "公車總站；客運站",
+      "sentence": "We bought our tickets at the central bus station.",
+      "sentences": [
+        "We bought our tickets at the central bus station.",
+        "Uncle Ben will pick us up right outside the main entrance of the bus station.",
+        "There is a small bakery inside the bus station where we always grab warm buns."
+      ]
+    },
+    {
+      "word": "bus stop",
+      "pos": "n.",
+      "enDef": "A marked roadside sign or shelter where people wait for a local bus.",
+      "zh": "公車站牌",
+      "sentence": "Wait safely on the sidewalk at the bus stop.",
+      "sentences": [
+        "Wait safely on the sidewalk at the bus stop.",
+        "Let's hurry—the number 12 bus is already pulling up to the bus stop!",
+        "A clear roof at the bus stop kept us dry while the summer shower poured down."
+      ]
+    },
+    {
+      "word": "coach",
+      "pos": "n.",
+      "enDef": "A large comfortable long-distance bus for tours, or a sports trainer.",
+      "zh": "長途客運；教練",
+      "sentence": "Our school hired a big tour coach for the mountain trip.",
+      "sentences": [
+        "Our school hired a big tour coach for the mountain trip.",
+        "Our swimming coach taught me how to kick faster without getting tired.",
+        "We took an overnight coach from Edinburgh to London and slept in the soft seats."
+      ]
+    },
+    {
+      "word": "helicopter",
+      "pos": "n.",
+      "enDef": "An aircraft without wings that lifts straight up using spinning top blades.",
+      "zh": "直升機",
+      "sentence": "A bright rescue helicopter flew high over the valley.",
+      "sentences": [
+        "A bright rescue helicopter flew high over the valley.",
+        "Listen to that loud spinning sound—a news helicopter is circling above the stadium!",
+        "My cousin built a tiny yellow helicopter out of plastic bricks in twenty minutes."
+      ]
+    },
+    {
+      "word": "lorry",
+      "pos": "n.",
+      "enDef": "A British English word for a huge road vehicle carrying heavy goods.",
+      "zh": "大貨車；卡車（英式）",
+      "sentence": "A big green lorry delivered fresh fruit to the market.",
+      "ukNote": "美式常用：truck",
+      "acceptedAnswers": [
+        "truck"
+      ],
+      "sentences": [
+        "A big green lorry delivered fresh fruit to the market.",
+        "The delivery lorry parked carefully behind the bookstore to unload boxes of novels.",
+        "Watch out when crossing the driveway because a tall lorry is backing up slowly."
+      ]
+    },
+    {
+      "word": "motorbike",
+      "pos": "n.",
+      "enDef": "A fast two-wheeled road vehicle powered by an engine.",
+      "zh": "機車；摩托車",
+      "sentence": "Always wear a safe helmet when riding a motorbike.",
+      "sentences": [
+        "Always wear a safe helmet when riding a motorbike.",
+        "Grandpa used to ride an old red motorbike along the coast when he was young.",
+        "A noisy motorbike zoomed past our window and woke up the sleeping cat."
+      ]
+    },
+    {
+      "word": "platform",
+      "pos": "n.",
+      "enDef": "The raised walkway beside railway tracks where passengers board trains.",
+      "zh": "月台",
+      "sentence": "The express train leaves from Platform 4 in five minutes.",
+      "sentences": [
+        "The express train leaves from Platform 4 in five minutes.",
+        "Stand behind the yellow safety line on the platform until the train comes to a complete stop.",
+        "The young violinist stepped onto the wooden platform and bowed to the cheering crowd."
+      ]
+    },
+    {
+      "word": "railway",
+      "pos": "n.",
+      "enDef": "Metal tracks along which trains travel between towns.",
+      "zh": "鐵路",
+      "sentence": "The old railway passes right beside the quiet beach.",
+      "sentences": [
+        "The old railway passes right beside the quiet beach.",
+        "In the toy museum, a tiny electric train zooms around a miniature railway track.",
+        "Workers built a new railway bridge so trains can cross the wide river safely."
+      ]
+    },
+    {
+      "word": "scooter",
+      "pos": "n.",
+      "enDef": "A light two-wheeled kick ride for kids, or a small city motorbike.",
+      "zh": "滑板車；輕型機車",
+      "sentence": "Amelia loves riding her pink scooter in the park.",
+      "sentences": [
+        "Amelia loves riding her pink scooter in the park.",
+        "Dad rode his electric scooter to the night market to pick up warm dumplings for dinner.",
+        "Please fold up your kick scooter and lean it neatly against the front porch wall."
+      ]
+    },
+    {
+      "word": "ship",
+      "pos": "n.",
+      "enDef": "A very large ocean vessel that carries travelers or cargo across seas.",
+      "zh": "大船；輪船",
+      "sentence": "A huge white cruise ship sailed into the harbor.",
+      "sentences": [
+        "A huge white cruise ship sailed into the harbor.",
+        "The online bookstore will ship my new science encyclopedia tomorrow morning.",
+        "We stood on the top deck of the ship and watched playful dolphins leap out of the waves."
+      ]
+    },
+    {
+      "word": "tram",
+      "pos": "n.",
+      "enDef": "An electric street train that runs on tracks along city roads.",
+      "zh": "路面電車；輕軌",
+      "sentence": "We rode a historic wooden tram through the city center.",
+      "sentences": [
+        "We rode a historic wooden tram through the city center.",
+        "Clang, clang! The bright green tram rang its bell as it rolled slowly down the street.",
+        "Tourists love sitting on the upper deck of a Hong Kong tram to watch the busy sidewalks."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "id": "s2-05",
+  "badge": "2-05",
+  "title": "城市建築與設施",
+  "bookId": "ket-a2",
+  "sectionId": "s2-places",
+  "words": [
+    {
+      "word": "accommodation",
+      "pos": "n.",
+      "enDef": "A place such as a hotel, apartment, or guesthouse where travelers stay.",
+      "zh": "住宿；住處（不可數）",
+      "sentence": "We booked clean family accommodation near the train station.",
+      "sentences": [
+        "We booked clean family accommodation near the train station.",
+        "Does the summer camp fee include meals and accommodation for all five nights?",
+        "Finding affordable beach accommodation during August can be tricky unless you plan early."
+      ]
+    },
+    {
+      "word": "bank",
+      "pos": "n.",
+      "enDef": "A safe financial building where people keep, save, or exchange money.",
+      "zh": "銀行",
+      "sentence": "Mom went to the bank to change dollars into yen.",
+      "sentences": [
+        "Mom went to the bank to change dollars into yen.",
+        "We spread our picnic blanket on the grassy river bank and watched frogs jump into the water.",
+        "My older sister opened her very first savings account at the local bank last Saturday."
+      ]
+    },
+    {
+      "word": "block",
+      "pos": "n.",
+      "enDef": "A large building with many apartments, or one city street section.",
+      "zh": "街區；大樓",
+      "sentence": "Let's walk our puppy once around the block after dinner.",
+      "sentences": [
+        "Let's walk our puppy once around the block after dinner.",
+        "Please don't stand in front of the projector, or your shadow will block the movie screen.",
+        "My little cousin carefully placed the final wooden block on top of his tall castle tower."
+      ]
+    },
+    {
+      "word": "building",
+      "pos": "n.",
+      "enDef": "A tall structure with walls and a roof, such as a school or tower.",
+      "zh": "建築物",
+      "sentence": "Taipei 101 is the most famous tall building in Taiwan.",
+      "sentences": [
+        "Taipei 101 is the most famous tall building in Taiwan.",
+        "That old brick building with the round clock used to be our town's first elementary school.",
+        "Our class is building a solar-powered model car for Friday's science fair."
+      ]
+    },
+    {
+      "word": "castle",
+      "pos": "n.",
+      "enDef": "A huge old stone palace with thick walls and towers where kings lived.",
+      "zh": "城堡",
+      "sentence": "We climbed the narrow stone stairs inside the ancient castle.",
+      "sentences": [
+        "We climbed the narrow stone stairs inside the ancient castle.",
+        "At the beach, Leo and I built a giant sand castle with four towers and a seashell gate.",
+        "In the fairy tale, a sleepy dragon guarded the bridge outside the snowy mountain castle."
+      ]
+    },
+    {
+      "word": "city",
+      "pos": "n.",
+      "enDef": "A very large busy place with tall buildings, shops, and many people.",
+      "zh": "城市",
+      "sentence": "Taipei is a lively modern city full of good food.",
+      "sentences": [
+        "Taipei is a lively modern city full of good food.",
+        "At night, the twinkling lights of the city look like thousands of fallen stars from the hilltop.",
+        "Which big city would you rather live in—one near the ocean or one near the mountains?"
+      ]
+    },
+    {
+      "word": "city center",
+      "pos": "n.",
+      "enDef": "The busy downtown middle area of a city with main shops and stations.",
+      "zh": "市中心",
+      "sentence": "The art museum is only ten minutes from the city center.",
+      "ukNote": "英式拼法：city centre",
+      "acceptedAnswers": [
+        "city centre"
+      ],
+      "sentences": [
+        "The art museum is only ten minutes from the city center.",
+        "On weekends, street musicians play guitars and violins in the sunny square of the city center.",
+        "Dad prefers riding the metro into the city center because parking there is hard to find."
+      ]
+    },
+    {
+      "word": "corner",
+      "pos": "n.",
+      "enDef": "The spot where two streets or two walls meet at an angle.",
+      "zh": "街角；角落",
+      "sentence": "There is a warm bakery right on the corner of our street.",
+      "sentences": [
+        "There is a warm bakery right on the corner of our street.",
+        "Write your full name and today's date neatly in the top right corner of your worksheet.",
+        "Our shy kitten curled up in the cozy corner behind the living room sofa."
+      ]
+    },
+    {
+      "word": "elevator",
+      "pos": "n.",
+      "enDef": "A moving box inside a tall building that carries people up and down floors.",
+      "zh": "電梯（美式）",
+      "sentence": "Press button 8 inside the elevator to go to our floor.",
+      "ukNote": "英式常用：lift",
+      "acceptedAnswers": [
+        "lift"
+      ],
+      "sentences": [
+        "Press button 8 inside the elevator to go to our floor.",
+        "Hold the elevator door for a second—Mrs. Lin is carrying two heavy bags of apples!",
+        "Since the elevator was being repaired, we raced each other up five flights of stairs."
+      ]
+    },
+    {
+      "word": "exit",
+      "pos": "n.",
+      "enDef": "The marked door or doorway where you leave a building or theater.",
+      "zh": "出口",
+      "sentence": "Look for the green exit sign near the back of the hall.",
+      "sentences": [
+        "Look for the green exit sign near the back of the hall.",
+        "Take exit 3 from the MRT station, and the comic book shop is right across the street.",
+        "Please walk calmly toward the nearest emergency exit during our school fire drill."
+      ]
+    },
+    {
+      "word": "factory",
+      "pos": "n.",
+      "enDef": "A large industrial building where workers and machines make goods.",
+      "zh": "工廠",
+      "sentence": "Our class toured a chocolate factory and tasted warm cocoa.",
+      "sentences": [
+        "Our class toured a chocolate factory and tasted warm cocoa.",
+        "Bright robotic arms inside the toy factory paint thousands of miniature cars every day.",
+        "My aunt works as a designer in a sneaker factory and tests comfortable new running shoes."
+      ]
+    },
+    {
+      "word": "transport",
+      "pos": "n.",
+      "enDef": "Systems like buses, trains, and metros that carry people around.",
+      "zh": "交通運輸（不可數）",
+      "sentence": "Public transport makes traveling around the city very easy.",
+      "sentences": [
+        "Public transport makes traveling around the city very easy.",
+        "Huge ships transport bananas, coffee beans, and toys across oceans every single week.",
+        "Cycling is my favorite eco-friendly form of transport when the weather is sunny and cool."
+      ]
+    }
+  ]
+}

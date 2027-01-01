@@ -14,6 +14,11 @@
       "ukNote": "美式常用：stove",
       "acceptedAnswers": [
         "stove"
+      ],
+      "sentences": [
+        "Be careful because the metal cooker is still hot.",
+        "Press the button on the electric rice cooker so dinner starts steaming.",
+        "The new gas cooker heats our soup pot much faster than the old one."
       ]
     },
     {
@@ -21,77 +26,132 @@
       "pos": "n.",
       "enDef": "A closed storage cabinet with shelves used for plates, cups, or snacks.",
       "zh": "碗櫥；置物櫃",
-      "sentence": "The extra bowls are in the lower kitchen cupboard."
+      "sentence": "The extra bowls are in the lower kitchen cupboard.",
+      "sentences": [
+        "The extra bowls are in the lower kitchen cupboard.",
+        "Reach into the top cupboard for a clean glass and a mug.",
+        "Our classroom art cupboard is stocked with bright paint and brushes."
+      ]
     },
     {
       "word": "curtain",
       "pos": "n.",
       "enDef": "A large hanging cloth that covers a window to block sunlight.",
       "zh": "窗簾",
-      "sentence": "Open the curtain to let the morning sunshine in."
+      "sentence": "Open the curtain to let the morning sunshine in.",
+      "sentences": [
+        "Open the curtain to let the morning sunshine in.",
+        "The red velvet stage curtain rose slowly as the school play began.",
+        "Close the thick bedroom curtain so streetlights don't keep you awake."
+      ]
     },
     {
       "word": "dining room",
       "pos": "n.",
       "enDef": "The room in a house where the family gathers to eat meals.",
       "zh": "飯廳；餐廳（家中）",
-      "sentence": "Everyone sat around the big table in the dining room."
+      "sentence": "Everyone sat around the big table in the dining room.",
+      "sentences": [
+        "Everyone sat around the big table in the dining room.",
+        "A warm glowing lamp hangs right above our wooden dining room table.",
+        "We decorated the dining room with paper lanterns for Lunar New Year."
+      ]
     },
     {
       "word": "downstairs",
       "pos": "adv.",
       "enDef": "On or toward a lower floor of a house or building.",
       "zh": "在樓下；往樓下",
-      "sentence": "Run downstairs quickly because breakfast is ready."
+      "sentence": "Run downstairs quickly because breakfast is ready.",
+      "sentences": [
+        "Run downstairs quickly because breakfast is ready.",
+        "I left my school backpack downstairs next to the front door.",
+        "We heard our puppy barking excitedly downstairs when Dad came home."
+      ]
     },
     {
       "word": "drawer",
       "pos": "n.",
       "enDef": "A sliding box built into a desk or dresser for storing small items.",
       "zh": "抽屜",
-      "sentence": "My scissors and glue stick are in the top desk drawer."
+      "sentence": "My scissors and glue stick are in the top desk drawer.",
+      "sentences": [
+        "My scissors and glue stick are in the top desk drawer.",
+        "Clean forks and spoons are sorted neatly inside the kitchen drawer.",
+        "Slide the wooden drawer shut gently so you don't pinch your fingers."
+      ]
     },
     {
       "word": "electricity",
       "pos": "n.",
       "enDef": "The invisible power running through wires that makes lights and TVs work.",
       "zh": "電力；電",
-      "sentence": "Turn off unused lights to save electricity."
+      "sentence": "Turn off unused lights to save electricity.",
+      "sentences": [
+        "Turn off unused lights to save electricity.",
+        "During the heavy typhoon, our whole street lost electricity for an hour.",
+        "Solar panels on the roof turn bright sunlight into clean electricity."
+      ]
     },
     {
       "word": "entrance",
       "pos": "n.",
       "enDef": "The main door or gate where you walk into a building or park.",
       "zh": "入口",
-      "sentence": "Let's meet right in front of the museum entrance."
+      "sentence": "Let's meet right in front of the museum entrance.",
+      "sentences": [
+        "Let's meet right in front of the museum entrance.",
+        "A smiling guard checked our tickets at the amusement park entrance.",
+        "Two stone lions stand proudly beside the old temple entrance."
+      ]
     },
     {
       "word": "furniture",
       "pos": "n.",
       "enDef": "Large movable items inside a home, such as tables, beds, and sofas.",
       "zh": "家具（不可數）",
-      "sentence": "They bought new wooden furniture for their apartment."
+      "sentence": "They bought new wooden furniture for their apartment.",
+      "sentences": [
+        "They bought new wooden furniture for their apartment.",
+        "The moving truck carried all our heavy furniture to the new house.",
+        "Light pine furniture makes that tiny bedroom look bright and spacious."
+      ]
     },
     {
       "word": "garage",
       "pos": "n.",
       "enDef": "A covered building or room beside a house where a car is parked.",
       "zh": "車庫；修車廠",
-      "sentence": "We keep our bicycles inside the garage."
+      "sentence": "We keep our bicycles inside the garage.",
+      "sentences": [
+        "We keep our bicycles inside the garage.",
+        "Dad drove our van to the local garage to have the brakes checked.",
+        "Press the remote button to open the big metal garage door."
+      ]
     },
     {
       "word": "gate",
       "pos": "n.",
       "enDef": "An outdoor door in a fence or wall around a garden or school.",
       "zh": "大門；柵門",
-      "sentence": "Mom waits for us by the school front gate."
+      "sentence": "Mom waits for us by the school front gate.",
+      "sentences": [
+        "Mom waits for us by the school front gate.",
+        "Please latch the wooden garden gate so our playful dog doesn't run out.",
+        "Check your boarding pass to see which airport gate our flight leaves from."
+      ]
     },
     {
       "word": "hall",
       "pos": "n.",
       "enDef": "The narrow passage just inside a house entrance, or a big school assembly room.",
       "zh": "玄關；走廊；禮堂",
-      "sentence": "Leave your wet umbrellas in the front hall."
+      "sentence": "Leave your wet umbrellas in the front hall.",
+      "sentences": [
+        "Leave your wet umbrellas in the front hall.",
+        "Five hundred students gathered inside the big school hall for the concert.",
+        "Walk quietly down the long upstairs hall so you don't wake the baby."
+      ]
     }
   ]
 }

@@ -1,0 +1,153 @@
+{
+  "id": "s2-13",
+  "badge": "2-13",
+  "title": "球類進階與團隊運動",
+  "bookId": "ket-a2",
+  "sectionId": "s2-sport",
+  "words": [
+    {
+      "word": "ball",
+      "pos": "n.",
+      "enDef": "A round bouncy object kicked, thrown, or hit in sports.",
+      "zh": "球",
+      "sentence": "Throw the soft beach ball gently to your sister.",
+      "sentences": [
+        "Throw the soft beach ball gently to your sister.",
+        "Our golden puppy chased the bouncing rubber ball across the grass.",
+        "She rolled the soft clay into a neat round ball before making a tiny snowman."
+      ]
+    },
+    {
+      "word": "swimming",
+      "pos": "n.",
+      "enDef": "Moving smoothly through water using your arms and legs.",
+      "zh": "游泳",
+      "sentence": "Regular swimming helps children grow tall and strong.",
+      "sentences": [
+        "Regular swimming helps children grow tall and strong.",
+        "Do you prefer swimming in the ocean or at a quiet lake?",
+        "After an hour of swimming, Leo was hungry enough to eat two sandwiches."
+      ]
+    },
+    {
+      "word": "swimming pool",
+      "pos": "n.",
+      "enDef": "A large clean tank filled with clear water built for swimmers.",
+      "zh": "游泳池",
+      "sentence": "The indoor swimming pool is heated even in winter.",
+      "sentences": [
+        "The indoor swimming pool is heated even in winter.",
+        "The hotel has a rooftop swimming pool where you can see the city lights.",
+        "Lifeguards watch carefully beside the deep end of the swimming pool."
+      ]
+    },
+    {
+      "word": "table tennis",
+      "pos": "n.",
+      "enDef": "A super quick indoor net game played with small paddles and a tiny white ball.",
+      "zh": "桌球；乒乓球",
+      "sentence": "Dad and I played three close games of table tennis.",
+      "sentences": [
+        "Dad and I played three close games of table tennis.",
+        "Our community center set up four green tables for table tennis practice.",
+        "Have you ever tried playing table tennis with your left hand?"
+      ]
+    },
+    {
+      "word": "team",
+      "pos": "n.",
+      "enDef": "A group of players working together on the same side in a sport.",
+      "zh": "隊伍；團隊",
+      "sentence": "Good teamwork makes our whole team much stronger.",
+      "sentences": [
+        "Good teamwork makes our whole team much stronger.",
+        "Our science project team built a tiny solar car that actually moves.",
+        "Every player on the blue soccer team shook hands after the final whistle."
+      ]
+    },
+    {
+      "word": "tennis",
+      "pos": "n.",
+      "enDef": "A court sport where players hit a fuzzy yellow ball back and forth over a net.",
+      "zh": "網球",
+      "sentence": "She practiced her tennis serve with her coach.",
+      "sentences": [
+        "She practiced her tennis serve with her coach.",
+        "We watched an exciting tennis match on the outdoor grass court.",
+        "Maya forgot her yellow tennis racket in the back seat of the car."
+      ]
+    },
+    {
+      "word": "volleyball",
+      "pos": "n.",
+      "enDef": "A team game where players hit a large light ball over a high net with their hands.",
+      "zh": "排球",
+      "sentence": "We played beach volleyball barefoot on the warm sand.",
+      "sentences": [
+        "We played beach volleyball barefoot on the warm sand.",
+        "During gym class, our teacher showed us how to pass a volleyball over the net.",
+        "The school volleyball club meets every Tuesday afternoon in the big hall."
+      ]
+    },
+    {
+      "word": "walking",
+      "pos": "n.",
+      "enDef": "The gentle healthy outdoor activity of strolling along paths or hills.",
+      "zh": "健行；散步",
+      "sentence": "Grandma goes walking in the quiet park every morning.",
+      "sentences": [
+        "Grandma goes walking in the quiet park every morning.",
+        "Walking to the bakery takes only ten minutes if we cut through the garden.",
+        "Put on comfortable sneakers before going walking along the riverside trail."
+      ]
+    },
+    {
+      "word": "winner",
+      "pos": "n.",
+      "enDef": "The person or team that comes in first place.",
+      "zh": "冠軍；獲勝者",
+      "sentence": "Everyone clapped loudly for the spelling bee winner.",
+      "sentences": [
+        "Everyone clapped loudly for the spelling bee winner.",
+        "The lucky winner of the drawing contest received a set of watercolor paints.",
+        "Even when I am not the winner, I still have fun racing with my friends."
+      ]
+    },
+    {
+      "word": "Olympic",
+      "pos": "adj.",
+      "enDef": "Connected to the world-famous international sports games held every four years.",
+      "zh": "奧林匹克的；奧運的",
+      "sentence": "She dreams of cheering at an Olympic swimming race.",
+      "sentences": [
+        "She dreams of cheering at an Olympic swimming race.",
+        "Millions of people watched the Olympic torch travel from city to city.",
+        "A gold medal is the highest prize an Olympic athlete can earn."
+      ]
+    },
+    {
+      "word": "pool",
+      "pos": "n.",
+      "enDef": "A short word for a swimming tank or a small natural pond of water.",
+      "zh": "泳池；水池",
+      "sentence": "Always shower before jumping into the pool.",
+      "sentences": [
+        "Always shower before jumping into the pool.",
+        "At low tide, we spotted a tiny orange crab hiding in a clear rock pool.",
+        "My little brother practiced blowing bubbles at the shallow end of the pool."
+      ]
+    },
+    {
+      "word": "running",
+      "pos": "n.",
+      "enDef": "Moving quickly on foot for exercise or in track races.",
+      "zh": "跑步",
+      "sentence": "Morning running gives me lots of energy for school.",
+      "sentences": [
+        "Morning running gives me lots of energy for school.",
+        "No running in the hallway, or you might slip on the freshly mopped floor!",
+        "After school, my sister goes running around the track to train for relay day."
+      ]
+    }
+  ]
+}

@@ -17,6 +17,14 @@
         "centimetre",
         "centimetres",
         "cm"
+      ],
+      "sentences": [
+        {
+          "text": "This tiny eraser is only three centimeters long.",
+          "answerOverride": "centimeters"
+        },
+        "Our classroom bean sprout grew one full centimeter overnight!",
+        "Slide the picture frame just a centimeter to the left so it hangs straight."
       ]
     },
     {
@@ -25,7 +33,15 @@
       "enDef": "A unit used for measuring how hot or cold the weather is.",
       "zh": "度（溫度）",
       "sentence": "Today's temperature reached thirty degrees in the afternoon.",
-      "answerOverride": "degrees"
+      "answerOverride": "degrees",
+      "sentences": [
+        {
+          "text": "Today's temperature reached thirty degrees in the afternoon.",
+          "answerOverride": "degrees"
+        },
+        "My older sister earned a university degree in marine biology last summer.",
+        "Even a single degree of extra warmth makes the icy snow start to melt."
+      ]
     },
     {
       "word": "gram",
@@ -38,6 +54,14 @@
       "acceptedAnswers": [
         "gramme",
         "grammes"
+      ],
+      "sentences": [
+        {
+          "text": "Add fifty grams of sugar to the cookie bowl.",
+          "answerOverride": "grams"
+        },
+        "A standard metal paper clip weighs roughly one gram.",
+        "Check the nutrition label—each crunchy cracker has less than a gram of salt."
       ]
     },
     {
@@ -51,6 +75,11 @@
         "kilogramme",
         "kilo",
         "kg"
+      ],
+      "sentences": [
+        "We bought one kilogram of sweet red apples.",
+        "One full liter of cold water weighs almost exactly one kilogram.",
+        "Dad picked up half a kilogram of fresh cherries at the morning fruit stand."
       ]
     },
     {
@@ -65,6 +94,14 @@
         "kilometre",
         "kilometres",
         "km"
+      ],
+      "sentences": [
+        {
+          "text": "Our school is about two kilometers from our apartment.",
+          "answerOverride": "kilometers"
+        },
+        "Our family jogged one kilometer around the park lake before eating breakfast.",
+        "The train station is less than a kilometer away, so we can walk there easily."
       ]
     },
     {
@@ -72,7 +109,12 @@
       "pos": "n.",
       "enDef": "How long something is from one end to the other.",
       "zh": "長度；時長",
-      "sentence": "Measure the length of your desk with a ruler."
+      "sentence": "Measure the length of your desk with a ruler.",
+      "sentences": [
+        "Measure the length of your desk with a ruler.",
+        "Can you check the total length of the animated movie before we buy tickets?",
+        "After weeks of practice, I can swim one full length of the pool without stopping."
+      ]
     },
     {
       "word": "liter",
@@ -83,6 +125,11 @@
       "ukNote": "英式拼法：litre",
       "acceptedAnswers": [
         "litre"
+      ],
+      "sentences": [
+        "Mom bought a one-liter bottle of fresh milk.",
+        "Remember to drink at least one liter of water during a sunny sports day.",
+        "The pancake recipe needs half a liter of milk and two beaten eggs."
       ]
     },
     {
@@ -96,6 +143,14 @@
       "acceptedAnswers": [
         "metre",
         "metres"
+      ],
+      "sentences": [
+        {
+          "text": "The swimming pool is twenty-five meters long.",
+          "answerOverride": "meters"
+        },
+        "Our backyard sunflower grew taller than one meter in just six weeks!",
+        "Dad put a coin into the parking meter before we walked into the bookstore."
       ]
     },
     {
@@ -103,28 +158,48 @@
       "pos": "n.",
       "enDef": "A unit of distance used in the UK and US, equal to about 1.6 kilometers.",
       "zh": "英里",
-      "sentence": "The quiet sandy beach is just one mile away."
+      "sentence": "The quiet sandy beach is just one mile away.",
+      "sentences": [
+        "The quiet sandy beach is just one mile away.",
+        "From the top of the lighthouse, you can spot fishing boats more than a mile out at sea.",
+        "Our energetic dog loves sprinting along the mile of grassy trail by the river."
+      ]
     },
     {
       "word": "temperature",
       "pos": "n.",
       "enDef": "How hot or cold the air or a person's body is.",
       "zh": "溫度；體溫",
-      "sentence": "The nurse checked my temperature when I felt warm."
+      "sentence": "The nurse checked my temperature when I felt warm.",
+      "sentences": [
+        "The nurse checked my temperature when I felt warm.",
+        "Preheat the oven to the right temperature before sliding the cookie tray inside.",
+        "The desert temperature drops sharply as soon as the sun goes down."
+      ]
     },
     {
       "word": "plus",
       "pos": "prep.",
       "enDef": "Added to another number, shown by the + sign.",
       "zh": "加；加上",
-      "sentence": "Seven plus eight equals fifteen."
+      "sentence": "Seven plus eight equals fifteen.",
+      "sentences": [
+        "Seven plus eight equals fifteen.",
+        "Having a public library right across the street is a huge plus for our family.",
+        "We packed sandwiches and apples, plus a thermos of hot cocoa for the hike."
+      ]
     },
     {
       "word": "minus",
       "pos": "prep.",
       "enDef": "Take away one number from another, or below zero degrees.",
       "zh": "減；零下",
-      "sentence": "It was minus five degrees on the snowy mountain."
+      "sentence": "It was minus five degrees on the snowy mountain.",
+      "sentences": [
+        "It was minus five degrees on the snowy mountain.",
+        "Fifty minus twelve equals thirty-eight—nice mental math!",
+        "Our home freezer stays around minus eighteen degrees to keep ice cream rock solid."
+      ]
     }
   ]
 }

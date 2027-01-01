@@ -14,6 +14,11 @@
       "ukNote": "美式常用：living room",
       "acceptedAnswers": [
         "living room"
+      ],
+      "sentences": [
+        "Grandma invited the guests into the warm sitting room.",
+        "The sunny sitting room overlooks a peaceful garden full of roses.",
+        "We drank hot tea and chatted in the quiet sitting room after lunch."
       ]
     },
     {
@@ -21,7 +26,12 @@
       "pos": "n. pl.",
       "enDef": "A row of steps connecting one floor of a building to another.",
       "zh": "樓梯",
-      "sentence": "Walk slowly and hold the rail on the stairs."
+      "sentence": "Walk slowly and hold the rail on the stairs.",
+      "sentences": [
+        "Walk slowly and hold the rail on the stairs.",
+        "Taking the stairs instead of the elevator is great exercise for your legs.",
+        "Our breathless dog raced up the wooden stairs two steps at a time."
+      ]
     },
     {
       "word": "toilet",
@@ -32,6 +42,11 @@
       "ukNote": "美式口語亦稱：restroom",
       "acceptedAnswers": [
         "restroom"
+      ],
+      "sentences": [
+        "Excuse me, where is the nearest public toilet?",
+        "Always remember to flush the toilet and wash your hands well.",
+        "The airplane's tiny toilet has a bright green sign when it is free."
       ]
     },
     {
@@ -39,21 +54,36 @@
       "pos": "n.",
       "enDef": "A thick soft cloth used for drying your hands, face, or body.",
       "zh": "毛巾；浴巾",
-      "sentence": "Dry your wet hair with a clean towel."
+      "sentence": "Dry your wet hair with a clean towel.",
+      "sentences": [
+        "Dry your wet hair with a clean towel.",
+        "Wrap yourself in a big striped beach towel right after leaving the ocean.",
+        "Use that clean cotton dish towel to dry the freshly washed cups."
+      ]
     },
     {
       "word": "upstairs",
       "pos": "adv.",
       "enDef": "On or toward a higher floor of a house or building.",
       "zh": "在樓上；往樓上",
-      "sentence": "My bedroom is upstairs at the end of the hall."
+      "sentence": "My bedroom is upstairs at the end of the hall.",
+      "sentences": [
+        "My bedroom is upstairs at the end of the hall.",
+        "Carry this folded laundry basket upstairs to your parents' room.",
+        "We heard gentle footsteps upstairs when Grandma woke up from her nap."
+      ]
     },
     {
       "word": "wall",
       "pos": "n.",
       "enDef": "One of the tall upright sides of a room or building.",
       "zh": "牆壁",
-      "sentence": "We hung a colorful world map on the wall."
+      "sentence": "We hung a colorful world map on the wall.",
+      "sentences": [
+        "We hung a colorful world map on the wall.",
+        "The art students painted a cheerful ocean mural across the brick wall.",
+        "Wait until the fresh blue paint on the bedroom wall dries completely."
+      ]
     },
     {
       "word": "wardrobe",
@@ -64,6 +94,11 @@
       "ukNote": "美式常用：closet",
       "acceptedAnswers": [
         "closet"
+      ],
+      "sentences": [
+        "Hang your clean uniform inside the bedroom wardrobe.",
+        "In the story, the children stepped through a wooden wardrobe into a snowy land.",
+        "My sister keeps all her summer dresses neatly organized inside her wardrobe."
       ]
     },
     {
@@ -71,7 +106,12 @@
       "pos": "n.",
       "enDef": "An electric home appliance that washes dirty clothes automatically.",
       "zh": "洗衣機",
-      "sentence": "Put your muddy sports socks into the washing machine."
+      "sentence": "Put your muddy sports socks into the washing machine.",
+      "sentences": [
+        "Put your muddy sports socks into the washing machine.",
+        "Check your trouser pockets for coins before turning on the washing machine.",
+        "The washing machine beeped cheerfully to tell us the laundry was clean."
+      ]
     },
     {
       "word": "bin",
@@ -82,6 +122,11 @@
       "ukNote": "美式常用：trash can",
       "acceptedAnswers": [
         "trash can"
+      ],
+      "sentences": [
+        "Please drop the empty juice box in the recycling bin.",
+        "Empty the little classroom waste bin before locking up on Friday.",
+        "We store all our colorful building blocks inside a big plastic bin."
       ]
     },
     {
@@ -89,7 +134,12 @@
       "pos": "n.",
       "enDef": "A large thin flat cloth covering a mattress, or a single flat piece of paper.",
       "zh": "床單；一張（紙）",
-      "sentence": "Mom put a fresh clean sheet on my bed."
+      "sentence": "Mom put a fresh clean sheet on my bed.",
+      "sentences": [
+        "Mom put a fresh clean sheet on my bed.",
+        "Take a blank white sheet of paper and sketch your favorite animal.",
+        "The breeze made the freshly washed bed sheet flutter on the clothesline."
+      ]
     },
     {
       "word": "washing-up",
@@ -97,14 +147,24 @@
       "enDef": "The chore of cleaning dirty plates, bowls, and cups after a meal.",
       "zh": "洗碗（英式）",
       "sentence": "I help my parents do the washing-up after dinner.",
-      "ukNote": "美式常用：the dishes"
+      "ukNote": "美式常用：the dishes",
+      "sentences": [
+        "I help my parents do the washing-up after dinner.",
+        "Putting on upbeat music makes the evening washing-up go twice as fast.",
+        "Who wants to dry the bowls while I finish the washing-up?"
+      ]
     },
     {
       "word": "soap",
       "pos": "n.",
       "enDef": "A smooth bar or liquid that makes bubbles to clean dirt from your hands.",
       "zh": "肥皂；洗手乳",
-      "sentence": "Always wash your hands with warm water and soap."
+      "sentence": "Always wash your hands with warm water and soap.",
+      "sentences": [
+        "Always wash your hands with warm water and soap.",
+        "This handmade lavender soap smells like a purple flower garden.",
+        "Blow gently through the plastic ring to make shimmering soap bubbles."
+      ]
     }
   ]
 }

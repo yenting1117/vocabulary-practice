@@ -1,0 +1,153 @@
+{
+  "id": "s3-01",
+  "badge": "3-01",
+  "title": "思考與溝通動詞 1",
+  "bookId": "ket-a2",
+  "sectionId": "s3-verbs",
+  "words": [
+    {
+      "word": "agree",
+      "pos": "v.",
+      "enDef": "To share the same opinion or say yes to someone's idea.",
+      "zh": "同意；贊成",
+      "sentence": "Yes, I completely agree with your weekend plan.",
+      "sentences": [
+        "Yes, I completely agree with your weekend plan.",
+        "Both classes agree that Friday afternoon should be sports day.",
+        "I do not always agree with my brother about which movie is funnier."
+      ]
+    },
+    {
+      "word": "answer",
+      "pos": "v.",
+      "enDef": "To reply when someone asks a question, knocks, or calls.",
+      "zh": "回答；接聽",
+      "sentence": "She raised her hand calmly to answer the quiz question.",
+      "sentences": [
+        "She raised her hand calmly to answer the quiz question.",
+        "Could someone please answer the front door while I finish cooking?",
+        "Grandpa forgot his glasses, so I helped him answer his text message."
+      ]
+    },
+    {
+      "word": "ask",
+      "pos": "v.",
+      "enDef": "To say a question because you want information or polite help.",
+      "zh": "詢問；請求",
+      "sentence": "Do not be shy to ask the teacher when unsure.",
+      "sentences": [
+        "Do not be shy to ask the teacher when unsure.",
+        "Let's ask the park ranger which trail leads to the waterfall.",
+        "You should ask your parents before adopting a stray kitten."
+      ]
+    },
+    {
+      "word": "believe",
+      "pos": "v.",
+      "enDef": "To trust that something is true or that someone can succeed.",
+      "zh": "相信；認為",
+      "sentence": "I truly believe you will pass the exam easily.",
+      "sentences": [
+        "I truly believe you will pass the exam easily.",
+        "It is hard to believe that tiny caterpillar turned into a bright butterfly!",
+        "Little kids often believe there is a pot of gold under every rainbow."
+      ]
+    },
+    {
+      "word": "bother",
+      "pos": "v.",
+      "enDef": "To interrupt or annoy someone when they are busy.",
+      "zh": "打擾；煩惱",
+      "sentence": "Sorry to bother you, may I borrow a ruler?",
+      "sentences": [
+        "Sorry to bother you, may I borrow a ruler?",
+        "Rain tapping on the roof does not bother me while I read.",
+        "You do not need to bother bringing snacks—Mom already baked muffins."
+      ]
+    },
+    {
+      "word": "call",
+      "pos": "v.",
+      "enDef": "To phone someone, or to shout out a name to get attention.",
+      "zh": "打電話；呼叫；稱呼",
+      "sentence": "I will call Grandma tonight to wish her happy birthday.",
+      "sentences": [
+        "I will call Grandma tonight to wish her happy birthday.",
+        "Everyone at soccer practice likes to call our speedy dog Rocket.",
+        "Wait by the bakery entrance and call my name when you spot me."
+      ]
+    },
+    {
+      "word": "celebrate",
+      "pos": "v.",
+      "enDef": "To do something joyful and special for a birthday, holiday, or victory.",
+      "zh": "慶祝",
+      "sentence": "Our family went out for noodles to celebrate my award.",
+      "sentences": [
+        "Our family went out for noodles to celebrate my award.",
+        "Neighbors hang red lanterns outside to celebrate Lunar New Year.",
+        "We baked a giant strawberry pie to celebrate Grandma's seventieth birthday."
+      ]
+    },
+    {
+      "word": "choose",
+      "pos": "v.",
+      "enDef": "To pick the one you like best from two or more options.",
+      "zh": "選擇；挑選",
+      "sentence": "You can choose any cute pet in the adoption room.",
+      "sentences": [
+        "You can choose any cute pet in the adoption room.",
+        "It took me ten minutes to choose between mango and chocolate gelato.",
+        "Each student may choose one library comic to take home for the weekend."
+      ]
+    },
+    {
+      "word": "decide",
+      "pos": "v.",
+      "enDef": "To make up your mind after thinking carefully about choices.",
+      "zh": "決定",
+      "sentence": "Let's decide which park to visit this Saturday.",
+      "sentences": [
+        "Let's decide which park to visit this Saturday.",
+        "We flipped a shiny coin to decide who gets the first turn.",
+        "Take your time to decide what instrument you want to learn next year."
+      ]
+    },
+    {
+      "word": "describe",
+      "pos": "v.",
+      "enDef": "To explain in clear words what a person, place, or object looks like.",
+      "zh": "描述；形容",
+      "sentence": "Can you describe your missing umbrella to the office?",
+      "sentences": [
+        "Can you describe your missing umbrella to the office?",
+        "In art class, try to describe how the sunset colors make you feel.",
+        "Words cannot easily describe how loud the waterfall sounded up close."
+      ]
+    },
+    {
+      "word": "discuss",
+      "pos": "v.",
+      "enDef": "To talk thoughtfully about an idea or plan with other people.",
+      "zh": "討論",
+      "sentence": "Our team sat together to discuss our science project.",
+      "sentences": [
+        "Our team sat together to discuss our science project.",
+        "After reading the chapter, we will discuss our favorite character in groups.",
+        "Mom and Dad sat at the kitchen table to discuss our summer travel dates."
+      ]
+    },
+    {
+      "word": "excuse",
+      "pos": "v.",
+      "enDef": "To politely forgive a small mistake or ask someone to let you pass.",
+      "zh": "原諒；打擾一下",
+      "sentence": "Excuse me, could you tell me where the library is?",
+      "sentences": [
+        "Excuse me, could you tell me where the library is?",
+        "Please excuse my muddy shoes—I stepped in a puddle on the sidewalk.",
+        "Oversleeping is not a good excuse for missing morning choir rehearsal."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "id": "s2-09",
+  "badge": "2-09",
+  "title": "賣場、特價與消費",
+  "bookId": "ket-a2",
+  "sectionId": "s2-shopping",
+  "words": [
+    {
+      "word": "ad",
+      "pos": "n.",
+      "enDef": "A short informal word for a poster or TV message trying to sell something.",
+      "zh": "廣告（簡稱）",
+      "sentence": "We saw a funny TV ad about a talking puppy.",
+      "ukNote": "完整寫法：advertisement",
+      "acceptedAnswers": [
+        "advert",
+        "advertisement"
+      ],
+      "sentences": [
+        "We saw a funny TV ad about a talking puppy.",
+        "We put up a bright poster ad on the community board to find our neighbor's missing cat.",
+        "Click the skip button after five seconds when a loud game ad pops up before your video."
+      ]
+    },
+    {
+      "word": "advertisement",
+      "pos": "n.",
+      "enDef": "A public picture, video, or notice promoting a product or event.",
+      "zh": "廣告（全稱）",
+      "sentence": "There is a colorful advertisement for the book fair.",
+      "sentences": [
+        "There is a colorful advertisement for the book fair.",
+        "Our art group designed a creative newspaper advertisement for the school recycling drive.",
+        "I saw a huge glowing advertisement for the new animated dolphin movie on the side of a bus."
+      ]
+    },
+    {
+      "word": "change",
+      "pos": "n.",
+      "enDef": "The extra coins returned to you when you pay more than the price.",
+      "zh": "零錢；找零；改變",
+      "sentence": "Here is your five dollars in change, thank you!",
+      "sentences": [
+        "Here is your five dollars in change, thank you!",
+        "Don't forget to change out of your muddy cleats before walking onto the clean living room rug.",
+        "A sudden change in the autumn weather made everyone pull out their warm hoodies."
+      ]
+    },
+    {
+      "word": "customer",
+      "pos": "n.",
+      "enDef": "A person who visits a shop or restaurant to buy things.",
+      "zh": "顧客；客人",
+      "sentence": "The baker greeted every customer with a warm smile.",
+      "sentences": [
+        "The baker greeted every customer with a warm smile.",
+        "I was the very first customer in line when the donut shop opened its doors at seven.",
+        "When our lemonade stand opened, our dog tried to greet every single customer with a wagging tail."
+      ]
+    },
+    {
+      "word": "discount",
+      "pos": "n.",
+      "enDef": "A special price cut that lets you buy something for less money.",
+      "zh": "折扣",
+      "sentence": "Students get a ten percent discount at this museum shop.",
+      "sentences": [
+        "Students get a ten percent discount at this museum shop.",
+        "Bring your own reusable tumbler to the juice bar, and you will get a small discount.",
+        "Is there a family discount if four of us buy aquarium tickets together?"
+      ]
+    },
+    {
+      "word": "for sale",
+      "pos": "phr.",
+      "enDef": "Available for people to buy at a shop or market.",
+      "zh": "待售；出售中",
+      "sentence": "Homemade strawberry jam is for sale at the school fair.",
+      "sentences": [
+        "Homemade strawberry jam is for sale at the school fair.",
+        "Look at the wooden sign on the lawn—the house across the street is for sale!",
+        "Sorry, that giant teddy bear in the shop window is just for display and is not for sale."
+      ]
+    },
+    {
+      "word": "half-price",
+      "pos": "adj.",
+      "enDef": "Costing only 50 percent of the usual full amount.",
+      "zh": "半價的",
+      "sentence": "All winter scarves were half-price during the holiday sale.",
+      "sentences": [
+        "All winter scarves were half-price during the holiday sale.",
+        "After eight o'clock at night, the bakery sells its leftover cinnamon rolls at half-price.",
+        "We cheered when we saw our favorite science board game marked half-price on the top shelf."
+      ]
+    },
+    {
+      "word": "receipt",
+      "pos": "n.",
+      "enDef": "A small printed slip of paper proving you paid at a store.",
+      "zh": "收據；發票",
+      "sentence": "Please keep your receipt in case you need to exchange the shoes.",
+      "sentences": [
+        "Please keep your receipt in case you need to exchange the shoes.",
+        "The cashier handed me a paper receipt and asked if I needed a bag for the crayons.",
+        "In Taiwan, people check the numbers on their shopping receipt every two months to see if they won a prize!"
+      ]
+    },
+    {
+      "word": "sale",
+      "pos": "n.",
+      "enDef": "A special time when a shop lowers prices on many goods.",
+      "zh": "特賣；拍賣",
+      "sentence": "Mom bought my new rain boots during the weekend sale.",
+      "sentences": [
+        "Mom bought my new rain boots during the weekend sale.",
+        "Our fifth-grade class organized a Saturday bake sale to raise funds for new library cushions.",
+        "Hurry—the back-to-school backpack sale ends tonight at nine o'clock."
+      ]
+    },
+    {
+      "word": "shop assistant",
+      "pos": "n.",
+      "enDef": "A helpful worker inside a store who answers questions and takes payment.",
+      "zh": "店員",
+      "sentence": "The kind shop assistant helped me find the right shoe size.",
+      "sentences": [
+        "The kind shop assistant helped me find the right shoe size.",
+        "Ask the friendly shop assistant in the green apron where the colored origami paper is kept.",
+        "The shop assistant wrapped Grandma's birthday teacup carefully in soft tissue paper."
+      ]
+    },
+    {
+      "word": "shopper",
+      "pos": "n.",
+      "enDef": "Someone who is out buying things in a mall or supermarket.",
+      "zh": "購物者；買家",
+      "sentence": "Every shopper carried reusable cloth bags at the market.",
+      "sentences": [
+        "Every shopper carried reusable cloth bags at the market.",
+        "A cheerful shopper ahead of us let Mom go first in line because we only held one carton of milk.",
+        "Being a smart shopper means comparing sizes and prices instead of grabbing the shiniest box."
+      ]
+    },
+    {
+      "word": "store",
+      "pos": "n.",
+      "enDef": "An American English word for a shop where goods are sold.",
+      "zh": "商店（美式）",
+      "sentence": "Let's walk to the corner store to buy cold milk.",
+      "ukNote": "英式常用：shop",
+      "acceptedAnswers": [
+        "shop"
+      ],
+      "sentences": [
+        "Let's walk to the corner store to buy cold milk.",
+        "Squirrels gather crunchy acorns in October and store them safely inside hollow trees for winter.",
+        "A brand-new comic and board game store just opened next to our favorite noodle shop."
+      ]
+    }
+  ]
+}

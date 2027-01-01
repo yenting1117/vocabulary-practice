@@ -1,0 +1,153 @@
+{
+  "id": "s2-14",
+  "badge": "2-14",
+  "title": "休閒、露營與桌遊",
+  "bookId": "ket-a2",
+  "sectionId": "s2-sport",
+  "words": [
+    {
+      "word": "board game",
+      "pos": "n.",
+      "enDef": "A fun tabletop game played with dice, cards, and pieces on a flat board.",
+      "zh": "桌遊；棋盤遊戲",
+      "sentence": "Our family played a fun board game on a rainy Sunday.",
+      "sentences": [
+        "Our family played a fun board game on a rainy Sunday.",
+        "Before we start this board game, let's read the rules so nobody gets confused.",
+        "Grandpa keeps a wooden board game in the living room for family visits."
+      ]
+    },
+    {
+      "word": "camp",
+      "pos": "v.",
+      "enDef": "To stay overnight outdoors in a tent or cozy campsite.",
+      "zh": "露營",
+      "sentence": "We love to camp under the bright stars in autumn.",
+      "sentences": [
+        "We love to camp under the bright stars in autumn.",
+        "Our scout group plans to camp near the pine forest next weekend.",
+        "Sam made three new friends during summer robotics camp in July."
+      ]
+    },
+    {
+      "word": "camping",
+      "pos": "n.",
+      "enDef": "The outdoor holiday hobby of sleeping in tents and cooking outside.",
+      "zh": "露營活動",
+      "sentence": "We packed flashlights and sleeping bags for our camping trip.",
+      "sentences": [
+        "We packed flashlights and sleeping bags for our camping trip.",
+        "Going camping without phones lets us listen to owls and crickets at night.",
+        "Aunt Lily bought a folding table and warm lanterns for our autumn camping trip."
+      ]
+    },
+    {
+      "word": "campsite",
+      "pos": "n.",
+      "enDef": "An organized outdoor park area where families can set up tents.",
+      "zh": "露營區；營地",
+      "sentence": "The mountain campsite had clean showers and a lovely view.",
+      "sentences": [
+        "The mountain campsite had clean showers and a lovely view.",
+        "Before leaving the campsite, always pick up every single piece of trash.",
+        "We chose a flat grassy campsite just a short walk from the clear stream."
+      ]
+    },
+    {
+      "word": "chess",
+      "pos": "n.",
+      "enDef": "A classic strategy game with black and white pieces on 64 squares.",
+      "zh": "西洋棋",
+      "sentence": "Playing chess teaches you to think several moves ahead.",
+      "sentences": [
+        "Playing chess teaches you to think several moves ahead.",
+        "Noah taught me how the knight jumps in an L shape when we play chess.",
+        "The library holds a friendly chess afternoon for kids every Saturday."
+      ]
+    },
+    {
+      "word": "festival",
+      "pos": "n.",
+      "enDef": "A joyful public celebration with music, lanterns, parades, or special food.",
+      "zh": "節慶；慶典",
+      "sentence": "Colorful paper lanterns glowed brightly at the spring festival.",
+      "sentences": [
+        "Colorful paper lanterns glowed brightly at the spring festival.",
+        "Our town's autumn harvest festival has apple pies, folk music, and puppet shows.",
+        "We wore bright costumes to dance in the street during the summer festival."
+      ]
+    },
+    {
+      "word": "game",
+      "pos": "n.",
+      "enDef": "A fun playful activity with rules that people play to enjoy or win.",
+      "zh": "遊戲；比賽",
+      "sentence": "Let's play a quick memory game after finishing homework.",
+      "sentences": [
+        "Let's play a quick memory game after finishing homework.",
+        "The basketball game stayed tied until the final ten seconds of play.",
+        "We invented a silly guessing game while waiting in line for ice cream."
+      ]
+    },
+    {
+      "word": "hobby",
+      "pos": "n.",
+      "enDef": "An enjoyable activity you love doing in your free time, like painting or baking.",
+      "zh": "嗜好；興趣",
+      "sentence": "Collecting cute animal stickers is Amelia's favorite hobby.",
+      "sentences": [
+        "Collecting cute animal stickers is Amelia's favorite hobby.",
+        "Baking homemade bread on weekends has become my dad's favorite hobby.",
+        "Do you have a quiet hobby like origami or sketching birds?"
+      ]
+    },
+    {
+      "word": "party",
+      "pos": "n.",
+      "enDef": "A happy gathering of friends or family with cake, games, and music.",
+      "zh": "派對；聚會",
+      "sentence": "I invited six classmates to my tenth birthday party.",
+      "sentences": [
+        "I invited six classmates to my tenth birthday party.",
+        "Our class threw a surprise goodbye party for our kind music teacher.",
+        "Everyone brought a homemade snack to share at the neighborhood garden party."
+      ]
+    },
+    {
+      "word": "puzzle",
+      "pos": "n.",
+      "enDef": "A brain teaser or picture cut into interlocking pieces that you fit back together.",
+      "zh": "拼圖；謎題",
+      "sentence": "We finished a 500-piece puzzle of a magical castle.",
+      "sentences": [
+        "We finished a 500-piece puzzle of a magical castle.",
+        "This tricky riddle puzzle took our whole lunch table twenty minutes to solve.",
+        "The missing corner piece of the dinosaur puzzle was hiding under the sofa."
+      ]
+    },
+    {
+      "word": "quiz",
+      "pos": "n.",
+      "enDef": "A short fun set of questions to test what you know.",
+      "zh": "小考；問答測驗",
+      "sentence": "Victoria got 100 on today's English vocabulary quiz.",
+      "sentences": [
+        "Victoria got 100 on today's English vocabulary quiz.",
+        "I took a fun online quiz to find out which rainforest animal matches my personality.",
+        "Our geography teacher gave us a short five-minute quiz on world capitals."
+      ]
+    },
+    {
+      "word": "tent",
+      "pos": "n.",
+      "enDef": "A portable cloth shelter held up by poles for sleeping outdoors.",
+      "zh": "帳篷",
+      "sentence": "Dad and I set up our blue camping tent in ten minutes.",
+      "sentences": [
+        "Dad and I set up our blue camping tent in ten minutes.",
+        "Zip up the door of the tent quickly so hungry mosquitoes stay outside!",
+        "We listened to raindrops tapping softly on the roof of our tent all night."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "id": "s3-39",
+  "badge": "3-39",
+  "title": "核心抽象名詞 2",
+  "bookId": "ket-a2",
+  "sectionId": "s3-adv-prep",
+  "words": [
+    {
+      "word": "invitation",
+      "pos": "n.",
+      "enDef": "A written card or message politely asking someone to attend an event.",
+      "zh": "邀請函；邀請",
+      "sentence": "She decorated a bright birthday invitation for each friend.",
+      "sentences": [
+        "She decorated a bright birthday invitation for each friend.",
+        "Thank you so much for the kind invitation to your Sunday barbecue!",
+        "We received a colorful wedding invitation printed with golden flowers."
+      ]
+    },
+    {
+      "word": "invention",
+      "pos": "n.",
+      "enDef": "A clever newly created tool or machine that changes daily life.",
+      "zh": "發明物；創意發明",
+      "sentence": "The bicycle is a wonderfully useful green invention.",
+      "sentences": [
+        "The bicycle is a wonderfully useful green invention.",
+        "The printing press was a famous invention that helped books spread everywhere.",
+        "Our class built a clever marble-sorting invention out of recycled tubes."
+      ]
+    },
+    {
+      "word": "life",
+      "pos": "n.",
+      "enDef": "The whole span of living and everyday experiences.",
+      "zh": "生活；生命",
+      "sentence": "Healthy habits bring energy and joy to daily life.",
+      "sentences": [
+        "Healthy habits bring energy and joy to daily life.",
+        "The documentary showed the daily life of playful penguins in Antarctica.",
+        "My grandpa has lived in the same cozy neighborhood for his whole life."
+      ]
+    },
+    {
+      "word": "luck",
+      "pos": "n.",
+      "enDef": "Good fortune that brings happy surprises.",
+      "zh": "運氣；好運（不可數）",
+      "sentence": "Good luck on your upcoming school spelling quiz!",
+      "sentences": [
+        "Good luck on your upcoming school spelling quiz!",
+        "With a little bit of luck, the dark clouds will clear before our kite race.",
+        "Some people believe finding a four-leaf clover brings extra luck."
+      ]
+    },
+    {
+      "word": "middle",
+      "pos": "n.",
+      "enDef": "The center spot halfway between two ends.",
+      "zh": "中間；中央",
+      "sentence": "The vowel team ai usually hides in the middle of a word.",
+      "sentences": [
+        "The vowel team ai usually hides in the middle of a word.",
+        "A cheerful stone frog fountain sits right in the middle of the botanical garden.",
+        "A booming clap of thunder woke our puppy up in the middle of the night."
+      ]
+    },
+    {
+      "word": "noise",
+      "pos": "n.",
+      "enDef": "An unwanted loud or distracting sound.",
+      "zh": "噪音；聲響",
+      "sentence": "Please keep the noise down while your sister is studying.",
+      "sentences": [
+        "Please keep the noise down while your sister is studying.",
+        "What was that strange rattling noise coming from the kitchen cupboard?",
+        "The busy construction site made too much noise for us to hear the birds."
+      ]
+    },
+    {
+      "word": "opinion",
+      "pos": "n.",
+      "enDef": "What you personally think or believe about a topic.",
+      "zh": "意見；看法",
+      "sentence": "In my opinion, the panda is the cutest pet in the app.",
+      "sentences": [
+        "In my opinion, the panda is the cutest pet in the app.",
+        "Everyone in our book club shared an honest opinion about the ending.",
+        "In my opinion, crunchy red apples taste much better than sour green ones."
+      ]
+    },
+    {
+      "word": "pair",
+      "pos": "n.",
+      "enDef": "Two matching items used together, like shoes, gloves, or socks.",
+      "zh": "一雙；一對",
+      "sentence": "Mom bought me a brand-new pair of running shoes.",
+      "sentences": [
+        "Mom bought me a brand-new pair of running shoes.",
+        "Could you pass me a sharp pair of scissors to trim this wrapping paper?",
+        "A graceful pair of white swans glided side by side across the pond."
+      ]
+    },
+    {
+      "word": "part",
+      "pos": "n.",
+      "enDef": "One piece or section of a larger whole.",
+      "zh": "部分；零件；角色",
+      "sentence": "The firework finale was the best part of the night.",
+      "sentences": [
+        "The firework finale was the best part of the night.",
+        "Noah was thrilled to get the talking lion part in our school play.",
+        "We could not finish the wooden clock kit because one small part was missing."
+      ]
+    },
+    {
+      "word": "reason",
+      "pos": "n.",
+      "enDef": "The clear cause explaining why something happened.",
+      "zh": "理由；原因",
+      "sentence": "There is a good reason to review words after one week.",
+      "sentences": [
+        "There is a good reason to review words after one week.",
+        "That snowy hill is the main reason our family loves visiting Hokkaido.",
+        "Did Maya tell you the reason she had to leave art class early today?"
+      ]
+    },
+    {
+      "word": "size",
+      "pos": "n.",
+      "enDef": "How big, small, wide, or tall something measures.",
+      "zh": "尺寸；大小",
+      "sentence": "Excuse me, do you have this blue hoodie in a smaller size?",
+      "sentences": [
+        "Excuse me, do you have this blue hoodie in a smaller size?",
+        "My feet grew so fast this year that I already need a bigger shoe size.",
+        "The tiny baby frog on the leaf was only the size of my thumbnail!"
+      ]
+    },
+    {
+      "word": "success",
+      "pos": "n.",
+      "enDef": "Reaching your goal and doing really well.",
+      "zh": "成功",
+      "sentence": "Steady daily effort is the true secret to success.",
+      "sentences": [
+        "Steady daily effort is the true secret to success.",
+        "Our class bake sale was a huge success, and every single muffin sold out!",
+        "Everyone clapped loudly to celebrate the young pianist's wonderful success."
+      ]
+    },
+    {
+      "word": "surprise",
+      "pos": "n.",
+      "enDef": "An unexpected pleasant event or gift that amazes you.",
+      "zh": "驚喜；驚訝",
+      "sentence": "We planned a fun cake surprise for Dad's birthday.",
+      "sentences": [
+        "We planned a fun cake surprise for Dad's birthday.",
+        "To my great surprise, the shy hedgehog uncurled and sniffed my fingers!",
+        "Auntie hid a little wrapped surprise inside my lunchbox before our field trip."
+      ]
+    }
+  ]
+}

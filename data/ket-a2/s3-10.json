@@ -1,0 +1,153 @@
+{
+  "id": "s3-10",
+  "badge": "3-10",
+  "title": "日常動作 7",
+  "bookId": "ket-a2",
+  "sectionId": "s3-verbs",
+  "words": [
+    {
+      "word": "keep",
+      "pos": "v.",
+      "enDef": "To continue holding, storing, or staying in a certain state.",
+      "zh": "保持；保留；飼養",
+      "sentence": "Keep your spelling notebook neat so it is easy to review.",
+      "sentences": [
+        "Keep your spelling notebook neat so it is easy to review.",
+        "Always keep fresh milk inside the fridge so it stays cold and safe.",
+        "My grandparents keep six speckled hens in their cozy backyard coop."
+      ]
+    },
+    {
+      "word": "kick",
+      "pos": "v.",
+      "enDef": "To strike a soccer ball forward using your foot.",
+      "zh": "踢",
+      "sentence": "He ran across the grass to kick the ball into the goal.",
+      "sentences": [
+        "He ran across the grass to kick the ball into the goal.",
+        "In swimming class, remember to kick your legs steadily while breathing to the side.",
+        "A sudden strong kick sent the soccer ball soaring right over the fence."
+      ]
+    },
+    {
+      "word": "kiss",
+      "pos": "v.",
+      "enDef": "To touch someone gently on the cheek with your lips to show love.",
+      "zh": "親吻",
+      "sentence": "Mom gave both girls a warm goodnight kiss.",
+      "sentences": [
+        "Mom gave both girls a warm goodnight kiss.",
+        "Our friendly golden retriever loves to kiss everyone's cheek with a wet nose.",
+        "Little Oliver leaned over to kiss his baby sister gently on the forehead."
+      ]
+    },
+    {
+      "word": "laugh",
+      "pos": "v.",
+      "enDef": "To make happy joyful sounds when hearing a funny joke.",
+      "zh": "大笑；笑",
+      "sentence": "That silly puppy video always makes us laugh out loud.",
+      "sentences": [
+        "That silly puppy video always makes us laugh out loud.",
+        "Kind friends laugh with you at a funny joke, never at your mistakes.",
+        "Grandpa has such a warm, booming laugh that everyone in the room smiles."
+      ]
+    },
+    {
+      "word": "learn",
+      "pos": "v.",
+      "enDef": "To gain new knowledge or master a fresh skill by practicing.",
+      "zh": "學習；學會",
+      "sentence": "It feels great to learn ten new English words every day.",
+      "sentences": [
+        "It feels great to learn ten new English words every day.",
+        "How long did it take you to learn how to fold an origami crane?",
+        "Watching nature documentaries helps us learn how sea otters crack open shells."
+      ]
+    },
+    {
+      "word": "leave",
+      "pos": "v.",
+      "enDef": "To depart from a place, or accidentally forget an item behind.",
+      "zh": "離開；遺留",
+      "sentence": "What time does the morning ferry leave the harbor?",
+      "sentences": [
+        "What time does the morning ferry leave the harbor?",
+        "Check under your chair before standing up so you do not leave your scarf behind.",
+        "May I leave a short note on Mrs. Chen's desk about my doctor's visit?"
+      ]
+    },
+    {
+      "word": "lend",
+      "pos": "v.",
+      "enDef": "To kindly let a friend use your item for a short while.",
+      "zh": "借出；借給",
+      "sentence": "Could you lend me a green highlighter for two minutes?",
+      "sentences": [
+        "Could you lend me a green highlighter for two minutes?",
+        "Our neighbor was generous enough to lend us his extra camping lantern.",
+        "Could you lend a hand lifting this heavy crate of library books?"
+      ]
+    },
+    {
+      "word": "let",
+      "pos": "v.",
+      "enDef": "To allow or permit someone to do something.",
+      "zh": "讓；允許",
+      "sentence": "Our parents let us adopt cute virtual pets as a reward.",
+      "sentences": [
+        "Our parents let us adopt cute virtual pets as a reward.",
+        "Open the kitchen window a crack to let the fresh morning breeze inside.",
+        "Never let go of your balloon string when the wind blows strongly."
+      ]
+    },
+    {
+      "word": "listen",
+      "pos": "v.",
+      "enDef": "To pay close attention with your ears to music, stories, or a speaker.",
+      "zh": "聆聽；聽",
+      "sentence": "Listen carefully to the slow audio before writing the word.",
+      "sentences": [
+        "Listen carefully to the slow audio before writing the word.",
+        "During long car rides, we like to listen to exciting mystery audiobooks.",
+        "Stop walking for a moment and listen to the crickets chirping in the bushes."
+      ]
+    },
+    {
+      "word": "live",
+      "pos": "v.",
+      "enDef": "To have your home in a particular city, street, or country.",
+      "zh": "居住；生活",
+      "sentence": "Giant pandas live in cool bamboo forests.",
+      "sentences": [
+        "Giant pandas live in cool bamboo forests.",
+        "We cheered loudly during our very first live symphony concert in the park.",
+        "Does your penfriend live near the ocean or up in the snowy mountains?"
+      ]
+    },
+    {
+      "word": "look",
+      "pos": "v.",
+      "enDef": "To turn your eyes toward something, or to appear a certain way.",
+      "zh": "看；看起來",
+      "sentence": "Look closely at the fireworks lighting up the night sky.",
+      "sentences": [
+        "Look closely at the fireworks lighting up the night sky.",
+        "Those fluffy cloud shapes look just like a sleeping polar bear!",
+        "Can you help me look for my missing blue swimming goggles?"
+      ]
+    },
+    {
+      "word": "lose",
+      "pos": "v.",
+      "enDef": "To misplace something so you cannot find it, or not win a game.",
+      "zh": "遺失；輸掉",
+      "sentence": "Put a name tag on your jacket so you do not lose it.",
+      "sentences": [
+        "Put a name tag on your jacket so you do not lose it.",
+        "Even if our class might lose the tug-of-war, we will still cheer loudly.",
+        "Keep your bookmark tucked inside so you do not lose your chapter page."
+      ]
+    }
+  ]
+}

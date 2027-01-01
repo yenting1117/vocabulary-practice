@@ -1,0 +1,157 @@
+{
+  "id": "s2-22",
+  "badge": "2-22",
+  "title": "社群、螢幕與影音媒體",
+  "bookId": "ket-a2",
+  "sectionId": "s2-tech",
+  "words": [
+    {
+      "word": "printer",
+      "pos": "n.",
+      "enDef": "A desk machine connected to a computer that puts words and pictures onto paper.",
+      "zh": "印表機",
+      "sentence": "The color printer printed our neat school map.",
+      "sentences": [
+        "The color printer printed our neat school map.",
+        "We ran out of black ink in the printer halfway through printing my book report.",
+        "Check the paper tray if the office printer starts flashing an orange light."
+      ]
+    },
+    {
+      "word": "screen",
+      "pos": "n.",
+      "enDef": "The flat glowing glass front of a TV, phone, tablet, or computer.",
+      "zh": "螢幕",
+      "sentence": "Rest your eyes every twenty minutes when looking at a screen.",
+      "sentences": [
+        "Rest your eyes every twenty minutes when looking at a screen.",
+        "The fine mesh window screen keeps summer bugs out while letting cool breezes in.",
+        "Watching animated dinosaurs on a giant cinema screen felt truly amazing."
+      ]
+    },
+    {
+      "word": "selfie",
+      "pos": "n.",
+      "enDef": "A fun photo you take of yourself with a smartphone front camera.",
+      "zh": "自拍照",
+      "sentence": "The two sisters took a smiling selfie in front of the panda.",
+      "sentences": [
+        "The two sisters took a smiling selfie in front of the panda.",
+        "Grandpa laughed when he accidentally took a blurry selfie with his thumb over the lens.",
+        "Before climbing onto the tour bus, the teammates snapped a silly group selfie."
+      ]
+    },
+    {
+      "word": "site",
+      "pos": "n.",
+      "enDef": "A short word for a web address online, or a specific outdoor location.",
+      "zh": "網站；地點",
+      "sentence": "This educational site has great phonics stories for kids.",
+      "sentences": [
+        "This educational site has great phonics stories for kids.",
+        "Our class visited an ancient castle site where stone towers still overlook the sea.",
+        "Bookmark that helpful dictionary site so you can look up new words quickly."
+      ]
+    },
+    {
+      "word": "social media",
+      "pos": "n.",
+      "enDef": "Websites and apps where people share photos, videos, and updates with friends.",
+      "zh": "社群媒體",
+      "sentence": "Parents help kids learn safe habits for social media.",
+      "sentences": [
+        "Parents help kids learn safe habits for social media.",
+        "Never post your home address or school schedule on any social media page.",
+        "Our local animal shelter uses social media to help friendly puppies find homes."
+      ]
+    },
+    {
+      "word": "television",
+      "pos": "n.",
+      "enDef": "A full formal word for the large home screen that shows broadcasts and movies.",
+      "zh": "電視（全稱）",
+      "sentence": "We watched the Taipei 101 fireworks live on television.",
+      "ukNote": "簡稱：TV",
+      "acceptedAnswers": [
+        "tv"
+      ],
+      "sentences": [
+        "We watched the Taipei 101 fireworks live on television.",
+        "Back in the 1960s, most families only had a small black-and-white television.",
+        "Please lower the volume on the television while your brother studies for his test."
+      ]
+    },
+    {
+      "word": "video",
+      "pos": "n.",
+      "enDef": "A moving picture recording with sound watched on a phone or computer.",
+      "zh": "影片",
+      "sentence": "We watched a short video showing how honeybees dance.",
+      "sentences": [
+        "We watched a short video showing how honeybees dance.",
+        "We filmed a funny slow-motion video of our puppy catching a flying frisbee.",
+        "Pause the cooking video whenever you need extra time to chop the carrots."
+      ]
+    },
+    {
+      "word": "video chat",
+      "pos": "n.",
+      "enDef": "A live internet call where you can both see and talk to someone on screen.",
+      "zh": "視訊通話",
+      "sentence": "We had a happy Sunday video chat with Grandma.",
+      "sentences": [
+        "We had a happy Sunday video chat with Grandma.",
+        "Even though my cousin moved to Canada, a weekly video chat keeps us close.",
+        "Our dog barked happily when he heard Aunt Mia's voice during our video chat."
+      ]
+    },
+    {
+      "word": "video game",
+      "pos": "n.",
+      "enDef": "An interactive electronic game played on a console, tablet, or computer.",
+      "zh": "電動遊戲",
+      "sentence": "After finishing homework, we can play a video game for twenty minutes.",
+      "sentences": [
+        "After finishing homework, we can play a video game for twenty minutes.",
+        "My brother designed a tiny jumping-frog video game in his weekend coding class.",
+        "Working together in a cooperative video game is way more fun than arguing."
+      ]
+    },
+    {
+      "word": "web page",
+      "pos": "n.",
+      "enDef": "One single screen or document you view inside a web browser.",
+      "zh": "網頁",
+      "sentence": "Refresh the web page to see the new vocabulary units.",
+      "sentences": [
+        "Refresh the web page to see the new vocabulary units.",
+        "Scroll to the bottom of the web page to find the museum's street address.",
+        "This colorful weather web page updates the rain radar every ten minutes."
+      ]
+    },
+    {
+      "word": "website",
+      "pos": "n.",
+      "enDef": "A collection of connected pages on the internet under one main address.",
+      "zh": "網站",
+      "sentence": "Our school website posts the weekly lunch menu.",
+      "sentences": [
+        "Our school website posts the weekly lunch menu.",
+        "The city zoo website lets visitors watch a live panda camera every morning.",
+        "Look for the tiny padlock symbol before typing any details on a website."
+      ]
+    },
+    {
+      "word": "wifi",
+      "pos": "n.",
+      "enDef": "Wireless internet signal that lets tablets and laptops connect without cables.",
+      "zh": "無線網路；Wi-Fi",
+      "sentence": "Connect the iPad to home wifi before opening the practice app.",
+      "sentences": [
+        "Connect the iPad to home wifi before opening the practice app.",
+        "The cafe sign by the counter shows the guest wifi password for customers.",
+        "Our laptop switched to the fast library wifi automatically as soon as we walked in."
+      ]
+    }
+  ]
+}

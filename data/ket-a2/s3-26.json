@@ -1,0 +1,153 @@
+{
+  "id": "s3-26",
+  "badge": "3-26",
+  "title": "狀態、外觀與特質 5",
+  "bookId": "ket-a2",
+  "sectionId": "s3-adj",
+  "words": [
+    {
+      "word": "huge",
+      "pos": "adj.",
+      "enDef": "Enormously big in size or amount.",
+      "zh": "巨大的",
+      "sentence": "A huge blue whale model hangs from the museum ceiling.",
+      "sentences": [
+        "A huge blue whale model hangs from the museum ceiling.",
+        "A huge rainbow stretched from one side of the valley to the other.",
+        "My brother took a huge bite out of his toasted cheese sandwich."
+      ]
+    },
+    {
+      "word": "hungry",
+      "pos": "adj.",
+      "enDef": "Needing food because your tummy feels empty.",
+      "zh": "飢餓的；餓的",
+      "sentence": "Feed your pet a crispy cookie whenever it gets hungry.",
+      "sentences": [
+        "Feed your pet a crispy cookie whenever it gets hungry.",
+        "The baby birds chirped loudly with open beaks because they were hungry.",
+        "Walking around the zoo all morning made our whole family really hungry."
+      ]
+    },
+    {
+      "word": "important",
+      "pos": "adj.",
+      "enDef": "Having great value or needing serious attention.",
+      "zh": "重要的",
+      "sentence": "Reviewing mistakes after one week is super important.",
+      "sentences": [
+        "Reviewing mistakes after one week is super important.",
+        "Drinking plenty of water during summer sports is very important.",
+        "Mom wrote down the important phone numbers on a magnet on the fridge."
+      ]
+    },
+    {
+      "word": "impossible",
+      "pos": "adj.",
+      "enDef": "Not able to happen or be done at all.",
+      "zh": "不可能的",
+      "sentence": "It seemed impossible at first, but practice made it easy.",
+      "sentences": [
+        "It seemed impossible at first, but practice made it easy.",
+        "It is impossible to see the mountain peak when thick fog rolls in.",
+        "With ten noisy puppies running around, taking a neat photo felt impossible."
+      ]
+    },
+    {
+      "word": "indoor",
+      "pos": "adj.",
+      "enDef": "Located or played safely inside a building.",
+      "zh": "室內的",
+      "sentence": "We played at an indoor badminton court when it rained.",
+      "sentences": [
+        "We played at an indoor badminton court when it rained.",
+        "We spent the snowy afternoon at an indoor ice-skating rink.",
+        "Cacti are easy indoor plants because they need very little water."
+      ]
+    },
+    {
+      "word": "international",
+      "pos": "adj.",
+      "enDef": "Involving two or more different countries around the world.",
+      "zh": "國際的",
+      "sentence": "Taoyuan International Airport welcomes flights from everywhere.",
+      "sentences": [
+        "Taoyuan International Airport welcomes flights from everywhere.",
+        "Athletes from forty countries competed in the international swimming meet.",
+        "Our town hosts an international food festival with dishes from around the globe."
+      ]
+    },
+    {
+      "word": "large",
+      "pos": "adj.",
+      "enDef": "Big in size, space, or quantity.",
+      "zh": "大的；寬敞的",
+      "sentence": "Our family ordered one large pizza to share.",
+      "sentences": [
+        "Our family ordered one large pizza to share.",
+        "A large flock of white geese flew south across the orange sunset.",
+        "Put all the camping blankets inside the large canvas duffel bag."
+      ]
+    },
+    {
+      "word": "late",
+      "pos": "adj.",
+      "enDef": "Arriving after the planned time, or near the end of the night.",
+      "zh": "遲到的；晚的",
+      "sentence": "Set an alarm clock so you are never late for class.",
+      "sentences": [
+        "Set an alarm clock so you are never late for class.",
+        "Owls usually stay awake and hunt for mice late at night.",
+        "Our ferry arrived fifteen minutes late because of choppy ocean waves."
+      ]
+    },
+    {
+      "word": "latest",
+      "pos": "adj.",
+      "enDef": "The newest or most recent version available.",
+      "zh": "最新的",
+      "sentence": "This wordbank uses the latest 2025 Cambridge list.",
+      "sentences": [
+        "This wordbank uses the latest 2025 Cambridge list.",
+        "Have you read the latest issue of our favorite science magazine?",
+        "Dad checked the latest weather forecast before packing our umbrellas."
+      ]
+    },
+    {
+      "word": "left",
+      "pos": "adj.",
+      "enDef": "On the side opposite right, or remaining unused.",
+      "zh": "左邊的；剩下的",
+      "sentence": "Turn at the left corner to reach the bakery.",
+      "sentences": [
+        "Turn at the left corner to reach the bakery.",
+        "There are only three chocolate chip cookies left in the tin.",
+        "My desk partner draws amazing cartoons with his left hand."
+      ]
+    },
+    {
+      "word": "little",
+      "pos": "adj.",
+      "enDef": "Small in size or young in age.",
+      "zh": "小的；年幼的；少許",
+      "sentence": "A cute little squirrel ran up the oak tree.",
+      "sentences": [
+        "A cute little squirrel ran up the oak tree.",
+        "Stir a little honey into the warm milk before drinking it.",
+        "My little nephew just lost his very first front baby tooth."
+      ]
+    },
+    {
+      "word": "local",
+      "pos": "adj.",
+      "enDef": "Belonging to your own nearby town or neighborhood.",
+      "zh": "當地的；本地的",
+      "sentence": "We borrowed ten picture books from our local library.",
+      "sentences": [
+        "We borrowed ten picture books from our local library.",
+        "We bought jars of wildflower honey from a local beekeeper on Saturday.",
+        "The local fire station invited our third-grade class for a truck tour."
+      ]
+    }
+  ]
+}

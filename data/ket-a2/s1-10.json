@@ -10,7 +10,12 @@
       "pos": "n.",
       "enDef": "The exact street number, road name, and city where someone lives.",
       "zh": "地址；住址",
-      "sentence": "Write your home address clearly on the postcard."
+      "sentence": "Write your home address clearly on the postcard.",
+      "sentences": [
+        "Write your home address clearly on the postcard.",
+        "Double-check the street address before you mail the birthday package.",
+        "Do you remember the exact email address for our science teacher?"
+      ]
     },
     {
       "word": "apartment",
@@ -21,6 +26,11 @@
       "ukNote": "英式常用：flat",
       "acceptedAnswers": [
         "flat"
+      ],
+      "sentences": [
+        "Our family lives in a bright fifth-floor apartment.",
+        "Their cozy apartment has a sunny balcony filled with potted flowers.",
+        "We helped Uncle Mark carry boxes into his new downtown apartment."
       ]
     },
     {
@@ -28,63 +38,108 @@
       "pos": "n.",
       "enDef": "A big soft comfortable seat with padded sides for resting your arms.",
       "zh": "扶手椅；單人沙發",
-      "sentence": "Grandpa likes reading the newspaper in his armchair."
+      "sentence": "Grandpa likes reading the newspaper in his armchair.",
+      "sentences": [
+        "Grandpa likes reading the newspaper in his armchair.",
+        "Our sleepy orange cat claimed the soft velvet armchair by the window.",
+        "Sink into that comfortable armchair and rest your tired feet."
+      ]
     },
     {
       "word": "bath",
       "pos": "n.",
       "enDef": "A warm relaxing wash sitting in a tub full of water.",
       "zh": "泡澡；浴缸",
-      "sentence": "A warm bath feels wonderful on a chilly evening."
+      "sentence": "A warm bath feels wonderful on a chilly evening.",
+      "sentences": [
+        "A warm bath feels wonderful on a chilly evening.",
+        "Our muddy puppy barked playfully when we gave him a bubbly bath.",
+        "Please rinse out the bath after you finish soaking."
+      ]
     },
     {
       "word": "bathtub",
       "pos": "n.",
       "enDef": "The large deep container in a bathroom that you fill with water to wash in.",
       "zh": "浴缸",
-      "sentence": "The hotel bathroom has a big white bathtub."
+      "sentence": "The hotel bathroom has a big white bathtub.",
+      "sentences": [
+        "The hotel bathroom has a big white bathtub.",
+        "Three yellow rubber ducks floated happily across the foamy bathtub.",
+        "Be careful not to slip when stepping out of the wet bathtub."
+      ]
     },
     {
       "word": "blanket",
       "pos": "n.",
       "enDef": "A large thick soft cloth cover that keeps you warm in bed.",
       "zh": "毛毯；被子",
-      "sentence": "Pull the soft wool blanket up so you don't catch a cold."
+      "sentence": "Pull the soft wool blanket up so you don't catch a cold.",
+      "sentences": [
+        "Pull the soft wool blanket up so you don't catch a cold.",
+        "We spread a thick checkered blanket on the grass to watch the clouds.",
+        "My sister wrapped herself in a cozy fleece blanket to read her book."
+      ]
     },
     {
       "word": "bookcase",
       "pos": "n.",
       "enDef": "A tall piece of furniture with several rows for holding books.",
       "zh": "書櫃",
-      "sentence": "Our wooden bookcase is packed with adventure stories."
+      "sentence": "Our wooden bookcase is packed with adventure stories.",
+      "sentences": [
+        "Our wooden bookcase is packed with adventure stories.",
+        "The tall oak bookcase in the library reaches almost to the ceiling.",
+        "We sorted all our encyclopedias and comics neatly inside the bookcase."
+      ]
     },
     {
       "word": "bookshelf",
       "pos": "n.",
       "enDef": "A flat board fixed on a wall or cabinet where you line up books.",
       "zh": "書架",
-      "sentence": "Put the dictionary back on the top bookshelf."
+      "sentence": "Put the dictionary back on the top bookshelf.",
+      "sentences": [
+        "Put the dictionary back on the top bookshelf.",
+        "I keep my favorite mystery novels lined up on the bedroom bookshelf.",
+        "A little potted cactus sits next to the picture frames on my bookshelf."
+      ]
     },
     {
       "word": "cabinet",
       "pos": "n.",
       "enDef": "A piece of furniture with doors and shelves for storing dishes or supplies.",
       "zh": "櫥櫃；收納櫃",
-      "sentence": "The clean teacups are kept inside the glass cabinet."
+      "sentence": "The clean teacups are kept inside the glass cabinet.",
+      "sentences": [
+        "The clean teacups are kept inside the glass cabinet.",
+        "The first-aid kit and bandages live inside the white bathroom cabinet.",
+        "Open the wooden kitchen cabinet to find the peanut butter jar."
+      ]
     },
     {
       "word": "carpet",
       "pos": "n.",
       "enDef": "A thick soft woven floor covering that feels warm under your feet.",
       "zh": "地毯",
-      "sentence": "Take off your muddy shoes before stepping on the carpet."
+      "sentence": "Take off your muddy shoes before stepping on the carpet.",
+      "sentences": [
+        "Take off your muddy shoes before stepping on the carpet.",
+        "We sat cross-legged on the soft blue carpet to play board games.",
+        "Oops, I spilled grape juice on the cream carpet—grab a damp cloth!"
+      ]
     },
     {
       "word": "ceiling",
       "pos": "n.",
       "enDef": "The flat indoor surface directly above your head in a room.",
       "zh": "天花板",
-      "sentence": "We stuck glow-in-the-dark stars on the bedroom ceiling."
+      "sentence": "We stuck glow-in-the-dark stars on the bedroom ceiling.",
+      "sentences": [
+        "We stuck glow-in-the-dark stars on the bedroom ceiling.",
+        "A colorful paper mobile spun gently from the classroom ceiling.",
+        "The tall glass museum ceiling lets bright sunlight pour inside."
+      ]
     },
     {
       "word": "closet",
@@ -95,6 +150,11 @@
       "ukNote": "英式常用：wardrobe",
       "acceptedAnswers": [
         "wardrobe"
+      ],
+      "sentences": [
+        "Hang your winter jacket neatly in the closet.",
+        "We hid Leo's surprise birthday bicycle inside the hallway closet.",
+        "Check the bottom of your closet if you can't find your rain boots."
       ]
     }
   ]

@@ -10,14 +10,24 @@
       "pos": "n.",
       "enDef": "The long part of the body between the shoulder and the hand.",
       "zh": "手臂",
-      "sentence": "She raised her right arm to answer the question."
+      "sentence": "She raised her right arm to answer the question.",
+      "sentences": [
+        "She raised her right arm to answer the question.",
+        "The swimmer reached forward with one strong arm to touch the pool wall.",
+        "Carry the stack of library books carefully in the crook of your arm."
+      ]
     },
     {
       "word": "body",
       "pos": "n.",
       "enDef": "The whole physical form of a person or animal.",
       "zh": "身體",
-      "sentence": "Exercise keeps your body strong and healthy."
+      "sentence": "Exercise keeps your body strong and healthy.",
+      "sentences": [
+        "Exercise keeps your body strong and healthy.",
+        "Getting nine hours of sleep gives your growing body time to recharge.",
+        "A caterpillar transforms its entire body inside a quiet cocoon."
+      ]
     },
     {
       "word": "ear",
@@ -25,7 +35,15 @@
       "enDef": "One of the two parts on the sides of your head used for hearing.",
       "zh": "耳朵",
       "sentence": "The rabbit has very long soft ears.",
-      "answerOverride": "ears"
+      "answerOverride": "ears",
+      "sentences": [
+        {
+          "text": "The rabbit has very long soft ears.",
+          "answerOverride": "ears"
+        },
+        "She whispered the secret password softly into her best friend's ear.",
+        "Hold a big seashell up to your ear and listen to the gentle ocean sound."
+      ]
     },
     {
       "word": "eye",
@@ -33,35 +51,63 @@
       "enDef": "One of the two parts on your face that let you see.",
       "zh": "眼睛",
       "sentence": "Close your eyes and make a birthday wish.",
-      "answerOverride": "eyes"
+      "answerOverride": "eyes",
+      "sentences": [
+        {
+          "text": "Close your eyes and make a birthday wish.",
+          "answerOverride": "eyes"
+        },
+        "The pirate in the school play wore a black patch over his left eye.",
+        "Keep an eye on the boiling soup while I chop the green onions."
+      ]
     },
     {
       "word": "face",
       "pos": "n.",
       "enDef": "The front part of your head where your eyes, nose, and mouth are.",
       "zh": "臉",
-      "sentence": "Wash your face with cool water in the morning."
+      "sentence": "Wash your face with cool water in the morning.",
+      "sentences": [
+        "Wash your face with cool water in the morning.",
+        "A huge grin spread across Leo's face when he solved the tricky riddle.",
+        "Please turn your chairs so you face the whiteboard during the lesson."
+      ]
     },
     {
       "word": "finger",
       "pos": "n.",
       "enDef": "One of the five thin movable parts at the end of a hand.",
       "zh": "手指",
-      "sentence": "She pointed at the star with her finger."
+      "sentence": "She pointed at the star with her finger.",
+      "sentences": [
+        "She pointed at the star with her finger.",
+        "Press the green doorbell button firmly with your index finger.",
+        "He accidentally got a tiny paper cut on his finger while folding envelopes."
+      ]
     },
     {
       "word": "foot",
       "pos": "n.",
       "enDef": "The lowest part of the leg that you stand and walk on.",
       "zh": "腳",
-      "sentence": "I hurt my left foot while running."
+      "sentence": "I hurt my left foot while running.",
+      "sentences": [
+        "I hurt my left foot while running.",
+        "Let's meet at the foot of the hill before starting the steep climb.",
+        "Can you hop across the chalk line on just one foot without falling?"
+      ]
     },
     {
       "word": "hair",
       "pos": "n.",
       "enDef": "The thin strands growing on the top of your head.",
       "zh": "頭髮",
-      "sentence": "She brushed her long brown hair before school."
+      "sentence": "She brushed her long brown hair before school.",
+      "sentences": [
+        "She brushed her long brown hair before school.",
+        "Tie your long hair back neatly before mixing ingredients in cooking class.",
+        "The strong beach breeze blew hair right across my eyes."
+      ]
     },
     {
       "word": "hand",
@@ -69,14 +115,27 @@
       "enDef": "The part at the end of your arm used for holding and writing.",
       "zh": "手",
       "sentence": "Please wash your hands before eating dinner.",
-      "answerOverride": "hands"
+      "answerOverride": "hands",
+      "sentences": [
+        {
+          "text": "Please wash your hands before eating dinner.",
+          "answerOverride": "hands"
+        },
+        "Could you please hand me the roll of tape from the top drawer?",
+        "The shorter hand on the wall clock is already pointing past eight."
+      ]
     },
     {
       "word": "head",
       "pos": "n.",
       "enDef": "The top part of the body that holds your brain and face.",
       "zh": "頭",
-      "sentence": "Wear a helmet to protect your head when biking."
+      "sentence": "Wear a helmet to protect your head when biking.",
+      "sentences": [
+        "Wear a helmet to protect your head when biking.",
+        "She nodded her head eagerly when Grandma offered homemade dumplings.",
+        "Our music teacher is the head of the school choir this semester."
+      ]
     },
     {
       "word": "leg",
@@ -84,14 +143,27 @@
       "enDef": "One of the two long lower parts of the body used for walking.",
       "zh": "腿",
       "sentence": "Frogs have very strong back legs for jumping.",
-      "answerOverride": "legs"
+      "answerOverride": "legs",
+      "sentences": [
+        {
+          "text": "Frogs have very strong back legs for jumping.",
+          "answerOverride": "legs"
+        },
+        "Stretch each leg slowly before running so your muscles stay comfortable.",
+        "One wooden leg on the old stool wobbled whenever someone sat down."
+      ]
     },
     {
       "word": "mouth",
       "pos": "n.",
       "enDef": "The opening in your face used for eating and speaking.",
       "zh": "嘴巴",
-      "sentence": "Open your mouth wide so the dentist can check."
+      "sentence": "Open your mouth wide so the dentist can check.",
+      "sentences": [
+        "Open your mouth wide so the dentist can check.",
+        "It is polite to finish chewing with your mouth closed before speaking.",
+        "Small fishing boats rested near the wide mouth of the river."
+      ]
     }
   ]
 }

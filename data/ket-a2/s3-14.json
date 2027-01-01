@@ -1,0 +1,153 @@
+{
+  "id": "s3-14",
+  "badge": "3-14",
+  "title": "日常動作 11",
+  "bookId": "ket-a2",
+  "sectionId": "s3-verbs",
+  "words": [
+    {
+      "word": "share",
+      "pos": "v.",
+      "enDef": "To split snacks, toys, or happy photos generously with others.",
+      "zh": "分享；共用",
+      "sentence": "It is kind to share your umbrella with a friend.",
+      "sentences": [
+        "It is kind to share your umbrella with a friend.",
+        "Both cousins share a bunk bed whenever they stay at Grandma's house.",
+        "Would anyone like to share a clever riddle with the class before recess?"
+      ]
+    },
+    {
+      "word": "shut",
+      "pos": "v.",
+      "enDef": "To close a door, box, or window firmly.",
+      "zh": "關上；閉上",
+      "sentence": "Please shut the balcony door so mosquitoes stay outside.",
+      "sentences": [
+        "Please shut the balcony door so mosquitoes stay outside.",
+        "Keep your eyes tightly shut until I shout 'Surprise!' and light the candles.",
+        "Most neighborhood banks shut their doors promptly at three thirty."
+      ]
+    },
+    {
+      "word": "sing",
+      "pos": "v.",
+      "enDef": "To make musical tunes using your voice.",
+      "zh": "唱歌",
+      "sentence": "Everyone gathered to sing Happy Birthday around the cake.",
+      "sentences": [
+        "Everyone gathered to sing Happy Birthday around the cake.",
+        "Early each morning, cheerful robins sing outside our bedroom window.",
+        "My little brother loves to sing made-up songs while taking his bubble bath."
+      ]
+    },
+    {
+      "word": "sit",
+      "pos": "v.",
+      "enDef": "To rest your body on a chair, bench, or soft rug.",
+      "zh": "坐；坐下",
+      "sentence": "Come sit beside me so we can read this comic together.",
+      "sentences": [
+        "Come sit beside me so we can read this comic together.",
+        "Wait until the bus stops completely before you stand up or sit down.",
+        "Our smart golden puppy learned to sit patiently whenever he sees a biscuit."
+      ]
+    },
+    {
+      "word": "skate",
+      "pos": "v.",
+      "enDef": "To glide smoothly on ice or roller wheels.",
+      "zh": "溜冰；滑冰",
+      "sentence": "She learned to skate forward without holding the wall.",
+      "sentences": [
+        "She learned to skate forward without holding the wall.",
+        "On weekends, dozens of kids skate smoothly around the riverside concrete rink.",
+        "Tighten your laces firmly so your ankle stays steady while you skate."
+      ]
+    },
+    {
+      "word": "ski",
+      "pos": "v.",
+      "enDef": "To slide gracefully down a snowy hillside on two long skis.",
+      "zh": "滑雪",
+      "sentence": "We hope to ski in Hokkaido during winter break.",
+      "sentences": [
+        "We hope to ski in Hokkaido during winter break.",
+        "Beginners start on the gentle bunny hill before trying to ski down steeper slopes.",
+        "Remember to wear tinted goggles when you ski on bright sunny snow."
+      ]
+    },
+    {
+      "word": "sleep",
+      "pos": "v.",
+      "enDef": "To rest quietly with your eyes closed through the night.",
+      "zh": "睡覺",
+      "sentence": "Ten-year-old kids should sleep at least nine hours each night.",
+      "sentences": [
+        "Ten-year-old kids should sleep at least nine hours each night.",
+        "Bats sleep upside down inside dark caves during the bright daytime.",
+        "After a full night's sleep, even tricky math puzzles look much clearer."
+      ]
+    },
+    {
+      "word": "spend",
+      "pos": "v.",
+      "enDef": "To use money to buy something, or pass time doing an activity.",
+      "zh": "花費（時間／金錢）；度過",
+      "sentence": "We love to spend sunny Sundays exploring new parks.",
+      "sentences": [
+        "We love to spend sunny Sundays exploring new parks.",
+        "Think carefully before you spend all your allowance on arcade tokens.",
+        "How many minutes do you usually spend practicing violin after dinner?"
+      ]
+    },
+    {
+      "word": "stand",
+      "pos": "v.",
+      "enDef": "To stay upright on both feet.",
+      "zh": "站立",
+      "sentence": "Please stand neatly in line while waiting for the bus.",
+      "sentences": [
+        "Please stand neatly in line while waiting for the bus.",
+        "We stopped at a lively fruit stand to grab chilled watermelon juice.",
+        "Everyone rose to stand and clap when the orchestra finished the final note."
+      ]
+    },
+    {
+      "word": "start",
+      "pos": "v.",
+      "enDef": "To begin a game, lesson, journey, or new habit.",
+      "zh": "開始；出發",
+      "sentence": "Let's start today's quick vocabulary review right now.",
+      "sentences": [
+        "Let's start today's quick vocabulary review right now.",
+        "At the start of the race, all eight runners crouched behind the white line.",
+        "Dark clouds mean it might start pouring before we reach the subway station."
+      ]
+    },
+    {
+      "word": "stay",
+      "pos": "v.",
+      "enDef": "To remain in one place or sleep overnight at a hotel or relative's home.",
+      "zh": "停留；待在；住宿",
+      "sentence": "We will stay at Grandma's house for three nights.",
+      "sentences": [
+        "We will stay at Grandma's house for three nights.",
+        "Drink plenty of water during PE class so you stay cool and energized.",
+        "Because the typhoon brought strong winds, everyone chose to stay safely indoors."
+      ]
+    },
+    {
+      "word": "steal",
+      "pos": "v.",
+      "enDef": "To secretly take something that belongs to another person without asking.",
+      "zh": "偷竊",
+      "sentence": "Lock your bicycle carefully so nobody can steal it.",
+      "sentences": [
+        "Lock your bicycle carefully so nobody can steal it.",
+        "Cheeky monkeys along the mountain trail sometimes try to steal shiny snacks.",
+        "In capture-the-flag, our fastest sprinter raced across the field to steal the blue banner."
+      ]
+    }
+  ]
+}

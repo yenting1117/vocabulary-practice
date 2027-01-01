@@ -1,0 +1,153 @@
+{
+  "id": "s2-30",
+  "badge": "2-30",
+  "title": "野生、海洋動物與自然材質",
+  "bookId": "ket-a2",
+  "sectionId": "s2-nature",
+  "words": [
+    {
+      "word": "crocodile",
+      "pos": "n.",
+      "enDef": "A large green scaly river reptile with strong jaws and sharp teeth.",
+      "zh": "鱷魚",
+      "sentence": "The giant crocodile rested motionless beside the muddy riverbank.",
+      "sentences": [
+        "The giant crocodile rested motionless beside the muddy riverbank.",
+        "Do not lean over the zoo fence—that huge green crocodile can leap surprisingly fast!",
+        "A mother crocodile carries her newly hatched babies gently in her huge mouth."
+      ]
+    },
+    {
+      "word": "dinosaur",
+      "pos": "n.",
+      "enDef": "A giant prehistoric reptile that walked Earth millions of years ago.",
+      "zh": "恐龍",
+      "sentence": "The T-Rex is the most famous dinosaur at the museum.",
+      "sentences": [
+        "The T-Rex is the most famous dinosaur at the museum.",
+        "Scientists uncovered a huge dinosaur footprint pressed into ancient riverbed rock.",
+        "My little brother knows the pronunciation of almost every dinosaur in his picture book."
+      ]
+    },
+    {
+      "word": "dolphin",
+      "pos": "n.",
+      "enDef": "A clever, playful gray ocean mammal that leaps gracefully out of waves.",
+      "zh": "海豚",
+      "sentence": "A friendly dolphin jumped high beside our whale-watching boat.",
+      "sentences": [
+        "A friendly dolphin jumped high beside our whale-watching boat.",
+        "That smart dolphin communicates with its pod using clicks and high whistles.",
+        "We watched a sleek gray dolphin surf effortlessly on the bow wave of our ship."
+      ]
+    },
+    {
+      "word": "donkey",
+      "pos": "n.",
+      "enDef": "A sturdy gray farm animal like a small horse with very long ears.",
+      "zh": "驢子",
+      "sentence": "The gentle little donkey carried two baskets of fresh apples.",
+      "sentences": [
+        "The gentle little donkey carried two baskets of fresh apples.",
+        "The stubborn little donkey stopped right in the middle of the lane to nibble clover.",
+        "You could hear the farm donkey braying cheerfully across the whole valley."
+      ]
+    },
+    {
+      "word": "eagle",
+      "pos": "n.",
+      "enDef": "A powerful large bird of prey with sharp eyes and wide soaring wings.",
+      "zh": "老鷹",
+      "sentence": "A majestic golden eagle soared high above the mountain ridge.",
+      "sentences": [
+        "A majestic golden eagle soared high above the mountain ridge.",
+        "With its sharp eyesight, an eagle can spot a tiny mouse from high in the clouds.",
+        "The huge eagle spread its wide dark wings and glided over the canyon."
+      ]
+    },
+    {
+      "word": "giraffe",
+      "pos": "n.",
+      "enDef": "The tallest spotted African land animal with an amazingly long neck.",
+      "zh": "長頸鹿",
+      "sentence": "The tall giraffe nibbled fresh leaves from the treetop.",
+      "sentences": [
+        "The tall giraffe nibbled fresh leaves from the treetop.",
+        "A newborn giraffe is already taller than most grown-up humans!",
+        "At the safari park, we held up carrots to feed a gentle spotted giraffe."
+      ]
+    },
+    {
+      "word": "hippo",
+      "pos": "n.",
+      "enDef": "A huge round gray African river animal with a giant wide mouth.",
+      "zh": "河馬",
+      "sentence": "The sleepy hippo stayed cool underwater with only its ears showing.",
+      "sentences": [
+        "The sleepy hippo stayed cool underwater with only its ears showing.",
+        "Despite looking round and heavy, a hippo can run faster than a person on land.",
+        "The huge hippo opened its mouth wide in a giant yawn beside the riverbank."
+      ]
+    },
+    {
+      "word": "insect",
+      "pos": "n.",
+      "enDef": "A tiny six-legged creature such as an ant, bee, or ladybug.",
+      "zh": "昆蟲",
+      "sentence": "Every insect has six legs and three main body parts.",
+      "sentences": [
+        "Every insect has six legs and three main body parts.",
+        "Is a spider an insect? No—a spider has eight legs, while an insect has six.",
+        "Using a magnifying glass, we examined the delicate wings of a tiny green insect."
+      ]
+    },
+    {
+      "word": "jellyfish",
+      "pos": "n.",
+      "enDef": "A soft clear umbrella-shaped sea animal with long trailing tentacles.",
+      "zh": "水母",
+      "sentence": "Glowing pink jellyfish floated gracefully inside the aquarium tank.",
+      "sentences": [
+        "Glowing pink jellyfish floated gracefully inside the aquarium tank.",
+        "Lifeguards raised a purple warning flag because a stinging jellyfish drifted near shore.",
+        "A jellyfish has no brain, no heart, and no bones at all!"
+      ]
+    },
+    {
+      "word": "kangaroo",
+      "pos": "n.",
+      "enDef": "An Australian animal with strong back legs for hopping and a pouch for its baby.",
+      "zh": "袋鼠",
+      "sentence": "A baby kangaroo peeked curiously out of its mother's pouch.",
+      "sentences": [
+        "A baby kangaroo peeked curiously out of its mother's pouch.",
+        "With its powerful back legs, a red kangaroo can leap over a whole school bus in one bound.",
+        "Australia's coat of arms features a leaping kangaroo standing beside an emu."
+      ]
+    },
+    {
+      "word": "lizard",
+      "pos": "n.",
+      "enDef": "A small four-legged scaly reptile with a long tail that loves sunny rocks.",
+      "zh": "蜥蜴",
+      "sentence": "A tiny green lizard darted quickly across the garden wall.",
+      "sentences": [
+        "A tiny green lizard darted quickly across the garden wall.",
+        "A sun-loving lizard stretched out flat on the warm garden stone to soak up heat.",
+        "Some species of lizard can grow a brand-new tail if a bird catches the old one."
+      ]
+    },
+    {
+      "word": "octopus",
+      "pos": "n.",
+      "enDef": "A clever soft sea creature with a round head and eight flexible arms.",
+      "zh": "章魚",
+      "sentence": "An octopus can change color to hide among ocean rocks.",
+      "sentences": [
+        "An octopus can change color to hide among ocean rocks.",
+        "With eight bendy arms and no skeleton, an octopus can squeeze through a tiny hole.",
+        "We watched the clever octopus unscrew a clear jar to grab the shrimp inside."
+      ]
+    }
+  ]
+}

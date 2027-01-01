@@ -10,28 +10,48 @@
       "pos": "n.",
       "enDef": "A system inside a building that warms the rooms in cold weather.",
       "zh": "暖氣設備",
-      "sentence": "Can you turn the heating on? It is freezing tonight."
+      "sentence": "Can you turn the heating on? It is freezing tonight.",
+      "sentences": [
+        "Can you turn the heating on? It is freezing tonight.",
+        "The cozy mountain cabin has electric heating in every bedroom.",
+        "Don't leave the window wide open while the heating is running."
+      ]
     },
     {
       "word": "mirror",
       "pos": "n.",
       "enDef": "A smooth shiny piece of glass that shows your reflection.",
       "zh": "鏡子",
-      "sentence": "She looked in the mirror to comb her hair."
+      "sentence": "She looked in the mirror to comb her hair.",
+      "sentences": [
+        "She looked in the mirror to comb her hair.",
+        "The curious kitten pawed at its own reflection in the tall mirror.",
+        "Wipe the foggy bathroom mirror after taking a hot bath."
+      ]
     },
     {
       "word": "oven",
       "pos": "n.",
       "enDef": "An enclosed kitchen machine that gets very hot for baking and roasting.",
       "zh": "烤箱",
-      "sentence": "Take the hot cookies out of the oven with mitts."
+      "sentence": "Take the hot cookies out of the oven with mitts.",
+      "sentences": [
+        "Take the hot cookies out of the oven with mitts.",
+        "The sweet aroma of roasting apples drifted out of the warm oven.",
+        "Preheat the oven to 180 degrees before mixing the cake batter."
+      ]
     },
     {
       "word": "pillow",
       "pos": "n.",
       "enDef": "A soft stuffed cushion that you rest your head on in bed.",
       "zh": "枕頭",
-      "sentence": "This fluffy white pillow helps me sleep well."
+      "sentence": "This fluffy white pillow helps me sleep well.",
+      "sentences": [
+        "This fluffy white pillow helps me sleep well.",
+        "I tucked my lost baby tooth safely under my pillow before bedtime.",
+        "We built a giant living-room fort using couch cushions and a soft pillow."
+      ]
     },
     {
       "word": "refrigerator",
@@ -42,6 +62,11 @@
       "ukNote": "口語簡稱：fridge",
       "acceptedAnswers": [
         "fridge"
+      ],
+      "sentences": [
+        "Put the fresh milk back in the refrigerator right away.",
+        "Colorful travel magnets cover the front door of our silver refrigerator.",
+        "Closing the refrigerator door promptly helps keep the vegetables crisp."
       ]
     },
     {
@@ -49,14 +74,24 @@
       "pos": "n.",
       "enDef": "A short everyday word for the cold kitchen machine that stores food.",
       "zh": "冰箱（簡稱）",
-      "sentence": "There is cold watermelon waiting inside the fridge."
+      "sentence": "There is cold watermelon waiting inside the fridge.",
+      "sentences": [
+        "There is cold watermelon waiting inside the fridge.",
+        "Is there any orange juice left on the middle shelf of the fridge?",
+        "Mom taped our weekly soccer schedule onto the side of the fridge."
+      ]
     },
     {
       "word": "roof",
       "pos": "n.",
       "enDef": "The outer top cover of a house that keeps rain out.",
       "zh": "屋頂",
-      "sentence": "We could hear raindrops tapping softly on the roof."
+      "sentence": "We could hear raindrops tapping softly on the roof.",
+      "sentences": [
+        "We could hear raindrops tapping softly on the roof.",
+        "Two playful squirrels chased each other across the red tile roof.",
+        "From our tall apartment roof, we watched colorful fireworks light up the sky."
+      ]
     },
     {
       "word": "rubbish",
@@ -68,6 +103,11 @@
       "acceptedAnswers": [
         "trash",
         "garbage"
+      ],
+      "sentences": [
+        "Please throw all your paper rubbish into the bin.",
+        "Always pack out your own rubbish after hiking on a forest trail.",
+        "Our class volunteered to pick up plastic rubbish along the sandy beach."
       ]
     },
     {
@@ -75,28 +115,48 @@
       "pos": "n.",
       "enDef": "A flat horizontal board mounted on a wall or inside a cabinet.",
       "zh": "架子；層板",
-      "sentence": "My trophy sits proudly on the top shelf."
+      "sentence": "My trophy sits proudly on the top shelf.",
+      "sentences": [
+        "My trophy sits proudly on the top shelf.",
+        "Can you reach that box of crackers on the highest kitchen shelf?",
+        "She lined up her seashell collection neatly along the wooden shelf."
+      ]
     },
     {
       "word": "shower",
       "pos": "n.",
       "enDef": "A bathroom spray of warm water you stand under to wash yourself.",
       "zh": "淋浴；沖澡",
-      "sentence": "I always take a warm shower after soccer practice."
+      "sentence": "I always take a warm shower after soccer practice.",
+      "sentences": [
+        "I always take a warm shower after soccer practice.",
+        "A quick afternoon rain shower cooled down the hot city streets.",
+        "Saving water is easy if you keep your morning shower short."
+      ]
     },
     {
       "word": "sink",
       "pos": "n.",
       "enDef": "A fixed basin with a water tap for washing hands or dirty dishes.",
       "zh": "洗手台；水槽",
-      "sentence": "Wash the strawberries well in the kitchen sink."
+      "sentence": "Wash the strawberries well in the kitchen sink.",
+      "sentences": [
+        "Wash the strawberries well in the kitchen sink.",
+        "Brush your teeth neatly over the bathroom sink before bed.",
+        "Will a heavy metal coin float or sink when you drop it in water?"
+      ]
     },
     {
       "word": "sofa",
       "pos": "n.",
       "enDef": "A long soft comfortable seat for two or more people in a living room.",
       "zh": "沙發",
-      "sentence": "Our puppy loves napping on the living room sofa."
+      "sentence": "Our puppy loves napping on the living room sofa.",
+      "sentences": [
+        "Our puppy loves napping on the living room sofa.",
+        "Four cousins squeezed onto the wide green sofa to watch the cartoon.",
+        "I found my missing library card tucked deep between the sofa cushions."
+      ]
     }
   ]
 }

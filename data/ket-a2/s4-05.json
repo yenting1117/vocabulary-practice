@@ -1,0 +1,153 @@
+{
+  "id": "s4-05",
+  "badge": "4-05",
+  "title": "KET 高頻固定搭配 2",
+  "bookId": "ket-a2",
+  "sectionId": "s4-phrasal",
+  "words": [
+    {
+      "word": "by accident",
+      "pos": "prep. phr.",
+      "enDef": "Completely unintentionally, without meaning to do it.",
+      "zh": "意外地；不小心",
+      "sentence": "I tapped the wrong answer button by accident.",
+      "sentences": [
+        "I tapped the wrong answer button by accident.",
+        "Oops, I knocked over the bowl of popcorn by accident during the exciting movie!",
+        "Scientists sometimes discover amazing new materials completely by accident."
+      ]
+    },
+    {
+      "word": "by post",
+      "pos": "prep. phr.",
+      "enDef": "Delivered through the official mail system rather than email.",
+      "zh": "以郵寄方式",
+      "sentence": "Grandpa sent our New Year postcards by post from Tainan.",
+      "sentences": [
+        "Grandpa sent our New Year postcards by post from Tainan.",
+        "My penfriend in Scotland sent me a handmade bookmark by post.",
+        "How many days does it take for a small parcel to travel to Japan by post?"
+      ]
+    },
+    {
+      "word": "by the way",
+      "pos": "prep. phr.",
+      "enDef": "A friendly phrase used when adding a new topic to a chat.",
+      "zh": "順帶一提",
+      "sentence": "By the way, did you remember to feed Mochi today?",
+      "sentences": [
+        "By the way, did you remember to feed Mochi today?",
+        "By the way, our art teacher asked everyone to bring an old apron tomorrow.",
+        "Thanks for lending me your umbrella—by the way, I love the cute frog pattern!"
+      ]
+    },
+    {
+      "word": "close to",
+      "pos": "prep. phr.",
+      "enDef": "Only a very short distance away from a spot.",
+      "zh": "靠近；在……附近",
+      "sentence": "Our apartment is very close to the MRT station.",
+      "sentences": [
+        "Our apartment is very close to the MRT station.",
+        "I feel very close to my grandma because she listens to all my stories.",
+        "The brave little ducks paddled close to the wooden dock looking for snacks."
+      ]
+    },
+    {
+      "word": "each other",
+      "pos": "pron.",
+      "enDef": "One person doing something to the other and vice versa.",
+      "zh": "彼此；互相",
+      "sentence": "Good sisters cheer for each other when studying.",
+      "sentences": [
+        "Good sisters cheer for each other when studying.",
+        "The two playful kittens chased each other around the sunny living room.",
+        "At the end of the match, both soccer teams shook hands and thanked each other."
+      ]
+    },
+    {
+      "word": "first of all",
+      "pos": "adv.",
+      "enDef": "Before doing anything else; as the very first step.",
+      "zh": "首先；第一件事",
+      "sentence": "First of all, clear your due review words before new units.",
+      "sentences": [
+        "First of all, clear your due review words before new units.",
+        "First of all, preheat the oven so the cupcakes bake evenly.",
+        "First of all, I want to thank everyone who helped paint the scenery for our play."
+      ]
+    },
+    {
+      "word": "for example",
+      "pos": "phr.",
+      "enDef": "Used to introduce a clear sample showing what you mean.",
+      "zh": "舉例來說；例如",
+      "sentence": "Many animals live in oceans, for example dolphins and whales.",
+      "sentences": [
+        "Many animals live in oceans, for example dolphins and whales.",
+        "You can recycle lots of kitchen items, for example glass bottles and tin cans.",
+        "Some birds cannot fly at all—for example, penguins and giant ostriches."
+      ]
+    },
+    {
+      "word": "in front of",
+      "pos": "prep. phr.",
+      "enDef": "Positioned directly ahead of someone or something.",
+      "zh": "在……前面",
+      "sentence": "Let's take a smiling photo in front of Taipei 101.",
+      "sentences": [
+        "Let's take a smiling photo in front of Taipei 101.",
+        "Please do not park your scooter right in front of the school fire gate.",
+        "Eva felt a bit shy speaking in front of the whole assembly, yet she did great!"
+      ]
+    },
+    {
+      "word": "instead of",
+      "pos": "prep.",
+      "enDef": "Choosing one option in place of another.",
+      "zh": "代替；而不是",
+      "sentence": "Drink cool water instead of sweet soda after PE.",
+      "sentences": [
+        "Drink cool water instead of sweet soda after PE.",
+        "Let's ride our bikes instead of taking the car to the nearby park.",
+        "We used sweet honey instead of white sugar to bake these oatmeal cookies."
+      ]
+    },
+    {
+      "word": "of course",
+      "pos": "adv.",
+      "enDef": "Yes, naturally, and without any hesitation.",
+      "zh": "當然",
+      "sentence": "Of course you may borrow my blue highlighter!",
+      "sentences": [
+        "Of course you may borrow my blue highlighter!",
+        "Can you help me fold these paper airplanes? Yes, of course I can!",
+        "Of course our puppy jumped in the puddle—he loves splashing in the rain!"
+      ]
+    },
+    {
+      "word": "What a pity",
+      "pos": "phr.",
+      "enDef": "An expression showing gentle sadness when something nice cannot happen.",
+      "zh": "真可惜！",
+      "sentence": "What a pity that the outdoor zoo closed early for rain!",
+      "sentences": [
+        "What a pity that the outdoor zoo closed early for rain!",
+        "What a pity you missed the rainbow—it stretched all the way across the valley!",
+        "Oh, what a pity that the bakery already sold its last warm cinnamon roll!"
+      ]
+    },
+    {
+      "word": "What a shame",
+      "pos": "phr.",
+      "enDef": "Another friendly British expression meaning it is too bad or unlucky.",
+      "zh": "真遺憾！真可惜！",
+      "sentence": "What a shame we missed the morning dolphin show!",
+      "sentences": [
+        "What a shame we missed the morning dolphin show!",
+        "What a shame your kite got tangled in the tall oak tree!",
+        "What a shame that Sam caught a cold right before the class camping trip."
+      ]
+    }
+  ]
+}

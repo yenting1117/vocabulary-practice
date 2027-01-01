@@ -10,7 +10,12 @@
       "pos": "n.",
       "enDef": "A crisp round red or green fruit that grows on trees.",
       "zh": "蘋果",
-      "sentence": "I ate a sweet red apple after lunch."
+      "sentence": "I ate a sweet red apple after lunch.",
+      "sentences": [
+        "I ate a sweet red apple after lunch.",
+        "Slice a crisp green apple and dip the pieces in peanut butter for a snack.",
+        "There is an old saying that an apple a day helps keep the doctor away."
+      ]
     },
     {
       "word": "banana",
@@ -18,21 +23,39 @@
       "enDef": "A long curved sweet fruit with a soft yellow peel.",
       "zh": "香蕉",
       "sentence": "Monkeys love eating ripe yellow bananas.",
-      "answerOverride": "bananas"
+      "answerOverride": "bananas",
+      "sentences": [
+        {
+          "text": "Monkeys love eating ripe yellow bananas.",
+          "answerOverride": "bananas"
+        },
+        "Mash one ripe banana into the pancake batter to make it naturally sweet.",
+        "Be sure to toss your yellow banana peel into the compost bin, not on the path."
+      ]
     },
     {
       "word": "bread",
       "pos": "n.",
       "enDef": "A basic baked food made from flour and water, often sliced for sandwiches.",
       "zh": "麵包",
-      "sentence": "We bought a warm loaf of bread at the bakery."
+      "sentence": "We bought a warm loaf of bread at the bakery.",
+      "sentences": [
+        "We bought a warm loaf of bread at the bakery.",
+        "The sweet smell of freshly baked garlic bread filled the whole kitchen.",
+        "Spread a thin layer of strawberry jam across two slices of warm bread."
+      ]
     },
     {
       "word": "cake",
       "pos": "n.",
       "enDef": "A sweet baked dessert often eaten with candles on birthdays.",
       "zh": "蛋糕",
-      "sentence": "Mom baked a chocolate cake for my birthday."
+      "sentence": "Mom baked a chocolate cake for my birthday.",
+      "sentences": [
+        "Mom baked a chocolate cake for my birthday.",
+        "Grandpa cut the sponge cake into eight even triangles for all our guests.",
+        "Would you like a small fork to eat your slice of lemon cake?"
+      ]
     },
     {
       "word": "candy",
@@ -44,6 +67,11 @@
       "acceptedAnswers": [
         "sweets",
         "sweet"
+      ],
+      "sentences": [
+        "Do not eat too much candy before dinner.",
+        "A jar of colorful fruit candy sat on the counter at the neighborhood barbershop.",
+        "Always brush your teeth carefully after enjoying sticky caramel candy."
       ]
     },
     {
@@ -51,7 +79,12 @@
       "pos": "n.",
       "enDef": "A farm bird or its popular white meat.",
       "zh": "雞；雞肉",
-      "sentence": "We had hot chicken soup on a rainy day."
+      "sentence": "We had hot chicken soup on a rainy day.",
+      "sentences": [
+        "We had hot chicken soup on a rainy day.",
+        "A spotted chicken pecked happily at corn kernels in the farmyard.",
+        "We ordered crispy roasted chicken with sweet corn for our family picnic."
+      ]
     },
     {
       "word": "cookie",
@@ -62,6 +95,11 @@
       "ukNote": "英式常用：biscuit",
       "acceptedAnswers": [
         "biscuit"
+      ],
+      "sentences": [
+        "May I have one chocolate chip cookie, please?",
+        "Leave one warm oatmeal cookie on the cooling rack until it firms up.",
+        "I broke the giant peanut butter cookie in two so we could both taste it."
       ]
     },
     {
@@ -69,21 +107,36 @@
       "pos": "n.",
       "enDef": "An oval food laid by hens, often boiled or fried for breakfast.",
       "zh": "蛋",
-      "sentence": "I like a boiled egg with toast in the morning."
+      "sentence": "I like a boiled egg with toast in the morning.",
+      "sentences": [
+        "I like a boiled egg with toast in the morning.",
+        "Crack one fresh egg gently against the rim of the mixing bowl.",
+        "A tiny blue robin egg rested safely inside the mossy nest."
+      ]
     },
     {
       "word": "food",
       "pos": "n.",
       "enDef": "Anything nutritious that people and animals eat to live.",
       "zh": "食物",
-      "sentence": "Taiwan is famous for its delicious street food."
+      "sentence": "Taiwan is famous for its delicious street food.",
+      "sentences": [
+        "Taiwan is famous for its delicious street food.",
+        "Remember to store leftover food in sealed containers inside the fridge.",
+        "Different regions around the world celebrate holidays with their own special food."
+      ]
     },
     {
       "word": "fruit",
       "pos": "n.",
       "enDef": "Sweet natural plant foods like apples, grapes, and oranges.",
       "zh": "水果",
-      "sentence": "Eating fresh fruit every day keeps you healthy."
+      "sentence": "Eating fresh fruit every day keeps you healthy.",
+      "sentences": [
+        "Eating fresh fruit every day keeps you healthy.",
+        "Blending frozen berries and mango makes a refreshing fruit smoothie.",
+        "Wash all fresh fruit under cool running water before peeling or slicing it."
+      ]
     },
     {
       "word": "grape",
@@ -91,14 +144,27 @@
       "enDef": "A small round green or purple fruit that grows in bunches.",
       "zh": "葡萄",
       "sentence": "These sweet purple grapes are cold and juicy.",
-      "answerOverride": "grapes"
+      "answerOverride": "grapes",
+      "sentences": [
+        {
+          "text": "These sweet purple grapes are cold and juicy.",
+          "answerOverride": "grapes"
+        },
+        "Pop one chilled green grape into your mouth—it is super crunchy and sweet!",
+        "A plump purple grape rolled off the plate and bounced across the table."
+      ]
     },
     {
       "word": "pear",
       "pos": "n.",
       "enDef": "A sweet juicy fruit that is narrow near the top and wider at the bottom.",
       "zh": "梨子",
-      "sentence": "Grandpa peeled a crunchy yellow pear for me."
+      "sentence": "Grandpa peeled a crunchy yellow pear for me.",
+      "sentences": [
+        "Grandpa peeled a crunchy yellow pear for me.",
+        "Unlike a crisp apple, a ripe pear feels slightly soft near its stem.",
+        "Mom packed a juicy pear and a cheese sandwich inside my backpack."
+      ]
     }
   ]
 }

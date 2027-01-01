@@ -1,0 +1,153 @@
+{
+  "id": "s2-33",
+  "badge": "2-33",
+  "title": "各行各業 1",
+  "bookId": "ket-a2",
+  "sectionId": "s2-work",
+  "words": [
+    {
+      "word": "artist",
+      "pos": "n.",
+      "enDef": "A creative person who draws, paints, or sculpts works of art.",
+      "zh": "藝術家；畫家",
+      "sentence": "Victoria loves sketching cute pets like a real artist.",
+      "sentences": [
+        "Victoria loves sketching cute pets like a real artist.",
+        "A street artist painted a colorful mural of ocean animals along the old brick wall.",
+        "You do not need expensive brushes to start practicing like a real artist."
+      ]
+    },
+    {
+      "word": "cleaner",
+      "pos": "n.",
+      "enDef": "A person whose job is to keep offices, schools, or rooms spotless.",
+      "zh": "清潔人員",
+      "sentence": "We always thank the kind school cleaner for keeping halls tidy.",
+      "sentences": [
+        "We always thank the kind school cleaner for keeping halls tidy.",
+        "Dad plugged in the vacuum cleaner to tidy up the crumbs under the dining table.",
+        "We said good morning to the cheerful cleaner who mops the subway station every dawn."
+      ]
+    },
+    {
+      "word": "engineer",
+      "pos": "n.",
+      "enDef": "A skilled expert who designs bridges, machines, robots, or computer systems.",
+      "zh": "工程師",
+      "sentence": "My cousin is a software engineer who builds helpful apps.",
+      "sentences": [
+        "My cousin is a software engineer who builds helpful apps.",
+        "The bridge engineer tested small models carefully to make sure the design could handle earthquakes.",
+        "Because Leo loves taking apart old clocks and building robots, he wants to be an engineer."
+      ]
+    },
+    {
+      "word": "explorer",
+      "pos": "n.",
+      "enDef": "A brave traveler who journeys to discover unknown oceans, lands, or caves.",
+      "zh": "探險家",
+      "sentence": "I read an exciting book about a famous polar explorer.",
+      "sentences": [
+        "I read an exciting book about a famous polar explorer.",
+        "Armed with a magnifying glass and a notebook, Mia felt like a jungle explorer in the backyard.",
+        "Centuries ago, a brave explorer sailed across uncharted oceans to map new islands."
+      ]
+    },
+    {
+      "word": "farmer",
+      "pos": "n.",
+      "enDef": "A person who grows vegetables, rice, or raises animals on a farm.",
+      "zh": "農夫",
+      "sentence": "The cheerful farmer let us pick sweet strawberries.",
+      "sentences": [
+        "The cheerful farmer let us pick sweet strawberries.",
+        "At the Saturday market, we bought crisp green apples straight from a local farmer.",
+        "The hardworking farmer checked the soil every morning to see if the young corn needed water."
+      ]
+    },
+    {
+      "word": "guide",
+      "pos": "n.",
+      "enDef": "Someone who leads visitors safely and explains interesting sights.",
+      "zh": "導覽員；嚮導",
+      "sentence": "Our museum guide told funny stories about ancient kings.",
+      "sentences": [
+        "Our museum guide told funny stories about ancient kings.",
+        "We packed a pocket travel guide with maps and restaurant tips before visiting London.",
+        "Bright orange flags guide runners along the winding forest course."
+      ]
+    },
+    {
+      "word": "housewife",
+      "pos": "n.",
+      "enDef": "A married woman whose full-time work is caring for her home and family.",
+      "zh": "家庭主婦",
+      "sentence": "Grandma was a wonderful housewife who cooked amazing meals.",
+      "sentences": [
+        "Grandma was a wonderful housewife who cooked amazing meals.",
+        "Our neighbor is a busy housewife who also volunteers at the community library on Fridays.",
+        "In the story, the clever housewife solved the village riddle that puzzled everyone else."
+      ]
+    },
+    {
+      "word": "journalist",
+      "pos": "n.",
+      "enDef": "A writer or reporter who collects news stories for newspapers or TV.",
+      "zh": "記者；新聞工作者",
+      "sentence": "The young journalist interviewed our winning robotics team.",
+      "sentences": [
+        "The young journalist interviewed our winning robotics team.",
+        "As a junior school journalist, Ben writes monthly articles for our class newspaper.",
+        "The curious journalist carried a voice recorder and notepad to the city council hall."
+      ]
+    },
+    {
+      "word": "mechanic",
+      "pos": "n.",
+      "enDef": "A skilled worker who checks and repairs car engines and bicycles.",
+      "zh": "技師；修車師傅",
+      "sentence": "The mechanic fixed the broken bicycle brakes in ten minutes.",
+      "sentences": [
+        "The mechanic fixed the broken bicycle brakes in ten minutes.",
+        "The skilled mechanic lifted the car hood to find out why the engine sounded strange.",
+        "My aunt works as an airplane mechanic who checks jet engines before every flight."
+      ]
+    },
+    {
+      "word": "model",
+      "pos": "n.",
+      "enDef": "A small copy of a plane or building, or someone who wears clothes for photos.",
+      "zh": "模型；模特兒",
+      "sentence": "We built a wooden model of Taipei 101 for art class.",
+      "sentences": [
+        "We built a wooden model of Taipei 101 for art class.",
+        "My older brother is a wonderful role model because he stays patient even when things get tough.",
+        "This newest model of bicycle is much lighter and easier to pedal uphill."
+      ]
+    },
+    {
+      "word": "police officer",
+      "pos": "n.",
+      "enDef": "A trained uniformed officer who keeps neighborhoods safe and directs traffic.",
+      "zh": "警察；警官",
+      "sentence": "A helpful police officer guided students across the crosswalk.",
+      "sentences": [
+        "A helpful police officer guided students across the crosswalk.",
+        "A kind police officer helped the lost little boy find his parents at the night market.",
+        "Our class invited a police officer to teach us important bicycle safety signals."
+      ]
+    },
+    {
+      "word": "police",
+      "pos": "n.",
+      "enDef": "The official public force that protects people and enforces the law.",
+      "zh": "警方；警察（總稱）",
+      "sentence": "Call the police immediately if there is an emergency.",
+      "sentences": [
+        "Call the police immediately if there is an emergency.",
+        "A flashing police car stopped safely at the corner to direct busy evening traffic.",
+        "We visited the neighborhood police station during our community helpers project."
+      ]
+    }
+  ]
+}

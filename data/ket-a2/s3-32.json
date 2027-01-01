@@ -1,0 +1,153 @@
+{
+  "id": "s3-32",
+  "badge": "3-32",
+  "title": "時間與頻率副詞",
+  "bookId": "ket-a2",
+  "sectionId": "s3-adv-prep",
+  "words": [
+    {
+      "word": "afterwards",
+      "pos": "adv.",
+      "enDef": "At a later time right after an earlier event finishes.",
+      "zh": "後來；之後",
+      "sentence": "We watched a cartoon and ate ice cream afterwards.",
+      "sentences": [
+        "We watched a cartoon and ate ice cream afterwards.",
+        "We planted sunflower seeds in the yard and watered the soil afterwards.",
+        "Let's wash the paintbrushes right now so there is no mess afterwards."
+      ]
+    },
+    {
+      "word": "again",
+      "pos": "adv.",
+      "enDef": "One more time from the beginning.",
+      "zh": "再一次；又",
+      "sentence": "Tap the blue speaker button to hear the word again.",
+      "sentences": [
+        "Tap the blue speaker button to hear the word again.",
+        "If your paper plane crashes, fold the wings neatly and try again.",
+        "I cannot wait to visit the beach and build sandcastles again next summer."
+      ]
+    },
+    {
+      "word": "ago",
+      "pos": "adv.",
+      "enDef": "Back in the past from this moment.",
+      "zh": "……以前",
+      "sentence": "We visited that coastal aquarium two years ago.",
+      "sentences": [
+        "We visited that coastal aquarium two years ago.",
+        "Dinosaurs walked across the Earth millions of years ago.",
+        "Our puppy was tiny six months ago, and now he is almost as big as a sheep!"
+      ]
+    },
+    {
+      "word": "already",
+      "pos": "adv.",
+      "enDef": "Earlier than expected or finished before right now.",
+      "zh": "已經",
+      "sentence": "Victoria has already completed forty vocabulary units!",
+      "sentences": [
+        "Victoria has already completed forty vocabulary units!",
+        "It is only November, yet the shops are already putting up winter lights.",
+        "You do not need to buy milk because Dad already picked up two cartons."
+      ]
+    },
+    {
+      "word": "always",
+      "pos": "adv.",
+      "enDef": "Every single time without exception.",
+      "zh": "總是；一直",
+      "sentence": "I always brush my teeth thoroughly before bed.",
+      "sentences": [
+        "I always brush my teeth thoroughly before bed.",
+        "My grandma always keeps sweet ginger candies tucked in her coat pocket.",
+        "Our class always sings a cheerful song when a classmate has a birthday."
+      ]
+    },
+    {
+      "word": "ever",
+      "pos": "adv.",
+      "enDef": "At any time in your whole life so far.",
+      "zh": "曾經；向來",
+      "sentence": "Have you ever seen snow fall on a mountain?",
+      "sentences": [
+        "Have you ever seen snow fall on a mountain?",
+        "Have you ever tried making fresh noodles from scratch in the kitchen?",
+        "That wooden roller coaster was the fastest ride I have ever been on!"
+      ]
+    },
+    {
+      "word": "finally",
+      "pos": "adv.",
+      "enDef": "At last, after waiting or working for a long time.",
+      "zh": "終於；最後",
+      "sentence": "After thirty days of review, the tricky word finally graduated!",
+      "sentences": [
+        "After thirty days of review, the tricky word finally graduated!",
+        "After searching under every sofa cushion, I finally found my lost library card.",
+        "First mix the flour, next crack the eggs, and finally stir in the blueberries."
+      ]
+    },
+    {
+      "word": "immediately",
+      "pos": "adv.",
+      "enDef": "Right away with zero waiting.",
+      "zh": "立刻；馬上",
+      "sentence": "Please wash your hands immediately after coming home.",
+      "sentences": [
+        "Please wash your hands immediately after coming home.",
+        "When the fire drill bell rang, all the students lined up immediately.",
+        "If you spill grape juice on the rug, wipe it up immediately before it stains."
+      ]
+    },
+    {
+      "word": "just",
+      "pos": "adv.",
+      "enDef": "Only a tiny moment ago, or simply.",
+      "zh": "剛剛；只是",
+      "sentence": "The express train has just arrived at Platform 2.",
+      "sentences": [
+        "The express train has just arrived at Platform 2.",
+        "I am not very hungry right now, so I will just have a warm cheese toast.",
+        "My older brother just left for soccer practice two minutes ago."
+      ]
+    },
+    {
+      "word": "later",
+      "pos": "adv.",
+      "enDef": "At a future time after now.",
+      "zh": "稍後；之後",
+      "sentence": "Let's finish homework now and play board games later.",
+      "sentences": [
+        "Let's finish homework now and play board games later.",
+        "I am busy feeding the hamster right now, so can I call you back later?",
+        "Two hours later, the fresh banana bread came out of the oven smelling great."
+      ]
+    },
+    {
+      "word": "never",
+      "pos": "adv.",
+      "enDef": "Not once at any time.",
+      "zh": "從不；絕不",
+      "sentence": "Digital pets in this app never go hungry or get punished.",
+      "sentences": [
+        "Digital pets in this app never go hungry or get punished.",
+        "I have never tasted green mango with salt, so I really want to try it.",
+        "A true friend should never laugh when someone makes an honest mistake."
+      ]
+    },
+    {
+      "word": "often",
+      "pos": "adv.",
+      "enDef": "Many times; frequently.",
+      "zh": "經常；常常",
+      "sentence": "Our family often rides bicycles along the river on Sundays.",
+      "sentences": [
+        "Our family often rides bicycles along the river on Sundays.",
+        "How often do you visit the public swimming pool during the summer holidays?",
+        "My little cousin often asks hilarious questions about rockets and outer space."
+      ]
+    }
+  ]
+}

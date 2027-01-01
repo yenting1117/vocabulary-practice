@@ -1,0 +1,167 @@
+{
+  "id": "s2-06",
+  "badge": "2-06",
+  "title": "商店、住宿與公家機關",
+  "bookId": "ket-a2",
+  "sectionId": "s2-places",
+  "words": [
+    {
+      "word": "bookstore",
+      "pos": "n.",
+      "enDef": "A shop that sells storybooks, novels, comics, and stationery.",
+      "zh": "書店（美式）",
+      "sentence": "I love spending Saturday afternoons browsing the bookstore.",
+      "ukNote": "英式常用：bookshop",
+      "acceptedAnswers": [
+        "bookshop"
+      ],
+      "sentences": [
+        "I love spending Saturday afternoons browsing the bookstore.",
+        "The neighborhood bookstore has soft beanbags where kids can read picture books for free.",
+        "Can we stop by the bookstore after piano class to pick up the newest mystery novel?"
+      ]
+    },
+    {
+      "word": "department store",
+      "pos": "n.",
+      "enDef": "A huge multi-floor store selling clothes, toys, food, and home goods.",
+      "zh": "百貨公司",
+      "sentence": "We bought warm winter coats at the big department store.",
+      "sentences": [
+        "We bought warm winter coats at the big department store.",
+        "At Christmas, the tall windows of the department store sparkle with moving wooden toys.",
+        "You can find everything from sports shoes to kitchen pots inside that six-floor department store."
+      ]
+    },
+    {
+      "word": "grocery store",
+      "pos": "n.",
+      "enDef": "A neighborhood market selling everyday food, milk, fruit, and snacks.",
+      "zh": "雜貨店；生鮮超市（美式）",
+      "sentence": "Dad stopped by the grocery store to buy fresh eggs.",
+      "sentences": [
+        "Dad stopped by the grocery store to buy fresh eggs.",
+        "Let's make a short shopping list before walking to the grocery store for dinner ingredients.",
+        "Our friendly neighbor runs a small grocery store that sells the sweetest local oranges."
+      ]
+    },
+    {
+      "word": "guest-house",
+      "pos": "n.",
+      "enDef": "A small cozy family-run inn where travelers rent a room.",
+      "zh": "民宿；小旅館",
+      "sentence": "The friendly owner of our guest-house made homemade breakfast.",
+      "sentences": [
+        "The friendly owner of our guest-house made homemade breakfast.",
+        "We stayed in a cozy wooden guest-house surrounded by tall pine trees and singing birds.",
+        "Unlike a huge noisy resort, this quiet guest-house felt just like visiting Grandma's home."
+      ]
+    },
+    {
+      "word": "hotel",
+      "pos": "n.",
+      "enDef": "A large building where travelers pay to stay overnight in clean rooms.",
+      "zh": "飯店；旅館",
+      "sentence": "Our hotel room had a wonderful view of the blue ocean.",
+      "sentences": [
+        "Our hotel room had a wonderful view of the blue ocean.",
+        "My favorite part of staying at a hotel is eating fluffy waffles at the morning buffet.",
+        "We left our heavy suitcases at the hotel front desk so we could explore the zoo right away."
+      ]
+    },
+    {
+      "word": "market",
+      "pos": "n.",
+      "enDef": "An open-air or indoor place with many stalls selling fresh food and snacks.",
+      "zh": "市場；市集",
+      "sentence": "Grandma buys fresh sweet mangoes at the morning market.",
+      "sentences": [
+        "Grandma buys fresh sweet mangoes at the morning market.",
+        "At the Sunday flea market, I found a vintage tin robot and three old comic books.",
+        "The lively night market smells like grilled corn, sweet bubble tea, and crispy scallion pancakes."
+      ]
+    },
+    {
+      "word": "office",
+      "pos": "n.",
+      "enDef": "A room or building where adults work at desks with computers.",
+      "zh": "辦公室",
+      "sentence": "Mom takes the MRT to her office every weekday morning.",
+      "sentences": [
+        "Mom takes the MRT to her office every weekday morning.",
+        "Please deliver this attendance folder to the school office before the second bell rings.",
+        "We lined up at the zoo ticket office to pick up our family wristbands and trail map."
+      ]
+    },
+    {
+      "word": "pharmacy",
+      "pos": "n.",
+      "enDef": "A clean shop where a trained person sells medicine and bandages.",
+      "zh": "藥局",
+      "sentence": "We bought throat lozenges at the corner pharmacy.",
+      "ukNote": "英式亦稱：chemist",
+      "acceptedAnswers": [
+        "chemist",
+        "drugstore"
+      ],
+      "sentences": [
+        "We bought throat lozenges at the corner pharmacy.",
+        "After I scraped my knee on the playground, Dad ran to the pharmacy for cartoon bandages.",
+        "The friendly clerk at the pharmacy handed us a cool ice pack for my bumped elbow."
+      ]
+    },
+    {
+      "word": "police station",
+      "pos": "n.",
+      "enDef": "The local office where police officers work to keep the town safe.",
+      "zh": "警察局",
+      "sentence": "He turned the lost wallet in at the nearest police station.",
+      "sentences": [
+        "He turned the lost wallet in at the nearest police station.",
+        "During community week, Officer Chen invited our class to tour the town police station.",
+        "If you ever get separated from your parents in a busy town, ask for help at a police station."
+      ]
+    },
+    {
+      "word": "post office",
+      "pos": "n.",
+      "enDef": "A public building where you buy stamps and mail letters or parcels.",
+      "zh": "郵局",
+      "sentence": "We mailed birthday postcards to London at the post office.",
+      "sentences": [
+        "We mailed birthday postcards to London at the post office.",
+        "I bought a sheet of colorful dinosaur stamps at the post office for my pen pal letters.",
+        "Wait—let's check what time the post office closes before we wrap Grandpa's birthday parcel."
+      ]
+    },
+    {
+      "word": "shopping center",
+      "pos": "n.",
+      "enDef": "A large indoor complex holding many shops, cafes, and a movie theater.",
+      "zh": "購物中心；商場",
+      "sentence": "Families love visiting the cool shopping center in summer.",
+      "ukNote": "英式拼法：shopping centre",
+      "acceptedAnswers": [
+        "shopping centre",
+        "mall"
+      ],
+      "sentences": [
+        "Families love visiting the cool shopping center in summer.",
+        "There is a giant indoor slide right in the middle of the new shopping center!",
+        "We met our cousins at the food court of the shopping center for hot ramen and ice cream."
+      ]
+    },
+    {
+      "word": "supermarket",
+      "pos": "n.",
+      "enDef": "A large self-service food store where shoppers push carts down aisles.",
+      "zh": "超級市場",
+      "sentence": "Help me push the basket around the supermarket, please.",
+      "sentences": [
+        "Help me push the basket around the supermarket, please.",
+        "Which aisle in the supermarket has peanut butter, honey, and crunchy oat cereal?",
+        "Don't forget to bring our green reusable totes when we drive to the supermarket."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "id": "s2-28",
+  "badge": "2-28",
+  "title": "海洋、星辰與方位",
+  "bookId": "ket-a2",
+  "sectionId": "s2-nature",
+  "words": [
+    {
+      "word": "lake",
+      "pos": "n.",
+      "enDef": "A large calm body of fresh water surrounded by land.",
+      "zh": "湖泊",
+      "sentence": "Sun Moon Lake is the most famous peaceful lake in Taiwan.",
+      "sentences": [
+        "Sun Moon Lake is the most famous peaceful lake in Taiwan.",
+        "We rented a yellow paddleboat and glided slowly across the calm lake.",
+        "Wild ducks gathered near the edge of the lake hoping for breadcrumbs."
+      ]
+    },
+    {
+      "word": "moon",
+      "pos": "n.",
+      "enDef": "The bright round silvery globe glowing in Earth's night sky.",
+      "zh": "月亮",
+      "sentence": "The bright full moon shone like a silver plate tonight.",
+      "sentences": [
+        "The bright full moon shone like a silver plate tonight.",
+        "Through the telescope, we could clearly see round craters on the surface of the moon.",
+        "During the Mid-Autumn Festival, families eat mooncakes while admiring the moon."
+      ]
+    },
+    {
+      "word": "mountain",
+      "pos": "n.",
+      "enDef": "A very tall rocky peak rising high into the clouds.",
+      "zh": "高山",
+      "sentence": "Yushan is the tallest mountain in Taiwan.",
+      "sentences": [
+        "Yushan is the tallest mountain in Taiwan.",
+        "Cool mist wrapped around the steep mountain peak just after sunrise.",
+        "We packed extra jackets and snacks before climbing the mountain trail."
+      ]
+    },
+    {
+      "word": "nature",
+      "pos": "n.",
+      "enDef": "All wild plants, animals, rivers, mountains, and skies not made by people.",
+      "zh": "大自然（不可數）",
+      "sentence": "Spending time outdoors in nature makes me feel calm and happy.",
+      "sentences": [
+        "Spending time outdoors in nature makes me feel calm and happy.",
+        "Our class visited the nature reserve with binoculars to spot rare wild birds.",
+        "I love watching nature documentaries about coral reefs and jungle animals."
+      ]
+    },
+    {
+      "word": "ocean",
+      "pos": "n.",
+      "enDef": "One of the giant deep saltwater seas covering most of our planet.",
+      "zh": "大洋；海洋",
+      "sentence": "Blue whales swim gracefully across the deep Pacific Ocean.",
+      "sentences": [
+        "Blue whales swim gracefully across the deep Pacific Ocean.",
+        "Huge cargo ships sail across the wide ocean carrying fruit and toys.",
+        "How many plastic bottles end up in the ocean every single year?"
+      ]
+    },
+    {
+      "word": "path",
+      "pos": "n.",
+      "enDef": "A narrow walkway through a park, garden, or forest for walking or biking.",
+      "zh": "小徑；步道",
+      "sentence": "Follow the stone path straight to the waterfall.",
+      "sentences": [
+        "Follow the stone path straight to the waterfall.",
+        "Cyclists must stay on the red bike path and ring their bells near corners.",
+        "Yellow lanterns lit up the narrow garden path leading to Grandma's front door."
+      ]
+    },
+    {
+      "word": "plant",
+      "pos": "n.",
+      "enDef": "A living green thing like a tree, fern, or herb that grows in soil.",
+      "zh": "植物；種植",
+      "sentence": "Remember to water the little green plant on the balcony.",
+      "sentences": [
+        "Remember to water the little green plant on the balcony.",
+        "We are going to plant tiny tomato seeds in paper cups during science class.",
+        "This unusual carnivorous plant catches buzzing flies with its sticky leaves."
+      ]
+    },
+    {
+      "word": "rainforest",
+      "pos": "n.",
+      "enDef": "A warm thick tropical jungle where heavy showers fall almost daily.",
+      "zh": "熱帶雨林",
+      "sentence": "Colorful parrots and tiny frogs live in the Amazon rainforest.",
+      "sentences": [
+        "Colorful parrots and tiny frogs live in the Amazon rainforest.",
+        "Warm rain falls almost every afternoon in a tropical rainforest.",
+        "Protecting the rainforest is important because its giant trees produce fresh oxygen."
+      ]
+    },
+    {
+      "word": "river",
+      "pos": "n.",
+      "enDef": "A wide flowing stream of fresh water running down to the sea.",
+      "zh": "河流",
+      "sentence": "We love biking along the scenic Tamsui River path.",
+      "sentences": [
+        "We love biking along the scenic Tamsui River path.",
+        "Stone bridges connect the old market towns on both sides of the wide river.",
+        "Beavers use fallen sticks and mud to build sturdy dams across the river."
+      ]
+    },
+    {
+      "word": "sea",
+      "pos": "n.",
+      "enDef": "The wide salty blue water along coasts where ships sail and fish swim.",
+      "zh": "海；大海",
+      "sentence": "Gentle waves splashed softly from the sparkling blue sea.",
+      "sentences": [
+        "Gentle waves splashed softly from the sparkling blue sea.",
+        "Have you ever tried snorkeling to watch colorful fish beneath the clear sea?",
+        "Salty sea spray splashed onto the deck as our ferry bounced over the waves."
+      ]
+    },
+    {
+      "word": "sky",
+      "pos": "n.",
+      "enDef": "The huge open blue or starry space high above Earth.",
+      "zh": "天空",
+      "sentence": "A bright seven-color rainbow arched across the sky.",
+      "sentences": [
+        "A bright seven-color rainbow arched across the sky.",
+        "Fireworks bloomed like giant silver flowers across the dark midnight sky.",
+        "Look how quickly the evening sky turned from orange to deep purple!"
+      ]
+    },
+    {
+      "word": "star",
+      "pos": "n.",
+      "enDef": "A tiny twinkling point of light shining far away in the night sky.",
+      "zh": "星星；明星",
+      "sentence": "You can spot the brightest star right above the hills.",
+      "sentences": [
+        "You can spot the brightest star right above the hills.",
+        "The famous movie star waved warmly to the cheering fans outside the theater.",
+        "Mrs. Lin put a shiny gold star sticker at the top of my neat spelling test."
+      ]
+    }
+  ]
+}

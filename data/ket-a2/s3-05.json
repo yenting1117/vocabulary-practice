@@ -1,0 +1,153 @@
+{
+  "id": "s3-05",
+  "badge": "3-05",
+  "title": "日常動作 2",
+  "bookId": "ket-a2",
+  "sectionId": "s3-verbs",
+  "words": [
+    {
+      "word": "bring",
+      "pos": "v.",
+      "enDef": "To carry something with you from another place to where someone is.",
+      "zh": "帶來；攜帶",
+      "sentence": "Please bring a folding umbrella in case it rains.",
+      "sentences": [
+        "Please bring a folding umbrella in case it rains.",
+        "Could you bring an extra chair from the dining room for Aunt May?",
+        "Warm spring breezes always bring the sweet smell of jasmine flowers."
+      ]
+    },
+    {
+      "word": "build",
+      "pos": "v.",
+      "enDef": "To construct a house, tower, or bridge by putting parts together.",
+      "zh": "建造；搭建",
+      "sentence": "The sisters love to build colorful Lego castles.",
+      "sentences": [
+        "The sisters love to build colorful Lego castles.",
+        "Swallows return every spring to build mud nests under the wooden roof.",
+        "At the beach, we dug a wide moat to build our biggest sandcastle yet."
+      ]
+    },
+    {
+      "word": "buy",
+      "pos": "v.",
+      "enDef": "To pay money at a shop to get food, books, or gifts.",
+      "zh": "購買；買",
+      "sentence": "Let's buy fresh peaches at the fruit market.",
+      "sentences": [
+        "Let's buy fresh peaches at the fruit market.",
+        "Where can I buy colorful postage stamps for my penfriend's letter?",
+        "Noah saved his birthday money to buy a brand-new telescope."
+      ]
+    },
+    {
+      "word": "carry",
+      "pos": "v.",
+      "enDef": "To hold and move something heavy from one spot to another.",
+      "zh": "搬運；提；背",
+      "sentence": "Can you help me carry these grocery bags upstairs?",
+      "sentences": [
+        "Can you help me carry these grocery bags upstairs?",
+        "Strong camels can carry heavy tents across the hot desert sand.",
+        "Always carry a small whistle inside your backpack when hiking in the mountains."
+      ]
+    },
+    {
+      "word": "catch",
+      "pos": "v.",
+      "enDef": "To grab a moving ball with your hands, or get on a bus before it leaves.",
+      "zh": "接住；趕上（車）",
+      "sentence": "Run quickly so we can catch the eight o'clock bus.",
+      "sentences": [
+        "Run quickly so we can catch the eight o'clock bus.",
+        "Toss the soft frisbee gently so our puppy can leap up and catch it.",
+        "Zip up your windbreaker tonight so you do not catch a cold."
+      ]
+    },
+    {
+      "word": "check",
+      "pos": "v.",
+      "enDef": "To look closely at your answers or bags to make sure everything is right.",
+      "zh": "檢查；核對",
+      "sentence": "Always check your spelling once more before submitting.",
+      "sentences": [
+        "Always check your spelling once more before submitting.",
+        "Let's check the ferry timetable online before heading to the pier.",
+        "The vet will check our hamster's tiny teeth and weigh him carefully."
+      ]
+    },
+    {
+      "word": "clean",
+      "pos": "v.",
+      "enDef": "To wash, wipe, or sweep away dirt so something shines.",
+      "zh": "清潔；打掃；乾淨的",
+      "sentence": "We clean our study desks together every Friday afternoon.",
+      "sentences": [
+        "We clean our study desks together every Friday afternoon.",
+        "Change into a clean T-shirt before we sit down for lunch.",
+        "Remember to clean the paintbrush thoroughly in water before switching colors."
+      ]
+    },
+    {
+      "word": "climb",
+      "pos": "v.",
+      "enDef": "To move upward using your hands and feet on stairs, trees, or hills.",
+      "zh": "爬；攀登",
+      "sentence": "We love to climb Elephant Mountain to see Taipei 101.",
+      "sentences": [
+        "We love to climb Elephant Mountain to see Taipei 101.",
+        "Nimble squirrels can climb straight up a tall pine tree in two seconds.",
+        "We had to climb ninety stone steps to reach the old temple bell."
+      ]
+    },
+    {
+      "word": "close",
+      "pos": "v.",
+      "enDef": "To shut a door, window, book, or shop at the end of the day.",
+      "zh": "關閉；合上",
+      "sentence": "Please close the classroom windows before leaving.",
+      "sentences": [
+        "Please close the classroom windows before leaving.",
+        "What time does the neighborhood night market usually close?",
+        "Our elementary school is so close to home that we walk there in five minutes."
+      ]
+    },
+    {
+      "word": "collect",
+      "pos": "v.",
+      "enDef": "To gather and keep similar things like stamps, coins, or shells as a hobby.",
+      "zh": "收集；蒐集",
+      "sentence": "Amelia loves to collect pretty seashells along the shore.",
+      "sentences": [
+        "Amelia loves to collect pretty seashells along the shore.",
+        "Volunteers walked through the park to collect fallen leaves and plastic bottles.",
+        "After the bell rings, the monitor will collect everyone's art folders."
+      ]
+    },
+    {
+      "word": "come",
+      "pos": "v.",
+      "enDef": "To move toward the speaker or arrive at a gathering.",
+      "zh": "來；來到",
+      "sentence": "Would you like to come to my house after school?",
+      "sentences": [
+        "Would you like to come to my house after school?",
+        "Where do those delicious roasted chestnuts come from?",
+        "Come look at the tiny ladybug resting right on your shoulder!"
+      ]
+    },
+    {
+      "word": "complete",
+      "pos": "v.",
+      "enDef": "To finish every single part of a task, form, or puzzle.",
+      "zh": "完成",
+      "sentence": "Try to complete one vocabulary unit every weekday.",
+      "sentences": [
+        "Try to complete one vocabulary unit every weekday.",
+        "We need just one more silver sticker to complete our space album.",
+        "Fill in your name and grade at the top to complete the entry form."
+      ]
+    }
+  ]
+}

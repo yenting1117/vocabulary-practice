@@ -1,0 +1,153 @@
+{
+  "id": "s2-12",
+  "badge": "2-12",
+  "title": "比賽、場地與裝備",
+  "bookId": "ket-a2",
+  "sectionId": "s2-sport",
+  "words": [
+    {
+      "word": "club",
+      "pos": "n.",
+      "enDef": "An organized group of people who meet regularly for a shared sport or hobby.",
+      "zh": "社團；俱樂部",
+      "sentence": "I joined the school chess club this semester.",
+      "sentences": [
+        "I joined the school chess club this semester.",
+        "Grandpa chose his shiny iron golf club and tapped the little white ball onto the green.",
+        "Every Thursday after school, our robotics club builds tiny dancing robots out of sensors and bricks."
+      ]
+    },
+    {
+      "word": "competition",
+      "pos": "n.",
+      "enDef": "An organized contest where people or teams try to win first place.",
+      "zh": "比賽；競賽",
+      "sentence": "She won a silver medal in the city drawing competition.",
+      "sentences": [
+        "She won a silver medal in the city drawing competition.",
+        "Our class choir practiced the harmony for six weeks before the national singing competition.",
+        "Friendly competition pushed both relay teams to run faster than they ever had before."
+      ]
+    },
+    {
+      "word": "court",
+      "pos": "n.",
+      "enDef": "A flat marked playing area for tennis, badminton, or basketball.",
+      "zh": "球場（網球／羽球／籃球）",
+      "sentence": "Let's book an indoor tennis court for Sunday afternoon.",
+      "sentences": [
+        "Let's book an indoor tennis court for Sunday afternoon.",
+        "After shopping, we sat together in the bright food court to eat dumplings and mango shaved ice.",
+        "Our coach blew the whistle and asked all ten players to gather in the center of the basketball court."
+      ]
+    },
+    {
+      "word": "equipment",
+      "pos": "n.",
+      "enDef": "The special tools, helmets, or gear needed for a sport or activity.",
+      "zh": "裝備；器材（不可數）",
+      "sentence": "Always check your safety equipment before going diving.",
+      "sentences": [
+        "Always check your safety equipment before going diving.",
+        "Please return every cone, jump rope, and ball to the PE equipment room before lunch.",
+        "Good camping equipment like a waterproof tent and a bright lantern makes sleeping outdoors much cozier."
+      ]
+    },
+    {
+      "word": "gym",
+      "pos": "n.",
+      "enDef": "A large indoor room or fitness hall with exercise machines and mats.",
+      "zh": "體育館；健身房",
+      "sentence": "When it rains outside, we have PE class inside the gym.",
+      "sentences": [
+        "When it rains outside, we have PE class inside the gym.",
+        "Our teacher decorated the whole school gym with paper stars for the graduation concert.",
+        "Mom lifts light weights and jogs on the treadmill at the neighborhood gym twice a week."
+      ]
+    },
+    {
+      "word": "match",
+      "pos": "n.",
+      "enDef": "A single organized sports game between two players or teams.",
+      "zh": "一場比賽",
+      "sentence": "Our whole school cheered during the final soccer match.",
+      "sentences": [
+        "Our whole school cheered during the final soccer match.",
+        "Do these bright yellow socks match my green dinosaur sneakers? Yes, they look super fun!",
+        "Dad struck a tiny wooden match to light the ten colorful candles on my birthday cake."
+      ]
+    },
+    {
+      "word": "member",
+      "pos": "n.",
+      "enDef": "Someone who has officially joined a club, library, or team.",
+      "zh": "成員；會員",
+      "sentence": "Every member of the choir practiced the holiday song.",
+      "sentences": [
+        "Every member of the choir practiced the holiday song.",
+        "As a new library member, you can borrow up to five picture books or comics at a time.",
+        "Our fluffy golden retriever is the happiest member of our family whenever we come home."
+      ]
+    },
+    {
+      "word": "player",
+      "pos": "n.",
+      "enDef": "A person taking part in a sport or board game.",
+      "zh": "選手；球員；玩家",
+      "sentence": "She is the fastest basketball player on our school team.",
+      "sentences": [
+        "She is the fastest basketball player on our school team.",
+        "Grandpa still plays his favorite jazz records on an old wooden music player in the study.",
+        "Wait your turn—it is Player Two's chance to roll the dice in this board game!"
+      ]
+    },
+    {
+      "word": "prize",
+      "pos": "n.",
+      "enDef": "A trophy, medal, or special gift awarded to someone who wins.",
+      "zh": "獎品；獎項",
+      "sentence": "Our group won first prize for our creative science poster.",
+      "sentences": [
+        "Our group won first prize for our creative science poster.",
+        "At the school carnival, I tossed three rings onto the bottles and won a giant stuffed panda as my prize.",
+        "Even if you do not win a shiny trophy prize, trying something new is always worth celebrating."
+      ]
+    },
+    {
+      "word": "race",
+      "pos": "n.",
+      "enDef": "A fast contest to see who can run, swim, or cycle to the finish first.",
+      "zh": "賽跑；速度競賽",
+      "sentence": "Everyone ran their fastest in the 100-meter school race.",
+      "sentences": [
+        "Everyone ran their fastest in the 100-meter school race.",
+        "I bet I can race you to the big banyan tree at the end of the park path!",
+        "During the funny potato-sack race, half of our class hopped sideways and burst out laughing."
+      ]
+    },
+    {
+      "word": "score",
+      "pos": "n.",
+      "enDef": "The total number of points earned by a team or student.",
+      "zh": "分數；比分",
+      "sentence": "The final score of the exciting basketball game was 42 to 40.",
+      "sentences": [
+        "The final score of the exciting basketball game was 42 to 40.",
+        "Watch closely—our striker is about to kick the ball and score right before the whistle blows!",
+        "I got my highest score ever on today's spelling quiz because I reviewed the words last night."
+      ]
+    },
+    {
+      "word": "training",
+      "pos": "n.",
+      "enDef": "Regular focused workouts to build strength and skill for a sport.",
+      "zh": "訓練",
+      "sentence": "Swimming training starts early every Saturday morning.",
+      "sentences": [
+        "Swimming training starts early every Saturday morning.",
+        "Puppy training takes patience, kindness, and plenty of crunchy peanut-butter treats.",
+        "After two weeks of practice without training wheels, Leo zoomed smoothly around the courtyard."
+      ]
+    }
+  ]
+}

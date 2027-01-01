@@ -10,21 +10,36 @@
       "pos": "adj.",
       "enDef": "Having the darkest shade, like the night sky.",
       "zh": "黑色的",
-      "sentence": "My cat has soft black fur."
+      "sentence": "My cat has soft black fur.",
+      "sentences": [
+        "My cat has soft black fur.",
+        "Please sign your name in black ink at the bottom of the permission slip.",
+        "Tiny black ants marched in a neat line toward the dropped cookie crumbs."
+      ]
     },
     {
       "word": "blue",
       "pos": "adj.",
       "enDef": "Having the shade of a clear daytime sky or the ocean.",
       "zh": "藍色的",
-      "sentence": "She wore a pretty blue dress to school."
+      "sentence": "She wore a pretty blue dress to school.",
+      "sentences": [
+        "She wore a pretty blue dress to school.",
+        "Without a single cloud in sight, the mountain lake looked bright blue.",
+        "Did you see where I left my blue water bottle after soccer practice?"
+      ]
     },
     {
       "word": "brown",
       "pos": "adj.",
       "enDef": "Having the shade of chocolate, wood, or soil.",
       "zh": "棕色的；咖啡色的",
-      "sentence": "The puppy has big brown eyes."
+      "sentence": "The puppy has big brown eyes.",
+      "sentences": [
+        "The puppy has big brown eyes.",
+        "Squirrels gathered brown acorns under the oak tree behind our house.",
+        "Add two spoons of brown sugar to make the oatmeal taste extra sweet."
+      ]
     },
     {
       "word": "color",
@@ -35,6 +50,11 @@
       "ukNote": "英式拼法：colour",
       "acceptedAnswers": [
         "colour"
+      ],
+      "sentences": [
+        "Green is my favorite color for notebooks.",
+        "What color should we paint the cardboard rocket for our science project?",
+        "Let's color the dragon's wings with shiny markers before cutting them out."
       ]
     },
     {
@@ -42,14 +62,24 @@
       "pos": "adj.",
       "enDef": "With very little light, or close to black.",
       "zh": "暗的；深色的",
-      "sentence": "It gets dark early in winter."
+      "sentence": "It gets dark early in winter.",
+      "sentences": [
+        "It gets dark early in winter.",
+        "She prefers dark chocolate over milk chocolate because it is less sweet.",
+        "Bring a flashlight when you walk down the dark hallway to the basement."
+      ]
     },
     {
       "word": "golden",
       "pos": "adj.",
       "enDef": "Bright yellow and shiny like precious metal.",
       "zh": "金黃色的",
-      "sentence": "We watched the golden sunset at the beach."
+      "sentence": "We watched the golden sunset at the beach.",
+      "sentences": [
+        "We watched the golden sunset at the beach.",
+        "Bake the cheese biscuits for twelve minutes until the tops turn golden.",
+        "A friendly golden retriever wagged its tail and greeted every runner."
+      ]
     },
     {
       "word": "gray",
@@ -60,6 +90,11 @@
       "ukNote": "英式拼法：grey",
       "acceptedAnswers": [
         "grey"
+      ],
+      "sentences": [
+        "The sky turned gray before the storm.",
+        "Two fluffy gray pigeons landed on the windowsill to peck at bread crumbs.",
+        "My grandpa has neat gray hair and always wears round reading glasses."
       ]
     },
     {
@@ -67,35 +102,60 @@
       "pos": "adj.",
       "enDef": "Having the shade of fresh grass and leaves.",
       "zh": "綠色的",
-      "sentence": "The park is full of tall green trees."
+      "sentence": "The park is full of tall green trees.",
+      "sentences": [
+        "The park is full of tall green trees.",
+        "Wait for the pedestrian signal to turn green before stepping off the curb.",
+        "Mom sliced fresh green cucumbers to pack inside our picnic sandwiches."
+      ]
     },
     {
       "word": "light",
       "pos": "adj.",
       "enDef": "Pale in shade, or not heavy to carry.",
       "zh": "淺色的；輕的",
-      "sentence": "He painted his bedroom light yellow."
+      "sentence": "He painted his bedroom light yellow.",
+      "sentences": [
+        "He painted his bedroom light yellow.",
+        "This empty suitcase feels so light that I can lift it with one hand.",
+        "Could you switch on the kitchen light so I can read the recipe clearly?"
+      ]
     },
     {
       "word": "orange",
       "pos": "adj.",
       "enDef": "A warm bright shade between red and yellow.",
       "zh": "橘色的",
-      "sentence": "Pumpkins are bright orange in October."
+      "sentence": "Pumpkins are bright orange in October.",
+      "sentences": [
+        "Pumpkins are bright orange in October.",
+        "I peeled a sweet, juicy orange and shared half the slices with my deskmate.",
+        "Construction workers wear bright orange vests so drivers can spot them easily."
+      ]
     },
     {
       "word": "pink",
       "pos": "adj.",
       "enDef": "A soft pale shade mixed from red and white.",
       "zh": "粉紅色的",
-      "sentence": "Amelia picked a pink pencil case."
+      "sentence": "Amelia picked a pink pencil case.",
+      "sentences": [
+        "Amelia picked a pink pencil case.",
+        "Rows of delicate pink cherry blossoms lined both sides of the quiet path.",
+        "His cheeks turned pink after sprinting three laps around the school track."
+      ]
     },
     {
       "word": "purple",
       "pos": "adj.",
       "enDef": "A rich shade mixed from red and blue, like grapes.",
       "zh": "紫色的",
-      "sentence": "I drew a purple butterfly in art class."
+      "sentence": "I drew a purple butterfly in art class.",
+      "sentences": [
+        "I drew a purple butterfly in art class.",
+        "Grandma planted tall purple lavender along the stone border of her yard.",
+        "Mixing red and blue paint on your palette creates a rich purple shade."
+      ]
     }
   ]
 }

@@ -1,0 +1,157 @@
+{
+  "id": "s2-01",
+  "badge": "2-01",
+  "title": "機場與搭機旅遊",
+  "bookId": "ket-a2",
+  "sectionId": "s2-travel",
+  "words": [
+    {
+      "word": "airplane",
+      "pos": "n.",
+      "enDef": "A large flying vehicle with wings and jet engines for long trips.",
+      "zh": "飛機（美式）",
+      "sentence": "Our airplane landed smoothly in Tokyo this morning.",
+      "ukNote": "英式拼法：aeroplane",
+      "acceptedAnswers": [
+        "aeroplane"
+      ],
+      "sentences": [
+        "Our airplane landed smoothly in Tokyo this morning.",
+        "Look up at the blue sky—a tiny silver airplane is leaving a white trail behind it.",
+        "My little brother loves folding colorful paper into an airplane and flying it across the yard."
+      ]
+    },
+    {
+      "word": "airport",
+      "pos": "n.",
+      "enDef": "A large place with runways and terminals where planes take off and land.",
+      "zh": "機場",
+      "sentence": "We arrived at the airport two hours before our flight.",
+      "sentences": [
+        "We arrived at the airport two hours before our flight.",
+        "Grandma waved to us from the glass window as our bus drove away from the airport.",
+        "Is there a fast train that goes straight from the city to the airport?"
+      ]
+    },
+    {
+      "word": "delay",
+      "pos": "n.",
+      "enDef": "A period of waiting when a plane, train, or bus is later than planned.",
+      "zh": "延誤；耽擱",
+      "sentence": "Heavy rain caused a one-hour delay at the station.",
+      "sentences": [
+        "Heavy rain caused a one-hour delay at the station.",
+        "Strong winds might delay our ferry boat until this afternoon.",
+        "Because of the short delay, we had enough time to buy hot cocoa before boarding."
+      ]
+    },
+    {
+      "word": "delayed",
+      "pos": "adj.",
+      "enDef": "Happening later than the scheduled time.",
+      "zh": "延誤的；誤點的",
+      "sentence": "The afternoon flight to Osaka was delayed by fog.",
+      "sentences": [
+        "The afternoon flight to Osaka was delayed by fog.",
+        "Our school bus was delayed by twenty minutes after a tree fell onto the street.",
+        "Sorry I am late—my dentist appointment got delayed."
+      ]
+    },
+    {
+      "word": "flight",
+      "pos": "n.",
+      "enDef": "A journey through the air on an airplane.",
+      "zh": "班機；飛行",
+      "sentence": "Our flight to Singapore takes about four hours.",
+      "sentences": [
+        "Our flight to Singapore takes about four hours.",
+        "We watched two animated movies and ate warm noodles during the long flight.",
+        "Careful! There is a steep flight of wooden stairs leading up to the attic."
+      ]
+    },
+    {
+      "word": "journey",
+      "pos": "n.",
+      "enDef": "The act of traveling from one place to another, especially far away.",
+      "zh": "旅程；長途旅行",
+      "sentence": "The train journey through the green mountains was lovely.",
+      "sentences": [
+        "The train journey through the green mountains was lovely.",
+        "Before starting a long road journey, Dad always checks the map and packs plenty of water.",
+        "Reading my favorite adventure book made the four-hour bus journey feel much shorter."
+      ]
+    },
+    {
+      "word": "luggage",
+      "pos": "n.",
+      "enDef": "All the suitcases and bags that a traveler carries on a trip.",
+      "zh": "行李（不可數）",
+      "sentence": "Please keep an eye on your luggage at the station.",
+      "sentences": [
+        "Please keep an eye on your luggage at the station.",
+        "We waited beside the moving belt for our bright blue luggage to appear.",
+        "Pack light so your luggage is easy to lift onto the overhead rack."
+      ]
+    },
+    {
+      "word": "passenger",
+      "pos": "n.",
+      "enDef": "A person riding inside a bus, train, ship, or plane, not driving it.",
+      "zh": "乘客；旅客",
+      "sentence": "Every passenger fastened a seat belt before takeoff.",
+      "sentences": [
+        "Every passenger fastened a seat belt before takeoff.",
+        "The kind bus driver waited an extra second for a running passenger to hop on.",
+        "My dog sat quietly in the back like a polite passenger during our drive to the beach."
+      ]
+    },
+    {
+      "word": "passport",
+      "pos": "n.",
+      "enDef": "An official little booklet with your photo needed to travel abroad.",
+      "zh": "護照",
+      "sentence": "Check that you packed your passport before leaving home.",
+      "sentences": [
+        "Check that you packed your passport before leaving home.",
+        "The officer smiled and stamped a cute maple leaf inside my passport.",
+        "My passport photo looks so funny because I took it when I was six years old."
+      ]
+    },
+    {
+      "word": "pilot",
+      "pos": "n.",
+      "enDef": "A trained person who flies an airplane or helicopter.",
+      "zh": "飛行員；機師",
+      "sentence": "The friendly pilot welcomed everyone over the speaker.",
+      "sentences": [
+        "The friendly pilot welcomed everyone over the speaker.",
+        "When Emma grows up, she dreams of becoming a pilot and flying around the world.",
+        "After landing, the pilot let us peek inside the cockpit and see all the glowing buttons."
+      ]
+    },
+    {
+      "word": "suitcase",
+      "pos": "n.",
+      "enDef": "A large rectangular bag with wheels and a handle for packing clothes.",
+      "zh": "行李箱",
+      "sentence": "She packed her warm sweater neatly inside her suitcase.",
+      "sentences": [
+        "She packed her warm sweater neatly inside her suitcase.",
+        "Why is your suitcase so heavy—did you bring ten hardcover books for a two-day stay?",
+        "Mom tied a bright yellow ribbon on our suitcase handle so we could spot it quickly."
+      ]
+    },
+    {
+      "word": "trip",
+      "pos": "n.",
+      "enDef": "A short visit or journey to another place for fun or school.",
+      "zh": "旅行；短途出遊",
+      "sentence": "Our class had a wonderful field trip to the museum.",
+      "sentences": [
+        "Our class had a wonderful field trip to the museum.",
+        "Don't leave your backpack in the hallway, or someone might trip over the straps!",
+        "We are planning a weekend camping trip near the lake next month."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "id": "s2-25",
+  "badge": "2-25",
+  "title": "身體照護與日常保健",
+  "bookId": "ket-a2",
+  "sectionId": "s2-health",
+  "words": [
+    {
+      "word": "comb",
+      "pos": "n.",
+      "enDef": "A flat plastic or wooden tool with thin teeth used to make hair neat.",
+      "zh": "梳子",
+      "sentence": "She used a small pink comb to tidy her hair before the photo.",
+      "sentences": [
+        "She used a small pink comb to tidy her hair before the photo.",
+        "Please comb your wet hair gently before you go outside in the cool wind.",
+        "I always keep a pocket comb in my backpack for messy windy days."
+      ]
+    },
+    {
+      "word": "exercise",
+      "pos": "n.",
+      "enDef": "Physical movement like jogging, swimming, or biking that keeps your body fit.",
+      "zh": "運動；練習",
+      "sentence": "Thirty minutes of daily exercise keeps kids strong and happy.",
+      "sentences": [
+        "Thirty minutes of daily exercise keeps kids strong and happy.",
+        "Please finish the last grammar exercise on page twelve before the bell rings.",
+        "Swimming laps at the community pool is my favorite weekend exercise."
+      ]
+    },
+    {
+      "word": "ill",
+      "pos": "adj.",
+      "enDef": "Feeling unwell because you caught a cold, fever, or stomach bug.",
+      "zh": "生病的",
+      "sentence": "He stayed home to rest in bed because he felt ill.",
+      "sentences": [
+        "He stayed home to rest in bed because he felt ill.",
+        "Our class signed a cheerful card for Hannah because she has been ill all week.",
+        "Eating undercooked food can make travelers feel ill during a trip."
+      ]
+    },
+    {
+      "word": "neck",
+      "pos": "n.",
+      "enDef": "The narrow body part connecting your head to your shoulders.",
+      "zh": "脖子；頸部",
+      "sentence": "A giraffe has a remarkably long neck to reach high leaves.",
+      "sentences": [
+        "A giraffe has a remarkably long neck to reach high leaves.",
+        "Wrap this warm wool scarf around your neck before walking to the bus stop.",
+        "My neck felt stiff after I fell asleep sitting upright on the long train ride."
+      ]
+    },
+    {
+      "word": "nurse",
+      "pos": "n.",
+      "enDef": "A caring medical worker who looks after patients at a hospital or school.",
+      "zh": "護理師；護士",
+      "sentence": "The kind school nurse put a clean bandage on my scraped knee.",
+      "sentences": [
+        "The kind school nurse put a clean bandage on my scraped knee.",
+        "The smiling nurse weighed me and measured how much taller I had grown.",
+        "My neighbor is a vet nurse who takes care of sick puppies and kittens."
+      ]
+    },
+    {
+      "word": "pain",
+      "pos": "n.",
+      "enDef": "An uncomfortable hurting feeling in part of your body.",
+      "zh": "疼痛",
+      "sentence": "Tell an adult right away if you feel any pain in your ankle.",
+      "sentences": [
+        "Tell an adult right away if you feel any pain in your ankle.",
+        "After hiking up five hundred stairs, I felt a sharp pain in my left calf.",
+        "Putting an ice pack on the bump quickly took away most of the pain."
+      ]
+    },
+    {
+      "word": "problem",
+      "pos": "n.",
+      "enDef": "A difficult situation or puzzle that needs a good solution.",
+      "zh": "問題；難題",
+      "sentence": "Do not worry—we can solve this tricky math problem together.",
+      "sentences": [
+        "Do not worry—we can solve this tricky math problem together.",
+        "My tablet will not connect to the Wi-Fi, so Dad is helping me fix the problem.",
+        "Can you lend me a pencil? Sure, no problem—take the blue one!"
+      ]
+    },
+    {
+      "word": "rest",
+      "pos": "n.",
+      "enDef": "A quiet relaxing break to recover your energy when you are tired.",
+      "zh": "休息；其餘部分",
+      "sentence": "Let's sit under the shady tree and take a short rest.",
+      "sentences": [
+        "Let's sit under the shady tree and take a short rest.",
+        "You can eat half of the sandwich now and save the rest for after soccer practice.",
+        "Close your eyes and rest for twenty minutes before you start your homework."
+      ]
+    },
+    {
+      "word": "shampoo",
+      "pos": "n.",
+      "enDef": "Foamy liquid soap made especially for washing your hair clean.",
+      "zh": "洗髮精",
+      "sentence": "This mild apple shampoo smells fresh and fruity.",
+      "sentences": [
+        "This mild apple shampoo smells fresh and fruity.",
+        "Be careful not to get any shampoo in your eyes while rinsing your hair!",
+        "We bought a small bottle of gentle dog shampoo to give our muddy puppy a bath."
+      ]
+    },
+    {
+      "word": "stomach",
+      "pos": "n.",
+      "enDef": "The soft inner organ in your belly where the food you eat goes.",
+      "zh": "胃；肚子",
+      "sentence": "My hungry stomach growled loudly right before lunchtime.",
+      "sentences": [
+        "My hungry stomach growled loudly right before lunchtime.",
+        "Butterflies fluttered in my stomach right before I walked onto the stage to sing.",
+        "Our cat loves rolling onto her back so we can rub her soft warm stomach."
+      ]
+    },
+    {
+      "word": "stomach ache",
+      "pos": "n.",
+      "enDef": "An unpleasant cramp or hurting feeling inside your belly.",
+      "zh": "肚子痛；胃痛",
+      "sentence": "Eating too much ice cream too fast gave him a stomach ache.",
+      "sentences": [
+        "Eating too much ice cream too fast gave him a stomach ache.",
+        "Drinking a cup of warm ginger tea helped soothe my sister's stomach ache.",
+        "Do you have a stomach ache because you skipped breakfast this morning?"
+      ]
+    },
+    {
+      "word": "toothache",
+      "pos": "n.",
+      "enDef": "A sore hurting pain inside one of your teeth.",
+      "zh": "牙痛",
+      "sentence": "Brushing carefully every night prevents a painful toothache.",
+      "sentences": [
+        "Brushing carefully every night prevents a painful toothache.",
+        "Jack could not chew his crispy apple because of a sudden toothache.",
+        "If your toothache lasts until tomorrow, we should book an appointment right away."
+      ]
+    },
+    {
+      "word": "toothbrush",
+      "pos": "n.",
+      "enDef": "A small handled brush used with toothpaste to clean your teeth.",
+      "zh": "牙刷",
+      "sentence": "Pack your own toothbrush before going on the camping trip.",
+      "sentences": [
+        "Pack your own toothbrush before going on the camping trip.",
+        "My dentist says we should replace our old toothbrush every three months.",
+        "I picked a bright green toothbrush with soft bristles at the supermarket."
+      ]
+    }
+  ]
+}

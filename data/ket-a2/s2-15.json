@@ -1,0 +1,153 @@
+{
+  "id": "s2-15",
+  "badge": "2-15",
+  "title": "音樂、樂團與樂器",
+  "bookId": "ket-a2",
+  "sectionId": "s2-media",
+  "words": [
+    {
+      "word": "album",
+      "pos": "n.",
+      "enDef": "A collection of songs released together by a singer, or a photo book.",
+      "zh": "音樂專輯；相簿",
+      "sentence": "My favorite singer released a cheerful new album this month.",
+      "sentences": [
+        "My favorite singer released a cheerful new album this month.",
+        "Grandma opened an old leather photo album to show us pictures from her childhood.",
+        "Every song on this acoustic guitar album sounds calm and sunny."
+      ]
+    },
+    {
+      "word": "band",
+      "pos": "n.",
+      "enDef": "A small group of musicians who play instruments and sing together.",
+      "zh": "樂團",
+      "sentence": "The school brass band marched proudly during sports day.",
+      "sentences": [
+        "The school brass band marched proudly during sports day.",
+        "Tie your loose pencils together with a thick rubber band so they stay neat.",
+        "Four older students started a weekend jazz band in their garage."
+      ]
+    },
+    {
+      "word": "classical",
+      "pos": "adj.",
+      "enDef": "Traditional orchestral music composed long ago by artists like Mozart.",
+      "zh": "古典的（音樂）",
+      "sentence": "Listening to soft classical piano helps me focus on reading.",
+      "sentences": [
+        "Listening to soft classical piano helps me focus on reading.",
+        "The orchestra spent months rehearsing a famous classical piece by Mozart.",
+        "My cousin takes classical ballet lessons twice a week after school."
+      ]
+    },
+    {
+      "word": "concert",
+      "pos": "n.",
+      "enDef": "A live public performance where singers or orchestras play music on stage.",
+      "zh": "音樂會；演唱會",
+      "sentence": "Our family dressed up nicely for the winter violin concert.",
+      "sentences": [
+        "Our family dressed up nicely for the winter violin concert.",
+        "All the seats sold out two weeks before the outdoor holiday concert.",
+        "Our choir sang under the stars at a free park concert last Saturday."
+      ]
+    },
+    {
+      "word": "drum",
+      "pos": "n.",
+      "enDef": "A round percussion instrument you beat with sticks to keep the rhythm.",
+      "zh": "鼓",
+      "sentence": "He tapped a lively beat on the big marching drum.",
+      "sentences": [
+        "He tapped a lively beat on the big marching drum.",
+        "Each beat of the wooden drum echoed across the wide school playground.",
+        "My brother wants to take a drum lesson because he loves keeping rhythm."
+      ]
+    },
+    {
+      "word": "guitar",
+      "pos": "n.",
+      "enDef": "A wooden musical instrument with six strings played with your fingers.",
+      "zh": "吉他",
+      "sentence": "Uncle Sam played gentle campfire songs on his guitar.",
+      "sentences": [
+        "Uncle Sam played gentle campfire songs on his guitar.",
+        "She tuned every string on her wooden guitar before playing a Spanish melody.",
+        "Learning simple chords on the guitar made my fingertips a little sore at first."
+      ]
+    },
+    {
+      "word": "hip hop",
+      "pos": "n.",
+      "enDef": "An energetic modern music and street dance style with strong rhythmic beats.",
+      "zh": "嘻哈音樂／舞風",
+      "sentence": "She learns cool hip hop dance moves every Friday.",
+      "sentences": [
+        "She learns cool hip hop dance moves every Friday.",
+        "The street dancers showed off amazing spins to an upbeat hip hop rhythm.",
+        "Our gym teacher played clean hip hop beats during today's warm-up."
+      ]
+    },
+    {
+      "word": "instrument",
+      "pos": "n.",
+      "enDef": "An object such as a piano, flute, or violin used to create music.",
+      "zh": "樂器；儀器",
+      "sentence": "Which musical instrument would you like to learn?",
+      "sentences": [
+        "Which musical instrument would you like to learn?",
+        "A compass is a useful navigation instrument when hiking in foggy hills.",
+        "The flute is a light silver instrument that fits easily inside a backpack."
+      ]
+    },
+    {
+      "word": "jazz",
+      "pos": "n.",
+      "enDef": "A lively expressive style of music often played with saxophone and trumpet.",
+      "zh": "爵士樂",
+      "sentence": "Smooth jazz music played softly inside the cozy cafe.",
+      "sentences": [
+        "Smooth jazz music played softly inside the cozy cafe.",
+        "The saxophone player added a playful solo to the lively jazz tune.",
+        "We listened to a local jazz trio while eating waffles on Sunday morning."
+      ]
+    },
+    {
+      "word": "keyboard",
+      "pos": "n.",
+      "enDef": "An electric piano-like instrument, or the row of typing keys for a computer.",
+      "zh": "電子琴；電腦鍵盤",
+      "sentence": "She plays the electric keyboard in her school band.",
+      "sentences": [
+        "She plays the electric keyboard in her school band.",
+        "Be careful not to spill apple juice on your laptop keyboard!",
+        "He plugged headphones into his electric keyboard so he could practice late at night."
+      ]
+    },
+    {
+      "word": "music",
+      "pos": "n.",
+      "enDef": "Pleasant sounds and melodies created by singing or playing instruments.",
+      "zh": "音樂",
+      "sentence": "Cheerful music always puts everyone in a good mood.",
+      "sentences": [
+        "Cheerful music always puts everyone in a good mood.",
+        "What kind of music do you like to play while tidying your bedroom?",
+        "Soft violin music drifted out through the open window of the practice room."
+      ]
+    },
+    {
+      "word": "musical",
+      "pos": "adj.",
+      "enDef": "Related to melodies, instruments, or having a natural gift for songs.",
+      "zh": "音樂的；有音樂天賦的",
+      "sentence": "The whole family is very musical and loves singing together.",
+      "sentences": [
+        "The whole family is very musical and loves singing together.",
+        "We bought tickets to see a lively stage musical about talking cats.",
+        "My little sister got a wind-up musical jewelry box that plays a lullaby."
+      ]
+    }
+  ]
+}

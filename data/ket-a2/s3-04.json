@@ -1,0 +1,153 @@
+{
+  "id": "s3-04",
+  "badge": "3-04",
+  "title": "思考、感受與日常動作 1",
+  "bookId": "ket-a2",
+  "sectionId": "s3-verbs",
+  "words": [
+    {
+      "word": "thank",
+      "pos": "v.",
+      "enDef": "To tell someone kindly that you appreciate their help or gift.",
+      "zh": "感謝",
+      "sentence": "I wrote a card to thank my piano teacher.",
+      "sentences": [
+        "I wrote a card to thank my piano teacher.",
+        "Stop by the kitchen to thank Grandpa for baking those flaky pineapple cakes.",
+        "We want to thank every volunteer who helped clean up the beach today."
+      ]
+    },
+    {
+      "word": "think",
+      "pos": "v.",
+      "enDef": "To use your mind to solve a puzzle or form an opinion.",
+      "zh": "思考；認為",
+      "sentence": "Take a moment to think carefully before answering.",
+      "sentences": [
+        "Take a moment to think carefully before answering.",
+        "What do you think of painting our treehouse roof bright sky blue?",
+        "I think I left my green lunchbox on the bench near the swings."
+      ]
+    },
+    {
+      "word": "understand",
+      "pos": "v.",
+      "enDef": "To clearly grasp the meaning of a rule, story, or lesson.",
+      "zh": "理解；懂",
+      "sentence": "Now I completely understand how magic e works.",
+      "sentences": [
+        "Now I completely understand how magic e works.",
+        "Even though the puppy cannot talk, we understand when he wants a walk.",
+        "Read the riddle slowly twice if you do not understand the clue at first."
+      ]
+    },
+    {
+      "word": "worry",
+      "pos": "v.",
+      "enDef": "To feel anxious or keep thinking about a possible problem.",
+      "zh": "擔心；煩惱",
+      "sentence": "Do not worry if you miss one word—just review it tomorrow.",
+      "sentences": [
+        "Do not worry if you miss one word—just review it tomorrow.",
+        "There is no need to worry about thunder when we are cozy inside.",
+        "Mom starts to worry whenever I forget to text her after violin class."
+      ]
+    },
+    {
+      "word": "add",
+      "pos": "v.",
+      "enDef": "To put two numbers together, or put one more ingredient into a mix.",
+      "zh": "加；添加",
+      "sentence": "Add a spoon of honey to make the lemonade sweet.",
+      "sentences": [
+        "Add a spoon of honey to make the lemonade sweet.",
+        "First add twenty-five and fifteen in your head to find the total cost.",
+        "Would you like to add your favorite song to our road-trip playlist?"
+      ]
+    },
+    {
+      "word": "allow",
+      "pos": "v.",
+      "enDef": "To give someone permission to do something.",
+      "zh": "允許；准許",
+      "sentence": "Does the library allow visitors to bring water bottles?",
+      "sentences": [
+        "Does the library allow visitors to bring water bottles?",
+        "Our apartment building does not allow noisy construction after six o'clock.",
+        "Will your parents allow you to stay over for Friday's movie night?"
+      ]
+    },
+    {
+      "word": "arrive",
+      "pos": "v.",
+      "enDef": "To reach the place you were traveling toward.",
+      "zh": "到達；抵達",
+      "sentence": "Our express train will arrive in Tainan at noon.",
+      "sentences": [
+        "Our express train will arrive in Tainan at noon.",
+        "Try to arrive ten minutes early so we can find good front-row seats.",
+        "Migrating birds arrive at the wetlands every autumn to rest and feed."
+      ]
+    },
+    {
+      "word": "become",
+      "pos": "v.",
+      "enDef": "To gradually change or grow into something new.",
+      "zh": "變成；成為",
+      "sentence": "She practiced hard to become a confident young swimmer.",
+      "sentences": [
+        "She practiced hard to become a confident young swimmer.",
+        "Tadpoles slowly grow legs and become green frogs over a few weeks.",
+        "If you leave milk outside in summer heat, it will quickly become sour."
+      ]
+    },
+    {
+      "word": "begin",
+      "pos": "v.",
+      "enDef": "To start doing an activity, lesson, or movie.",
+      "zh": "開始",
+      "sentence": "Our morning classes begin at eight o'clock sharp.",
+      "sentences": [
+        "Our morning classes begin at eight o'clock sharp.",
+        "Spring blossoms begin to open as soon as March sunshine warms the hills.",
+        "Let's begin the treasure hunt by reading the first rhyming clue together."
+      ]
+    },
+    {
+      "word": "belong",
+      "pos": "v.",
+      "enDef": "To be owned by someone, or to have a proper place.",
+      "zh": "屬於",
+      "sentence": "Does this blue water bottle belong to you?",
+      "sentences": [
+        "Does this blue water bottle belong to you?",
+        "All the watercolor brushes belong in the tall glass jar beside the sink.",
+        "Pandas belong to the bear family even though they mostly eat bamboo."
+      ]
+    },
+    {
+      "word": "borrow",
+      "pos": "v.",
+      "enDef": "To take and use someone else's item for a short time and return it later.",
+      "zh": "借入；向……借",
+      "sentence": "May I borrow your colored pencils for art class?",
+      "sentences": [
+        "May I borrow your colored pencils for art class?",
+        "Every Saturday we visit the public library to borrow five fresh comic books.",
+        "Could I borrow your bike pump for two minutes to fill my front tire?"
+      ]
+    },
+    {
+      "word": "break",
+      "pos": "v.",
+      "enDef": "To split or crack something into pieces by dropping or hitting it.",
+      "zh": "打破；弄壞；休息",
+      "sentence": "Hold the glass bowl carefully so you do not break it.",
+      "sentences": [
+        "Hold the glass bowl carefully so you do not break it.",
+        "After forty minutes of piano practice, let's take a short break for orange slices.",
+        "Good teammates play fair and never break the rules of the game."
+      ]
+    }
+  ]
+}

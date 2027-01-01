@@ -10,21 +10,36 @@
       "pos": "n.",
       "enDef": "A small zippered pouch for carrying pens, rulers, and erasers to school.",
       "zh": "鉛筆盒；筆袋",
-      "sentence": "She keeps five colored highlighters in her pencil case."
+      "sentence": "She keeps five colored highlighters in her pencil case.",
+      "sentences": [
+        "She keeps five colored highlighters in her pencil case.",
+        "Zip your pencil case shut so your pens do not spill out inside your school bag.",
+        "My metal pencil case makes a loud clatter whenever I accidentally bump my desk."
+      ]
     },
     {
       "word": "physics",
       "pos": "n.",
       "enDef": "The science subject about energy, gravity, light, and how things move.",
       "zh": "物理學",
-      "sentence": "In physics, students learn why magnets pull metal."
+      "sentence": "In physics, students learn why magnets pull metal.",
+      "sentences": [
+        "In physics, students learn why magnets pull metal.",
+        "Building a roller coaster out of paper tubes showed us how physics works in real life.",
+        "My uncle loves physics and can explain why rainbows appear after a summer shower."
+      ]
     },
     {
       "word": "playground",
       "pos": "n.",
       "enDef": "An outdoor school or park area with swings, slides, and space to run.",
       "zh": "操場；遊戲場",
-      "sentence": "Kids laughed and played tag on the sunny playground."
+      "sentence": "Kids laughed and played tag on the sunny playground.",
+      "sentences": [
+        "Kids laughed and played tag on the sunny playground.",
+        "The neighborhood playground just got a giant rope climbing tower and two new swings.",
+        "After lunch, everyone raced out to the playground for a quick game of four-square."
+      ]
     },
     {
       "word": "practice",
@@ -35,6 +50,11 @@
       "ukNote": "英式動詞拼法：practise",
       "acceptedAnswers": [
         "practise"
+      ],
+      "sentences": [
+        "Ten minutes of daily spelling practice makes a big difference.",
+        "Soccer practice was moved into the gym because heavy rain flooded the grass field.",
+        "Let's practice our lines for the puppet show one more time before Grandma arrives."
       ]
     },
     {
@@ -42,56 +62,96 @@
       "pos": "n.",
       "enDef": "A big planned piece of schoolwork or research done over several days.",
       "zh": "專題報告；計畫",
-      "sentence": "Our team built a solar system model for the science project."
+      "sentence": "Our team built a solar system model for the science project.",
+      "sentences": [
+        "Our team built a solar system model for the science project.",
+        "Cleaning up the neighborhood creek was a wonderful weekend project for our scout troop.",
+        "I spent two afternoons painting cardboard trees for my rainforest diorama project."
+      ]
     },
     {
       "word": "pupil",
       "pos": "n.",
       "enDef": "A British English word for a young student in elementary school.",
       "zh": "小學生；學生（英式）",
-      "sentence": "Every pupil in the classroom raised a hand to answer."
+      "sentence": "Every pupil in the classroom raised a hand to answer.",
+      "sentences": [
+        "Every pupil in the classroom raised a hand to answer.",
+        "A friendly new pupil from Australia joined our fourth-grade class on Monday.",
+        "Did you know the dark circle right in the center of your eye is also called a pupil?"
+      ]
     },
     {
       "word": "question",
       "pos": "n.",
       "enDef": "A sentence you ask when you want to find out an answer.",
       "zh": "問題",
-      "sentence": "Please raise your hand if you have a question."
+      "sentence": "Please raise your hand if you have a question.",
+      "sentences": [
+        "Please raise your hand if you have a question.",
+        "The final riddle question on the quiz made everyone stop and think carefully.",
+        "May I ask one quick question about how butterflies taste with their feet?"
+      ]
     },
     {
       "word": "ruler",
       "pos": "n.",
       "enDef": "A flat straight strip marked with centimeters for measuring and drawing lines.",
       "zh": "尺",
-      "sentence": "Use a plastic ruler to draw a neat triangle."
+      "sentence": "Use a plastic ruler to draw a neat triangle.",
+      "sentences": [
+        "Use a plastic ruler to draw a neat triangle.",
+        "We measured the tiny green caterpillar with a clear ruler before letting it crawl away.",
+        "In our storybook, a wise ruler built free gardens and libraries for all the townspeople."
+      ]
     },
     {
       "word": "schoolchild",
       "pos": "n.",
       "enDef": "A boy or girl who attends primary or secondary school.",
       "zh": "學童",
-      "sentence": "Every schoolchild wears a bright hat on field trips."
+      "sentence": "Every schoolchild wears a bright hat on field trips.",
+      "sentences": [
+        "Every schoolchild wears a bright hat on field trips.",
+        "A cheerful schoolchild waved from the yellow bus window as it passed the bakery.",
+        "This illustrated encyclopedia explains space volcanoes in a way any curious schoolchild can understand."
+      ]
     },
     {
       "word": "science",
       "pos": "n.",
       "enDef": "The school subject about nature, space, experiments, and how the world works.",
       "zh": "自然科學",
-      "sentence": "Science is exciting because we do hands-on experiments."
+      "sentence": "Science is exciting because we do hands-on experiments.",
+      "sentences": [
+        "Science is exciting because we do hands-on experiments.",
+        "Our class won a blue ribbon at the city science fair for our lemon-powered clock.",
+        "At bedtime, I like reading fun science magazines about deep-sea creatures."
+      ]
     },
     {
       "word": "sentence",
       "pos": "n.",
       "enDef": "A complete group of words starting with a capital letter and ending with a period.",
       "zh": "句子",
-      "sentence": "Make a clear English sentence using this new word."
+      "sentence": "Make a clear English sentence using this new word.",
+      "sentences": [
+        "Make a clear English sentence using this new word.",
+        "Never forget to put a capital letter at the beginning of a sentence.",
+        "Read the whole sentence twice to spot the tiny clue hidden in the middle."
+      ]
     },
     {
       "word": "spelling",
       "pos": "n.",
       "enDef": "Writing the exact letters of a word in the right order.",
       "zh": "拼字；拼法",
-      "sentence": "Check your spelling carefully before tapping submit."
+      "sentence": "Check your spelling carefully before tapping submit.",
+      "sentences": [
+        "Check your spelling carefully before tapping submit.",
+        "My friend won first prize in the school spelling bee by getting 'squirrel' right.",
+        "Playing word-tile games with my family on Sundays really improves my spelling."
+      ]
     }
   ]
 }

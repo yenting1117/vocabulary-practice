@@ -1,0 +1,153 @@
+{
+  "id": "s3-21",
+  "badge": "3-21",
+  "title": "情緒、感受與特質 5",
+  "bookId": "ket-a2",
+  "sectionId": "s3-adj",
+  "words": [
+    {
+      "word": "shy",
+      "pos": "adj.",
+      "enDef": "Feeling quiet and timid when meeting new people.",
+      "zh": "害羞的",
+      "sentence": "The shy little kitten hid behind the sofa cushions.",
+      "sentences": [
+        "The shy little kitten hid behind the sofa cushions.",
+        "He was too shy to ask for a second slice of birthday cake.",
+        "The shy deer peeked out from behind the bushes before nibbling the clover."
+      ]
+    },
+    {
+      "word": "smart",
+      "pos": "adj.",
+      "enDef": "Intelligent and quick-thinking, or neat and stylishly dressed.",
+      "zh": "聰明的；整潔帥氣的",
+      "sentence": "Using flashcards every evening is a smart study habit.",
+      "sentences": [
+        "Using flashcards every evening is a smart study habit.",
+        "Leo wore a smart navy jacket to his sister's violin recital.",
+        "Border collies are so smart that they can learn dozens of hand signals."
+      ]
+    },
+    {
+      "word": "sorry",
+      "pos": "adj.",
+      "enDef": "Feeling regret for a mistake, or gently apologizing.",
+      "zh": "抱歉的；對不起",
+      "sentence": "I am sorry for bumping into your chair by accident.",
+      "sentences": [
+        "I am sorry for bumping into your chair by accident.",
+        "I am sorry that I forgot to return your comic book today—I will bring it tomorrow.",
+        "We felt sorry for the wet stray cat and gave it a bowl of warm milk."
+      ]
+    },
+    {
+      "word": "special",
+      "pos": "adj.",
+      "enDef": "Different from ordinary days; extra meaningful or unique.",
+      "zh": "特別的；專屬的",
+      "sentence": "New Year's Eve is a special night for watching fireworks.",
+      "sentences": [
+        "New Year's Eve is a special night for watching fireworks.",
+        "My aunt uses a special wooden spoon to stir her homemade strawberry jam.",
+        "The zoo is hosting a special lantern festival this Saturday evening."
+      ]
+    },
+    {
+      "word": "strange",
+      "pos": "adj.",
+      "enDef": "Unusual, puzzling, or unfamiliar.",
+      "zh": "奇怪的；陌生的",
+      "sentence": "We heard a strange squeaking sound coming from the attic.",
+      "sentences": [
+        "We heard a strange squeaking sound coming from the attic.",
+        "Look at that strange cloud shaped exactly like a flying teapot!",
+        "This tropical fruit has a strange spiky skin, but the inside tastes sweet."
+      ]
+    },
+    {
+      "word": "successful",
+      "pos": "adj.",
+      "enDef": "Achieving the goal you worked hard toward.",
+      "zh": "成功的",
+      "sentence": "Our class charity bake sale was really successful.",
+      "sentences": [
+        "Our class charity bake sale was really successful.",
+        "Our science experiment was successful, and the paper volcano actually erupted!",
+        "After years of hard practice, she became a successful children's book author."
+      ]
+    },
+    {
+      "word": "surprised",
+      "pos": "adj.",
+      "enDef": "Feeling astonished when something unexpected happens.",
+      "zh": "感到驚訝的",
+      "sentence": "She was happily surprised by the secret birthday cake.",
+      "sentences": [
+        "She was happily surprised by the secret birthday cake.",
+        "I was surprised to see snow falling in late March.",
+        "Our teacher looked surprised when the entire class finished the puzzle early."
+      ]
+    },
+    {
+      "word": "surprising",
+      "pos": "adj.",
+      "enDef": "Unexpected and causing amazement.",
+      "zh": "令人驚訝的",
+      "sentence": "It is surprising how fast daily ten-minute practice adds up.",
+      "sentences": [
+        "It is surprising how fast daily ten-minute practice adds up.",
+        "It is surprising how many tiny insects live inside a single backyard garden.",
+        "The mystery story ended with a surprising twist that nobody guessed."
+      ]
+    },
+    {
+      "word": "terrible",
+      "pos": "adj.",
+      "enDef": "Extremely bad, uncomfortable, or upsetting.",
+      "zh": "很糟的；可怕的",
+      "sentence": "He stayed home to rest because he had a terrible cold.",
+      "sentences": [
+        "He stayed home to rest because he had a terrible cold.",
+        "The goalie made a terrible mistake and kicked the ball into his own net.",
+        "I feel terrible about accidentally dropping your favorite ceramic mug."
+      ]
+    },
+    {
+      "word": "thirsty",
+      "pos": "adj.",
+      "enDef": "Needing a cool drink of water after playing or walking in the sun.",
+      "zh": "口渴的",
+      "sentence": "Playing badminton for an hour made us very thirsty.",
+      "sentences": [
+        "Playing badminton for an hour made us very thirsty.",
+        "Remember to water the thirsty tomato plants before the afternoon sun gets hot.",
+        "After hiking up the dusty trail, everyone was thirsty for cool water."
+      ]
+    },
+    {
+      "word": "tired",
+      "pos": "adj.",
+      "enDef": "Needing sleep or a peaceful rest after a busy day.",
+      "zh": "疲累的；累的",
+      "sentence": "Our puppy was so tired after running that it fell right asleep.",
+      "sentences": [
+        "Our puppy was so tired after running that it fell right asleep.",
+        "I am too tired to watch another episode, so I am heading to bed early.",
+        "My legs felt tired after climbing all four hundred stone steps to the temple."
+      ]
+    },
+    {
+      "word": "upset",
+      "pos": "adj.",
+      "enDef": "Feeling hurt, worried, or unhappy about what happened.",
+      "zh": "難過的；心煩的",
+      "sentence": "She felt upset when her favorite pencil broke, so I lent her mine.",
+      "sentences": [
+        "She felt upset when her favorite pencil broke, so I lent her mine.",
+        "Do not get upset if your paper crane looks messy on the first try.",
+        "My stomach felt a little upset after I ate three bowls of ice cream too fast."
+      ]
+    }
+  ]
+}
