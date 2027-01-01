@@ -432,7 +432,7 @@
         {
           "id": "bl-br",
           "group": "R-Blends（R 滑梯）",
-          "groupNote": "br / cr / dr / fr / gr / tr 都是 R 滑梯家族：前面子音唸完立刻嘟嘴捲舌滑出 r！",
+          "groupNote": "br / cr / dr / fr / gr / pr / tr 都是 R 滑梯家族：前面子音唸完立刻嘟嘴捲舌滑出 r！",
           "pattern": "br",
           "soundHint": "b + r 滑音（/br/）",
           "tip": "b 接著微微嘟嘴捲舌滑出 r：br-ush、br-ead！",
@@ -498,6 +498,20 @@
             { "word": "grape", "zh": "葡萄", "markup": "{hl:gr}ape", "blank": "___ ape", "answer": "gr" },
             { "word": "gray", "zh": "灰色", "markup": "{hl:gr}ay", "blank": "___ ay", "answer": "gr" },
             { "word": "grin", "zh": "露齒笑", "markup": "{hl:gr}in", "blank": "___ in", "answer": "gr" }
+          ]
+        },
+        {
+          "id": "bl-pr",
+          "group": "R-Blends（R 滑梯）",
+          "pattern": "pr",
+          "soundHint": "p + r 滑音（/pr/）",
+          "tip": "輕輕吐氣唸出 p，立刻嘟嘴捲舌滑出 r：pr-ize、pr-ince！",
+          "examples": [
+            { "word": "prize", "zh": "獎品", "markup": "{hl:pr}ize", "blank": "___ ize", "answer": "pr" },
+            { "word": "prince", "zh": "王子", "markup": "{hl:pr}ince", "blank": "___ ince", "answer": "pr" },
+            { "word": "print", "zh": "列印", "markup": "{hl:pr}int", "blank": "___ int", "answer": "pr" },
+            { "word": "pretty", "zh": "漂亮的", "markup": "{hl:pr}etty", "blank": "___ etty", "answer": "pr" },
+            { "word": "press", "zh": "按壓", "markup": "{hl:pr}ess", "blank": "___ ess", "answer": "pr" }
           ]
         },
         {
@@ -602,7 +616,7 @@
         {
           "id": "bl-end-mp",
           "group": "字尾子音群",
-          "groupNote": "-mp / -nt / -nd / -nk / -sk 是字尾子音群家族：結尾兩個子音都要唸清楚，不能漏掉最後一個音！",
+          "groupNote": "-mp / -nt / -nd / -sk 是字尾子音群家族：結尾兩個子音都要唸清楚，不能漏掉最後一個音！",
           "pattern": "-mp",
           "soundHint": "字尾 m + p（/mp/）",
           "tip": "結尾先閉嘴唸 m，再輕輕彈出一個 p：la-mp、ju-mp！",
@@ -643,20 +657,6 @@
           ]
         },
         {
-          "id": "bl-end-nk",
-          "group": "字尾子音群",
-          "pattern": "-nk",
-          "soundHint": "字尾 n + k（/ŋk/）",
-          "tip": "看到字尾 nk，先發鼻音「嗯」再接輕脆的 k：pi-nk、si-nk！",
-          "examples": [
-            { "word": "pink", "zh": "粉紅色", "markup": "pi{hl:nk}", "blank": "pi ___", "answer": "nk" },
-            { "word": "sink", "zh": "水槽", "markup": "si{hl:nk}", "blank": "si ___", "answer": "nk" },
-            { "word": "bank", "zh": "銀行", "markup": "ba{hl:nk}", "blank": "ba ___", "answer": "nk" },
-            { "word": "wink", "zh": "眨眼", "markup": "wi{hl:nk}", "blank": "wi ___", "answer": "nk" },
-            { "word": "tank", "zh": "水箱／坦克", "markup": "ta{hl:nk}", "blank": "ta ___", "answer": "nk" }
-          ]
-        },
-        {
           "id": "bl-end-sk",
           "group": "字尾子音群",
           "pattern": "-sk",
@@ -679,7 +679,7 @@
       "title": "Lv.5 合體子音＆無聲字母",
       "shortTitle": "合體子音",
       "color": "rose",
-      "summary": "兩個字母合體變成「一個全新發音」(sh/ch/th/wh/ph)，或是其中一個字躲起來不發音 (kn/wr/mb)！",
+      "summary": "兩個字母合體變成新發音 (sh/ch/th/wh/ph)、字尾合體音 (-ck/-ng/-nk)、短母音守護者＆軟音 G (-tch/-dge/-ge)，以及躲起來的無聲字母 (kn/wr/mb)！",
       "rules": [
         {
           "id": "dg-sh",
@@ -793,6 +793,92 @@
             { "word": "thumb", "zh": "大拇指", "markup": "thu{hl:m}{silent:b}", "blank": "thu ___", "answer": "mb" },
             { "word": "climb", "zh": "攀爬", "markup": "cli{hl:m}{silent:b}", "blank": "cli ___", "answer": "mb" },
             { "word": "crumb", "zh": "麵包屑", "markup": "cru{hl:m}{silent:b}", "blank": "cru ___", "answer": "mb" }
+          ]
+        },
+        {
+          "id": "dg-ck",
+          "group": "字尾合體音（-ck / -ng / -nk）",
+          "groupNote": "-ck（短母音後唸 /k/）、-ng（鼻音 /ŋ/）、-nk（鼻音接 /k/）是最常見的字尾合體家族，一起看最容易記！",
+          "pattern": "-ck",
+          "soundHint": "短母音後唸 /k/",
+          "tip": "短母音後面要發 /k/ 時，c 和 k 常一起手牽手出現，只唸一個 /k/：du-ck、clo-ck！",
+          "examples": [
+            { "word": "duck", "zh": "鴨子", "markup": "du{hl:ck}", "blank": "du ___", "answer": "ck" },
+            { "word": "clock", "zh": "時鐘", "markup": "clo{hl:ck}", "blank": "clo ___", "answer": "ck" },
+            { "word": "sock", "zh": "襪子", "markup": "so{hl:ck}", "blank": "so ___", "answer": "ck" },
+            { "word": "black", "zh": "黑色", "markup": "bla{hl:ck}", "blank": "bla ___", "answer": "ck" },
+            { "word": "truck", "zh": "卡車", "markup": "tru{hl:ck}", "blank": "tru ___", "answer": "ck" }
+          ]
+        },
+        {
+          "id": "dg-ng",
+          "group": "字尾合體音（-ck / -ng / -nk）",
+          "pattern": "-ng",
+          "soundHint": "字尾鼻音 /ŋ/",
+          "tip": "n 和 g 在字尾合體變成柔和的鼻音「嗯～」/ŋ/，g 不另外爆破：ri-ng、so-ng！",
+          "examples": [
+            { "word": "ring", "zh": "戒指／響鈴", "markup": "ri{hl:ng}", "blank": "ri ___", "answer": "ng" },
+            { "word": "king", "zh": "國王", "markup": "ki{hl:ng}", "blank": "ki ___", "answer": "ng" },
+            { "word": "song", "zh": "歌曲", "markup": "so{hl:ng}", "blank": "so ___", "answer": "ng" },
+            { "word": "wing", "zh": "翅膀", "markup": "wi{hl:ng}", "blank": "wi ___", "answer": "ng" },
+            { "word": "swing", "zh": "盪鞦韆", "markup": "swi{hl:ng}", "blank": "swi ___", "answer": "ng" }
+          ]
+        },
+        {
+          "id": "dg-nk",
+          "group": "字尾合體音（-ck / -ng / -nk）",
+          "pattern": "-nk",
+          "soundHint": "鼻音接 k（/ŋk/）",
+          "tip": "跟 -ng 是雙胞胎！先發鼻音「嗯」再多彈出一聲清脆的 k：pi-nk、dri-nk！",
+          "examples": [
+            { "word": "pink", "zh": "粉紅色", "markup": "pi{hl:nk}", "blank": "pi ___", "answer": "nk" },
+            { "word": "sink", "zh": "水槽", "markup": "si{hl:nk}", "blank": "si ___", "answer": "nk" },
+            { "word": "drink", "zh": "飲料／喝", "markup": "dri{hl:nk}", "blank": "dri ___", "answer": "nk" },
+            { "word": "bank", "zh": "銀行", "markup": "ba{hl:nk}", "blank": "ba ___", "answer": "nk" },
+            { "word": "thank", "zh": "謝謝", "markup": "tha{hl:nk}", "blank": "tha ___", "answer": "nk" }
+          ]
+        },
+        {
+          "id": "dg-tch",
+          "group": "短母音守護者＆軟音 G（-tch / -dge / -ge）",
+          "groupNote": "短母音後面常加不發音的守護字母（-tch 唸 /tʃ/、-dge 唸 /dʒ/）；長母音或子音後則直接用 -ge 唸軟音 /dʒ/！",
+          "pattern": "-tch",
+          "soundHint": "唸「吃」/tʃ/（t 不發音）",
+          "tip": "短母音後面看到 -tch，裡面的 t 不發音，整組就像 ch 一樣唸「吃」/tʃ/：ca-tch、wa-tch！",
+          "examples": [
+            { "word": "catch", "zh": "接住", "markup": "ca{silent:t}{hl:ch}", "blank": "ca ___", "answer": "tch" },
+            { "word": "match", "zh": "比賽／火柴", "markup": "ma{silent:t}{hl:ch}", "blank": "ma ___", "answer": "tch" },
+            { "word": "watch", "zh": "手錶／觀看", "markup": "wa{silent:t}{hl:ch}", "blank": "wa ___", "answer": "tch" },
+            { "word": "witch", "zh": "女巫", "markup": "wi{silent:t}{hl:ch}", "blank": "wi ___", "answer": "tch" },
+            { "word": "patch", "zh": "補丁／小塊地", "markup": "pa{silent:t}{hl:ch}", "blank": "pa ___", "answer": "tch" }
+          ]
+        },
+        {
+          "id": "dg-dge",
+          "group": "短母音守護者＆軟音 G（-tch / -dge / -ge）",
+          "pattern": "-dge",
+          "soundHint": "唸 /dʒ/（d、e 不發音）",
+          "tip": "短母音後面看到 -dge，d 和 e 都躲起來不發音，g 唸軟音 /dʒ/（像 j）：bri-dge、fri-dge！",
+          "examples": [
+            { "word": "bridge", "zh": "橋", "markup": "bri{silent:d}{hl:g}{magic:e}", "blank": "bri ___", "answer": "dge" },
+            { "word": "badge", "zh": "徽章", "markup": "ba{silent:d}{hl:g}{magic:e}", "blank": "ba ___", "answer": "dge" },
+            { "word": "fridge", "zh": "冰箱", "markup": "fri{silent:d}{hl:g}{magic:e}", "blank": "fri ___", "answer": "dge" },
+            { "word": "edge", "zh": "邊緣", "markup": "e{silent:d}{hl:g}{magic:e}", "blank": "e ___", "answer": "dge" },
+            { "word": "fudge", "zh": "牛奶糖", "markup": "fu{silent:d}{hl:g}{magic:e}", "blank": "fu ___", "answer": "dge" }
+          ]
+        },
+        {
+          "id": "dg-ge",
+          "group": "短母音守護者＆軟音 G（-tch / -dge / -ge）",
+          "pattern": "-ge",
+          "soundHint": "軟音 g 唸 /dʒ/",
+          "tip": "g 後面接 e 時會變溫柔，不唸 /g/，改唸軟音 /dʒ/（像 j）：ca-ge、pa-ge、oran-ge！",
+          "examples": [
+            { "word": "cage", "zh": "籠子", "markup": "ca{hl:g}{magic:e}", "blank": "ca ___", "answer": "ge" },
+            { "word": "page", "zh": "頁", "markup": "pa{hl:g}{magic:e}", "blank": "pa ___", "answer": "ge" },
+            { "word": "stage", "zh": "舞台", "markup": "sta{hl:g}{magic:e}", "blank": "sta ___", "answer": "ge" },
+            { "word": "huge", "zh": "巨大的", "markup": "hu{hl:g}{magic:e}", "blank": "hu ___", "answer": "ge" },
+            { "word": "orange", "zh": "橘子／橘色", "markup": "oran{hl:g}{magic:e}", "blank": "oran ___", "answer": "ge" }
           ]
         }
       ]
